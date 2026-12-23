@@ -1,8 +1,22 @@
-# kern
+# kern CAD: text-to-CAD MCP server for AI agents
 
 **Made for AI, with AI.**
 
-Paths under `evidence/` name development records that are not part of this repository.
+Ask your AI assistant for a 3D-printable part and get an exact STEP file, plus
+STL, 3MF and a picture. kern is a CAD kernel written in Rust that Claude, Codex
+and other AI agents drive through MCP or the command line. It is one Windows
+download, with no Python or CAD program to install.
+
+![Six of the thirty-three printable parts in examples/parts: knob, pulley, funnel, angle bracket, bearing block and panel, each built through kern-mcp and drawn by kern's own renderer](docs/parts.png)
+
+## Why not OpenSCAD, CadQuery or build123d?
+
+Those are mature and do far more. kern is for when you want exact solids and
+STEP files (OpenSCAD does not export STEP) without setting up Python (CadQuery
+and build123d need it), and answers an AI can act on: every refusal is one line
+that says what is missing.
+
+## What it is
 
 kern is a CAD kernel in Rust for parts written as JSON recipes, built to be
 driven by an AI assistant. It is an AI-driven rewrite of the part of
@@ -26,7 +40,7 @@ builds on Windows is refused there), and this version has not been tested on
 macOS. The test suite's judge needs FreeCAD 1.1; building and using kern does
 not.
 
-![Six of the thirty-three printable parts in examples/parts: knob, pulley, funnel, angle bracket, bearing block and panel, each built through kern-mcp and drawn by kern's own renderer](docs/parts.png)
+Paths under `evidence/` name development records that are not part of this repository.
 
 ## Quick start (Windows PowerShell)
 
