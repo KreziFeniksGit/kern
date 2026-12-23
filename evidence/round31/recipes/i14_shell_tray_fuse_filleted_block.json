@@ -1,0 +1,33 @@
+{
+ "ops": [
+  {
+   "id": "tray",
+   "op": "import",
+   "path": "evidence/round31/step/shell_rounded_box.step"
+  },
+  {
+   "id": "block",
+   "op": "import",
+   "path": "evidence/round31/step/fillet_box_all_edges.step"
+  },
+  {
+   "id": "block_up",
+   "op": "translate",
+   "base": "block",
+   "offset": [
+    0,
+    0,
+    1.5
+   ]
+  },
+  {
+   "id": "part",
+   "op": "fuse",
+   "base": "tray",
+   "tools": [
+    "block_up"
+   ]
+  }
+ ],
+ "result": "part"
+}

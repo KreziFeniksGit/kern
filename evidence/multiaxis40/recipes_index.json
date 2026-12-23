@@ -1,0 +1,202 @@
+{
+ "m01_angle_plate_oblique_cross": {
+  "description": "plate cut by two oblique crossing holes then a vertical counterbore",
+  "family": "oblique_holes",
+  "ops": 5
+ },
+ "m02_bracket_angle_holes": {
+  "description": "L bracket with cross hole in upright and two countersunk holes in plate",
+  "family": "oblique_holes",
+  "ops": 6
+ },
+ "m03_block_three_oblique_holes": {
+  "description": "solid block with three oblique crossing holes and a counterbored corner hole",
+  "family": "oblique_holes",
+  "ops": 6
+ },
+ "m04_cyl_multi_axis_ports": {
+  "description": "thick cylinder with two oblique ports and an axial bore",
+  "family": "oblique_holes",
+  "ops": 5
+ },
+ "m05_cross_angle_unequal_ports": {
+  "description": "block with unequal oblique crossing ports and a vertical through hole",
+  "family": "oblique_holes",
+  "ops": 5
+ },
+ "m06_plate_tilted_nozzle": {
+  "description": "plate with fused tilted nozzle, its angled bore and a cross hole",
+  "family": "oblique_holes",
+  "ops": 6
+ },
+ "m07_cube_three_spatial_ports": {
+  "description": "cube with three spatial diagonal ports meeting near the centre",
+  "family": "oblique_holes",
+  "ops": 5
+ },
+ "m08_sloped_plate_two_holes": {
+  "description": "wedge plate with a counterbored hole and a plain hole normal to the sloped face",
+  "family": "sloped_fasteners",
+  "ops": 3
+ },
+ "m09_wedge_cbore_pair_pocket": {
+  "description": "sloped wedge with two counterbored face holes and a bottom pocket",
+  "family": "sloped_fasteners",
+  "ops": 4
+ },
+ "m10_wedge_csink_and_hole": {
+  "description": "sloped wedge with a countersunk sloped-face hole, a plain hole and a bottom pocket",
+  "family": "sloped_fasteners",
+  "ops": 5
+ },
+ "m11_wedge_vertical_cbore_on_slope": {
+  "description": "vertical counterbored hole entering a sloped wedge face off-normal",
+  "family": "sloped_fasteners",
+  "ops": 4
+ },
+ "m12_wedge_csink_grid": {
+  "description": "sloped wedge with three countersunk holes and a bottom pocket",
+  "family": "sloped_fasteners",
+  "ops": 4
+ },
+ "m13_bracket_sloped_and_flat_cbore": {
+  "description": "L bracket with counterbored holes on a sloped column and on the flat plate",
+  "family": "sloped_fasteners",
+  "ops": 5
+ },
+ "m14_chamfered_block_csink": {
+  "description": "block with a chamfered sloped face and a countersunk hole on it",
+  "family": "sloped_fasteners",
+  "ops": 4
+ },
+ "m15_shaft_keyway_cross_hole": {
+  "description": "horizontal shaft with a milled keyway and a crossing vertical hole",
+  "family": "slots_cylinders",
+  "ops": 5
+ },
+ "m16_shaft_cross_slot_bore": {
+  "description": "vertical shaft with a rounded cross slot, axial bore and radial hole",
+  "family": "slots_cylinders",
+  "ops": 5
+ },
+ "m17_plate_two_bosses_cross_slot": {
+  "description": "plate with two bosses cut by one long rounded slot and a drain hole",
+  "family": "slots_cylinders",
+  "ops": 7
+ },
+ "m18_plate_slot_between_holes": {
+  "description": "plate with two holes joined by a slot and crossed by a second slot",
+  "family": "slots_cylinders",
+  "ops": 4
+ },
+ "m19_hub_cross_slot_and_bore": {
+  "description": "thick hub with axial bore, transverse rounded slot and radial hole",
+  "family": "slots_cylinders",
+  "ops": 5
+ },
+ "m20_slotted_collar_shaft": {
+  "description": "collared shaft with a cross slot through the shaft and radial hole",
+  "family": "slots_cylinders",
+  "ops": 6
+ },
+ "m21_cone_bore_side_pocket": {
+  "description": "conical part with axial bore, side pocket and radial cross hole",
+  "family": "pockets_cone_sphere",
+  "ops": 5
+ },
+ "m22_sphere_top_pocket_plate": {
+  "description": "plate with fused sphere, cut top pocket and axial hole",
+  "family": "pockets_cone_sphere",
+  "ops": 6
+ },
+ "m23_cone_curved_face_hole": {
+  "description": "cone with a radial hole on its curved face and a box pocket",
+  "family": "pockets_cone_sphere",
+  "ops": 4
+ },
+ "m24_sphere_curved_cbore_holes": {
+  "description": "ball on plate with two counterbored radial holes on its curved face and a bottom hole",
+  "family": "pockets_cone_sphere",
+  "ops": 6
+ },
+ "m25_block_conical_pocket": {
+  "description": "block with a conical pocket, through hole and side notch",
+  "family": "pockets_cone_sphere",
+  "ops": 5
+ },
+ "m26_ball_socket_cross_holes": {
+  "description": "plate with fused ball cut by a spherical socket, axial and cross holes",
+  "family": "pockets_cone_sphere",
+  "ops": 7
+ },
+ "m27_equal_oblique_cyl_fuse_cut": {
+  "description": "two equal tilted cylinders fused, then cut by two crossing holes",
+  "family": "tilted_fuse_cut",
+  "ops": 6
+ },
+ "m28_unequal_oblique_cyl_fuse_cut": {
+  "description": "unequal tilted cylinders fused, then cut by an oblique hole and a pocket",
+  "family": "tilted_fuse_cut",
+  "ops": 6
+ },
+ "m29_t_y_cyl_fuse_cut": {
+  "description": "T-shaped fused cylinders cut by a crossing hole and side notch",
+  "family": "tilted_fuse_cut",
+  "ops": 6
+ },
+ "m30_bracket_two_tilted_bosses": {
+  "description": "plate with two tilted fused bosses cut by a vertical hole and side pocket",
+  "family": "tilted_fuse_cut",
+  "ops": 7
+ },
+ "m31_plate_crossing_cylinders_cut": {
+  "description": "plate with two crossing horizontal cylinders cut by vertical and oblique holes",
+  "family": "tilted_fuse_cut",
+  "ops": 7
+ },
+ "m32_skew_equal_cyl_fuse_cut": {
+  "description": "two skew equal cylinders fused and cut by cross hole and pocket",
+  "family": "tilted_fuse_cut",
+  "ops": 6
+ },
+ "m33_plate_linear_then_polar_holes": {
+  "description": "plate with a linear row of holes then a polar ring of holes over it",
+  "family": "patterns_cross",
+  "ops": 5
+ },
+ "m34_flange_linear_polar_holes": {
+  "description": "flange ring with crossing linear row and polar ring of holes plus central bore",
+  "family": "patterns_cross",
+  "ops": 7
+ },
+ "m35_plate_cross_groove_patterns": {
+  "description": "plate with two crossing linear patterns of milled grooves",
+  "family": "patterns_cross",
+  "ops": 5
+ },
+ "m36_polar_bosses_linear_slot": {
+  "description": "flanged disc with polar bosses cut by a straight slot and central bore",
+  "family": "patterns_cross",
+  "ops": 6
+ },
+ "m37_shell_after_floor_holes": {
+  "description": "box drilled through the floor then shelled from the top",
+  "family": "shell_fillet",
+  "ops": 5
+ },
+ "m38_shell_after_side_hole": {
+  "description": "box drilled sideways through both walls then shelled from the top",
+  "family": "shell_fillet",
+  "ops": 4
+ },
+ "m39_plate_fillet_after_holes": {
+  "description": "plate with two drilled holes then four vertical corner fillets",
+  "family": "shell_fillet",
+  "ops": 3
+ },
+ "m40_plate_fillet_after_cbore": {
+  "description": "plate with two counterbored holes then corner and top-edge fillets",
+  "family": "shell_fillet",
+  "ops": 3
+ }
+}

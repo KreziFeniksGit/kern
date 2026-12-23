@@ -1,0 +1,63 @@
+{
+ "ops": [
+  {
+   "id": "plate",
+   "op": "box",
+   "size": [
+    75,
+    85,
+    9.5
+   ],
+   "at": [
+    -37.5,
+    -40,
+    0
+   ],
+   "line": 1
+  },
+  {
+   "id": "h3",
+   "op": "cylinder",
+   "radius": 3.0,
+   "height": 10,
+   "at": [
+    -3.294229,
+    -12.294229,
+    -1
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "line": 2
+  },
+  {
+   "id": "part",
+   "op": "cut",
+   "base": "plate",
+   "tools": [
+    "h3"
+   ],
+   "line": 3
+  },
+  {
+   "id": "featured",
+   "op": "chamfer",
+   "base": "part",
+   "distance": 2,
+   "edges": [
+    {
+     "near": [
+      -6.294229,
+      -12.294229,
+      0.0
+     ]
+    }
+   ],
+   "line": 4
+  }
+ ],
+ "result": "featured",
+ "status": "fixed"
+}

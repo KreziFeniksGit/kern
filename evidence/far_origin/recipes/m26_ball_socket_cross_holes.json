@@ -1,0 +1,89 @@
+{
+ "ops": [
+  {
+   "at": [
+    -10094.5,
+    10109.0,
+    10000.0
+   ],
+   "id": "base",
+   "op": "box",
+   "size": [
+    60,
+    50,
+    12
+   ]
+  },
+  {
+   "at": [
+    -10064.5,
+    10134.0,
+    10012.0
+   ],
+   "id": "ball",
+   "op": "sphere",
+   "radius": 15
+  },
+  {
+   "base": "base",
+   "id": "fused",
+   "op": "fuse",
+   "tools": [
+    "ball"
+   ]
+  },
+  {
+   "at": [
+    -10064.5,
+    10134.0,
+    10027.0
+   ],
+   "id": "socket",
+   "op": "sphere",
+   "radius": 12
+  },
+  {
+   "at": [
+    -10064.5,
+    10134.0,
+    9995.0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "height": 50,
+   "id": "axial",
+   "op": "cylinder",
+   "radius": 3
+  },
+  {
+   "at": [
+    -10099.5,
+    10134.0,
+    10015.0
+   ],
+   "dir": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "height": 70,
+   "id": "cross",
+   "op": "cylinder",
+   "radius": 2.0
+  },
+  {
+   "base": "fused",
+   "id": "body",
+   "op": "cut",
+   "tools": [
+    "socket",
+    "axial",
+    "cross"
+   ]
+  }
+ ],
+ "result": "body"
+}

@@ -1,0 +1,59 @@
+{
+ "ops": [
+  {
+   "id": "base",
+   "op": "box",
+   "size": [
+    70,
+    90,
+    14
+   ],
+   "line": 1
+  },
+  {
+   "id": "slot_tool",
+   "op": "box",
+   "size": [
+    64,
+    12,
+    12
+   ],
+   "at": [
+    3,
+    30,
+    5
+   ],
+   "line": 2
+  },
+  {
+   "id": "slotted",
+   "op": "cut",
+   "base": "base",
+   "tools": [
+    "slot_tool"
+   ],
+   "line": 3
+  },
+  {
+   "id": "cable",
+   "op": "hole",
+   "base": "slotted",
+   "diameter": 8,
+   "depth": 48,
+   "positions": [
+    [
+     35,
+     90,
+     7
+    ]
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "line": 4
+  }
+ ],
+ "result": "cable"
+}

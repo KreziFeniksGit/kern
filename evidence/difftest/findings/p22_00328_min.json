@@ -1,0 +1,12 @@
+{
+ "ops": [
+  {"id": "plate", "op": "box", "size": [140, 60, 6.5], "at": [-70, -30, 0], "line": 1},
+  {"id": "b2", "op": "cylinder", "radius": 4, "height": 13, "at": [-11.5, 11.5, 6.5], "dir": [0, 0, 1], "line": 2},
+  {"id": "body", "op": "fuse", "base": "plate", "tools": ["b2"], "line": 3},
+  {"id": "h2", "op": "cylinder", "radius": 1.5, "height": 21.5, "at": [-11.5, 11.5, -1], "dir": [0, 0, 1], "line": 4},
+  {"id": "part", "op": "cut", "base": "body", "tools": ["h2"], "line": 5},
+  {"id": "featured", "op": "chamfer", "base": "part", "distance": 2.5,
+   "edges": [{"near": [-13, 11.5, 19.5]}], "line": 6}
+ ],
+ "result": "featured"
+}

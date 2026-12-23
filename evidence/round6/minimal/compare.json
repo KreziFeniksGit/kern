@@ -1,0 +1,972 @@
+{
+ "updated": "2026-12-19T19:44:14",
+ "results": {
+  "gear_m1_25_t12": {
+   "name": "gear_m1_25_t12",
+   "family": "minimal",
+   "recipe": "evidence/round6/minimal/gear_m1_25_t12.json",
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 938.4180443932842,
+    "area": 977.8654906030152,
+    "solids": 1,
+    "valid": true,
+    "faces": 4851,
+    "bbox": [
+     -8.75,
+     -8.750000000000002,
+     0.0,
+     8.75,
+     8.75,
+     6.0
+    ],
+    "center": [
+     1.4242916869073468e-15,
+     -1.8974231685789e-15,
+     2.999999999999984
+    ],
+    "inertia": [
+     17827.165180384753,
+     17827.165180384814,
+     30023.822094409672,
+     -7.198358418640288e-13,
+     -2.7712112118938525e-12,
+     -5.4958437344671236e-12
+    ],
+    "build_s": 31.049005699984264
+   },
+   "heat_before": 71.0,
+   "build_s": 0.1413,
+   "build": {
+    "faces": 820,
+    "edges": 2454,
+    "vertices": 1636,
+    "solids": 1,
+    "result": "g",
+    "step_bytes": 1340057
+   },
+   "check_s": 0.1226,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks"
+   },
+   "measure_s": 0.1196,
+   "kern": {
+    "volume": 938.3769581435638,
+    "area": 977.8460132372857,
+    "center": [
+     8.606843935040335e-16,
+     -1.2159017473510552e-16,
+     2.9999999999999996
+    ],
+    "inertia": [
+     17825.687916886774,
+     17825.687916886796,
+     30021.114084912224,
+     1.488799263992674e-12,
+     1.7890830689756134e-12,
+     -2.6994069753463225e-12
+    ]
+   },
+   "step_s": 3.1968,
+   "step": {
+    "volume": 938.3769581435637,
+    "area": 977.8460132372859,
+    "solids": 1,
+    "valid": true,
+    "faces": 820,
+    "bbox": [
+     -8.75,
+     -8.75,
+     0.0,
+     8.75,
+     8.75,
+     6.0
+    ],
+    "center": [
+     -5.067808699297705e-16,
+     -3.247014420826894e-16,
+     3.0000000000000027
+    ],
+    "inertia": [
+     17825.687916886767,
+     17825.687916886745,
+     30021.114084912202,
+     -1.2269292672139257e-12,
+     -2.6094345501283272e-12,
+     3.465672193669888e-12
+    ]
+   },
+   "center_abs": 1.554312234475219e-14,
+   "center_rel": 8.881784197001252e-16,
+   "inertia_abs": 2.7080094974480744,
+   "inertia_rel": 9.019536183410493e-05,
+   "step_bbox_rel": 0.0,
+   "ratio": 0.0038513922519619313,
+   "status": "WRONG",
+   "detail": "volume kern 938.376958 vs FC 938.418044 (rel 4.38e-05); area kern 977.846013 vs FC 977.865491 (rel 1.99e-05); inertia max abs 2.71e+00 rel 9.02e-05; STEP inertia rel 9.02e-05"
+  },
+  "gear_m1_5_t18": {
+   "name": "gear_m1_5_t18",
+   "family": "minimal",
+   "recipe": "evidence/round6/minimal/gear_m1_5_t18.json",
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 3339.672444912251,
+    "area": 2179.946292143668,
+    "solids": 1,
+    "valid": true,
+    "faces": 7274,
+    "bbox": [
+     -15.000000000000004,
+     -14.85229707767212,
+     0.0,
+     15.000000000000002,
+     14.85229707767212,
+     6.0
+    ],
+    "center": [
+     2.7142631371438785e-15,
+     4.990809867888992e-16,
+     2.9999999999999982
+    ],
+    "inertia": [
+     164825.46963351066,
+     164825.4696335107,
+     309612.90459754714,
+     -9.919176591210995e-12,
+     3.7857716961298125e-11,
+     9.425349389857728e-11
+    ],
+    "build_s": 37.83297920000041
+   },
+   "heat_before": 68.0,
+   "build_s": 0.1669,
+   "build": {
+    "faces": 1226,
+    "edges": 3672,
+    "vertices": 2448,
+    "solids": 1,
+    "result": "g",
+    "step_bytes": 2020923
+   },
+   "check_s": 0.1288,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks"
+   },
+   "measure_s": 0.1269,
+   "kern": {
+    "volume": 3339.5798840427115,
+    "area": 2179.9070108807755,
+    "center": [
+     -9.483878472557902e-16,
+     -1.943093066124691e-15,
+     2.9999999999999902
+    ],
+    "inertia": [
+     164815.9526738256,
+     164815.9526738257,
+     309594.4260433946,
+     -1.8652314501960137e-11,
+     5.414453011377166e-12,
+     -1.4106016146277667e-11
+    ]
+   },
+   "step_s": 5.8915,
+   "step": {
+    "volume": 3339.5798840427105,
+    "area": 2179.9070108807737,
+    "solids": 1,
+    "valid": true,
+    "faces": 1226,
+    "bbox": [
+     -15.000000000000002,
+     -14.852297077672121,
+     0.0,
+     15.0,
+     14.852297077672121,
+     6.0
+    ],
+    "center": [
+     2.966487868538427e-15,
+     -2.5545994436860688e-15,
+     2.9999999999999973
+    ],
+    "inertia": [
+     164815.9526738252,
+     164815.95267382555,
+     309594.4260433944,
+     -6.989475664909153e-11,
+     -7.034373084025024e-12,
+     -7.891465259035587e-12
+    ]
+   },
+   "center_abs": 7.993605777301127e-15,
+   "center_rel": 2.664535259100375e-16,
+   "inertia_abs": 18.478554152534343,
+   "inertia_rel": 5.96827647625148e-05,
+   "step_bbox_rel": 0.0,
+   "ratio": 0.003354686907473338,
+   "status": "WRONG",
+   "detail": "volume kern 3339.57988 vs FC 3339.67244 (rel 2.77e-05); area kern 2179.90701 vs FC 2179.94629 (rel 1.80e-05); inertia max abs 1.85e+01 rel 5.97e-05; STEP inertia rel 5.97e-05"
+  },
+  "gear_m1_5_t9": {
+   "name": "gear_m1_5_t9",
+   "family": "minimal",
+   "recipe": "evidence/round6/minimal/gear_m1_5_t9.json",
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 924.0009642513769,
+    "area": 1057.2025640233785,
+    "solids": 1,
+    "valid": true,
+    "faces": 3639,
+    "bbox": [
+     -7.88746590925285,
+     -8.187650184516926,
+     0.0,
+     8.25,
+     8.187650184516926,
+     8.0
+    ],
+    "center": [
+     2.5527837363884707e-15,
+     6.895374927308213e-16,
+     4.0
+    ],
+    "inertia": [
+     18507.00510115055,
+     18507.005101150506,
+     27157.999916952835,
+     -1.5219067671793386e-12,
+     4.49071335673068e-12,
+     -2.7012831498626838e-12
+    ],
+    "build_s": 19.019118900003377
+   },
+   "heat_before": 67.0,
+   "build_s": 0.116,
+   "build": {
+    "faces": 616,
+    "edges": 1842,
+    "vertices": 1228,
+    "solids": 1,
+    "result": "g",
+    "step_bytes": 1000629
+   },
+   "check_s": 0.0923,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks"
+   },
+   "measure_s": 0.0925,
+   "kern": {
+    "volume": 923.9395540416101,
+    "area": 1057.1787054517215,
+    "center": [
+     -5.918659629659817e-16,
+     -2.596123231875307e-15,
+     4.0
+    ],
+    "inertia": [
+     18504.92636996759,
+     18504.926369967594,
+     27154.497496824726,
+     -6.195961387185643e-12,
+     -3.0030626423094287e-12,
+     -9.836903535655196e-12
+    ]
+   },
+   "step_s": 2.2171,
+   "step": {
+    "volume": 923.9395540416091,
+    "area": 1057.178705451721,
+    "solids": 1,
+    "valid": true,
+    "faces": 616,
+    "bbox": [
+     -7.887465909252848,
+     -8.187650184516926,
+     0.0,
+     8.25,
+     8.187650184516926,
+     8.0
+    ],
+    "center": [
+     -1.2064848896361793e-15,
+     -1.009949643041734e-15,
+     4.000000000000001
+    ],
+    "inertia": [
+     18504.926369967616,
+     18504.92636996766,
+     27154.497496824704,
+     -4.755238418723945e-12,
+     -1.2111538265938106e-12,
+     1.008970684779339e-12
+    ]
+   },
+   "center_abs": 3.285660724606128e-15,
+   "center_rel": 2.0064735611319863e-16,
+   "inertia_abs": 3.502420128108497,
+   "inertia_rel": 0.000128964582768195,
+   "step_bbox_rel": 0.0,
+   "ratio": 0.0048618656036180565,
+   "status": "WRONG",
+   "detail": "volume kern 923.939554 vs FC 924.000964 (rel 6.65e-05); area kern 1057.17871 vs FC 1057.20256 (rel 2.26e-05); inertia max abs 3.50e+00 rel 1.29e-04; STEP inertia rel 1.29e-04"
+  },
+  "gear_m1_t10": {
+   "name": "gear_m1_t10",
+   "family": "minimal",
+   "recipe": "evidence/round6/minimal/gear_m1_t10.json",
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 269.6761920103377,
+    "area": 433.11988582472264,
+    "solids": 1,
+    "valid": true,
+    "faces": 4043,
+    "bbox": [
+     -5.999999999999999,
+     -5.790267017883711,
+     0.0,
+     5.999999999999998,
+     5.790267017883711,
+     4.0
+    ],
+    "center": [
+     4.193335341811665e-15,
+     -2.7521751844448706e-16,
+     2.0
+    ],
+    "inertia": [
+     2381.2940471464804,
+     2381.294047146484,
+     4043.45158226542,
+     -2.7421618702337316e-13,
+     1.7549581579623386e-12,
+     -9.220161201844073e-14
+    ],
+    "build_s": 44.244738499983214
+   },
+   "heat_before": 51.0,
+   "build_s": 0.2319,
+   "build": {
+    "faces": 564,
+    "edges": 1686,
+    "vertices": 1124,
+    "solids": 1,
+    "result": "g",
+    "step_bytes": 915039
+   },
+   "check_s": 0.1945,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks"
+   },
+   "measure_s": 0.1894,
+   "kern": {
+    "volume": 269.6589676332486,
+    "area": 433.1071086396275,
+    "center": [
+     4.961246325236585e-16,
+     7.583418576922464e-16,
+     2.0000000000000018
+    ],
+    "inertia": [
+     2381.0171049293444,
+     2381.017104929344,
+     4042.9436295033593,
+     9.530714772617622e-14,
+     7.749696880315235e-14,
+     1.4278026121985195e-13
+    ]
+   },
+   "step_s": 4.7691,
+   "step": {
+    "volume": 269.6589676332485,
+    "area": 433.10710863962714,
+    "solids": 1,
+    "valid": true,
+    "faces": 564,
+    "bbox": [
+     -6.000000000000001,
+     -5.790267017883711,
+     0.0,
+     6.0,
+     5.790267017883711,
+     4.0
+    ],
+    "center": [
+     7.145827290066618e-16,
+     -6.469528894450916e-16,
+     1.9999999999999996
+    ],
+    "inertia": [
+     2381.0171049293435,
+     2381.017104929339,
+     4042.943629503349,
+     1.082534006204939e-13,
+     -6.264649245633116e-15,
+     2.5757174171303637e-13
+    ]
+   },
+   "center_abs": 3.697210709288007e-15,
+   "center_rel": 3.0810089244066736e-16,
+   "inertia_abs": 0.5079527620605404,
+   "inertia_rel": 0.00012562355495696336,
+   "step_bbox_rel": 0.0,
+   "ratio": 0.004281422072404281,
+   "status": "WRONG",
+   "detail": "volume kern 269.658968 vs FC 269.676192 (rel 6.39e-05); area kern 433.107109 vs FC 433.119886 (rel 2.95e-05); inertia max abs 5.08e-01 rel 1.26e-04; STEP inertia rel 1.26e-04"
+  },
+  "gear_m1_t14": {
+   "name": "gear_m1_t14",
+   "family": "minimal",
+   "recipe": "evidence/round6/minimal/gear_m1_t14.json",
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 740.9033664976552,
+    "area": 756.425733850198,
+    "solids": 1,
+    "valid": true,
+    "faces": 5658,
+    "bbox": [
+     -8.000000000000002,
+     -7.8649200670175645,
+     0.0,
+     8.0,
+     7.864920067017564,
+     5.0
+    ],
+    "center": [
+     -7.192672003763914e-16,
+     -2.068743035339805e-15,
+     2.5000000000000013
+    ],
+    "inertia": [
+     10962.176848794887,
+     10962.17684879488,
+     18837.256337182822,
+     -4.071409875905373e-12,
+     -1.0231815394945453e-12,
+     -5.480060849549775e-12
+    ],
+    "build_s": 49.75276400000439
+   },
+   "heat_before": 53.0,
+   "build_s": 0.2521,
+   "build": {
+    "faces": 954,
+    "edges": 2856,
+    "vertices": 1904,
+    "solids": 1,
+    "result": "g",
+    "step_bytes": 1563577
+   },
+   "check_s": 0.1922,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks"
+   },
+   "measure_s": 0.2031,
+   "kern": {
+    "volume": 740.877731331095,
+    "area": 756.4113733728074,
+    "center": [
+     2.2471637965119676e-16,
+     -5.59979177056733e-16,
+     2.500000000000004
+    ],
+    "inertia": [
+     10961.408348449157,
+     10961.408348449148,
+     18835.826149685425,
+     1.9839834053511814e-12,
+     3.0366060008299163e-13,
+     -3.40309165294482e-13
+    ]
+   },
+   "step_s": 8.0832,
+   "step": {
+    "volume": 740.877731331096,
+    "area": 756.4113733728045,
+    "solids": 1,
+    "valid": true,
+    "faces": 954,
+    "bbox": [
+     -8.0,
+     -7.864920067017562,
+     0.0,
+     8.0,
+     7.864920067017562,
+     5.0
+    ],
+    "center": [
+     -4.49532774682713e-16,
+     -5.587669307562838e-16,
+     2.500000000000009
+    ],
+    "inertia": [
+     10961.40834844915,
+     10961.408348449157,
+     18835.826149685454,
+     1.7561507803520732e-12,
+     -2.3760993173027633e-12,
+     -1.8118839761882898e-13
+    ]
+   },
+   "center_abs": 2.6645352591003757e-15,
+   "center_rel": 1.6653345369377348e-16,
+   "inertia_abs": 1.430187497397128,
+   "inertia_rel": 7.592334423851757e-05,
+   "step_bbox_rel": 0.0,
+   "ratio": 0.0040829631091025475,
+   "status": "WRONG",
+   "detail": "volume kern 740.877731 vs FC 740.903366 (rel 3.46e-05); area kern 756.411373 vs FC 756.425734 (rel 1.90e-05); inertia max abs 1.43e+00 rel 7.59e-05; STEP inertia rel 7.59e-05"
+  },
+  "gear_m2_t10": {
+   "name": "gear_m2_t10",
+   "family": "minimal",
+   "recipe": "evidence/round6/minimal/gear_m2_t10.json",
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 1887.733344072355,
+    "area": 1583.3386483891134,
+    "solids": 1,
+    "valid": true,
+    "faces": 4043,
+    "bbox": [
+     -11.999999999999998,
+     -11.580534035767421,
+     0.0,
+     11.999999999999996,
+     11.580534035767421,
+     7.0
+    ],
+    "center": [
+     3.1697681848271844e-15,
+     -1.2886714347726838e-16,
+     3.500000000000005
+    ],
+    "inertia": [
+     64316.56664001113,
+     64316.56664001097,
+     113216.64430343114,
+     -6.436806947305349e-13,
+     -5.6305611215168014e-12,
+     -2.3159029483210708e-11
+    ],
+    "build_s": 45.76205629998003
+   },
+   "heat_before": 49.0,
+   "build_s": 0.2217,
+   "build": {
+    "faces": 684,
+    "edges": 2046,
+    "vertices": 1364,
+    "solids": 1,
+    "result": "g",
+    "step_bytes": 1113224
+   },
+   "check_s": 0.2005,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks"
+   },
+   "measure_s": 0.1887,
+   "kern": {
+    "volume": 1887.6293020688695,
+    "area": 1583.2987404924925,
+    "center": [
+     1.1762526429220882e-16,
+     3.590213808337727e-15,
+     3.4999999999999982
+    ],
+    "inertia": [
+     64309.79883569023,
+     64309.79883569028,
+     113203.95837115124,
+     3.246739032139457e-12,
+     -5.5299812038583926e-12,
+     1.2713399357247042e-11
+    ]
+   },
+   "step_s": 5.0428,
+   "step": {
+    "volume": 1887.6293020688668,
+    "area": 1583.2987404924907,
+    "solids": 1,
+    "valid": true,
+    "faces": 684,
+    "bbox": [
+     -12.000000000000002,
+     -11.580534035767421,
+     0.0,
+     12.0,
+     11.580534035767421,
+     7.0
+    ],
+    "center": [
+     2.008785110753765e-15,
+     -1.9653129800729572e-15,
+     3.500000000000003
+    ],
+    "inertia": [
+     64309.798835690104,
+     64309.79883569013,
+     113203.95837115114,
+     8.223108848993113e-12,
+     5.057515579037276e-12,
+     -7.318590178329129e-13
+    ]
+   },
+   "center_abs": 6.661338147750939e-15,
+   "center_rel": 2.7755575615628923e-16,
+   "inertia_abs": 12.685932279899134,
+   "inertia_rel": 0.00011205006435184261,
+   "step_bbox_rel": 0.0,
+   "ratio": 0.004122869802310041,
+   "status": "WRONG",
+   "detail": "volume kern 1887.6293 vs FC 1887.73334 (rel 5.51e-05); area kern 1583.29874 vs FC 1583.33865 (rel 2.52e-05); inertia max abs 1.27e+01 rel 1.12e-04; STEP inertia rel 1.12e-04"
+  },
+  "gear_m2_t16": {
+   "name": "gear_m2_t16",
+   "family": "minimal",
+   "recipe": "evidence/round6/minimal/gear_m2_t16.json",
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 7783.926270593045,
+    "area": 3663.0858612571137,
+    "solids": 1,
+    "valid": true,
+    "faces": 6466,
+    "bbox": [
+     -18.000000000000007,
+     -18.000000000000007,
+     0.0,
+     18.000000000000007,
+     18.000000000000007,
+     10.0
+    ],
+    "center": [
+     1.0595595092490735e-15,
+     5.601697106754477e-15,
+     4.999999999999981
+    ],
+    "inertia": [
+     575636.4761004618,
+     575636.4761004609,
+     1021540.847691031,
+     9.265477274311712e-11,
+     -2.1225332602625728e-10,
+     2.4670043785589825e-11
+    ],
+    "build_s": 63.32025320001412
+   },
+   "heat_before": 50.0,
+   "build_s": 0.2991,
+   "build": {
+    "faces": 1090,
+    "edges": 3264,
+    "vertices": 2176,
+    "solids": 1,
+    "result": "g",
+    "step_bytes": 1796577
+   },
+   "check_s": 0.2323,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks"
+   },
+   "measure_s": 0.2204,
+   "kern": {
+    "volume": 7783.688238566188,
+    "area": 3663.020720232801,
+    "center": [
+     -1.4067025792365407e-15,
+     1.1100401617727436e-15,
+     5.000000000000021
+    ],
+    "inertia": [
+     575600.5467507347,
+     575600.5467507354,
+     1021472.9561920344,
+     -5.323793489386842e-12,
+     -1.1370707327096563e-11,
+     -1.040281061162935e-11
+    ]
+   },
+   "step_s": 10.0827,
+   "step": {
+    "volume": 7783.6882385662075,
+    "area": 3663.0207202328024,
+    "solids": 1,
+    "valid": true,
+    "faces": 1090,
+    "bbox": [
+     -18.0,
+     -18.0,
+     0.0,
+     18.0,
+     18.0,
+     10.0
+    ],
+    "center": [
+     -2.125282148566942e-15,
+     -2.0686421639794875e-16,
+     4.999999999999999
+    ],
+    "inertia": [
+     575600.5467507351,
+     575600.5467507358,
+     1021472.9561920348,
+     6.87556678258261e-11,
+     -6.402700591934263e-11,
+     5.0427217956894304e-11
+    ]
+   },
+   "center_abs": 3.9968028886505635e-14,
+   "center_rel": 1.1102230246251561e-15,
+   "inertia_abs": 67.89149899664335,
+   "inertia_rel": 6.645989648881608e-05,
+   "step_bbox_rel": 0.0,
+   "ratio": 0.00347995449899462,
+   "status": "WRONG",
+   "detail": "volume kern 7783.68824 vs FC 7783.92627 (rel 3.06e-05); area kern 3663.02072 vs FC 3663.08586 (rel 1.78e-05); inertia max abs 6.79e+01 rel 6.65e-05; STEP inertia rel 6.65e-05"
+  },
+  "hex_tangent_cyl_fuse": {
+   "name": "hex_tangent_cyl_fuse",
+   "family": "minimal",
+   "recipe": "evidence/round6/minimal/hex_tangent_cyl_fuse.json",
+   "tries": 1,
+   "error_codes": [
+    "NOT_IMPLEMENTED",
+    "NOT_IMPLEMENTED",
+    "NOT_IMPLEMENTED"
+   ],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "REFUSED",
+     "errors": [
+      "NOT_IMPLEMENTED",
+      "NOT_IMPLEMENTED",
+      "NOT_IMPLEMENTED"
+     ]
+    }
+   ],
+   "fc": {
+    "volume": 2134.4626953189872,
+    "area": 977.0206713563589,
+    "solids": 1,
+    "valid": true,
+    "faces": 15,
+    "bbox": [
+     -9.237604,
+     -8.0,
+     0.0,
+     9.237604,
+     8.0,
+     10.0
+    ],
+    "center": [
+     -4.294289757983084e-16,
+     -1.6042896623081437e-16,
+     4.88395824645414
+    ],
+    "inertia": [
+     54109.552337489346,
+     54109.55076547493,
+     73032.4579261937,
+     1.3313152663618768e-12,
+     -2.1338034480737597e-13,
+     6.214301174949273e-13
+    ],
+    "build_s": 0.08419620001222938
+   },
+   "heat_before": 50.0,
+   "build_s": 0.0421,
+   "build_error": {
+    "op": "body",
+    "line": 0,
+    "code": "NOT_IMPLEMENTED",
+    "message": "'body' (fuse) cannot be built by this kernel yet: the boundary left on the plane face at [9.237604, 0.000000, 0.000000] does not close into a loop (open chain of 1 arcs from [6.927310, 4.001547, 6.000000] to [6.929096, 3.998453, 6.000000]), so the result cannot be sewn; a pair of surfaces that leaves an open trace on a face is not built yet."
+   },
+   "check_s": 0.0417,
+   "check": {
+    "ok": false,
+    "passed": null,
+    "total": null,
+    "summary": null
+   },
+   "check_error": {
+    "op": "body",
+    "line": 0,
+    "code": "NOT_IMPLEMENTED",
+    "message": "'body' (fuse) cannot be built by this kernel yet: the boundary left on the plane face at [9.237604, 0.000000, 0.000000] does not close into a loop (open chain of 1 arcs from [6.927310, 4.001547, 6.000000] to [6.929096, 3.998453, 6.000000]), so the result cannot be sewn; a pair of surfaces that leaves an open trace on a face is not built yet."
+   },
+   "measure_s": 0.0357,
+   "measure_error": {
+    "op": "body",
+    "line": 0,
+    "code": "NOT_IMPLEMENTED",
+    "message": "'body' (fuse) cannot be built by this kernel yet: the boundary left on the plane face at [9.237604, 0.000000, 0.000000] does not close into a loop (open chain of 1 arcs from [6.927310, 4.001547, 6.000000] to [6.929096, 3.998453, 6.000000]), so the result cannot be sewn; a pair of surfaces that leaves an open trace on a face is not built yet."
+   },
+   "status": "REFUSED",
+   "detail": "build NOT_IMPLEMENTED: 'body' (fuse) cannot be built by this kernel yet: the boundary left on the plane face at [9.237604, 0.000000, 0.000000] does not close into a loop (open chain of 1 arcs from [6.927310, 4.001547, 6.000"
+  },
+  "sweep_oblique": {
+   "name": "sweep_oblique",
+   "family": "minimal",
+   "recipe": "evidence/round6/minimal/sweep_oblique.json",
+   "tries": 1,
+   "error_codes": [
+    "BAD_INPUT",
+    "BAD_INPUT",
+    "BAD_INPUT"
+   ],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "REFUSED",
+     "errors": [
+      "BAD_INPUT",
+      "BAD_INPUT",
+      "BAD_INPUT"
+     ]
+    }
+   ],
+   "fc": {
+    "volume": 27143.36052701581,
+    "area": 5699.37908376092,
+    "solids": 1,
+    "valid": true,
+    "faces": 4,
+    "bbox": [
+     -12.0,
+     -12.0,
+     0.0,
+     42.0,
+     12.0,
+     60.0
+    ],
+    "center": [
+     15.000000000000002,
+     -1.8643030786568304e-24,
+     30.0
+    ],
+    "inertia": [
+     9120169.137077317,
+     11155921.176603504,
+     3990073.997471325,
+     1.4551915228366852e-10,
+     -4071504.079052372,
+     -2.3283064365386963e-10
+    ],
+    "build_s": 0.029288999998243526
+   },
+   "heat_before": 50.0,
+   "build_s": 0.087,
+   "build_error": {
+    "op": "tube",
+    "line": 0,
+    "code": "BAD_INPUT",
+    "message": "'tube' (sweep) has a profile that cannot be built: the first path segment is not perpendicular to the profile's plane (the profile normal has dot product 0.894427 with the path direction); point the path straight out of the profile plane."
+   },
+   "check_s": 0.0328,
+   "check": {
+    "ok": false,
+    "passed": null,
+    "total": null,
+    "summary": null
+   },
+   "check_error": {
+    "op": "tube",
+    "line": 0,
+    "code": "BAD_INPUT",
+    "message": "'tube' (sweep) has a profile that cannot be built: the first path segment is not perpendicular to the profile's plane (the profile normal has dot product 0.894427 with the path direction); point the path straight out of the profile plane."
+   },
+   "measure_s": 0.0317,
+   "measure_error": {
+    "op": "tube",
+    "line": 0,
+    "code": "BAD_INPUT",
+    "message": "'tube' (sweep) has a profile that cannot be built: the first path segment is not perpendicular to the profile's plane (the profile normal has dot product 0.894427 with the path direction); point the path straight out of the profile plane."
+   },
+   "status": "REFUSED",
+   "detail": "build BAD_INPUT: 'tube' (sweep) has a profile that cannot be built: the first path segment is not perpendicular to the profile's plane (the profile normal has dot product 0.894427 with the path direction); point the p"
+  }
+ }
+}

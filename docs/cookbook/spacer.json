@@ -1,0 +1,30 @@
+{
+  "ops": [
+    {
+      "id": "tube",
+      "op": "cylinder",
+      "radius": 8,
+      "height": 12
+    },
+    {
+      "id": "bore",
+      "op": "cylinder",
+      "radius": 4,
+      "height": 18,
+      "at": [
+        0,
+        0,
+        -3
+      ]
+    },
+    {
+      "id": "spacer",
+      "op": "cut",
+      "base": "tube",
+      "tools": [
+        "bore"
+      ]
+    }
+  ],
+  "result": "spacer"
+}

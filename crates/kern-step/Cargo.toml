@@ -1,0 +1,18 @@
+[package]
+name = "kern-step"
+description = "STEP AP214 writer for the boundary representation."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+kern-math.workspace = true
+kern-topo.workspace = true
+
+[dev-dependencies]
+kern-mesh = { path = "../kern-mesh" }
+serde_json.workspace = true
+
+[lints]
+workspace = true

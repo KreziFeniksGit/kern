@@ -1,0 +1,47 @@
+{
+ "ops": [
+  {
+   "id": "funnel",
+   "op": "cone",
+   "radius1": 25,
+   "radius2": 15,
+   "height": 30,
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "foot",
+   "op": "fillet",
+   "base": "funnel",
+   "radius": 3,
+   "edges": [
+    {
+     "near": [
+      25,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "part",
+   "op": "shell",
+   "base": "foot",
+   "thickness": 2,
+   "open_faces": [
+    {
+     "near": [
+      0,
+      0,
+      30
+     ]
+    }
+   ]
+  }
+ ],
+ "result": "part"
+}

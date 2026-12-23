@@ -1,0 +1,44 @@
+{
+ "ops": [
+  {
+   "id": "plate",
+   "line": 1,
+   "op": "box",
+   "size": [
+    100,
+    30,
+    10
+   ]
+  },
+  {
+   "id": "pocket",
+   "line": 2,
+   "op": "box",
+   "size": [
+    8,
+    14,
+    12
+   ],
+   "at": [
+    8,
+    8,
+    -1
+   ]
+  },
+  {
+   "id": "cover",
+   "line": 3,
+   "op": "linear",
+   "base": "plate",
+   "tool": "pocket",
+   "count": 6,
+   "step": [
+    15,
+    0,
+    0
+   ],
+   "mode": "cut"
+  }
+ ],
+ "result": "cover"
+}

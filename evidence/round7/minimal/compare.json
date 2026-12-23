@@ -1,0 +1,1509 @@
+{
+ "meta": {
+  "updated": "2026-12-19T20:02:11",
+  "recipes": 19,
+  "run_recipes": 19,
+  "builder": "FreeCAD Part API (evidence/round7/minimal/fc_ref.json)",
+  "heat_limit_c": 85.0,
+  "heat_wait_s": 120
+ },
+ "results": {
+  "common_cyl_oblique45": {
+   "name": "common_cyl_oblique45",
+   "family": "minimal",
+   "recipe": "evidence/round7/minimal/common_cyl_oblique45.json",
+   "description": "common of r4 X and r4 45-degree XZ cylinders crossing at the origin (NOT_IMPLEMENTED: cylinders tangent inside each other)",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [
+    "NOT_IMPLEMENTED"
+   ],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "REFUSED",
+     "errors": [
+      "NOT_IMPLEMENTED"
+     ]
+    }
+   ],
+   "fc": {
+    "volume": 482.71822929833803,
+    "area": 362.03867197303765,
+    "solids": 1,
+    "valid": true,
+    "faces": 4,
+    "bbox": [
+     -9.65685424949238,
+     -4.0,
+     -4.000000000000001,
+     9.656854249492376,
+     4.0,
+     4.000000000000001
+    ],
+    "center": [
+     -1.062345361252206e-10,
+     1.2490903359174586e-12,
+     -4.411204937810462e-11
+    ],
+    "inertia": [
+     3604.29611210793,
+     8238.39111345336,
+     7723.49166889429,
+     -1.82388775810271e-09,
+     -2059.5977783931703,
+     -1.4521657644915046e-09
+    ],
+    "build_s": 0.030785599985392764
+   },
+   "heat_before": 83.0,
+   "build_s": 0.0393,
+   "build_error": {
+    "op": "body",
+    "line": 0,
+    "code": "NOT_IMPLEMENTED",
+    "message": "'body' (common) cannot be built by this kernel yet: two cylinders tangent inside each other intersect in a curve that crosses itself at the tangent point, which this build cannot split."
+   },
+   "status": "REFUSED",
+   "detail": "build NOT_IMPLEMENTED: 'body' (common) cannot be built by this kernel yet: two cylinders tangent inside each other intersect in a curve that crosses itself at the tangent point, which this build cannot split."
+  },
+  "common_cyl_offset_cross": {
+   "name": "common_cyl_offset_cross",
+   "family": "minimal",
+   "recipe": "evidence/round7/minimal/common_cyl_offset_cross.json",
+   "description": "common of r5 X and r4 Y cylinders offset 2 mm in z: volume rel 2.0e-6, area rel 1.8e-5, centre rel 3.1e-6 (WRONG)",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 392.0376916185337,
+    "area": 293.0177430626147,
+    "solids": 1,
+    "valid": true,
+    "faces": 2,
+    "bbox": [
+     -4.000000106069034,
+     -5.00000010094044,
+     -2.0000001000311665,
+     4.000000097603624,
+     5.0000001009404365,
+     5.0000001
+    ],
+    "center": [
+     -3.1417673551244836e-05,
+     -2.0350346209180727e-10,
+     1.3731789897573756
+    ],
+    "inertia": [
+     3765.3285876832783,
+     2784.248294680834,
+     4315.3507888227605,
+     7.515402786090693e-08,
+     0.02452406559035434,
+     -3.961789913776854e-08
+    ],
+    "build_s": 0.06485510000493377
+   },
+   "heat_before": 83.0,
+   "build_s": 0.1335,
+   "build": {
+    "faces": 2,
+    "edges": 2,
+    "vertices": 2,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 219334
+   },
+   "check_s": 0.1459,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.1352,
+   "kern": {
+    "volume": 392.0368907305332,
+    "area": 293.0124123950643,
+    "center": [
+     1.017256937305836e-09,
+     -1.2166234551454307e-10,
+     1.373180990317937
+    ],
+    "inertia": [
+     3765.307786260087,
+     2784.2647351211185,
+     4315.336461415342,
+     -5.500052155168206e-08,
+     -5.675486571535734e-07,
+     -7.797485947773082e-08
+    ]
+   },
+   "step_s": 0.6801,
+   "step": {
+    "volume": 392.03689633296585,
+    "area": 293.0124154777618,
+    "solids": 1,
+    "valid": true,
+    "faces": 2,
+    "bbox": [
+     -4.000000099989656,
+     -5.000000099990786,
+     -2.0000000999891867,
+     4.000000099996359,
+     5.000000099972686,
+     5.000000099997573
+    ],
+    "center": [
+     1.9812782186222152e-09,
+     -1.1055284531718608e-08,
+     1.3731809891577138
+    ],
+    "inertia": [
+     3765.3078074358673,
+     2784.2647806401433,
+     4315.336489626722,
+     -4.950450899975469e-06,
+     -8.069057603534908e-07,
+     -1.942060026185507e-06
+    ]
+   },
+   "center_abs": 3.141869080818214e-05,
+   "center_rel": 3.141869017389887e-06,
+   "inertia_abs": 0.024524633139011494,
+   "inertia_rel": 5.6831146155100596e-06,
+   "step_bbox_rel": 1.52e-09,
+   "problems": [
+    "volume kern 392.036891 vs FC 392.037692 (rel 2.04e-06)",
+    "area kern 293.012412 vs FC 293.017743 (rel 1.82e-05)",
+    "center abs 3.14e-05 rel 3.14e-06 (kern [0.0, -0.0, 1.373181] vs FC [-3.1e-05, -0.0, 1.373179])"
+   ],
+   "status": "WRONG",
+   "detail": "volume kern 392.036891 vs FC 392.037692 (rel 2.04e-06); area kern 293.012412 vs FC 293.017743 (rel 1.82e-05); center abs 3.14e-05 rel 3.14e-06 (kern [0.0, -0.0, 1.373181] vs FC [-3.1e-05, -0.0, 1.373179])"
+  },
+  "common_cyl_unequal_cross": {
+   "name": "common_cyl_unequal_cross",
+   "family": "minimal",
+   "recipe": "evidence/round7/minimal/common_cyl_unequal_cross.json",
+   "description": "common of r6 X and r3 Y cylinders crossing at the origin: volume rel 9.8e-6, area rel 6.3e-6, centre rel 1.2e-5 (WRONG)",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 328.32542920831554,
+    "area": 269.8198850742432,
+    "solids": 1,
+    "valid": true,
+    "faces": 3,
+    "bbox": [
+     -3.0000000996564364,
+     -6.000000099706401,
+     -3.0000001000147978,
+     3.000000099656434,
+     6.000000099706403,
+     3.0000001000000007
+    ],
+    "center": [
+     3.617001429265373e-06,
+     -0.00014584527310288568,
+     4.65001809398299e-05
+    ],
+    "inertia": [
+     4415.641790093007,
+     1460.7401107985338,
+     4449.08854002731,
+     -0.0034179566270508676,
+     0.0006381124042663283,
+     0.019146202047151947
+    ],
+    "build_s": 0.026954500004649162
+   },
+   "heat_before": 83.0,
+   "build_s": 0.0377,
+   "build": {
+    "faces": 3,
+    "edges": 3,
+    "vertices": 2,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 61229
+   },
+   "check_s": 0.0382,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.0471,
+   "kern": {
+    "volume": 328.32863729966425,
+    "area": 269.8215976471731,
+    "center": [
+     7.193148611706573e-17,
+     2.449364212423966e-15,
+     7.565372510245925e-11
+    ],
+    "inertia": [
+     4415.706973120437,
+     1460.749237708831,
+     4449.166231831121,
+     2.1157071483171332e-15,
+     -2.3275790138607885e-13,
+     -4.480252199850478e-13
+    ]
+   },
+   "step_s": 0.5839,
+   "step": {
+    "volume": 328.32863246700725,
+    "area": 269.82159330092236,
+    "solids": 1,
+    "valid": true,
+    "faces": 3,
+    "bbox": [
+     -3.0000001,
+     -6.0000001,
+     -3.0000001,
+     3.0000000999999994,
+     6.0000001,
+     3.0000001000567185
+    ],
+    "center": [
+     8.817494332748067e-15,
+     -4.6185679186527705e-10,
+     3.2102144999613966e-08
+    ],
+    "inertia": [
+     4415.706878797219,
+     1460.7492131889505,
+     4449.166129318499,
+     -3.165150207436985e-11,
+     3.935458355611638e-12,
+     6.068524246181354e-08
+    ]
+   },
+   "center_abs": 0.00014584527310533506,
+   "center_rel": 1.2153772556809765e-05,
+   "inertia_abs": 0.07769180381092156,
+   "inertia_rel": 1.746240901073294e-05,
+   "step_bbox_rel": 1.15e-10,
+   "problems": [
+    "volume kern 328.328637 vs FC 328.325429 (rel 9.77e-06)",
+    "area kern 269.821598 vs FC 269.819885 (rel 6.35e-06)",
+    "center abs 1.46e-04 rel 1.22e-05 (kern [0.0, 0.0, 0.0] vs FC [4e-06, -0.000146, 4.7e-05])",
+    "inertia max abs 7.77e-02 rel 1.75e-05"
+   ],
+   "status": "WRONG",
+   "detail": "volume kern 328.328637 vs FC 328.325429 (rel 9.77e-06); area kern 269.821598 vs FC 269.819885 (rel 6.35e-06); center abs 1.46e-04 rel 1.22e-05 (kern [0.0, 0.0, 0.0] vs FC [4e-06, -0.000146, 4.7e-05]); inertia max abs 7.77e-02 rel 1.75e-05"
+  },
+  "cut_cyl_cross_notch": {
+   "name": "cut_cyl_cross_notch",
+   "family": "minimal",
+   "recipe": "evidence/round7/minimal/cut_cyl_cross_notch.json",
+   "description": "vertical r5 cylinder minus r3 X through cylinder: volume rel 1.9e-6, area rel 1.2e-6 (WRONG)",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 1301.4284920615917,
+    "area": 896.0490871327988,
+    "solids": 1,
+    "valid": true,
+    "faces": 4,
+    "bbox": [
+     -5.000000105670924,
+     -5.0000001,
+     5.9999999,
+     5.0000001,
+     5.0000001,
+     26.0000001
+    ],
+    "center": [
+     8.400496060478774e-08,
+     -2.6938181460715614e-07,
+     16.827916125172734
+    ],
+    "inertia": [
+     55783.84396283346,
+     54306.02160064195,
+     17006.770128840326,
+     0.0012903518796273069,
+     0.005171557374639631,
+     0.00011687355968925412
+    ],
+    "build_s": 0.04739679998601787
+   },
+   "heat_before": 83.0,
+   "build_s": 0.0604,
+   "build": {
+    "faces": 4,
+    "edges": 8,
+    "vertices": 5,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 62664
+   },
+   "check_s": 0.0486,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.0655,
+   "kern": {
+    "volume": 1301.4259993838377,
+    "area": 896.0479787361276,
+    "center": [
+     -5.647374849547538e-11,
+     -2.127924331973388e-16,
+     16.827923608349813
+    ],
+    "inertia": [
+     55783.77642773257,
+     54305.963185790926,
+     17006.73161372452,
+     -1.8502975193858403e-13,
+     -6.560993685534052e-07,
+     -2.1212222820524145e-12
+    ]
+   },
+   "step_s": 0.5825,
+   "step": {
+    "volume": 1301.425994140816,
+    "area": 896.047980038753,
+    "solids": 1,
+    "valid": true,
+    "faces": 4,
+    "bbox": [
+     -5.000000100119517,
+     -5.0000001,
+     5.9999999,
+     5.000000100119517,
+     5.0000001,
+     26.0000001
+    ],
+    "center": [
+     -4.808011756179064e-09,
+     2.3594506451416155e-15,
+     16.827923626996842
+    ],
+    "inertia": [
+     55783.776235483354,
+     54305.96302260959,
+     17006.731525785068,
+     1.84529818924776e-11,
+     -2.488062014445916e-05,
+     1.5160904163750387e-12
+    ]
+   },
+   "center_abs": 7.4831770788819085e-06,
+   "center_rel": 3.7415885020250686e-07,
+   "inertia_abs": 0.06753510089038173,
+   "inertia_rel": 1.2106569947990256e-06,
+   "step_bbox_rel": 1.11e-09,
+   "problems": [
+    "volume kern 1301.426 vs FC 1301.42849 (rel 1.92e-06)",
+    "area kern 896.047979 vs FC 896.049087 (rel 1.24e-06)"
+   ],
+   "status": "WRONG",
+   "detail": "volume kern 1301.426 vs FC 1301.42849 (rel 1.92e-06); area kern 896.047979 vs FC 896.049087 (rel 1.24e-06)"
+  },
+  "cut_cyl_from_side_blind": {
+   "name": "cut_cyl_from_side_blind",
+   "family": "minimal",
+   "recipe": "evidence/round7/minimal/cut_cyl_from_side_blind.json",
+   "description": "vertical r6 cylinder minus blind r3 X cylinder past its axis: volume rel 2.7e-6, area rel 4.6e-6 (WRONG)",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 2493.6298460624703,
+    "area": 1273.3563701859819,
+    "solids": 1,
+    "valid": true,
+    "faces": 5,
+    "bbox": [
+     -6.0000001,
+     -6.0000001,
+     -1e-07,
+     6.0000001,
+     6.0000001,
+     24.0000001
+    ],
+    "center": [
+     0.1686648429737235,
+     1.0944915087081084e-05,
+     11.999995678219376
+    ],
+    "inertia": [
+     153732.4341915183,
+     152219.08448869165,
+     46376.774159467495,
+     0.012739148256117699,
+     0.005997067763928499,
+     0.04481437563564167
+    ],
+    "build_s": 0.027106900000944734
+   },
+   "heat_before": 83.0,
+   "build_s": 0.0469,
+   "build": {
+    "faces": 5,
+    "edges": 6,
+    "vertices": 4,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 33767
+   },
+   "check_s": 0.052,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.0405,
+   "kern": {
+    "volume": 2493.623066147915,
+    "area": 1273.3505603177477,
+    "center": [
+     0.1686625065787182,
+     -6.001712952393952e-18,
+     12.000000000041727
+    ],
+    "inertia": [
+     153732.31137891806,
+     152219.0029603591,
+     46376.62653505028,
+     -2.1853338100345968e-12,
+     2.782226147246547e-07,
+     1.920247968909819e-11
+    ]
+   },
+   "step_s": 0.5336,
+   "step": {
+    "volume": 2493.623066880618,
+    "area": 1273.3505646754231,
+    "solids": 1,
+    "valid": true,
+    "faces": 5,
+    "bbox": [
+     -6.000000100094763,
+     -6.0000001,
+     -1e-07,
+     6.0000001,
+     6.0000001,
+     24.0000001
+    ],
+    "center": [
+     0.1686625051561673,
+     -1.0228691420658196e-15,
+     12.000000000880751
+    ],
+    "inertia": [
+     153732.31137287332,
+     152219.00297443924,
+     46376.626551935595,
+     1.8013044099894322e-11,
+     8.296597115986515e-06,
+     4.790963984184091e-12
+    ]
+   },
+   "center_abs": 1.0944915087087086e-05,
+   "center_rel": 4.5603812482831084e-07,
+   "inertia_abs": 0.14762441721541109,
+   "inertia_rel": 9.6026852102987e-07,
+   "step_bbox_rel": 1.6e-11,
+   "problems": [
+    "volume kern 2493.62307 vs FC 2493.62985 (rel 2.72e-06)",
+    "area kern 1273.35056 vs FC 1273.35637 (rel 4.56e-06)"
+   ],
+   "status": "WRONG",
+   "detail": "volume kern 2493.62307 vs FC 2493.62985 (rel 2.72e-06); area kern 1273.35056 vs FC 1273.35637 (rel 4.56e-06)"
+  },
+  "fuse_bar_two_branches": {
+   "name": "fuse_bar_two_branches",
+   "family": "minimal",
+   "recipe": "evidence/round7/minimal/fuse_bar_two_branches.json",
+   "description": "straight r4 X cylinder fused with two r4 Y branches at x=15 and x=20: minimal multi-branch cylinder fuse (NOT_IMPLEMENTED solid type)",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [
+    "NOT_IMPLEMENTED"
+   ],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "REFUSED",
+     "errors": [
+      "NOT_IMPLEMENTED"
+     ]
+    }
+   ],
+   "fc": {
+    "volume": 2672.067594440369,
+    "area": 1364.3612431751499,
+    "solids": 1,
+    "valid": true,
+    "faces": 12,
+    "bbox": [
+     0.0,
+     0.0,
+     6.0,
+     30.0,
+     20.0,
+     14.0
+    ],
+    "center": [
+     16.08914078666062,
+     9.999999999999636,
+     9.99999999990632
+    ],
+    "inertia": [
+     73433.58056971175,
+     142083.6037129939,
+     192445.57842415455,
+     -1.862645149230957e-09,
+     3.5582343116402626e-07,
+     -6.402842700481415e-10
+    ],
+    "build_s": 0.06805520001216792
+   },
+   "heat_before": 83.0,
+   "build_s": 0.0262,
+   "build_error": {
+    "op": "body",
+    "line": 0,
+    "code": "NOT_IMPLEMENTED",
+    "message": "'body' (fuse) cannot be built by this kernel yet: this solid type is not supported yet."
+   },
+   "status": "REFUSED",
+   "detail": "build NOT_IMPLEMENTED: 'body' (fuse) cannot be built by this kernel yet: this solid type is not supported yet."
+  },
+  "slot_blind_equal_width": {
+   "name": "slot_blind_equal_width",
+   "family": "minimal",
+   "recipe": "evidence/round7/minimal/slot_blind_equal_width.json",
+   "description": "20x20x8 plate, dia4 through hole, then 4-wide x 2-deep blind slot: slot walls are tangent to the hole circle on the slot floor (INVALID_RESULT wires touch)",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [
+    "INVALID_RESULT"
+   ],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "REFUSED",
+     "errors": [
+      "INVALID_RESULT"
+     ]
+    }
+   ],
+   "fc": {
+    "volume": 3003.4690350851265,
+    "area": 1563.3982236861548,
+    "solids": 1,
+    "valid": true,
+    "faces": 13,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     8.0
+    ],
+    "center": [
+     10.000000000000004,
+     10.0,
+     3.9041108809061402
+    ],
+    "inertia": [
+     122045.02115590667,
+     119860.24247167265,
+     210691.49271926947,
+     5.820766091346741e-11,
+     4.3655745685100555e-11,
+     4.3655745685100555e-11
+    ],
+    "build_s": 0.0890406999969855
+   },
+   "heat_before": 83.0,
+   "build_s": 0.0615,
+   "build_error": {
+    "op": "body",
+    "line": 0,
+    "code": "INVALID_RESULT",
+    "message": "the shape built by 'body' is not a valid closed solid: wires 0 and 1 of face 13 touch: they come within 0.000e0"
+   },
+   "status": "REFUSED",
+   "detail": "build INVALID_RESULT: the shape built by 'body' is not a valid closed solid: wires 0 and 1 of face 13 touch: they come within 0.000e0"
+  },
+  "xholes_30deg_min": {
+   "name": "xholes_30deg_min",
+   "family": "minimal",
+   "recipe": "evidence/round7/minimal/xholes_30deg_min.json",
+   "description": "20x20x16 box, r2 X and r2 30-degree XY through holes crossing at the centre (NOT_IMPLEMENTED: cylinders tangent inside each other)",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [
+    "NOT_IMPLEMENTED"
+   ],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "REFUSED",
+     "errors": [
+      "NOT_IMPLEMENTED"
+     ]
+    }
+   ],
+   "fc": {
+    "volume": 5945.667043965244,
+    "area": 2449.0237356049934,
+    "solids": 1,
+    "valid": true,
+    "faces": 12,
+    "bbox": [
+     -3.885780586188048e-16,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     16.0
+    ],
+    "center": [
+     9.999999944933524,
+     9.999999872186237,
+     8.00000000000001
+    ],
+    "inertia": [
+     345724.98661695246,
+     332160.8319544507,
+     405763.5732467696,
+     5291.685152792023,
+     -6.402842700481415e-10,
+     -2.3283064365386963e-10
+    ],
+    "build_s": 0.05625900000450201
+   },
+   "heat_before": 83.0,
+   "build_s": 0.0224,
+   "build_error": {
+    "op": "body",
+    "line": 0,
+    "code": "NOT_IMPLEMENTED",
+    "message": "'body' (cut) cannot be built by this kernel yet: two cylinders tangent inside each other intersect in a curve that crosses itself at the tangent point, which this build cannot split."
+   },
+   "status": "REFUSED",
+   "detail": "build NOT_IMPLEMENTED: 'body' (cut) cannot be built by this kernel yet: two cylinders tangent inside each other intersect in a curve that crosses itself at the tangent point, which this build cannot split."
+  },
+  "xholes_45deg_min": {
+   "name": "xholes_45deg_min",
+   "family": "minimal",
+   "recipe": "evidence/round7/minimal/xholes_45deg_min.json",
+   "description": "20 cube, r2 X and r2 45-degree XZ through holes crossing at the centre (NOT_IMPLEMENTED: cylinders tangent inside each other)",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [
+    "NOT_IMPLEMENTED"
+   ],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "REFUSED",
+     "errors": [
+      "NOT_IMPLEMENTED"
+     ]
+    }
+   ],
+   "fc": {
+    "volume": 7475.076616857796,
+    "area": 2828.977437334684,
+    "solids": 1,
+    "valid": true,
+    "faces": 12,
+    "bbox": [
+     0.0,
+     0.0,
+     -1.1102230246251565e-16,
+     20.000000000000004,
+     20.0,
+     20.000000000000004
+    ],
+    "center": [
+     10.000000000268212,
+     10.000000000000007,
+     10.000000000270242
+    ],
+    "inertia": [
+     522574.0742712165,
+     504899.6957450218,
+     514576.54613509006,
+     0.0,
+     9645.43055569753,
+     -1.1641532182693481e-10
+    ],
+    "build_s": 0.05076719998032786
+   },
+   "heat_before": 83.0,
+   "build_s": 0.0189,
+   "build_error": {
+    "op": "body",
+    "line": 0,
+    "code": "NOT_IMPLEMENTED",
+    "message": "'body' (cut) cannot be built by this kernel yet: two cylinders tangent inside each other intersect in a curve that crosses itself at the tangent point, which this build cannot split."
+   },
+   "status": "REFUSED",
+   "detail": "build NOT_IMPLEMENTED: 'body' (cut) cannot be built by this kernel yet: two cylinders tangent inside each other intersect in a curve that crosses itself at the tangent point, which this build cannot split."
+  },
+  "xholes_60deg_min": {
+   "name": "xholes_60deg_min",
+   "family": "minimal",
+   "recipe": "evidence/round7/minimal/xholes_60deg_min.json",
+   "description": "20x20x18 box, r2 Y and r2 60-degree YZ through holes crossing at the centre (NOT_IMPLEMENTED: cylinders tangent inside each other)",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [
+    "NOT_IMPLEMENTED"
+   ],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "REFUSED",
+     "errors": [
+      "NOT_IMPLEMENTED"
+     ]
+    }
+   ],
+   "fc": {
+    "volume": 6745.667043965346,
+    "area": 2609.0237356050015,
+    "solids": 1,
+    "valid": true,
+    "faces": 12,
+    "bbox": [
+     0.0,
+     -1.6653345369377348e-16,
+     0.0,
+     20.0,
+     20.0,
+     18.0
+    ],
+    "center": [
+     9.999999999999998,
+     9.999999951464073,
+     8.999999887344284
+    ],
+    "inertia": [
+     413496.9065801101,
+     430258.31995028676,
+     462294.16528779035,
+     1.1641532182693481e-10,
+     1.1641532182693481e-10,
+     5291.685152789811
+    ],
+    "build_s": 0.04739220000919886
+   },
+   "heat_before": 83.0,
+   "build_s": 0.0197,
+   "build_error": {
+    "op": "body",
+    "line": 0,
+    "code": "NOT_IMPLEMENTED",
+    "message": "'body' (cut) cannot be built by this kernel yet: two cylinders tangent inside each other intersect in a curve that crosses itself at the tangent point, which this build cannot split."
+   },
+   "status": "REFUSED",
+   "detail": "build NOT_IMPLEMENTED: 'body' (cut) cannot be built by this kernel yet: two cylinders tangent inside each other intersect in a curve that crosses itself at the tangent point, which this build cannot split."
+  },
+  "xholes_blind_two_ends_min": {
+   "name": "xholes_blind_two_ends_min",
+   "family": "minimal",
+   "recipe": "evidence/round7/minimal/xholes_blind_two_ends_min.json",
+   "description": "20 cube, blind r2 X hole from the left and blind r2 Y hole from the front overlapping inside (NOT_IMPLEMENTED solid type not supported)",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [
+    "NOT_IMPLEMENTED"
+   ],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "REFUSED",
+     "errors": [
+      "NOT_IMPLEMENTED"
+     ]
+    }
+   ],
+   "fc": {
+    "volume": 7750.335382273962,
+    "area": 2626.8819072037695,
+    "solids": 1,
+    "valid": true,
+    "faces": 18,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     20.0
+    ],
+    "center": [
+     10.078992373863324,
+     10.078992373863324,
+     9.9999999999997
+    ],
+    "inertia": [
+     528723.0483442959,
+     528723.0483442959,
+     524615.9956712031,
+     44.20358302653767,
+     3.4924596548080444e-10,
+     3.4924596548080444e-10
+    ],
+    "build_s": 0.05059550001169555
+   },
+   "heat_before": 83.0,
+   "build_s": 0.017,
+   "build_error": {
+    "op": "body",
+    "line": 0,
+    "code": "NOT_IMPLEMENTED",
+    "message": "'body' (cut) cannot be built by this kernel yet: this solid type is not supported yet."
+   },
+   "status": "REFUSED",
+   "detail": "build NOT_IMPLEMENTED: 'body' (cut) cannot be built by this kernel yet: this solid type is not supported yet."
+  },
+  "xholes_blind_xz_min": {
+   "name": "xholes_blind_xz_min",
+   "family": "minimal",
+   "recipe": "evidence/round7/minimal/xholes_blind_xz_min.json",
+   "description": "20x20x16 box, blind r2 X hole from the left and blind r2 Z hole from the top overlapping inside (NOT_IMPLEMENTED solid type not supported)",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [
+    "NOT_IMPLEMENTED"
+   ],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "REFUSED",
+     "errors": [
+      "NOT_IMPLEMENTED"
+     ]
+    }
+   ],
+   "fc": {
+    "volume": 6157.263585498039,
+    "area": 2299.953703983581,
+    "solids": 1,
+    "valid": true,
+    "faces": 13,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     16.0
+    ],
+    "center": [
+     10.098960785018305,
+     10.000000000000005,
+     7.943875199251213
+    ],
+    "inertia": [
+     347239.1221075525,
+     343121.8989383639,
+     422054.5250253875,
+     6.984919309616089e-10,
+     -34.19839227193734,
+     2.3283064365386963e-10
+    ],
+    "build_s": 0.04661920000216924
+   },
+   "heat_before": 83.0,
+   "build_s": 0.0187,
+   "build_error": {
+    "op": "body",
+    "line": 0,
+    "code": "NOT_IMPLEMENTED",
+    "message": "'body' (cut) cannot be built by this kernel yet: this solid type is not supported yet."
+   },
+   "status": "REFUSED",
+   "detail": "build NOT_IMPLEMENTED: 'body' (cut) cannot be built by this kernel yet: this solid type is not supported yet."
+  },
+  "xholes_center_xy_cross_holes": {
+   "name": "xholes_center_xy_cross_holes",
+   "family": "minimal",
+   "recipe": "evidence/round7/minimal/xholes_center_xy_cross_holes.json",
+   "description": "20 cube, r3 X and Y through holes crossing at the centre: the workspace cross_holes.json case (INVALID_RESULT edge 15 used 1 time)",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [
+    "INVALID_RESULT"
+   ],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "REFUSED",
+     "errors": [
+      "INVALID_RESULT"
+     ]
+    }
+   ],
+   "fc": {
+    "volume": 7013.026644709912,
+    "area": 2896.8849013301337,
+    "solids": 1,
+    "valid": true,
+    "faces": 10,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     20.0
+    ],
+    "center": [
+     9.999999999999174,
+     9.999999999999954,
+     9.999999999999993
+    ],
+    "inertia": [
+     511271.5423376947,
+     511271.5423376942,
+     493780.73144085775,
+     3.4924596548080444e-10,
+     1.6298145055770874e-09,
+     5.820766091346741e-10
+    ],
+    "build_s": 0.032279200007906184
+   },
+   "heat_before": 83.0,
+   "build_s": 0.0182,
+   "build_error": {
+    "op": "body",
+    "line": 0,
+    "code": "INVALID_RESULT",
+    "message": "the shape built by 'body' is not a valid closed solid: edge 15 is used 1 times; a closed solid needs exactly 2"
+   },
+   "status": "REFUSED",
+   "detail": "build INVALID_RESULT: the shape built by 'body' is not a valid closed solid: edge 15 is used 1 times; a closed solid needs exactly 2"
+  },
+  "xholes_center_xz_min": {
+   "name": "xholes_center_xz_min",
+   "family": "minimal",
+   "recipe": "evidence/round7/minimal/xholes_center_xz_min.json",
+   "description": "20 cube, r2 X and r2 Z through holes crossing at the centre (NOT_IMPLEMENTED solid type not supported)",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [
+    "NOT_IMPLEMENTED"
+   ],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "REFUSED",
+     "errors": [
+      "NOT_IMPLEMENTED"
+     ]
+    }
+   ],
+   "fc": {
+    "volume": 7540.011842092706,
+    "area": 2788.38934211642,
+    "solids": 1,
+    "valid": true,
+    "faces": 10,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     20.0
+    ],
+    "center": [
+     9.99999999999993,
+     10.000000000000004,
+     9.999999999999925
+    ],
+    "inertia": [
+     524281.4151313442,
+     516166.5399118357,
+     524281.4151313442,
+     1.1641532182693481e-10,
+     -9.313225746154785e-10,
+     0.0
+    ],
+    "build_s": 0.044313899998087436
+   },
+   "heat_before": 83.0,
+   "build_s": 0.02,
+   "build_error": {
+    "op": "body",
+    "line": 0,
+    "code": "NOT_IMPLEMENTED",
+    "message": "'body' (cut) cannot be built by this kernel yet: this solid type is not supported yet."
+   },
+   "status": "REFUSED",
+   "detail": "build NOT_IMPLEMENTED: 'body' (cut) cannot be built by this kernel yet: this solid type is not supported yet."
+  },
+  "xholes_center_yz_min": {
+   "name": "xholes_center_yz_min",
+   "family": "minimal",
+   "recipe": "evidence/round7/minimal/xholes_center_yz_min.json",
+   "description": "20 cube, r2 Y and r2 Z through holes crossing at the centre (NOT_IMPLEMENTED solid type not supported)",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [
+    "NOT_IMPLEMENTED"
+   ],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "REFUSED",
+     "errors": [
+      "NOT_IMPLEMENTED"
+     ]
+    }
+   ],
+   "fc": {
+    "volume": 7540.011842092677,
+    "area": 2788.389342116425,
+    "solids": 1,
+    "valid": true,
+    "faces": 10,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     20.0
+    ],
+    "center": [
+     9.999999999999993,
+     9.999999999999922,
+     9.999999999999929
+    ],
+    "inertia": [
+     516166.5399118357,
+     524281.4151313447,
+     524281.41513134446,
+     -1.1641532182693481e-10,
+     0.0,
+     -1.1641532182693481e-09
+    ],
+    "build_s": 0.040331700001843274
+   },
+   "heat_before": 83.0,
+   "build_s": 0.0203,
+   "build_error": {
+    "op": "body",
+    "line": 0,
+    "code": "NOT_IMPLEMENTED",
+    "message": "'body' (cut) cannot be built by this kernel yet: this solid type is not supported yet."
+   },
+   "status": "REFUSED",
+   "detail": "build NOT_IMPLEMENTED: 'body' (cut) cannot be built by this kernel yet: this solid type is not supported yet."
+  },
+  "xholes_offcenter_xy_min": {
+   "name": "xholes_offcenter_xy_min",
+   "family": "minimal",
+   "recipe": "evidence/round7/minimal/xholes_offcenter_xy_min.json",
+   "description": "20x20x16 box, r2 X and Y through holes crossing off-centre at (14,8,6) (INVALID_RESULT edge 15 used 1 time)",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [
+    "INVALID_RESULT"
+   ],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "REFUSED",
+     "errors": [
+      "INVALID_RESULT"
+     ]
+    }
+   ],
+   "fc": {
+    "volume": 5940.011842092489,
+    "area": 2468.389342116033,
+    "solids": 1,
+    "valid": true,
+    "faces": 10,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     16.0
+    ],
+    "center": [
+     9.859487993514113,
+     10.070256003242847,
+     8.154877858878255
+    ],
+    "inertia": [
+     337968.3495485133,
+     335376.46258093556,
+     405180.06163254473,
+     282.6946532489965,
+     -1798.5536830183119,
+     899.2768415078754
+    ],
+    "build_s": 0.040944900014437735
+   },
+   "heat_before": 83.0,
+   "build_s": 0.0175,
+   "build_error": {
+    "op": "body",
+    "line": 0,
+    "code": "INVALID_RESULT",
+    "message": "the shape built by 'body' is not a valid closed solid: edge 15 is used 1 times; a closed solid needs exactly 2"
+   },
+   "status": "REFUSED",
+   "detail": "build INVALID_RESULT: the shape built by 'body' is not a valid closed solid: edge 15 is used 1 times; a closed solid needs exactly 2"
+  },
+  "xholes_offcenter_xz_min": {
+   "name": "xholes_offcenter_xz_min",
+   "family": "minimal",
+   "recipe": "evidence/round7/minimal/xholes_offcenter_xz_min.json",
+   "description": "20x20x12 box, r2 X and r3 Z through holes crossing off-centre at (5,12,4); area is just over the 1e-6 gate (rel 1.36e-6) while volume matches",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 4280.31298306442,
+    "area": 2062.8577006927253,
+    "solids": 1,
+    "valid": true,
+    "faces": 9,
+    "bbox": [
+     -1e-07,
+     0.0,
+     -1e-07,
+     20.0000001,
+     20.0,
+     12.0000001
+    ],
+    "center": [
+     10.313481364931908,
+     9.757172429872075,
+     6.084290315688242
+    ],
+    "inertia": [
+     209318.07812121173,
+     196517.73727365653,
+     300640.50795481214,
+     -3009.441886114073,
+     -596.227724374563,
+     -809.1969023830025
+    ],
+    "build_s": 0.056795099982991815
+   },
+   "heat_before": 83.0,
+   "build_s": 0.0595,
+   "build": {
+    "faces": 9,
+    "edges": 23,
+    "vertices": 15,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 68726
+   },
+   "check_s": 0.0678,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.0754,
+   "kern": {
+    "volume": 4280.316690855549,
+    "area": 2062.854901661749,
+    "center": [
+     10.313476684340756,
+     9.757175299546736,
+     6.0842887643941355
+    ],
+    "inertia": [
+     209318.13872623042,
+     196517.86633964255,
+     300640.6707689045,
+     -3009.3761700218893,
+     -596.264162946085,
+     -809.1721382834658
+    ]
+   },
+   "step_s": 0.5865,
+   "step": {
+    "volume": 4280.31669194654,
+    "area": 2062.854899323582,
+    "solids": 1,
+    "valid": true,
+    "faces": 9,
+    "bbox": [
+     -1e-07,
+     0.0,
+     -1e-07,
+     20.0000001,
+     20.0,
+     12.0000001
+    ],
+    "center": [
+     10.31347668347798,
+     9.7571753003363,
+     6.084288763995964
+    ],
+    "inertia": [
+     209318.13874651014,
+     196517.86635614466,
+     300640.67079603404,
+     -3009.376156725455,
+     -596.2641677064821,
+     -809.1721326439292
+    ]
+   },
+   "center_abs": 4.6805911519953725e-06,
+   "center_rel": 2.3402955525947304e-07,
+   "inertia_abs": 0.16281409235671163,
+   "inertia_rel": 5.415574017762884e-07,
+   "step_bbox_rel": 0.0,
+   "problems": [
+    "area kern 2062.8549 vs FC 2062.8577 (rel 1.36e-06)"
+   ],
+   "status": "WRONG",
+   "detail": "area kern 2062.8549 vs FC 2062.8577 (rel 1.36e-06)"
+  },
+  "xholes_three_axis_min": {
+   "name": "xholes_three_axis_min",
+   "family": "minimal",
+   "recipe": "evidence/round7/minimal/xholes_three_axis_min.json",
+   "description": "20 cube, r2 X, Y and Z through holes crossing at the centre (NOT_IMPLEMENTED solid type not supported)",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [
+    "NOT_IMPLEMENTED"
+   ],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "REFUSED",
+     "errors": [
+      "NOT_IMPLEMENTED"
+     ]
+    }
+   ],
+   "fc": {
+    "volume": 7336.5274310902805,
+    "area": 2942.819511247654,
+    "solids": 1,
+    "valid": true,
+    "faces": 12,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     20.0
+    ],
+    "center": [
+     9.999999999999952,
+     9.999999999999982,
+     10.000000000000005
+    ],
+    "inertia": [
+     515757.9048528357,
+     515757.9048528364,
+     515757.90485283686,
+     0.0,
+     2.3283064365386963e-10,
+     4.656612873077393e-10
+    ],
+    "build_s": 0.06392580000101589
+   },
+   "heat_before": 83.0,
+   "build_s": 0.0181,
+   "build_error": {
+    "op": "body",
+    "line": 0,
+    "code": "NOT_IMPLEMENTED",
+    "message": "'body' (cut) cannot be built by this kernel yet: this solid type is not supported yet."
+   },
+   "status": "REFUSED",
+   "detail": "build NOT_IMPLEMENTED: 'body' (cut) cannot be built by this kernel yet: this solid type is not supported yet."
+  },
+  "xholes_unequal_oblique30_min": {
+   "name": "xholes_unequal_oblique30_min",
+   "family": "minimal",
+   "recipe": "evidence/round7/minimal/xholes_unequal_oblique30_min.json",
+   "description": "24x22x16 box, r4 X through hole and r2 30-degree XY through hole crossing at (12,11,8): volume rel 5.8e-5, area rel 7.3e-5 (WRONG)",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 7087.53609532451,
+    "area": 3110.2696523163604,
+    "solids": 1,
+    "valid": true,
+    "faces": 9,
+    "bbox": [
+     -1e-07,
+     0.0,
+     0.0,
+     24.00000010000001,
+     22.0,
+     16.0
+    ],
+    "center": [
+     11.99955406822058,
+     11.000070575186728,
+     8.000047013858618
+    ],
+    "inertia": [
+     506084.17202490475,
+     509803.65750901005,
+     665415.5671297838,
+     7958.161607357091,
+     -2.9904456028016284,
+     -0.6767558734863997
+    ],
+    "build_s": 0.07306870000320487
+   },
+   "heat_before": 83.0,
+   "build_s": 0.1063,
+   "build": {
+    "faces": 9,
+    "edges": 21,
+    "vertices": 14,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 197683
+   },
+   "check_s": 0.0951,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.1092,
+   "kern": {
+    "volume": 7087.943951021073,
+    "area": 3110.0422146677492,
+    "center": [
+     11.999999752689591,
+     10.999999744904377,
+     7.999999999785625
+    ],
+    "inertia": [
+     506087.43167665345,
+     509832.5614234933,
+     665443.5531497425,
+     7962.180467723752,
+     5.1729148253798485e-06,
+     2.2206222638487816e-06
+    ]
+   },
+   "step_s": 0.5755,
+   "step": {
+    "volume": 7087.943077575996,
+    "area": 3110.0430825113262,
+    "solids": 1,
+    "valid": true,
+    "faces": 9,
+    "bbox": [
+     -1e-07,
+     0.0,
+     0.0,
+     24.00000010000001,
+     22.0,
+     16.0
+    ],
+    "center": [
+     11.999998395059698,
+     10.999999125547804,
+     7.9999999700331825
+    ],
+    "inertia": [
+     506087.42106304644,
+     509832.4948633113,
+     665443.4749719556,
+     7962.209127252107,
+     0.001639661961235106,
+     0.0005746324313804507
+    ]
+   },
+   "center_abs": 0.0004456844690121642,
+   "center_rel": 1.8570186054088616e-05,
+   "inertia_abs": 28.90391448326409,
+   "inertia_rel": 4.3437388469793074e-05,
+   "step_bbox_rel": 0.0,
+   "problems": [
+    "volume kern 7087.94395 vs FC 7087.5361 (rel 5.75e-05)",
+    "area kern 3110.04221 vs FC 3110.26965 (rel 7.31e-05)",
+    "center abs 4.46e-04 rel 1.86e-05 (kern [12.0, 11.0, 8.0] vs FC [11.999554, 11.000071, 8.000047])",
+    "inertia max abs 2.89e+01 rel 4.34e-05"
+   ],
+   "status": "WRONG",
+   "detail": "volume kern 7087.94395 vs FC 7087.5361 (rel 5.75e-05); area kern 3110.04221 vs FC 3110.26965 (rel 7.31e-05); center abs 4.46e-04 rel 1.86e-05 (kern [12.0, 11.0, 8.0] vs FC [11.999554, 11.000071, 8.000047]); inertia max abs 2.89e+01 rel 4.34e-05"
+  }
+ }
+}

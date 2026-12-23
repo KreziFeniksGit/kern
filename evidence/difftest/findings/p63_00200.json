@@ -1,0 +1,93 @@
+{
+ "name": "p63_00200",
+ "case": 200,
+ "family": "cone_wall_breakout",
+ "recipe": {
+  "ops": [
+   {
+    "id": "plate",
+    "line": 1,
+    "op": "prism",
+    "polygon": [
+     [
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      1.83697019872103e-15,
+      30.0,
+      0.0
+     ],
+     [
+      -19.999999999999996,
+      30.0,
+      0.0
+     ],
+     [
+      -20.0,
+      1.2246467991473533e-15,
+      0.0
+     ]
+    ],
+    "vector": [
+     0.0,
+     0.0,
+     8.0
+    ]
+   },
+   {
+    "id": "hole",
+    "op": "cone",
+    "radius1": 2.0,
+    "radius2": 7.0,
+    "height": 32.0,
+    "at": [
+     -12.0,
+     -0.9999999999999992,
+     4.5
+    ],
+    "dir": [
+     6.123233995736766e-17,
+     1.0,
+     0.0
+    ]
+   },
+   {
+    "id": "part",
+    "op": "cut",
+    "base": "plate",
+    "tools": [
+     "hole"
+    ],
+    "line": 3
+   }
+  ],
+  "result": "part"
+ },
+ "expected_volume": null,
+ "occt": "ok",
+ "kern": "step",
+ "kern_seconds": 2.844,
+ "kern_volume": 3040.518262204004,
+ "occt_volume": 3039.5881195799793,
+ "occt_bbox": [
+  -20.000000000000004,
+  -6.183942247162122e-14,
+  -8.881784197001252e-16,
+  1.8369701987211e-15,
+  30.00000000000004,
+  8.0
+ ],
+ "occt_solids": 1,
+ "class": "WRONG",
+ "problems": [
+  "volume 3040.51826, expected 3039.58812 (off by 3.1e-04, allowed 1e-06)",
+  "area 2198.24561, expected 2197.32276 (off by 4.2e-04, allowed 1e-06)",
+  "centre of mass is off by 0.00191",
+  "moments of inertia differ by 1.3e-04 (relative): material is in the wrong place",
+  "STEP round trip: kern read exited 1: {\"ok\":false,\"error\":{\"op\":\"\",\"line\":0,\"code\":\"BAD_INPUT\",\"message\":\"the STEP file 'C:\\\\Users\\\\user\\\\AppData\\\\Local\\\\Temp\\\\tmphu96asvb\\\\b63_200\\\\p63_00200\\\\out.step' could not be read: the file does not describe a valid solid: face 7 does not lie on the boundary: the material is not behind it\"}}"
+ ],
+ "seed": 63,
+ "note": "kern wrote a shape that disagrees with OpenCASCADE. A STEP file was written, so a user would print the wrong part; the volume and point checks above say where the material went."
+}

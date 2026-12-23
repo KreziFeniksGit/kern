@@ -1,0 +1,29 @@
+{
+ "tool": "tools/museum.py",
+ "mode": "check",
+ "generated_at": "2026-12-21T04:59:04+01:00",
+ "kern": "target/release/kern.exe",
+ "baseline": "tools/museum_baseline.json",
+ "counts": {
+  "recipe_files": 4950,
+  "recipes": 4762,
+  "baseline_recipes": 4762,
+  "measured": 4762,
+  "built": 3669,
+  "refused": 1093,
+  "duplicates": 188
+ },
+ "total_time_ms": 1107095.0,
+ "baseline_total_time_ms": 1155274.15,
+ "failures": [
+  {
+   "kind": "time_changed",
+   "path": "evidence/fuzz/seed1/recipes/s1_0221.json",
+   "baseline_ms": 27.08,
+   "current_ms": 112.69,
+   "limit_ms": 104.16,
+   "detail": "112.69 ms > 2 x 27.08 ms + 50 ms"
+  }
+ ],
+ "ok": false
+}

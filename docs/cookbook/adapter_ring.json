@@ -1,0 +1,82 @@
+{
+  "ops": [
+    {
+      "id": "ring",
+      "op": "revolve",
+      "angle_deg": 360,
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "dir": [
+        0,
+        0,
+        1
+      ],
+      "polygon": [
+        [
+          15,
+          0,
+          0
+        ],
+        [
+          30,
+          0,
+          0
+        ],
+        [
+          30,
+          0,
+          4
+        ],
+        [
+          22,
+          0,
+          4
+        ],
+        [
+          22,
+          0,
+          10
+        ],
+        [
+          15,
+          0,
+          10
+        ]
+      ]
+    },
+    {
+      "id": "bolt_tool",
+      "op": "cylinder",
+      "radius": 2.25,
+      "height": 6,
+      "at": [
+        25,
+        0,
+        -1
+      ]
+    },
+    {
+      "id": "adapter",
+      "op": "polar",
+      "base": "ring",
+      "tool": "bolt_tool",
+      "count": 6,
+      "angle_deg": 360,
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "dir": [
+        0,
+        0,
+        1
+      ],
+      "mode": "cut"
+    }
+  ],
+  "result": "adapter"
+}

@@ -1,0 +1,39 @@
+{
+ "ops": [
+  {
+   "id": "ball",
+   "op": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 8.0
+  },
+  {
+   "id": "drill",
+   "op": "cylinder",
+   "at": [
+    0.0,
+    0.0,
+    -10.0
+   ],
+   "radius": 3.0,
+   "height": 20.0,
+   "dir": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "id": "body",
+   "op": "cut",
+   "base": "ball",
+   "tools": [
+    "drill"
+   ]
+  }
+ ],
+ "result": "body"
+}

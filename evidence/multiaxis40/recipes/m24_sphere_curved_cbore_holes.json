@@ -1,0 +1,88 @@
+{
+ "ops": [
+  {
+   "id": "plate",
+   "op": "box",
+   "size": [
+    60,
+    60,
+    10
+   ],
+   "at": [
+    -30,
+    -30,
+    -10
+   ]
+  },
+  {
+   "id": "ball",
+   "op": "sphere",
+   "radius": 20,
+   "at": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "fused",
+   "op": "fuse",
+   "base": "plate",
+   "tools": [
+    "ball"
+   ]
+  },
+  {
+   "id": "h1",
+   "op": "hole",
+   "base": "fused",
+   "diameter": 4.0,
+   "face": [
+    14.142136,
+    0,
+    14.142136
+   ],
+   "positions": [
+    [
+     14.142136,
+     0,
+     14.142136
+    ],
+    [
+     -14.142136,
+     0,
+     14.142136
+    ]
+   ],
+   "counterbore": {
+    "diameter": 8,
+    "depth": 3
+   }
+  },
+  {
+   "id": "bottom",
+   "op": "cylinder",
+   "radius": 8,
+   "height": 20,
+   "at": [
+    0,
+    0,
+    -15
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "body",
+   "op": "cut",
+   "base": "h1",
+   "tools": [
+    "bottom"
+   ]
+  }
+ ],
+ "result": "body"
+}

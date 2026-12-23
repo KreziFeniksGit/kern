@@ -1,0 +1,129 @@
+{
+ "ops": [
+  {
+   "id": "body",
+   "op": "box",
+   "size": [
+    90,
+    65,
+    32
+   ],
+   "line": 1
+  },
+  {
+   "id": "cavity",
+   "op": "box",
+   "size": [
+    84,
+    59,
+    31
+   ],
+   "at": [
+    3,
+    3,
+    3
+   ],
+   "line": 2
+  },
+  {
+   "id": "hollow",
+   "op": "cut",
+   "base": "body",
+   "tools": [
+    "cavity"
+   ],
+   "line": 3
+  },
+  {
+   "id": "p1",
+   "op": "cylinder",
+   "radius": 4,
+   "height": 30,
+   "at": [
+    9,
+    9,
+    2
+   ],
+   "line": 4
+  },
+  {
+   "id": "p2",
+   "op": "cylinder",
+   "radius": 4,
+   "height": 30,
+   "at": [
+    81,
+    9,
+    2
+   ],
+   "line": 5
+  },
+  {
+   "id": "p3",
+   "op": "cylinder",
+   "radius": 4,
+   "height": 30,
+   "at": [
+    9,
+    56,
+    2
+   ],
+   "line": 6
+  },
+  {
+   "id": "p4",
+   "op": "cylinder",
+   "radius": 4,
+   "height": 30,
+   "at": [
+    81,
+    56,
+    2
+   ],
+   "line": 7
+  },
+  {
+   "id": "posted",
+   "op": "fuse",
+   "base": "hollow",
+   "tools": [
+    "p1",
+    "p2",
+    "p3",
+    "p4"
+   ],
+   "line": 8
+  },
+  {
+   "id": "pilots",
+   "op": "hole",
+   "base": "posted",
+   "diameter": 2.8,
+   "depth": 12,
+   "positions": [
+    [
+     9,
+     9,
+     32
+    ],
+    [
+     81,
+     9,
+     32
+    ],
+    [
+     9,
+     56,
+     32
+    ],
+    [
+     81,
+     56,
+     32
+    ]
+   ],
+   "line": 9
+  }
+ ],
+ "result": "pilots"
+}

@@ -1,0 +1,115 @@
+{
+ "ops": [
+  {
+   "id": "block",
+   "op": "box",
+   "size": [
+    110,
+    24,
+    14
+   ],
+   "line": 1
+  },
+  {
+   "id": "c1",
+   "op": "cylinder",
+   "radius": 7,
+   "height": 26,
+   "at": [
+    16,
+    -1,
+    7
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "line": 2
+  },
+  {
+   "id": "c2",
+   "op": "cylinder",
+   "radius": 7,
+   "height": 26,
+   "at": [
+    42,
+    -1,
+    7
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "line": 3
+  },
+  {
+   "id": "c3",
+   "op": "cylinder",
+   "radius": 7,
+   "height": 26,
+   "at": [
+    68,
+    -1,
+    7
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "line": 4
+  },
+  {
+   "id": "c4",
+   "op": "cylinder",
+   "radius": 7,
+   "height": 26,
+   "at": [
+    94,
+    -1,
+    7
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "line": 5
+  },
+  {
+   "id": "channeled",
+   "op": "cut",
+   "base": "block",
+   "tools": [
+    "c1",
+    "c2",
+    "c3",
+    "c4"
+   ],
+   "line": 6
+  },
+  {
+   "id": "mounts",
+   "op": "hole",
+   "base": "channeled",
+   "diameter": 3.5,
+   "positions": [
+    [
+     5,
+     12,
+     14
+    ],
+    [
+     105,
+     12,
+     14
+    ]
+   ],
+   "depth": 14,
+   "line": 7
+  }
+ ],
+ "result": "mounts"
+}

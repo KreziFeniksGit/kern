@@ -1,0 +1,1 @@
+{"ops":[{"id":"g","op":"gear","module":2,"teeth":16,"thickness":8,"line":1},{"id":"hub","op":"cylinder","radius":4,"height":6,"at":[0,0,7],"line":2},{"id":"gh","op":"fuse","base":"g","tools":["hub"],"line":3}],"result":"gh"}

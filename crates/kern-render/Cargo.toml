@@ -1,0 +1,19 @@
+[package]
+name = "kern-render"
+description = "Software renderer: one PNG with four shaded, dimensioned views of a solid."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+kern-math.workspace = true
+kern-topo.workspace = true
+# Pure Rust zlib for the PNG's pixel data; the PNG framing is written here.
+miniz_oxide = "0.8"
+
+[dev-dependencies]
+kern-script = { path = "../kern-script" }
+
+[lints]
+workspace = true

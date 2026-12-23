@@ -1,0 +1,52 @@
+{
+ "name": "print_tangent_face_cut",
+ "family": "hinge_leaf",
+ "recipe": {
+  "ops": [
+   {
+    "id": "plate",
+    "op": "box",
+    "size": [
+     55,
+     35,
+     3
+    ],
+    "at": [
+     -27.5,
+     -17.5,
+     0.3
+    ],
+    "line": 1
+   },
+   {
+    "id": "pin",
+    "op": "cylinder",
+    "radius": 0.8,
+    "height": 37,
+    "at": [
+     -27.5,
+     -18.5,
+     1.8
+    ],
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "line": 2
+   },
+   {
+    "id": "part",
+    "op": "cut",
+    "base": "plate",
+    "tools": [
+     "pin"
+    ],
+    "line": 3
+   }
+  ],
+  "result": "part"
+ },
+ "expected_volume": 5739.814162279794,
+ "note": "cut by a cylinder whose axis lies in a face plane"
+}

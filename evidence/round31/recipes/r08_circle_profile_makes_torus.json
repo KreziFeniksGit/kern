@@ -1,0 +1,36 @@
+{
+ "ops": [
+  {
+   "id": "part",
+   "op": "revolve",
+   "angle_deg": 360.0,
+   "polygon": [
+    [
+     19,
+     0,
+     10
+    ],
+    {
+     "arc_through": [
+      15,
+      0,
+      14
+     ]
+    },
+    [
+     11,
+     0,
+     10
+    ],
+    {
+     "arc_through": [
+      15,
+      0,
+      6
+     ]
+    }
+   ]
+  }
+ ],
+ "result": "part"
+}

@@ -1,0 +1,89 @@
+{
+ "ops": [
+  {
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "height": 3,
+   "id": "outer",
+   "op": "cylinder",
+   "radius": 4
+  },
+  {
+   "at": [
+    0,
+    0,
+    -0.5
+   ],
+   "height": 4,
+   "id": "inner",
+   "op": "cylinder",
+   "radius": 2
+  },
+  {
+   "base": "outer",
+   "id": "ring",
+   "op": "cut",
+   "tools": [
+    "inner"
+   ]
+  },
+  {
+   "at": [
+    4,
+    0,
+    1.5
+   ],
+   "base": "ring",
+   "diameter": 0.05,
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "id": "radial_x",
+   "op": "hole"
+  },
+  {
+   "at": [
+    0,
+    4,
+    1.5
+   ],
+   "base": "radial_x",
+   "diameter": 0.05,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "id": "radial_y",
+   "op": "hole"
+  },
+  {
+   "base": "radial_y",
+   "distance": 0.1,
+   "edges": [
+    {
+     "near": [
+      0,
+      4,
+      3
+     ]
+    },
+    {
+     "near": [
+      0,
+      2,
+      3
+     ]
+    }
+   ],
+   "id": "rims",
+   "op": "chamfer"
+  }
+ ],
+ "result": "rims"
+}

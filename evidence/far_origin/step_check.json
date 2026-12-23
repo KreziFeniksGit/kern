@@ -1,0 +1,2010 @@
+{
+ "meta": {
+  "method": "tools/step_check_suite.py (kern build -> FreeCAD Part.Shape.read)",
+  "suite": "far_origin",
+  "tolerance": 1e-06,
+  "updated": "2026-12-20T01:24:04"
+ },
+ "results": {
+  "m01_angle_plate_oblique_cross": {
+   "area_rel": 9.867614064539104e-15,
+   "center_rel": 2.5141465206009648e-09,
+   "inertia_rel": 5.488530056506344e-09,
+   "kern_build": {
+    "edges": 24,
+    "faces": 11,
+    "ok": true,
+    "result": "body",
+    "solids": 1,
+    "step": {
+     "bytes": 14269,
+     "path": "C:\\Users\\user\\AppData\\Local\\Temp\\kern_stepcheck_tzxgzcrq\\m01_angle_plate_oblique_cross.step"
+    },
+    "vertices": 16
+   },
+   "ok": true,
+   "problems": [],
+   "recipe": "evidence\\far_origin\\recipes\\m01_angle_plate_oblique_cross.json",
+   "sha256": "2db1348715483ac2c4c714feb2e6f87c15d803977c0ef143b1c3ec132a1b2214",
+   "step": {
+    "area": 11244.69936608541,
+    "bbox": [
+     10000.0,
+     10000.0,
+     10000.0,
+     10060.0,
+     10050.0,
+     10020.0
+    ],
+    "center": [
+     10029.987927044222,
+     10025.122414867721,
+     10009.983676040896
+    ],
+    "faces": 11,
+    "inertia": [
+     14368926.17578125,
+     19803767.865234375,
+     30255623.154296875,
+     69.5625,
+     10976.83203125,
+     -17678.4296875
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume": 58891.12006675948
+   },
+   "volume_rel": 4.6948740153956e-15
+  },
+  "m02_bracket_angle_holes": {
+   "area_rel": 1.3277845041221513e-15,
+   "center_rel": 1.039422516311918e-13,
+   "inertia_rel": 2.929050464852023e-10,
+   "kern_build": {
+    "edges": 31,
+    "faces": 13,
+    "ok": true,
+    "result": "body",
+    "solids": 1,
+    "step": {
+     "bytes": 16839,
+     "path": "C:\\Users\\user\\AppData\\Local\\Temp\\kern_stepcheck_tzxgzcrq\\m02_bracket_angle_holes.step"
+    },
+    "vertices": 22
+   },
+   "ok": true,
+   "problems": [],
+   "recipe": "evidence\\far_origin\\recipes\\m02_bracket_angle_holes.json",
+   "sha256": "63afad85dfa2609cae2949a4375015b111978f5f82699812d7a2dfa52fed2f00",
+   "step": {
+    "area": 12329.489146084105,
+    "bbox": [
+     -10013.5,
+     10027.25,
+     10019.75,
+     -9943.5,
+     10067.25,
+     10061.75
+    ],
+    "center": [
+     -9986.837518110951,
+     10047.25,
+     10031.756759730215
+    ],
+    "faces": 13,
+    "inertia": [
+     11887386.416015625,
+     27392177.970703125,
+     27973332.107421875,
+     34426.6201171875,
+     5762221.8818359375,
+     -0.0009765625
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume": 46318.2007327783
+   },
+   "volume_rel": 7.854318064037414e-16
+  },
+  "m03_block_three_oblique_holes": {
+   "area_rel": 6.713890980773834e-08,
+   "center_rel": 2.9959119154443575e-09,
+   "inertia_rel": 7.865219828921512e-09,
+   "kern_build": {
+    "edges": 51,
+    "faces": 14,
+    "ok": true,
+    "result": "body",
+    "solids": 1,
+    "step": {
+     "bytes": 134930,
+     "path": "C:\\Users\\user\\AppData\\Local\\Temp\\kern_stepcheck_tzxgzcrq\\m03_block_three_oblique_holes.step"
+    },
+    "vertices": 34
+   },
+   "ok": true,
+   "problems": [],
+   "recipe": "evidence\\far_origin\\recipes\\m03_block_three_oblique_holes.json",
+   "sha256": "3b016c3a0e2676b21fc57f0b4ca75734d251fca6a2790e4c22936228c285ad1e",
+   "step": {
+    "area": 12418.294003130939,
+    "bbox": [
+     10026.999999898044,
+     -10054.500000100546,
+     10039.499999899175,
+     10077.000000101858,
+     -10004.499999897238,
+     10064.500000102542
+    ],
+    "center": [
+     10051.920316076334,
+     -10029.444847788065,
+     10052.00277598607
+    ],
+    "faces": 14,
+    "inertia": [
+     15436815.34765625,
+     15597899.138671875,
+     24862304.818359375,
+     137495.7275390625,
+     130297.8759765625,
+     249641.5498046875
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume": 58893.3310275225
+   },
+   "volume_rel": 5.6410804182229525e-09
+  },
+  "m04_cyl_multi_axis_ports": {
+   "area_rel": 8.916150091350485e-09,
+   "center_rel": 2.4484506744005533e-09,
+   "inertia_rel": 8.510576560646115e-09,
+   "kern_build": {
+    "edges": 21,
+    "faces": 8,
+    "ok": true,
+    "result": "body",
+    "solids": 1,
+    "step": {
+     "bytes": 250064,
+     "path": "C:\\Users\\user\\AppData\\Local\\Temp\\kern_stepcheck_tzxgzcrq\\m04_cyl_multi_axis_ports.step"
+    },
+    "vertices": 14
+   },
+   "ok": true,
+   "problems": [],
+   "recipe": "evidence\\far_origin\\recipes\\m04_cyl_multi_axis_ports.json",
+   "sha256": "2481cfeccc507b547273ac946ad4ecca6705b3fb7e6916e9fc4d5ea11b5d276f",
+   "step": {
+    "area": 9996.631771168664,
+    "bbox": [
+     -10060.5000001,
+     -10101.7500001,
+     10059.2499999,
+     -10020.4999999,
+     -10061.7499999,
+     10099.2500001
+    ],
+    "center": [
+     -10040.50000000873,
+     -10081.749999924446,
+     10079.249999902053
+    ],
+    "faces": 8,
+    "inertia": [
+     10226421.983398438,
+     10129581.145507812,
+     9350978.611328125,
+     105983.662109375,
+     146157.9248046875,
+     -10668.46875
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume": 40079.09783598225
+   },
+   "volume_rel": 7.4343701900478256e-09
+  },
+  "m05_cross_angle_unequal_ports": {
+   "area_rel": 1.9870684963564588e-07,
+   "center_rel": 1.6718513440055757e-08,
+   "inertia_rel": 3.168070502689922e-08,
+   "kern_build": {
+    "edges": 39,
+    "faces": 9,
+    "ok": true,
+    "result": "body",
+    "solids": 1,
+    "step": {
+     "bytes": 360019,
+     "path": "C:\\Users\\user\\AppData\\Local\\Temp\\kern_stepcheck_tzxgzcrq\\m05_cross_angle_unequal_ports.step"
+    },
+    "vertices": 26
+   },
+   "ok": true,
+   "problems": [],
+   "recipe": "evidence\\far_origin\\recipes\\m05_cross_angle_unequal_ports.json",
+   "sha256": "2b19932bfeaef04891d89d1da054c18c420c851efa0f184f5378fec48d844847",
+   "step": {
+    "area": 12320.434488287012,
+    "bbox": [
+     10053.999999896558,
+     10108.999999899836,
+     -10079.000000101745,
+     10104.0000001,
+     10159.0000001,
+     -10053.9999999
+    ],
+    "center": [
+     10079.00279690947,
+     10134.365144956926,
+     -10066.496698411136
+    ],
+    "faces": 9,
+    "inertia": [
+     15377669.1796875,
+     15337178.220703125,
+     24704232.271484375,
+     151421.14453125,
+     -97422.8857421875,
+     244929.24609375
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume": 57030.93189643663
+   },
+   "volume_rel": 3.879581187028128e-08
+  },
+  "m06_plate_tilted_nozzle": {
+   "area_rel": 8.807598239483312e-07,
+   "center_rel": 1.4387599852246544e-07,
+   "inertia_rel": 3.240795078469114e-07,
+   "kern_build": {
+    "edges": 32,
+    "faces": 13,
+    "ok": true,
+    "result": "body",
+    "solids": 1,
+    "step": {
+     "bytes": 135502,
+     "path": "C:\\Users\\user\\AppData\\Local\\Temp\\kern_stepcheck_tzxgzcrq\\m06_plate_tilted_nozzle.step"
+    },
+    "vertices": 22
+   },
+   "ok": true,
+   "problems": [],
+   "recipe": "evidence\\far_origin\\recipes\\m06_plate_tilted_nozzle.json",
+   "sha256": "d830e49f7741ae6a7be162f0db50bb102152888182f3fe1f59265665cd57283b",
+   "step": {
+    "area": 9268.509925847642,
+    "bbox": [
+     -10067.5,
+     10136.25,
+     -10000.0,
+     -10007.5,
+     10176.25,
+     -9960.32005925982
+    ],
+    "center": [
+     -10036.270615207764,
+     10156.25,
+     -9992.249175226245
+    ],
+    "faces": 13,
+    "inertia": [
+     4923996.4755859375,
+     9231509.127929688,
+     10873762.971679688,
+     0.00048828125,
+     -637197.576171875,
+     0.00048828125
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume": 27983.703255876666
+   },
+   "volume_rel": 6.872405103959965e-07
+  },
+  "m07_cube_three_spatial_ports": {
+   "area_rel": 2.4022887753152206e-08,
+   "center_rel": 4.265393705782636e-09,
+   "inertia_rel": 4.62294860482614e-10,
+   "kern_build": {
+    "edges": 54,
+    "faces": 12,
+    "ok": true,
+    "result": "body",
+    "solids": 1,
+    "step": {
+     "bytes": 133349,
+     "path": "C:\\Users\\user\\AppData\\Local\\Temp\\kern_stepcheck_tzxgzcrq\\m07_cube_three_spatial_ports.step"
+    },
+    "vertices": 36
+   },
+   "ok": true,
+   "problems": [],
+   "recipe": "evidence\\far_origin\\recipes\\m07_cube_three_spatial_ports.json",
+   "sha256": "69f79ad9a34f66dab9c689ecf2e41270c605d6ba893870e403d45ad49a753f89",
+   "step": {
+    "area": 11664.466690918096,
+    "bbox": [
+     10080.999999898788,
+     -10163.500000101212,
+     -10019.750000101212,
+     10121.000000101212,
+     -10123.499999898788,
+     -9979.749999898788
+    ],
+    "center": [
+     10100.999999832167,
+     -10143.49999988238,
+     -9999.749999865871
+    ],
+    "faces": 12,
+    "inertia": [
+     16502619.38671875,
+     16522186.279296875,
+     16536959.416015625,
+     69310.3486328125,
+     88112.765625,
+     135981.9892578125
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume": 61522.83543397122
+   },
+   "volume_rel": 4.248308720190181e-09
+  },
+  "m08_sloped_plate_two_holes": {
+   "area_rel": 3.341706915672994e-08,
+   "center_rel": 1.3134316153203449e-09,
+   "inertia_rel": 4.05700893648026e-09,
+   "kern_build": {
+    "edges": 21,
+    "faces": 10,
+    "ok": true,
+    "result": "h2",
+    "solids": 1,
+    "step": {
+     "bytes": 13176,
+     "path": "C:\\Users\\user\\AppData\\Local\\Temp\\kern_stepcheck_tzxgzcrq\\m08_sloped_plate_two_holes.step"
+    },
+    "vertices": 14
+   },
+   "ok": true,
+   "problems": [],
+   "recipe": "evidence\\far_origin\\recipes\\m08_sloped_plate_two_holes.json",
+   "sha256": "bd5e2c62b5159b30c85f64ba0c22fef6e5788d69ae6fad3691011ddab079e3b3",
+   "step": {
+    "area": 9431.221131191656,
+    "bbox": [
+     -10094.500000000002,
+     -10000.0,
+     -10039.5,
+     -10034.5,
+     -9960.0,
+     -10009.5
+    ],
+    "center": [
+     -10059.399488453795,
+     -9979.97897685073,
+     -10028.667021633855
+    ],
+    "faces": 10,
+    "inertia": [
+     8731816.51953125,
+     15469932.396484375,
+     19524700.28125,
+     17464.3935546875,
+     -2197979.1259765625,
+     3307.8564453125
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume": 47255.42044443981
+   },
+   "volume_rel": 5.906328754875908e-09
+  },
+  "m09_wedge_cbore_pair_pocket": {
+   "area_rel": 3.887311896374807e-08,
+   "center_rel": 1.564452153009673e-09,
+   "inertia_rel": 4.538534463745436e-09,
+   "kern_build": {
+    "edges": 39,
+    "faces": 18,
+    "ok": true,
+    "result": "body",
+    "solids": 1,
+    "step": {
+     "bytes": 22599,
+     "path": "C:\\Users\\user\\AppData\\Local\\Temp\\kern_stepcheck_tzxgzcrq\\m09_wedge_cbore_pair_pocket.step"
+    },
+    "vertices": 26
+   },
+   "ok": true,
+   "problems": [],
+   "recipe": "evidence\\far_origin\\recipes\\m09_wedge_cbore_pair_pocket.json",
+   "sha256": "7d71a56fb92aa6ecb0f19dfe5253c6cac1aef73f2e633cd1c777788a13d7dbce",
+   "step": {
+    "area": 9890.405732070118,
+    "bbox": [
+     10107.999999999998,
+     10027.25,
+     10059.25,
+     10168.0,
+     10067.25,
+     10089.250000000002
+    ],
+    "center": [
+     10142.907424700477,
+     10047.250000000004,
+     10070.25027517637
+    ],
+    "faces": 18,
+    "inertia": [
+     8626692.607421875,
+     15251251.681640625,
+     19395594.560546875,
+     0.001953125,
+     -2235227.8408203125,
+     0.0
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume": 45652.72809249868
+   },
+   "volume_rel": 7.317768401225822e-09
+  },
+  "m10_wedge_csink_and_hole": {
+   "area_rel": 7.1791371992631905e-09,
+   "center_rel": 2.88552352382491e-10,
+   "inertia_rel": 4.165198957410505e-10,
+   "kern_build": {
+    "edges": 43,
+    "faces": 15,
+    "ok": true,
+    "result": "body",
+    "solids": 1,
+    "step": {
+     "bytes": 22470,
+     "path": "C:\\Users\\user\\AppData\\Local\\Temp\\kern_stepcheck_tzxgzcrq\\m10_wedge_csink_and_hole.step"
+    },
+    "vertices": 29
+   },
+   "ok": true,
+   "problems": [],
+   "recipe": "evidence\\far_origin\\recipes\\m10_wedge_csink_and_hole.json",
+   "sha256": "2c9389ea780186e1080182594c89726a1561e49817ceaee19d04dc47b092e35b",
+   "step": {
+    "area": 9597.269808048071,
+    "bbox": [
+     -10000.0,
+     10054.5,
+     10078.999999999893,
+     -9940.0,
+     10094.5,
+     10109.000000000002
+    ],
+    "center": [
+     -9965.055118816916,
+     10074.499999999996,
+     10090.012219637923
+    ],
+    "faces": 15,
+    "inertia": [
+     8660689.45703125,
+     15406179.34375,
+     19516360.005859375,
+     -0.0009765625,
+     -2234320.212890625,
+     -0.00390625
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume": 46398.98157903471
+   },
+   "volume_rel": 1.0974583416515144e-09
+  },
+  "m11_wedge_vertical_cbore_on_slope": {
+   "area_rel": 1.1436822861283189e-07,
+   "center_rel": 2.881673329587405e-09,
+   "inertia_rel": 3.996424038459446e-09,
+   "kern_build": {
+    "edges": 30,
+    "faces": 14,
+    "ok": true,
+    "result": "body",
+    "solids": 1,
+    "step": {
+     "bytes": 16322,
+     "path": "C:\\Users\\user\\AppData\\Local\\Temp\\kern_stepcheck_tzxgzcrq\\m11_wedge_vertical_cbore_on_slope.step"
+    },
+    "vertices": 20
+   },
+   "ok": true,
+   "problems": [],
+   "recipe": "evidence\\far_origin\\recipes\\m11_wedge_vertical_cbore_on_slope.json",
+   "sha256": "811dee5e18e09008356a8906f33464970e5dbbbcde83b48caaa99321980d917d",
+   "step": {
+    "area": 9655.54397241064,
+    "bbox": [
+     10013.5,
+     -10081.75,
+     10000.0,
+     10073.500000000002,
+     -10041.75,
+     10030.0
+    ],
+    "center": [
+     10048.973262334892,
+     -10061.749999999998,
+     10010.945438881328
+    ],
+    "faces": 14,
+    "inertia": [
+     8657969.462890625,
+     15103054.154296875,
+     19218572.623046875,
+     -0.0009765625,
+     -2075167.6591796875,
+     0.001953125
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume": 46115.22256258822
+   },
+   "volume_rel": 2.7036553258528536e-08
+  },
+  "m12_wedge_csink_grid": {
+   "area_rel": 3.735139813299656e-08,
+   "center_rel": 2.5172388025869924e-09,
+   "inertia_rel": 3.633598885105995e-09,
+   "kern_build": {
+    "edges": 36,
+    "faces": 17,
+    "ok": true,
+    "result": "body",
+    "solids": 1,
+    "step": {
+     "bytes": 21337,
+     "path": "C:\\Users\\user\\AppData\\Local\\Temp\\kern_stepcheck_tzxgzcrq\\m12_wedge_csink_grid.step"
+    },
+    "vertices": 25
+   },
+   "ok": true,
+   "problems": [],
+   "recipe": "evidence\\far_origin\\recipes\\m12_wedge_csink_grid.json",
+   "sha256": "10a2b68c64c6008ad99346176acecebfc0bc3f6a08eec4da1036d0dfa00a70ae",
+   "step": {
+    "area": 9875.122876118696,
+    "bbox": [
+     -10027.0,
+     -10109.0,
+     10019.75,
+     -9967.0,
+     -10069.0,
+     10049.75
+    ],
+    "center": [
+     -9992.0991127266,
+     -10089.022984744093,
+     10030.741771699026
+    ],
+    "faces": 17,
+    "inertia": [
+     8610508.1328125,
+     15262228.8203125,
+     19355058.5,
+     73494.9970703125,
+     -2223122.9326171875,
+     12226.720703125
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume": 46104.17889188325
+   },
+   "volume_rel": 4.597653548290111e-09
+  },
+  "m13_bracket_sloped_and_flat_cbore": {
+   "area_rel": 5.989010013104147e-08,
+   "center_rel": 1.5192017599474638e-08,
+   "inertia_rel": 5.5356737193063316e-08,
+   "kern_build": {
+    "edges": 32,
+    "faces": 14,
+    "ok": true,
+    "result": "body",
+    "solids": 1,
+    "step": {
+     "bytes": 17395,
+     "path": "C:\\Users\\user\\AppData\\Local\\Temp\\kern_stepcheck_tzxgzcrq\\m13_bracket_sloped_and_flat_cbore.step"
+    },
+    "vertices": 22
+   },
+   "ok": true,
+   "problems": [],
+   "recipe": "evidence\\far_origin\\recipes\\m13_bracket_sloped_and_flat_cbore.json",
+   "sha256": "1e415b7f5e225fee3e498970dd61d6ab432f4c31dc01aa4905f295d3937c423c",
+   "step": {
+    "area": 12829.350227646328,
+    "bbox": [
+     10040.499999999998,
+     10136.25,
+     -10039.5,
+     10110.5,
+     10181.25,
+     -9994.499999999998
+    ],
+    "center": [
+     10064.049898400739,
+     10158.75,
+     -10026.21756844229
+    ],
+    "faces": 14,
+    "inertia": [
+     16371537.763671875,
+     29394866.423828125,
+     32000514.0546875,
+     -0.001953125,
+     6914884.3203125,
+     -0.0009765625
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume": 55313.28519452177
+   },
+   "volume_rel": 6.154587618526153e-08
+  },
+  "m14_chamfered_block_csink": {
+   "area_rel": 2.17814134348316e-08,
+   "center_rel": 4.944316363738229e-10,
+   "inertia_rel": 8.688510944837057e-10,
+   "kern_build": {
+    "edges": 19,
+    "faces": 9,
+    "ok": true,
+    "result": "body",
+    "solids": 1,
+    "step": {
+     "bytes": 11499,
+     "path": "C:\\Users\\user\\AppData\\Local\\Temp\\kern_stepcheck_tzxgzcrq\\m14_chamfered_block_csink.step"
+    },
+    "vertices": 13
+   },
+   "ok": true,
+   "problems": [],
+   "recipe": "evidence\\far_origin\\recipes\\m14_chamfered_block_csink.json",
+   "sha256": "b2170af33367f9cbd02256af506fd3e15c89722c0b968fc7ff8fd26158b0d927",
+   "step": {
+    "area": 8469.038559443456,
+    "bbox": [
+     -10054.0,
+     10163.5,
+     -10059.25,
+     -9994.0,
+     10203.5,
+     -10039.25
+    ],
+    "center": [
+     -10026.226277860595,
+     10183.500000000002,
+     -10049.850836078449
+    ],
+    "faces": 9,
+    "inertia": [
+     7244553.92578125,
+     13224908.70703125,
+     17713005.23828125,
+     0.0,
+     654824.9521484375,
+     -0.0009765625
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume": 43755.745405085036
+   },
+   "volume_rel": 3.849872831333577e-09
+  },
+  "m15_shaft_keyway_cross_hole": {
+   "area_rel": 1.0873506465139577e-07,
+   "center_rel": 8.38526827398476e-09,
+   "inertia_rel": 8.612275170156754e-09,
+   "kern_build": {
+    "edges": 21,
+    "faces": 9,
+    "ok": true,
+    "result": "body",
+    "solids": 1,
+    "step": {
+     "bytes": 40768,
+     "path": "C:\\Users\\user\\AppData\\Local\\Temp\\kern_stepcheck_tzxgzcrq\\m15_shaft_keyway_cross_hole.step"
+    },
+    "vertices": 14
+   },
+   "ok": true,
+   "problems": [],
+   "recipe": "evidence\\far_origin\\recipes\\m15_shaft_keyway_cross_hole.json",
+   "sha256": "6acfd5df8bd16f00f73042d6d2c745b687b91559c759ffd6a0c1848100b9d230",
+   "step": {
+    "area": 4959.885731562118,
+    "bbox": [
+     10067.4999999,
+     -10010.0000001,
+     -10089.000000100024,
+     10127.5000001,
+     -9989.9999999,
+     -10068.9999999
+    ],
+    "center": [
+     10097.499999999962,
+     -10000.000000000013,
+     -10079.622869334708
+    ],
+    "faces": 9,
+    "inertia": [
+     838289.3461914062,
+     5827939.97265625,
+     5916375.6826171875,
+     0.0,
+     -0.00048828125,
+     0.00048828125
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume": 17149.200255816286
+   },
+   "volume_rel": 6.896563292649106e-08
+  },
+  "m16_shaft_cross_slot_bore": {
+   "area_rel": 6.044853636150096e-09,
+   "center_rel": 1.6046518134791562e-10,
+   "inertia_rel": 7.777424337661734e-10,
+   "kern_build": {
+    "edges": 46,
+    "faces": 14,
+    "ok": true,
+    "result": "body",
+    "solids": 1,
+    "step": {
+     "bytes": 140416,
+     "path": "C:\\Users\\user\\AppData\\Local\\Temp\\kern_stepcheck_tzxgzcrq\\m16_shaft_cross_slot_bore.step"
+    },
+    "vertices": 30
+   },
+   "ok": true,
+   "problems": [],
+   "recipe": "evidence\\far_origin\\recipes\\m16_shaft_cross_slot_bore.json",
+   "sha256": "dc8b02cc6e3ab8013fa445360fd007620f3a4ff322caa530f026bc87af91453e",
+   "step": {
+    "area": 7291.349165394145,
+    "bbox": [
+     -10093.000000100019,
+     -10039.2500001,
+     -10000.0000001,
+     -10068.99999989998,
+     -10015.2499999,
+     -9939.9999999
+    ],
+    "center": [
+     -10080.99999999981,
+     -10027.250000000013,
+     -9970.002821637761
+    ],
+    "faces": 14,
+    "inertia": [
+     8136869.962890625,
+     8061235.2802734375,
+     1848002.4609375,
+     0.0,
+     0.0,
+     -0.00048828125
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume": 22929.440907043507
+   },
+   "volume_rel": 1.2039020665399312e-10
+  },
+  "m17_plate_two_bosses_cross_slot": {
+   "area_rel": 1.7362634122234817e-16,
+   "center_rel": 5.19711258155959e-14,
+   "inertia_rel": 1.6204839011546398e-10,
+   "kern_build": {
+    "edges": 29,
+    "faces": 17,
+    "ok": true,
+    "result": "body",
+    "solids": 3,
+    "step": {
+     "bytes": 17214,
+     "path": "C:\\Users\\user\\AppData\\Local\\Temp\\kern_stepcheck_tzxgzcrq\\m17_plate_two_bosses_cross_slot.step"
+    },
+    "vertices": 20
+   },
+   "ok": true,
+   "problems": [],
+   "recipe": "evidence\\far_origin\\recipes\\m17_plate_two_bosses_cross_slot.json",
+   "sha256": "6d7811f561742aa88d858c4aab9b8fbebb0f4f8bae10ff7c6d5361a782d3b63c",
+   "step": {
+    "area": 10476.459912361077,
+    "bbox": [
+     10094.5,
+     10054.5,
+     10019.75,
+     10164.5,
+     10094.5,
+     10047.75
+    ],
+    "center": [
+     10129.500000000004,
+     10074.500000000004,
+     10027.749126129518
+    ],
+    "faces": 17,
+    "inertia": [
+     4961472.885280495,
+     13663649.660557324,
+     15112116.087227514,
+     0.001953056997167409,
+     0.0005494465585798025,
+     0.0005189968468597209
+    ],
+    "solids": 3,
+    "valid": true,
+    "volume": 30794.335570391846
+   },
+   "volume_rel": 2.3627584357361812e-15
+  },
+  "m18_plate_slot_between_holes": {
+   "area_rel": 4.779142830668496e-16,
+   "center_rel": 9.094947017729283e-14,
+   "inertia_rel": 2.575662463059721e-10,
+   "kern_build": {
+    "edges": 66,
+    "faces": 23,
+    "ok": true,
+    "result": "s2",
+    "solids": 1,
+    "step": {
+     "bytes": 32322,
+     "path": "C:\\Users\\user\\AppData\\Local\\Temp\\kern_stepcheck_tzxgzcrq\\m18_plate_slot_between_holes.step"
+    },
+    "vertices": 44
+   },
+   "ok": true,
+   "problems": [],
+   "recipe": "evidence\\far_origin\\recipes\\m18_plate_slot_between_holes.json",
+   "sha256": "e306aaf36dca21c82dc91bfea3ef6251c4a188c173958c2b8b5e8bdf3994e03f",
+   "step": {
+    "area": 11418.29906321142,
+    "bbox": [
+     -10108.0,
+     10081.75,
+     10039.5,
+     -10028.0,
+     10131.75,
+     10049.5
+    ],
+    "center": [
+     -10068.000000000005,
+     10106.749999999998,
+     10044.359184814568
+    ],
+    "faces": 23,
+    "inertia": [
+     8571036.491210938,
+     21040520.389648438,
+     28999053.075195312,
+     0.00146484375,
+     -0.001953125,
+     0.00048828125
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume": 36602.71410493774
+   },
+   "volume_rel": 2.7829468139038022e-15
+  },
+  "m19_hub_cross_slot_and_bore": {
+   "area_rel": 2.2359024533063832e-09,
+   "center_rel": 2.9549482762103413e-10,
+   "inertia_rel": 7.545502782656584e-10,
+   "kern_build": {
+    "edges": 46,
+    "faces": 14,
+    "ok": true,
+    "result": "body",
+    "solids": 1,
+    "step": {
+     "bytes": 138910,
+     "path": "C:\\Users\\user\\AppData\\Local\\Temp\\kern_stepcheck_tzxgzcrq\\m19_hub_cross_slot_and_bore.step"
+    },
+    "vertices": 30
+   },
+   "ok": true,
+   "problems": [],
+   "recipe": "evidence\\far_origin\\recipes\\m19_hub_cross_slot_and_bore.json",
+   "sha256": "da9516f57fc8b61d0849fb692e3c2b3bbd45cdc9df8f29b419d61742bd70c422",
+   "step": {
+    "area": 11785.840901701844,
+    "bbox": [
+     9981.99999989997,
+     -10127.0000001,
+     10059.2499999,
+     10018.00000010003,
+     -10090.9999999,
+     10119.2500001
+    ],
+    "center": [
+     10000.000000000571,
+     -10108.999999999998,
+     10088.94603654853
+    ],
+    "faces": 14,
+    "inertia": [
+     20860378.755859375,
+     20473335.388671875,
+     9359926.134765625,
+     -0.0009765625,
+     -0.0009765625,
+     0.001953125
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume": 51627.77756140506
+   },
+   "volume_rel": 6.552720882307e-10
+  },
+  "m20_slotted_collar_shaft": {
+   "area_rel": 2.6869762801852513e-07,
+   "center_rel": 9.839657797917838e-08,
+   "inertia_rel": 3.25683347433135e-07,
+   "kern_build": {
+    "edges": 24,
+    "faces": 10,
+    "ok": true,
+    "result": "body",
+    "solids": 1,
+    "step": {
+     "bytes": 71937,
+     "path": "C:\\Users\\user\\AppData\\Local\\Temp\\kern_stepcheck_tzxgzcrq\\m20_slotted_collar_shaft.step"
+    },
+    "vertices": 16
+   },
+   "ok": true,
+   "problems": [],
+   "recipe": "evidence\\far_origin\\recipes\\m20_slotted_collar_shaft.json",
+   "sha256": "44fa51ff46ee84c216698987e50abdac5c4f1fbf9227478f54278da5176badd8",
+   "step": {
+    "area": 5617.3702885163575,
+    "bbox": [
+     -10028.5,
+     -10151.25,
+     10079.0,
+     -9998.5,
+     -10121.25,
+     10134.0000001
+    ],
+    "center": [
+     -10013.499999999967,
+     -10136.25,
+     10097.040316697769
+    ],
+    "faces": 10,
+    "inertia": [
+     5165949.542480469,
+     5161066.88671875,
+     1788027.32421875,
+     -0.000732421875,
+     0.0,
+     0.000732421875
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume": 19980.44380384
+   },
+   "volume_rel": 3.9064967569586044e-07
+  },
+  "m21_cone_bore_side_pocket": {
+   "area_rel": 4.612090982897473e-08,
+   "center_rel": 7.926746508403011e-09,
+   "inertia_rel": 5.3991429915188704e-08,
+   "kern_build": {
+    "edges": 23,
+    "faces": 11,
+    "ok": true,
+    "result": "body",
+    "solids": 1,
+    "step": {
+     "bytes": 248704,
+     "path": "C:\\Users\\user\\AppData\\Local\\Temp\\kern_stepcheck_tzxgzcrq\\m21_cone_bore_side_pocket.step"
+    },
+    "vertices": 16
+   },
+   "ok": true,
+   "problems": [],
+   "recipe": "evidence\\far_origin\\recipes\\m21_cone_bore_side_pocket.json",
+   "sha256": "ca2affb6b196b26b517a2da5a6fc889aefee11399d306253b364c8c4bf4a3058",
+   "step": {
+    "area": 5633.573081964348,
+    "bbox": [
+     10006.9999999,
+     10143.4999999,
+     -10000.0000001,
+     10047.0000001,
+     10183.5000001,
+     -9969.9999999
+    ],
+    "center": [
+     10026.50373021873,
+     10163.49999998839,
+     -9988.58837229492
+    ],
+    "faces": 11,
+    "inertia": [
+     2738868.873046875,
+     2647184.9243164062,
+     2745512.5327148438,
+     0.00048828125,
+     20887.856201171875,
+     0.000732421875
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume": 19433.873112103654
+   },
+   "volume_rel": 8.224269392290742e-08
+  },
+  "m22_sphere_top_pocket_plate": {
+   "area_rel": 1.1514846759117468e-08,
+   "center_rel": 3.843670128844678e-09,
+   "inertia_rel": 1.0791592332919635e-08,
+   "kern_build": {
+    "edges": 31,
+    "faces": 15,
+    "ok": true,
+    "result": "body",
+    "solids": 1,
+    "step": {
+     "bytes": 17487,
+     "path": "C:\\Users\\user\\AppData\\Local\\Temp\\kern_stepcheck_tzxgzcrq\\m22_sphere_top_pocket_plate.step"
+    },
+    "vertices": 22
+   },
+   "ok": true,
+   "problems": [],
+   "recipe": "evidence\\far_origin\\recipes\\m22_sphere_top_pocket_plate.json",
+   "sha256": "629a9e429c5a59c1fa1b83095b562499db8d206fb9a2f58a0b44ced4ecf9ab03",
+   "step": {
+    "area": 6913.048279593979,
+    "bbox": [
+     -10040.5,
+     10000.0,
+     -10027.75,
+     -9990.5,
+     10040.0,
+     -9999.260003993204
+    ],
+    "center": [
+     -10015.499999992371,
+     10019.999999999507,
+     -10014.075599307673
+    ],
+    "faces": 15,
+    "inertia": [
+     3341548.9775390625,
+     4541548.9775390625,
+     6451832.744140625,
+     0.00048828125,
+     -0.00146484375,
+     0.00146484375
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume": 25134.4071674918
+   },
+   "volume_rel": 1.6040902277835753e-08
+  },
+  "m23_cone_curved_face_hole": {
+   "area_rel": 2.1871465589719152e-09,
+   "center_rel": 6.892560088187985e-09,
+   "inertia_rel": 5.173432945585827e-08,
+   "kern_build": {
+    "edges": 29,
+    "faces": 10,
+    "ok": true,
+    "result": "body",
+    "solids": 1,
+    "step": {
+     "bytes": 85251,
+     "path": "C:\\Users\\user\\AppData\\Local\\Temp\\kern_stepcheck_tzxgzcrq\\m23_cone_curved_face_hole.step"
+    },
+    "vertices": 20
+   },
+   "ok": true,
+   "problems": [],
+   "recipe": "evidence\\far_origin\\recipes\\m23_cone_curved_face_hole.json",
+   "sha256": "388c238d2022d640736c1e2e789324c2c040b01ccbf56808a740563a985087d0",
+   "step": {
+    "area": 6324.858135413129,
+    "bbox": [
+     10033.9999999,
+     -10047.2500001,
+     -10039.5000001,
+     10074.0000001,
+     -10007.2499999,
+     -10009.4999999
+    ],
+    "center": [
+     10053.950220405215,
+     -10027.249999999989,
+     -10028.75240593824
+    ],
+    "faces": 10,
+    "inertia": [
+     2656911.6767578125,
+     2504441.4189453125,
+     2542217.7646484375,
+     -0.0009765625,
+     2952.5400390625,
+     0.00146484375
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume": 16579.145384545278
+   },
+   "volume_rel": 6.707187443132117e-08
+  },
+  "m24_sphere_curved_cbore_holes": {
+   "area_rel": 3.152297951272401e-07,
+   "center_rel": 6.097100898235415e-09,
+   "inertia_rel": 1.0326962983512289e-08,
+   "kern_build": {
+    "edges": 45,
+    "faces": 19,
+    "ok": true,
+    "result": "body",
+    "solids": 1,
+    "step": {
+     "bytes": 567398,
+     "path": "C:\\Users\\user\\AppData\\Local\\Temp\\kern_stepcheck_tzxgzcrq\\m24_sphere_curved_cbore_holes.step"
+    },
+    "vertices": 33
+   },
+   "ok": true,
+   "problems": [],
+   "recipe": "evidence\\far_origin\\recipes\\m24_sphere_curved_cbore_holes.json",
+   "sha256": "0db9a81265d58a11d6b6976b58dd900f3b1aa70dbd7b52b0646a80cb0d6793c6",
+   "step": {
+    "area": 13055.818196488672,
+    "bbox": [
+     -10097.5,
+     -10084.5,
+     -10079.25,
+     -10037.5,
+     -10024.5,
+     -10039.25
+    ],
+    "center": [
+     -10067.500000104998,
+     -10054.500000001683,
+     -10061.285320475456
+    ],
+    "faces": 19,
+    "inertia": [
+     15327143.984375,
+     15233893.154296875,
+     24610772.162109375,
+     0.001953125,
+     0.0546875,
+     0.001953125
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume": 53219.72735935809
+   },
+   "volume_rel": 1.6890242954674133e-07
+  },
+  "m25_block_conical_pocket": {
+   "area_rel": 0.0,
+   "center_rel": 0.0,
+   "inertia_rel": 2.8923529235292976e-10,
+   "kern_build": {
+    "edges": 26,
+    "faces": 12,
+    "ok": true,
+    "result": "body",
+    "solids": 1,
+    "step": {
+     "bytes": 13967,
+     "path": "C:\\Users\\user\\AppData\\Local\\Temp\\kern_stepcheck_tzxgzcrq\\m25_block_conical_pocket.step"
+    },
+    "vertices": 18
+   },
+   "ok": true,
+   "problems": [],
+   "recipe": "evidence\\far_origin\\recipes\\m25_block_conical_pocket.json",
+   "sha256": "ddbcd7df1e4c574363cbec73642ee9a6255b6cea5eb1a3480e018d596a4a9b69",
+   "step": {
+    "area": 7613.115237546524,
+    "bbox": [
+     10081.0,
+     10081.75,
+     10078.9999999,
+     10131.0,
+     10121.75,
+     10094.0000001
+    ],
+    "center": [
+     10104.709827059212,
+     10101.75,
+     10086.314147418556
+    ],
+    "faces": 12,
+    "inertia": [
+     4343139.4248046875,
+     5951853.8916015625,
+     9336638.236328125,
+     0.0,
+     -42052.71728515625,
+     -0.0009765625
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume": 24802.876411639696
+   },
+   "volume_rel": 4.400270452564672e-16
+  },
+  "m26_ball_socket_cross_holes": {
+   "area_rel": 6.063156797377111e-08,
+   "center_rel": 1.7629948464067032e-09,
+   "inertia_rel": 2.8033721275994815e-09,
+   "kern_build": {
+    "edges": 33,
+    "faces": 12,
+    "ok": true,
+    "result": "body",
+    "solids": 1,
+    "step": {
+     "bytes": 292550,
+     "path": "C:\\Users\\user\\AppData\\Local\\Temp\\kern_stepcheck_tzxgzcrq\\m26_ball_socket_cross_holes.step"
+    },
+    "vertices": 24
+   },
+   "ok": true,
+   "problems": [],
+   "recipe": "evidence\\far_origin\\recipes\\m26_ball_socket_cross_holes.json",
+   "sha256": "1914ef7cf5ba8a01563df805b96b29c71e106613432a93b2f66d2f572e937975",
+   "step": {
+    "area": 9951.153309400857,
+    "bbox": [
+     -10094.5,
+     10109.0,
+     9997.303061443301,
+     -10034.5,
+     10159.0,
+     10022.200000010998
+    ],
+    "center": [
+     -10064.499999998086,
+     10134.000000046017,
+     10006.950943302087
+    ],
+    "faces": 12,
+    "inertia": [
+     8590542.758789062,
+     11865090.936523438,
+     18810341.043945312,
+     -0.0009765625,
+     -0.0009765625,
+     -0.01416015625
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume": 40142.09442676929
+   },
+   "volume_rel": 1.3580149439547554e-08
+  },
+  "m27_equal_oblique_cyl_fuse_cut": {
+   "area_rel": 7.674354627993339e-08,
+   "center_rel": 1.601471006285103e-08,
+   "inertia_rel": 5.351584065108262e-08,
+   "kern_build": {
+    "edges": 43,
+    "faces": 12,
+    "ok": true,
+    "result": "body",
+    "solids": 1,
+    "step": {
+     "bytes": 139995,
+     "path": "C:\\Users\\user\\AppData\\Local\\Temp\\kern_stepcheck_tzxgzcrq\\m27_equal_oblique_cyl_fuse_cut.step"
+    },
+    "vertices": 28
+   },
+   "ok": true,
+   "problems": [],
+   "recipe": "evidence\\far_origin\\recipes\\m27_equal_oblique_cyl_fuse_cut.json",
+   "sha256": "6f96b572a2f36dd26f5d586f307b3f9472bf6b07299b81beecf5f4e7e8171ad6",
+   "step": {
+    "area": 4806.8138195761585,
+    "bbox": [
+     10082.9999999,
+     -10144.2500001,
+     9996.415476120832,
+     10133.0000001,
+     -10128.249999899997,
+     10043.084523879146
+    ],
+    "center": [
+     10107.999999199257,
+     -10136.249999999995,
+     10019.749999671028
+    ],
+    "faces": 12,
+    "inertia": [
+     1456458.0932617188,
+     4216728.620605469,
+     3283974.2607421875,
+     -0.00048828125,
+     -899437.2534179688,
+     -0.000244140625
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume": 15312.166797467056
+   },
+   "volume_rel": 5.3776049996223034e-08
+  },
+  "m28_unequal_oblique_cyl_fuse_cut": {
+   "area_rel": 9.79856920637152e-09,
+   "center_rel": 4.866402968064882e-10,
+   "inertia_rel": 3.2756607861108084e-09,
+   "kern_build": {
+    "edges": 32,
+    "faces": 13,
+    "ok": true,
+    "result": "body",
+    "solids": 1,
+    "step": {
+     "bytes": 135861,
+     "path": "C:\\Users\\user\\AppData\\Local\\Temp\\kern_stepcheck_tzxgzcrq\\m28_unequal_oblique_cyl_fuse_cut.step"
+    },
+    "vertices": 23
+   },
+   "ok": true,
+   "problems": [],
+   "recipe": "evidence\\far_origin\\recipes\\m28_unequal_oblique_cyl_fuse_cut.json",
+   "sha256": "d7193e840b6d46e20b3114c3f605b8726ebb20387af09fdec716a5e18ac895f4",
+   "step": {
+    "area": 5608.08659329933,
+    "bbox": [
+     -10030.0000001,
+     -10173.5000001,
+     10016.787518021445,
+     -9969.9999999,
+     -10153.4999999,
+     10062.21248197854
+    ],
+    "center": [
+     -10000.425358862418,
+     -10163.7192673675,
+     10039.499999991825
+    ],
+    "faces": 13,
+    "inertia": [
+     1385019.2416992188,
+     6681729.063964844,
+     6228492.099121094,
+     -17844.41357421875,
+     -326729.63671875,
+     -105766.68408203125
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume": 19920.882726563672
+   },
+   "volume_rel": 9.686483310156335e-09
+  },
+  "m29_t_y_cyl_fuse_cut": {
+   "area_rel": 1.2075888997948143e-08,
+   "center_rel": 3.313834882124401e-10,
+   "inertia_rel": 5.805337231195615e-10,
+   "kern_build": {
+    "edges": 26,
+    "faces": 12,
+    "ok": true,
+    "result": "body",
+    "solids": 1,
+    "step": {
+     "bytes": 130378,
+     "path": "C:\\Users\\user\\AppData\\Local\\Temp\\kern_stepcheck_tzxgzcrq\\m29_t_y_cyl_fuse_cut.step"
+    },
+    "vertices": 17
+   },
+   "ok": true,
+   "problems": [],
+   "recipe": "evidence\\far_origin\\recipes\\m29_t_y_cyl_fuse_cut.json",
+   "sha256": "3b9f632c9ddfa23a5e6f9238a125b12b682a33e23fdce00e5a866bde8fbd91eb",
+   "step": {
+    "area": 3284.549990392748,
+    "bbox": [
+     9988.4999999,
+     9993.999999899996,
+     -10079.2500001,
+     10038.5000001,
+     10006.000000100003,
+     -10039.2499999
+    ],
+    "center": [
+     10012.92172451069,
+     9999.901828904452,
+     -10059.348171078744
+    ],
+    "faces": 12,
+    "inertia": [
+     517296.7109375,
+     1580837.4592285156,
+     1182533.2668457031,
+     11216.357666015625,
+     11216.35888671875,
+     1690.6834716796875
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume": 7334.134252343542
+   },
+   "volume_rel": 1.0112679454066336e-08
+  },
+  "m30_bracket_two_tilted_bosses": {
+   "area_rel": 6.906552390019123e-07,
+   "center_rel": 7.376456778729334e-08,
+   "inertia_rel": 1.1650886877941855e-07,
+   "kern_build": {
+    "edges": 42,
+    "faces": 17,
+    "ok": true,
+    "result": "body",
+    "solids": 1,
+    "step": {
+     "bytes": 258060,
+     "path": "C:\\Users\\user\\AppData\\Local\\Temp\\kern_stepcheck_tzxgzcrq\\m30_bracket_two_tilted_bosses.step"
+    },
+    "vertices": 29
+   },
+   "ok": true,
+   "problems": [],
+   "recipe": "evidence\\far_origin\\recipes\\m30_bracket_two_tilted_bosses.json",
+   "sha256": "efbcc00357368eb1b8edf9f531af7316c9e3a4229180cedddd9248444e195c1f",
+   "step": {
+    "area": 9189.701985325763,
+    "bbox": [
+     -10027.0,
+     10027.25,
+     -10079.0000001,
+     -9967.0,
+     10067.25,
+     -10035.18925605545
+    ],
+    "center": [
+     -9997.77218176323,
+     10047.30872242528,
+     -10069.714177982501
+    ],
+    "faces": 17,
+    "inertia": [
+     6070603.0986328125,
+     9972825.099609375,
+     10396310.59765625,
+     15911.8720703125,
+     -30097.23095703125,
+     -57740.21826171875
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume": 29078.526831550706
+   },
+   "volume_rel": 1.2992454978324618e-07
+  },
+  "m31_plate_crossing_cylinders_cut": {
+   "area_rel": 2.242124952199332e-08,
+   "center_rel": 2.393562681390904e-10,
+   "inertia_rel": 6.198305808539819e-10,
+   "kern_build": {
+    "edges": 62,
+    "faces": 18,
+    "ok": true,
+    "result": "body",
+    "solids": 1,
+    "step": {
+     "bytes": 187464,
+     "path": "C:\\Users\\user\\AppData\\Local\\Temp\\kern_stepcheck_tzxgzcrq\\m31_plate_crossing_cylinders_cut.step"
+    },
+    "vertices": 45
+   },
+   "ok": true,
+   "problems": [],
+   "recipe": "evidence\\far_origin\\recipes\\m31_plate_crossing_cylinders_cut.json",
+   "sha256": "f7c36998b39c6ec4047ca08b1e5ba1ee8d34aa6854f9c71ea2d3ae7a354e5871",
+   "step": {
+    "area": 14086.372372302447,
+    "bbox": [
+     10040.5,
+     -10059.5000001,
+     -10000.0000001,
+     10120.5,
+     -9999.4999999,
+     -9974.999999899946
+    ],
+    "center": [
+     10080.741447729206,
+     -10029.491118832553,
+     -9991.120114484858
+    ],
+    "faces": 18,
+    "inertia": [
+     14377523.716796875,
+     31881118.21875,
+     41691418.427734375,
+     2480.1806640625,
+     -113968.49609375,
+     6604.7470703125
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume": 63945.5761949289
+   },
+   "volume_rel": 5.212161221188641e-09
+  },
+  "m32_skew_equal_cyl_fuse_cut": {
+   "area_rel": 5.034703861889982e-08,
+   "center_rel": 8.526573433679192e-09,
+   "inertia_rel": 1.469137967426913e-08,
+   "kern_build": {
+    "edges": 55,
+    "faces": 15,
+    "ok": true,
+    "result": "body",
+    "solids": 1,
+    "step": {
+     "bytes": 88729,
+     "path": "C:\\Users\\user\\AppData\\Local\\Temp\\kern_stepcheck_tzxgzcrq\\m32_skew_equal_cyl_fuse_cut.step"
+    },
+    "vertices": 39
+   },
+   "ok": true,
+   "problems": [],
+   "recipe": "evidence\\far_origin\\recipes\\m32_skew_equal_cyl_fuse_cut.json",
+   "sha256": "9a738978bf7a58e00e0dd1a1900c8f947d26639154ecea0d451002c356f8b476",
+   "step": {
+    "area": 5266.82270638913,
+    "bbox": [
+     -10084.0000001,
+     -10097.4252237137,
+     -10046.698144547237,
+     -10023.9999999,
+     -10066.074776286307,
+     -9992.801855452779
+    ],
+    "center": [
+     -10054.07032070507,
+     -10081.794004930332,
+     -10020.128890036385
+    ],
+    "faces": 16,
+    "inertia": [
+     2043165.6552734375,
+     5379602.697753906,
+     4196837.12109375,
+     -468191.2902832031,
+     -1151403.3515625,
+     -582331.3469238281
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume": 15150.094730212591
+   },
+   "volume_rel": 3.777758567390537e-08
+  },
+  "m33_plate_linear_then_polar_holes": {
+   "area_rel": 3.4657181264549374e-15,
+   "center_rel": 6.063298011819522e-14,
+   "inertia_rel": 7.060031235215121e-11,
+   "kern_build": {
+    "edges": 49,
+    "faces": 17,
+    "ok": true,
+    "result": "body",
+    "solids": 1,
+    "step": {
+     "bytes": 25922,
+     "path": "C:\\Users\\user\\AppData\\Local\\Temp\\kern_stepcheck_tzxgzcrq\\m33_plate_linear_then_polar_holes.step"
+    },
+    "vertices": 34
+   },
+   "ok": true,
+   "problems": [],
+   "recipe": "evidence\\far_origin\\recipes\\m33_plate_linear_then_polar_holes.json",
+   "sha256": "b60446d701f90b447fa6aef008ef85786f30e4c8a501e4b6ef665d2f5f59c3a6",
+   "step": {
+    "area": 19944.37943672207,
+    "bbox": [
+     10067.5,
+     10109.0,
+     10039.5,
+     10157.5,
+     10199.0,
+     10047.5
+    ],
+    "center": [
+     10112.523174092614,
+     10154.296539802799,
+     10043.499999999998
+    ],
+    "faces": 17,
+    "inertia": [
+     43027473.00390625,
+     43247259.11328125,
+     85605314.87109375,
+     39867.4375,
+     -0.0009765625,
+     -0.001953125
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume": 62757.8665864374
+   },
+   "volume_rel": 5.680912090979808e-15
+  },
+  "m34_flange_linear_polar_holes": {
+   "area_rel": 0.0,
+   "center_rel": 1.5916157281026243e-13,
+   "inertia_rel": 4.329579825402509e-10,
+   "kern_build": {
+    "edges": 45,
+    "faces": 17,
+    "ok": true,
+    "result": "body",
+    "solids": 1,
+    "step": {
+     "bytes": 25689,
+     "path": "C:\\Users\\user\\AppData\\Local\\Temp\\kern_stepcheck_tzxgzcrq\\m34_flange_linear_polar_holes.step"
+    },
+    "vertices": 30
+   },
+   "ok": true,
+   "problems": [],
+   "recipe": "evidence\\far_origin\\recipes\\m34_flange_linear_polar_holes.json",
+   "sha256": "d16356bddf3b03c9440dc6d6d730e49327df73c7172357c677d3392b248ac5c2",
+   "step": {
+    "area": 13947.100585611894,
+    "bbox": [
+     -10121.0,
+     10096.25,
+     10059.25,
+     -10041.0,
+     10176.25,
+     10069.25
+    ],
+    "center": [
+     -10080.99999999999,
+     10136.590971085645,
+     10064.249999999987
+    ],
+    "faces": 17,
+    "inertia": [
+     19366480.400390625,
+     19396045.305664062,
+     38042708.265625,
+     0.0048828125,
+     0.00537109375,
+     -0.0087890625
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume": 43189.04500522598
+   },
+   "volume_rel": 7.581044975609863e-15
+  },
+  "m35_plate_cross_groove_patterns": {
+   "area_rel": 0.0,
+   "center_rel": 2.021099337273174e-14,
+   "inertia_rel": 5.2210880423992345e-11,
+   "kern_build": {
+    "edges": 72,
+    "faces": 19,
+    "ok": true,
+    "result": "body",
+    "solids": 1,
+    "step": {
+     "bytes": 31357,
+     "path": "C:\\Users\\user\\AppData\\Local\\Temp\\kern_stepcheck_tzxgzcrq\\m35_plate_cross_groove_patterns.step"
+    },
+    "vertices": 56
+   },
+   "ok": true,
+   "problems": [],
+   "recipe": "evidence\\far_origin\\recipes\\m35_plate_cross_groove_patterns.json",
+   "sha256": "5412bd73637a0d5bb94d1c7b02e4fa80b012c7aec7634065057b29cc7c118401",
+   "step": {
+    "area": 20040.0,
+    "bbox": [
+     10094.5,
+     -10163.5,
+     10079.0,
+     10184.5,
+     -10073.5,
+     10087.0
+    ],
+    "center": [
+     10139.90579710145,
+     -10118.094202898548,
+     10082.925629290618
+    ],
+    "faces": 19,
+    "inertia": [
+     42833561.509765625,
+     42833561.505859375,
+     85002827.1328125,
+     -27269.5615234375,
+     -65739.1298828125,
+     -65739.12890625
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume": 62928.0
+   },
+   "volume_rel": 0.0
+  },
+  "m36_polar_bosses_linear_slot": {
+   "area_rel": 1.0142078888423895e-14,
+   "center_rel": 7.795668872339385e-14,
+   "inertia_rel": 3.909972048175705e-10,
+   "kern_build": {
+    "edges": 48,
+    "faces": 24,
+    "ok": true,
+    "result": "body",
+    "solids": 1,
+    "step": {
+     "bytes": 26944,
+     "path": "C:\\Users\\user\\AppData\\Local\\Temp\\kern_stepcheck_tzxgzcrq\\m36_polar_bosses_linear_slot.step"
+    },
+    "vertices": 32
+   },
+   "ok": true,
+   "problems": [],
+   "recipe": "evidence\\far_origin\\recipes\\m36_polar_bosses_linear_slot.json",
+   "sha256": "abe6d2e8a99d7de927bcf4d0a249990becc45ff5c3706b7b5b4eca7bd82d4e58",
+   "step": {
+    "area": 11657.798418964554,
+    "bbox": [
+     -10143.0,
+     -10035.0,
+     10000.0,
+     -10073.0,
+     -9965.0,
+     10022.0
+    ],
+    "center": [
+     -10108.000000000002,
+     -10000.000000000005,
+     10005.806390724812
+    ],
+    "faces": 24,
+    "inertia": [
+     13481929.565429688,
+     13050619.333007812,
+     25270544.4765625,
+     0.0009765625,
+     -0.001953125,
+     -0.0029296875
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume": 38273.83217951956
+   },
+   "volume_rel": 9.124928066849909e-15
+  },
+  "m37_shell_after_floor_holes": {
+   "area_rel": 0.0,
+   "center_rel": 6.063298011819522e-14,
+   "inertia_rel": 3.201955966404016e-10,
+   "kern_build": {
+    "edges": 40,
+    "faces": 20,
+    "ok": true,
+    "result": "body",
+    "solids": 1,
+    "step": {
+     "bytes": 21418,
+     "path": "C:\\Users\\user\\AppData\\Local\\Temp\\kern_stepcheck_tzxgzcrq\\m37_shell_after_floor_holes.step"
+    },
+    "vertices": 24
+   },
+   "ok": true,
+   "problems": [],
+   "recipe": "evidence\\far_origin\\recipes\\m37_shell_after_floor_holes.json",
+   "sha256": "c5c64a5e0a38e914a193ee432d04b010f7b1d8e8c643bfcebae151469080de2d",
+   "step": {
+    "area": 16234.468824074655,
+    "bbox": [
+     10000.0,
+     10027.25,
+     -10019.75,
+     10060.0,
+     10067.25,
+     -9994.75
+    ],
+    "center": [
+     10030.000000000004,
+     10047.250000000002,
+     -10009.745873101112
+    ],
+    "faces": 20,
+    "inertia": [
+     5012650.88671875,
+     8976682.876464844,
+     11545818.833496094,
+     -343533.1564941406,
+     -0.0009765625,
+     -0.0009765625
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume": 19550.276305583884
+   },
+   "volume_rel": 9.862411853524143e-15
+  },
+  "m38_shell_after_side_hole": {
+   "area_rel": 0.0,
+   "center_rel": 1.5158245029548803e-13,
+   "inertia_rel": 2.3771286630526437e-10,
+   "kern_build": {
+    "edges": 28,
+    "faces": 14,
+    "ok": true,
+    "result": "body",
+    "solids": 1,
+    "step": {
+     "bytes": 14698,
+     "path": "C:\\Users\\user\\AppData\\Local\\Temp\\kern_stepcheck_tzxgzcrq\\m38_shell_after_side_hole.step"
+    },
+    "vertices": 16
+   },
+   "ok": true,
+   "problems": [],
+   "recipe": "evidence\\far_origin\\recipes\\m38_shell_after_side_hole.json",
+   "sha256": "3c2ab7ad1a6fd7283f76b34e65035e1324bee7c68e1de0dc03100057403372d5",
+   "step": {
+    "area": 15552.0,
+    "bbox": [
+     -10013.5,
+     10054.5,
+     -10039.5,
+     -9953.5,
+     10094.5,
+     -10009.5
+    ],
+    "center": [
+     -9983.49999999999,
+     10074.5,
+     -10027.81540930979
+    ],
+    "faces": 14,
+    "inertia": [
+     6855000.79296875,
+     11584440.795898438,
+     14378568.001953125,
+     0.00244140625,
+     -0.00341796875,
+     0.0
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume": 22428.0
+   },
+   "volume_rel": 0.0
+  },
+  "m39_plate_fillet_after_holes": {
+   "area_rel": 2.5901603856944215e-16,
+   "center_rel": 6.063298011819522e-14,
+   "inertia_rel": 2.3004302634702095e-10,
+   "kern_build": {
+    "edges": 30,
+    "faces": 12,
+    "ok": true,
+    "result": "body",
+    "solids": 1,
+    "step": {
+     "bytes": 16178,
+     "path": "C:\\Users\\user\\AppData\\Local\\Temp\\kern_stepcheck_tzxgzcrq\\m39_plate_fillet_after_holes.step"
+    },
+    "vertices": 20
+   },
+   "ok": true,
+   "problems": [],
+   "recipe": "evidence\\far_origin\\recipes\\m39_plate_fillet_after_holes.json",
+   "sha256": "807cf35536dedb70f51dfee340ff94f4e3482c193b1128caf202d15079f8dff0",
+   "step": {
+    "area": 7022.69023027385,
+    "bbox": [
+     10027.0,
+     -10081.75,
+     -10059.25,
+     10087.0,
+     -10041.75,
+     -10049.25
+    ],
+    "center": [
+     10057.000000000002,
+     -10061.750000000004,
+     -10054.250000000002
+    ],
+    "faces": 12,
+    "inertia": [
+     3380596.4990234375,
+     7236500.63671875,
+     10227094.1875,
+     -0.0009765625,
+     -0.00048828125,
+     0.001953125
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume": 23400.177028497426
+   },
+   "volume_rel": 0.0
+  },
+  "m40_plate_fillet_after_cbore": {
+   "area_rel": 1.6788639263904488e-11,
+   "center_rel": 1.482476363889873e-11,
+   "inertia_rel": 9.431980086224775e-11,
+   "kern_build": {
+    "edges": 37,
+    "faces": 17,
+    "ok": true,
+    "result": "body",
+    "solids": 1,
+    "step": {
+     "bytes": 20526,
+     "path": "C:\\Users\\user\\AppData\\Local\\Temp\\kern_stepcheck_tzxgzcrq\\m40_plate_fillet_after_cbore.step"
+    },
+    "vertices": 24
+   },
+   "ok": true,
+   "problems": [],
+   "recipe": "evidence\\far_origin\\recipes\\m40_plate_fillet_after_cbore.json",
+   "sha256": "e00bfa5b11ffdc71fa5407c7e74bea7d7ee748e0ea60fe2270741ae5a9388aa3",
+   "step": {
+    "area": 11468.796386868533,
+    "bbox": [
+     -10040.5,
+     -10109.0,
+     -10079.0,
+     -9960.5,
+     -10059.0,
+     -10067.0
+    ],
+    "center": [
+     -10000.499999999949,
+     -10083.964690992001,
+     -10073.053756773405
+    ],
+    "faces": 17,
+    "inertia": [
+     10362480.568359375,
+     25565351.61328125,
+     34816055.248046875,
+     242530.9521484375,
+     -0.0029296875,
+     -9240.55078125
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume": 46679.00301787703
+   },
+   "volume_rel": 5.876115923161552e-11
+  }
+ }
+}

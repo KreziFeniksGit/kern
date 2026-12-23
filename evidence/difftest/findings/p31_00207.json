@@ -1,0 +1,515 @@
+{
+ "name": "p31_00207",
+ "case": 207,
+ "family": "rotated_plate",
+ "recipe": {
+  "ops": [
+   {
+    "id": "plate",
+    "op": "prism",
+    "polygon": [
+     [
+      -35.131397,
+      -49.150635,
+      0
+     ],
+     [
+      60.131397,
+      5.849365,
+      0
+     ],
+     [
+      35.131397,
+      49.150635,
+      0
+     ],
+     [
+      -60.131397,
+      -5.849365,
+      0
+     ]
+    ],
+    "vector": [
+     0,
+     0,
+     6.5
+    ],
+    "line": 1
+   },
+   {
+    "id": "h0",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 8.5,
+    "at": [
+     -23.222432,
+     -6.222432,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 2
+   },
+   {
+    "id": "h1",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 8.5,
+    "at": [
+     -18.972432,
+     1.138784,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 3
+   },
+   {
+    "id": "h2",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 8.5,
+    "at": [
+     -15.861216,
+     -10.472432,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 4
+   },
+   {
+    "id": "h3",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 8.5,
+    "at": [
+     -14.722432,
+     8.5,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 5
+   },
+   {
+    "id": "h4",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 8.5,
+    "at": [
+     -11.611216,
+     -3.111216,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 6
+   },
+   {
+    "id": "h5",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 8.5,
+    "at": [
+     -10.472432,
+     15.861216,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 7
+   },
+   {
+    "id": "h6",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 8.5,
+    "at": [
+     -8.5,
+     -14.722432,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 8
+   },
+   {
+    "id": "h7",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 8.5,
+    "at": [
+     -7.361216,
+     4.25,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 9
+   },
+   {
+    "id": "h8",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 8.5,
+    "at": [
+     -6.222432,
+     23.222432,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 10
+   },
+   {
+    "id": "h9",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 8.5,
+    "at": [
+     -4.25,
+     -7.361216,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 11
+   },
+   {
+    "id": "h10",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 8.5,
+    "at": [
+     -3.111216,
+     11.611216,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 12
+   },
+   {
+    "id": "h11",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 8.5,
+    "at": [
+     -1.138784,
+     -18.972432,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 13
+   },
+   {
+    "id": "h12",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 8.5,
+    "at": [
+     -0.0,
+     0.0,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 14
+   },
+   {
+    "id": "h13",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 8.5,
+    "at": [
+     1.138784,
+     18.972432,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 15
+   },
+   {
+    "id": "h14",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 8.5,
+    "at": [
+     3.111216,
+     -11.611216,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 16
+   },
+   {
+    "id": "h15",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 8.5,
+    "at": [
+     4.25,
+     7.361216,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 17
+   },
+   {
+    "id": "h16",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 8.5,
+    "at": [
+     6.222432,
+     -23.222432,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 18
+   },
+   {
+    "id": "h17",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 8.5,
+    "at": [
+     7.361216,
+     -4.25,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 19
+   },
+   {
+    "id": "h18",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 8.5,
+    "at": [
+     8.5,
+     14.722432,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 20
+   },
+   {
+    "id": "h19",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 8.5,
+    "at": [
+     10.472432,
+     -15.861216,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 21
+   },
+   {
+    "id": "h20",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 8.5,
+    "at": [
+     11.611216,
+     3.111216,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 22
+   },
+   {
+    "id": "h21",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 8.5,
+    "at": [
+     14.722432,
+     -8.5,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 23
+   },
+   {
+    "id": "h22",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 8.5,
+    "at": [
+     15.861216,
+     10.472432,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 24
+   },
+   {
+    "id": "h23",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 8.5,
+    "at": [
+     18.972432,
+     -1.138784,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 25
+   },
+   {
+    "id": "h24",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 8.5,
+    "at": [
+     23.222432,
+     6.222432,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 26
+   },
+   {
+    "id": "part",
+    "op": "cut",
+    "base": "plate",
+    "tools": [
+     "h0",
+     "h1",
+     "h2",
+     "h3",
+     "h4",
+     "h5",
+     "h6",
+     "h7",
+     "h8",
+     "h9",
+     "h10",
+     "h11",
+     "h12",
+     "h13",
+     "h14",
+     "h15",
+     "h16",
+     "h17",
+     "h18",
+     "h19",
+     "h20",
+     "h21",
+     "h22",
+     "h23",
+     "h24"
+    ],
+    "line": 27
+   }
+  ],
+  "result": "part"
+ },
+ "expected_volume": 32559.319961197867,
+ "occt": "ok",
+ "kern": "step",
+ "kern_volume": 32582.059111393322,
+ "occt_volume": 32582.059111376595,
+ "closed_form_off": [
+  0.0006983914351575639,
+  0.0006983914346438115
+ ],
+ "class": "BOTH_WRONG",
+ "problems": [
+  "closed form 32559.32, kern 32582.0591 (off 7.0e-04), OCCT 32582.0591 (off 7.0e-04)"
+ ],
+ "seed": 31,
+ "note": "Neither kern nor OpenCASCADE matches the closed-form volume. Either the generator's arithmetic is wrong or both kernels share the error; this needs a human look before blaming kern."
+}

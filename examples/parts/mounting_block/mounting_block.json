@@ -1,0 +1,86 @@
+{
+ "ops": [
+  {
+   "id": "block",
+   "op": "box",
+   "size": [
+    30,
+    40,
+    10
+   ],
+   "line": 1
+  },
+  {
+   "id": "round",
+   "op": "fillet",
+   "base": "block",
+   "radius": 4,
+   "edges": [
+    {
+     "near": [
+      0,
+      0,
+      5
+     ]
+    },
+    {
+     "near": [
+      30,
+      0,
+      5
+     ]
+    },
+    {
+     "near": [
+      30,
+      40,
+      5
+     ]
+    },
+    {
+     "near": [
+      0,
+      40,
+      5
+     ]
+    }
+   ],
+   "line": 2
+  },
+  {
+   "id": "hole_a",
+   "op": "cylinder",
+   "radius": 3,
+   "height": 16,
+   "at": [
+    10,
+    10,
+    -3
+   ],
+   "line": 3
+  },
+  {
+   "id": "hole_b",
+   "op": "cylinder",
+   "radius": 3,
+   "height": 16,
+   "at": [
+    20,
+    30,
+    -3
+   ],
+   "line": 4
+  },
+  {
+   "id": "block_part",
+   "op": "cut",
+   "base": "round",
+   "tools": [
+    "hole_a",
+    "hole_b"
+   ],
+   "line": 5
+  }
+ ],
+ "result": "block_part"
+}

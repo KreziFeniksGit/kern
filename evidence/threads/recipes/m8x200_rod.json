@@ -1,0 +1,20 @@
+{
+ "ops": [
+  {
+   "id": "rod",
+   "op": "cylinder",
+   "radius": 4,
+   "height": 200,
+   "line": 1
+  },
+  {
+   "id": "t",
+   "op": "thread",
+   "base": "rod",
+   "pitch": 1.25,
+   "depth": 0.7668,
+   "line": 2
+  }
+ ],
+ "result": "t"
+}

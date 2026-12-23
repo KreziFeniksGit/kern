@@ -1,0 +1,772 @@
+{
+ "meta": {
+  "builder": "FreeCAD Part API (tools/fc_props.py -> tools/fc2.py)",
+  "heat_limit_c": 85.0,
+  "heat_wait_s": 120,
+  "recipes": 20,
+  "recipes_dir": "evidence/random20/recipes",
+  "updated": "2026-12-19T21:36:03"
+ },
+ "results": {
+  "r01_mounting_plate": {
+   "expect_two_solids": false,
+   "family": "random20",
+   "fc": {
+    "area": 4901.59289474462,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     50.0,
+     30.0,
+     10.0
+    ],
+    "build_s": 0.012376400001812726,
+    "center": [
+     25.000000000000004,
+     15.0,
+     5.000000000000001
+    ],
+    "faces": 8,
+    "inertia": [
+     1237601.1809938313,
+     3137070.2160789557,
+     4141426.5578919295,
+     9.313225746154785e-10,
+     9.313225746154785e-10,
+     0.0
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 13994.690350851266
+   },
+   "heat_before": 81.0,
+   "recipe": "evidence/random20/recipes/r01_mounting_plate.json",
+   "sha256": "3ec720a74d1ff8f2bf2e4b0c71b82dc1d2081f8d7a54405ec2801b7673f334ad",
+   "wall_s": 0.551
+  },
+  "r02_l_bracket": {
+   "expect_two_solids": false,
+   "family": "random20",
+   "fc": {
+    "area": 5400.0,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     40.0,
+     30.0,
+     30.0
+    ],
+    "build_s": 0.014742300001671538,
+    "center": [
+     15.0,
+     9.999999999999998,
+     15.0
+    ],
+    "faces": 8,
+    "inertia": [
+     2550000.000000001,
+     3900000.0,
+     3750000.000000001,
+     899999.9999999995,
+     -4.656612873077393e-10,
+     0.0
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 17999.999999999996
+   },
+   "heat_before": 77.0,
+   "recipe": "evidence/random20/recipes/r02_l_bracket.json",
+   "sha256": "c0408e7c9298d048658b3546871d51972549a6cee9b53f49820115cd928d6c38",
+   "wall_s": 0.557
+  },
+  "r03_stepped_shaft": {
+   "expect_two_solids": false,
+   "family": "random20",
+   "fc": {
+    "area": 1847.2564803107987,
+    "bbox": [
+     -8.0,
+     -8.0,
+     0.0,
+     8.0,
+     8.0,
+     40.0
+    ],
+    "build_s": 0.007520000013755634,
+    "center": [
+     -5.727540836451648e-16,
+     1.6868102517988748e-16,
+     24.208633093525176
+    ],
+    "faces": 5,
+    "inertia": [
+     674312.4830633732,
+     674312.4830633723,
+     93792.2486729237,
+     3.702851992554628e-12,
+     4.9351538044045415e-12,
+     -7.63876856485639e-12
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 4366.813788489812
+   },
+   "heat_before": 77.0,
+   "recipe": "evidence/random20/recipes/r03_stepped_shaft.json",
+   "sha256": "5b7c710edc2c1a42481ef9809977b34944f0f6951188a26d07738e8d57110384",
+   "wall_s": 0.574
+  },
+  "r04_bush": {
+   "expect_two_solids": false,
+   "family": "random20",
+   "fc": {
+    "area": 1759.2918860102845,
+    "bbox": [
+     -12.0,
+     -12.0,
+     0.0,
+     12.0,
+     12.0,
+     10.0
+    ],
+    "build_s": 0.008054600009927526,
+    "center": [
+     -2.352196884424574e-15,
+     -1.2558038468226609e-15,
+     5.000000000000001
+    ],
+    "faces": 4,
+    "inertia": [
+     151634.20541326943,
+     151634.20541326655,
+     261380.50877867203,
+     2.562606742856901e-11,
+     3.1832314562052424e-12,
+     -1.9532063588848453e-13
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 2513.2741228718346
+   },
+   "heat_before": 77.0,
+   "recipe": "evidence/random20/recipes/r04_bush.json",
+   "sha256": "82d6147267534fad50af12eb7ef39f094b6612da131444b4cf752938f5148b73",
+   "wall_s": 0.561
+  },
+  "r05_cone_bushing": {
+   "expect_two_solids": false,
+   "family": "random20",
+   "fc": {
+    "area": 2841.13469786301,
+    "bbox": [
+     -15.0,
+     -15.0,
+     0.0,
+     15.0,
+     15.0,
+     20.0
+    ],
+    "build_s": 0.008803200005786493,
+    "center": [
+     6.616023625485697e-16,
+     -2.0605406942689718e-16,
+     7.770083102493073
+    ],
+    "faces": 4,
+    "inertia": [
+     543350.3225119824,
+     543350.3225119733,
+     644158.4408773631,
+     1.845736169452257e-11,
+     4.887211349679265e-11,
+     -3.1216932858923616e-12
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 7560.766319639437
+   },
+   "heat_before": 77.0,
+   "recipe": "evidence/random20/recipes/r05_cone_bushing.json",
+   "sha256": "e0f2f1c00f865d5104cb480e9f50b2a5b0f6bd4f90b51c06d4baa09cb9300b63",
+   "wall_s": 0.561
+  },
+  "r06_sphere_flat_cap": {
+   "expect_two_solids": false,
+   "family": "random20",
+   "fc": {
+    "area": 1759.2918860102845,
+    "bbox": [
+     -12.0,
+     -12.0,
+     -12.0,
+     12.0,
+     12.0,
+     8.0
+    ],
+    "build_s": 0.013147100020432845,
+    "center": [
+     2.2051845791480378e-16,
+     1.3898476363675246e-16,
+     -0.75
+    ],
+    "faces": 2,
+    "inertia": [
+     358141.5625092371,
+     358141.5625092364,
+     402123.859659494,
+     6.786992215103e-12,
+     -7.474909580196254e-12,
+     -2.4918459317470515e-12
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 6702.064327658227
+   },
+   "heat_before": 77.0,
+   "recipe": "evidence/random20/recipes/r06_sphere_flat_cap.json",
+   "sha256": "d3dfdae54dd281802769d86a0497e09c4f034e229d3d26a8acec94de0ad5cbaa",
+   "wall_s": 0.614
+  },
+  "r07_dome_block": {
+   "expect_two_solids": false,
+   "family": "random20",
+   "fc": {
+    "area": 5585.398163397449,
+    "bbox": [
+     0.0,
+     0.0,
+     -5.0,
+     40.0,
+     40.0,
+     25.0
+    ],
+    "build_s": 0.018828600004781038,
+    "center": [
+     20.0,
+     20.0,
+     7.822543494084718
+    ],
+    "faces": 8,
+    "inertia": [
+     3356377.4778934065,
+     3356377.477893412,
+     4947999.573413957,
+     -1.862645149230957e-09,
+     4.656612873077393e-10,
+     0.0
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 24115.78102177364
+   },
+   "heat_before": 77.0,
+   "recipe": "evidence/random20/recipes/r07_dome_block.json",
+   "sha256": "23e34dcdf10627d27d4c89dfa87e8f3b7194a64bb2f3687a32e66cb8a2d7128f",
+   "wall_s": 0.563
+  },
+  "r08_side_drilled_cyl": {
+   "expect_two_solids": false,
+   "family": "random20",
+   "fc": {
+    "area": 2892.501682494175,
+    "bbox": [
+     -10.0000001,
+     -10.000000100045785,
+     -1e-07,
+     10.0000001,
+     10.000000100045783,
+     30.0000001
+    ],
+    "build_s": 0.029782600002363324,
+    "center": [
+     -3.3466515274487023e-06,
+     1.4939202746446622e-12,
+     15.000001751664819
+    ],
+    "faces": 4,
+    "inertia": [
+     906970.1855371455,
+     934654.999672045,
+     435842.08081659826,
+     -5.111180389238715e-08,
+     0.024511994975253748,
+     3.031360122866075e-08
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 8439.997836052919
+   },
+   "heat_before": 77.0,
+   "recipe": "evidence/random20/recipes/r08_side_drilled_cyl.json",
+   "sha256": "89893e70323999eea5b3184f1fa33805b597d9d58253344a6f258b7f2858e4d3",
+   "wall_s": 0.552
+  },
+  "r09_t_bar_cyl": {
+   "expect_two_solids": false,
+   "family": "random20",
+   "fc": {
+    "area": 2216.735487861277,
+    "bbox": [
+     -20.0000001,
+     -6.0000001,
+     -10.0000001,
+     20.0000001,
+     6.0000001,
+     20.0000001
+    ],
+    "build_s": 0.03824059999897145,
+    "center": [
+     1.4377940267240816e-06,
+     -4.455774290847666e-06,
+     1.379810784499729
+    ],
+    "faces": 7,
+    "inertia": [
+     219630.4004094354,
+     781904.1334154992,
+     651523.1955515426,
+     -0.01361182503771211,
+     0.021421165298390325,
+     -0.017355814451702156
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 5464.382575961895
+   },
+   "heat_before": 77.0,
+   "recipe": "evidence/random20/recipes/r09_t_bar_cyl.json",
+   "sha256": "ed24b8de5874c0bb9ad7c5cf05920fa3111453841298164132606a9fb3f5c9f7",
+   "wall_s": 0.599
+  },
+  "r10_cross_block": {
+   "expect_two_solids": false,
+   "family": "random20",
+   "fc": {
+    "area": 3400.0,
+    "bbox": [
+     0.0,
+     -15.0,
+     0.0,
+     50.0,
+     25.0,
+     10.0
+    ],
+    "build_s": 0.016623900010017678,
+    "center": [
+     25.000000000000004,
+     4.999999999999999,
+     5.0
+    ],
+    "faces": 14,
+    "inertia": [
+     633333.3333333335,
+     1133333.3333333312,
+     1633333.3333333312,
+     -1.1641532182693481e-10,
+     1.1641532182693481e-10,
+     -5.820766091346741e-11
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 7999.999999999998
+   },
+   "heat_before": 77.0,
+   "recipe": "evidence/random20/recipes/r10_cross_block.json",
+   "sha256": "2edc4cd173709c542684f9f2fd8b57e9c38e900f159453605b22010cf3720df8",
+   "wall_s": 0.562
+  },
+  "r11_drilled_sphere": {
+   "expect_two_solids": false,
+   "family": "random20",
+   "fc": {
+    "area": 1558.3819613142578,
+    "bbox": [
+     -10.0,
+     -10.0,
+     0.4606079858304817,
+     10.0,
+     10.0,
+     19.53939201416952
+    ],
+    "build_s": 0.015070599998580292,
+    "center": [
+     3.235935365641483e-15,
+     -5.799694386836457e-17,
+     10.0
+    ],
+    "faces": 2,
+    "inertia": [
+     148721.5851747574,
+     148721.58517475746,
+     165084.5957685564,
+     9.048272979824264e-12,
+     4.888534022029489e-12,
+     -3.0172732787338577e-13
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 3636.2245763999313
+   },
+   "heat_before": 77.0,
+   "recipe": "evidence/random20/recipes/r11_drilled_sphere.json",
+   "sha256": "95311add060e25e5ebca31d948678f128ed4675921cb4c6ed370c1f8de15986c",
+   "wall_s": 0.586
+  },
+  "r12_slot_block": {
+   "expect_two_solids": false,
+   "family": "random20",
+   "fc": {
+    "area": 4074.4695661518926,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     40.0,
+     30.0,
+     10.0
+    ],
+    "build_s": 0.01992930000415072,
+    "center": [
+     20.0,
+     15.0,
+     4.892072046077941
+    ],
+    "faces": 15,
+    "inertia": [
+     983023.6613420583,
+     1652375.6613420565,
+     2457465.0875365194,
+     0.0,
+     -2.3283064365386963e-10,
+     -2.3283064365386963e-10
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 10879.127002921545
+   },
+   "heat_before": 77.0,
+   "recipe": "evidence/random20/recipes/r12_slot_block.json",
+   "sha256": "430f1385f2208ef0cb681782f4da1dc4d24bea6562aea70b5dc5002d62f4030f",
+   "wall_s": 0.583
+  },
+  "r13_funnel": {
+   "expect_two_solids": false,
+   "family": "random20",
+   "fc": {
+    "area": 2182.28435630318,
+    "bbox": [
+     -14.0,
+     -14.0,
+     0.0,
+     14.0,
+     14.0,
+     18.000000000000004
+    ],
+    "build_s": 0.007324500009417534,
+    "center": [
+     -9.869357557026183e-16,
+     -3.2769010074785635e-16,
+     5.3181818181818175
+    ],
+    "faces": 3,
+    "inertia": [
+     214088.11536886217,
+     214088.11536885757,
+     296315.01908659155,
+     2.2823979541013022e-11,
+     3.18943255644461e-11,
+     -3.382216533288779e-12
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 4146.902302738528
+   },
+   "heat_before": 77.0,
+   "recipe": "evidence/random20/recipes/r13_funnel.json",
+   "sha256": "7da80e7d7a03937d7036de881ef333cf7d047691509f6feaea081612bba21958",
+   "wall_s": 0.543
+  },
+  "r14_torus_hub": {
+   "expect_two_solids": false,
+   "family": "random20",
+   "fc": {
+    "area": 1581.294016491838,
+    "bbox": [
+     -13.0,
+     -13.0,
+     0.5,
+     13.0000001,
+     13.0,
+     9.5
+    ],
+    "build_s": 0.05522079998627305,
+    "center": [
+     -1.653243072334065e-15,
+     -7.176615795312232e-17,
+     5.0
+    ],
+    "faces": 6,
+    "inertia": [
+     135553.65812469574,
+     135553.6581246951,
+     238997.7194569864,
+     7.636428562390526e-12,
+     9.094947017729282e-12,
+     -8.204597354064821e-13
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 3438.2977199206352
+   },
+   "heat_before": 77.0,
+   "recipe": "evidence/random20/recipes/r14_torus_hub.json",
+   "sha256": "d4d01b57c034d47c77c029c2c6ddd62f25af4520637224483bffbc066b942f24",
+   "wall_s": 0.706
+  },
+  "r15_sphere_side_cut": {
+   "expect_two_solids": false,
+   "family": "random20",
+   "fc": {
+    "area": 1632.4194254753365,
+    "bbox": [
+     -8.660254037844387,
+     -10.0,
+     0.0,
+     8.660254037844387,
+     10.0,
+     20.0
+    ],
+    "build_s": 0.02182259998517111,
+    "center": [
+     -3.521753971013978e-09,
+     -1.3645030139373846e-08,
+     10.000000025272701
+    ],
+    "faces": 2,
+    "inertia": [
+     149638.44723918173,
+     115629.70921430574,
+     115629.70903523365,
+     8.604891208061907e-06,
+     1.9527268462979133e-05,
+     -0.00015746391410596661
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 2720.6990375173273
+   },
+   "heat_before": 77.0,
+   "recipe": "evidence/random20/recipes/r15_sphere_side_cut.json",
+   "sha256": "1f6d69c392ab3205c577a96cb95be43ae338334b3f2dd3cf52fab5c287f63268",
+   "wall_s": 0.558
+  },
+  "r16_rocket_body": {
+   "expect_two_solids": false,
+   "family": "random20",
+   "fc": {
+    "area": 1066.1863031765608,
+    "bbox": [
+     -8.0,
+     -8.0,
+     0.0,
+     8.0,
+     8.0,
+     22.0
+    ],
+    "build_s": 0.00850150000769645,
+    "center": [
+     -1.292415870562953e-15,
+     1.840916582758756e-16,
+     7.2857142857142865
+    ],
+    "faces": 3,
+    "inertia": [
+     97754.39540770117,
+     97754.39540770053,
+     79781.37375644382,
+     1.6751956457490018e-12,
+     8.055524501417362e-12,
+     -1.1013054074476277e-12
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 2814.867017616454
+   },
+   "heat_before": 77.0,
+   "recipe": "evidence/random20/recipes/r16_rocket_body.json",
+   "sha256": "5288001c0114edbe58810cc6cf08e99f8dbf97ca17d93b1ecfb60c452528e2a2",
+   "wall_s": 0.571
+  },
+  "r17_double_sphere": {
+   "expect_two_solids": false,
+   "family": "random20",
+   "fc": {
+    "area": 1336.7476726058499,
+    "bbox": [
+     -10.0,
+     -10.0,
+     0.0,
+     13.0,
+     10.0,
+     20.0
+    ],
+    "build_s": 0.037051199993584305,
+    "center": [
+     0.7038461576952536,
+     1.8450276981321462e-10,
+     9.999999993231244
+    ],
+    "faces": 3,
+    "inertia": [
+     173509.97959460702,
+     200892.57009986835,
+     200892.56996084854,
+     -4.048803805591529e-06,
+     1.401236659148708e-05,
+     1.1116256695294906e-05
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 4500.985968900762
+   },
+   "heat_before": 77.0,
+   "recipe": "evidence/random20/recipes/r17_double_sphere.json",
+   "sha256": "8d5635baa0740d9dcce60896ad5a3c601e2a54bdb05a56ffe624a3dac3ea9609",
+   "wall_s": 0.598
+  },
+  "r18_half_torus": {
+   "expect_two_solids": false,
+   "family": "random20",
+   "fc": {
+    "area": 969.1673824961368,
+    "bbox": [
+     -13.0,
+     -13.0,
+     1.9999999,
+     13.0000001,
+     13.0,
+     5.0
+    ],
+    "build_s": 0.02857580001000315,
+    "center": [
+     1.7763568394002505e-15,
+     1.756028336546855e-17,
+     3.726760455264838
+    ],
+    "faces": 2,
+    "inertia": [
+     47969.7070329536,
+     47969.70703295365,
+     94822.22428346606,
+     5.545023670418279e-12,
+     -9.094947017729282e-12,
+     -1.1016169894635181e-13
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 888.2643960980422
+   },
+   "heat_before": 77.0,
+   "recipe": "evidence/random20/recipes/r18_half_torus.json",
+   "sha256": "07bcdb90bd1ddaa6a7bbc333df2f5d567b08dc20f93f846df2282d5acd1bb8e0",
+   "wall_s": 0.607
+  },
+  "r19_flanged_bush": {
+   "expect_two_solids": false,
+   "family": "random20",
+   "fc": {
+    "area": 3418.052807105695,
+    "bbox": [
+     -15.0,
+     -15.0,
+     0.0,
+     15.0,
+     15.0,
+     25.0
+    ],
+    "build_s": 0.012728900008369237,
+    "center": [
+     -1.804870043678937e-15,
+     -4.906720134879507e-16,
+     8.48503740648379
+    ],
+    "faces": 6,
+    "inertia": [
+     611095.9567973185,
+     611095.9567973132,
+     516234.35881951166,
+     1.9888937933728925e-11,
+     1.2675657143474938e-11,
+     3.4299430260915585e-14
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 6298.893270447535
+   },
+   "heat_before": 77.0,
+   "recipe": "evidence/random20/recipes/r19_flanged_bush.json",
+   "sha256": "85d719ce105192f445cda5bb07836940b5a260481aa016b65b0d53d7f53cbff6",
+   "wall_s": 0.522
+  },
+  "r20_countersunk_plate": {
+   "expect_two_solids": false,
+   "family": "random20",
+   "fc": {
+    "area": 4910.414803520387,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     40.0,
+     40.0,
+     10.0
+    ],
+    "build_s": 0.012884600000688806,
+    "center": [
+     19.999999999999996,
+     19.999999999999996,
+     4.974549856353918
+    ],
+    "faces": 8,
+    "inertia": [
+     2261128.9152165353,
+     2261128.915216537,
+     4263740.273109848,
+     -9.313225746154785e-10,
+     0.0,
+     0.0
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 15623.008881569225
+   },
+   "heat_before": 77.0,
+   "recipe": "evidence/random20/recipes/r20_countersunk_plate.json",
+   "sha256": "a0ebf3e03f5df5fa3a57ef5970b615716c7d39f9b51b85271be50adc1b0fd428",
+   "wall_s": 0.545
+  }
+ }
+}

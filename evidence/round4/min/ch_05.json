@@ -1,0 +1,1 @@
+{"ops":[{"id":"b","op":"box","size":[10.0,5.0,1.0],"line":1},{"id":"u","op":"slot","base":"b","from":[2.5,2.5,1.0],"to":[6.25,2.5,1.0],"width":1.25,"line":2},{"id":"c","op":"chamfer","base":"u","distance":0.125,"edges":[{"face":[1.25,1.25,1.0]}],"line":3}],"result":"c"}

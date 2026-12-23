@@ -1,0 +1,26 @@
+{
+ "meta": {
+  "description": "Analytic reference for r09_t_bar_cyl (union of two perpendicular cylinders), independent of OCCT.",
+  "method": "tools/random20_analytic_refs.py (400-node Gauss-Legendre)"
+ },
+ "results": {
+  "r09_t_bar_cyl": {
+   "area": 2216.729255643849,
+   "center": [
+    0.0,
+    0.0,
+    1.379815738102516
+   ],
+   "inertia": [
+    219630.0613256289,
+    781903.9895213672,
+    651523.0452988214,
+    -0.0,
+    -0.0,
+    -0.0
+   ],
+   "sha256": "ed24b8de5874c0bb9ad7c5cf05920fa3111453841298164132606a9fb3f5c9f7",
+   "volume": 5464.369017115326
+  }
+ }
+}

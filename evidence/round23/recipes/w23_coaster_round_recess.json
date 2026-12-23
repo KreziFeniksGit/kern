@@ -1,0 +1,33 @@
+{
+ "ops": [
+  {
+   "id": "disc",
+   "op": "cylinder",
+   "radius": 45,
+   "height": 6,
+   "line": 1
+  },
+  {
+   "id": "recess",
+   "op": "cylinder",
+   "radius": 38,
+   "height": 3,
+   "at": [
+    0,
+    0,
+    4
+   ],
+   "line": 2
+  },
+  {
+   "id": "coaster",
+   "op": "cut",
+   "base": "disc",
+   "tools": [
+    "recess"
+   ],
+   "line": 3
+  }
+ ],
+ "result": "coaster"
+}

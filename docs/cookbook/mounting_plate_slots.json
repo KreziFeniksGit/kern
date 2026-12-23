@@ -1,0 +1,79 @@
+{
+  "ops": [
+    {
+      "id": "plate",
+      "op": "box",
+      "size": [
+        100,
+        70,
+        5
+      ]
+    },
+    {
+      "id": "holes",
+      "op": "hole",
+      "base": "plate",
+      "diameter": 4.4,
+      "face": [
+        50,
+        37,
+        5
+      ],
+      "positions": [
+        [
+          12,
+          12,
+          5
+        ],
+        [
+          88,
+          12,
+          5
+        ],
+        [
+          88,
+          58,
+          5
+        ],
+        [
+          12,
+          58,
+          5
+        ]
+      ]
+    },
+    {
+      "id": "slot_a",
+      "op": "slot",
+      "base": "holes",
+      "to": [
+        68,
+        25,
+        5
+      ],
+      "width": 8,
+      "from": [
+        32,
+        25,
+        5
+      ]
+    },
+    {
+      "id": "slot_b",
+      "op": "slot",
+      "base": "slot_a",
+      "to": [
+        68,
+        48,
+        5
+      ],
+      "width": 8,
+      "from": [
+        32,
+        48,
+        5
+      ]
+    }
+  ],
+  "result": "slot_b"
+}

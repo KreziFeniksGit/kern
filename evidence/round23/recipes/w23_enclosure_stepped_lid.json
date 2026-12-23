@@ -1,0 +1,69 @@
+{
+ "ops": [
+  {
+   "id": "plate",
+   "op": "box",
+   "size": [
+    90,
+    65,
+    6
+   ],
+   "line": 1
+  },
+  {
+   "id": "plug",
+   "op": "box",
+   "size": [
+    84,
+    59,
+    3
+   ],
+   "at": [
+    3,
+    3,
+    6
+   ],
+   "line": 2
+  },
+  {
+   "id": "lid",
+   "op": "fuse",
+   "base": "plate",
+   "tools": [
+    "plug"
+   ],
+   "line": 3
+  },
+  {
+   "id": "screws",
+   "op": "hole",
+   "base": "lid",
+   "diameter": 3,
+   "depth": 9,
+   "positions": [
+    [
+     9,
+     9,
+     9
+    ],
+    [
+     81,
+     9,
+     9
+    ],
+    [
+     9,
+     56,
+     9
+    ],
+    [
+     81,
+     56,
+     9
+    ]
+   ],
+   "line": 4
+  }
+ ],
+ "result": "screws"
+}

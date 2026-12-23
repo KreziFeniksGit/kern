@@ -1,0 +1,108 @@
+{
+ "ops": [
+  {
+   "id": "plate",
+   "op": "box",
+   "size": [
+    50,
+    4,
+    20
+   ],
+   "line": 1
+  },
+  {
+   "id": "a1",
+   "op": "cylinder",
+   "radius": 3,
+   "height": 28,
+   "at": [
+    15,
+    3,
+    10
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "line": 2
+  },
+  {
+   "id": "a2",
+   "op": "cylinder",
+   "radius": 3,
+   "height": 28,
+   "at": [
+    35,
+    3,
+    10
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "line": 3
+  },
+  {
+   "id": "t1",
+   "op": "sphere",
+   "radius": 4,
+   "at": [
+    15,
+    30,
+    10
+   ],
+   "line": 4
+  },
+  {
+   "id": "t2",
+   "op": "sphere",
+   "radius": 4,
+   "at": [
+    35,
+    30,
+    10
+   ],
+   "line": 5
+  },
+  {
+   "id": "body",
+   "op": "fuse",
+   "base": "plate",
+   "tools": [
+    "a1",
+    "a2",
+    "t1",
+    "t2"
+   ],
+   "line": 6
+  },
+  {
+   "id": "screws",
+   "op": "hole",
+   "base": "body",
+   "diameter": 3.5,
+   "depth": 4,
+   "positions": [
+    [
+     8,
+     0,
+     15
+    ],
+    [
+     42,
+     0,
+     15
+    ]
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "line": 7
+  }
+ ],
+ "result": "screws"
+}

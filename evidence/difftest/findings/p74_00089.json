@@ -1,0 +1,119 @@
+{
+ "name": "p74_00089",
+ "case": 89,
+ "family": "h6_import_feature",
+ "recipe": {
+  "ops": [
+   {
+    "id": "raw",
+    "op": "import",
+    "path": "@SOURCE@",
+    "line": 1
+   },
+   {
+    "id": "part",
+    "op": "chamfer",
+    "base": "raw",
+    "edges": [
+     {
+      "near": [
+       32.25,
+       11.5,
+       0.0
+      ]
+     },
+     {
+      "near": [
+       0.5,
+       50.0,
+       10.75
+      ]
+     }
+    ],
+    "distance": 1.0,
+    "line": 2
+   }
+  ],
+  "result": "part",
+  "import_source": {
+   "ops": [
+    {
+     "id": "body",
+     "op": "prism",
+     "polygon": [
+      [
+       0,
+       0,
+       0.0
+      ],
+      [
+       55,
+       0,
+       0.0
+      ],
+      [
+       55,
+       11.5,
+       0.0
+      ],
+      [
+       9.5,
+       11.5,
+       0.0
+      ],
+      [
+       9.5,
+       50,
+       0.0
+      ],
+      [
+       0,
+       50,
+       0.0
+      ]
+     ],
+     "vector": [
+      0.0,
+      0.0,
+      21.5
+     ],
+     "line": 1
+    },
+    {
+     "id": "blended",
+     "op": "fillet",
+     "base": "body",
+     "edges": [
+      {
+       "near": [
+        0,
+        0,
+        10.75
+       ]
+      },
+      {
+       "near": [
+        0,
+        50,
+        10.75
+       ]
+      }
+     ],
+     "radius": 0.5,
+     "line": 2
+    }
+   ],
+   "result": "blended"
+  }
+ },
+ "expected_volume": null,
+ "occt": "ok",
+ "kern": "error",
+ "kern_seconds": 0.031,
+ "class": "REFUSED",
+ "problems": [
+  "NOT_IMPLEMENTED: 'part' (chamfer) cannot be built by this kernel yet: the blend of the edge from (0.500, 50.000, 0.000) to (0.500, 50.000, 21.500) is not built: the two faces beside the edge do not meet at an angle a rounding can fill (they are flat against each other or folded back)."
+ ],
+ "seed": 74,
+ "note": "The selected vertical edge after import+cut has two faces that are flat against each other or folded back (a tangent seam edge of an earlier fillet), so no rounding angle can fill it. Direct build without import refuses identically. 14 REFUSED cases in h6_import."
+}

@@ -1,0 +1,4026 @@
+{
+ "categories": {
+  "blend": {
+   "OK": 12
+  },
+  "boolean": {
+   "OK": 19
+  },
+  "bspline": {
+   "OK": 10
+  },
+  "extrusion": {
+   "OK": 13
+  },
+  "loft": {
+   "OK": 8
+  },
+  "pattern": {
+   "OK": 7
+  },
+  "primitive": {
+   "OK": 20
+  },
+  "revolution": {
+   "OK": 11
+  },
+  "shell": {
+   "OK": 6
+  },
+  "sweep": {
+   "OK": 8
+  },
+  "thread": {
+   "OK": 6
+  }
+ },
+ "counts": {
+  "OK": 120
+ },
+ "kern": "target/release/kern.exe",
+ "results": {
+  "bool_box_sphere_common": {
+   "area_rel": 4.941900568043921e-09,
+   "category": "boolean",
+   "detail": "",
+   "freecad_area_rel": 4.941900568043921e-09,
+   "freecad_volume_rel": 6.282917720016253e-09,
+   "kern": {
+    "area": 898.2432111869315,
+    "volume": 2142.5826738634473
+   },
+   "reference": {
+    "area": 898.2432156259601,
+    "bbox": [
+     -8.0,
+     -8.0,
+     0.0,
+     8.0,
+     8.0,
+     10.000000000000002
+    ],
+    "faces": 7,
+    "solids": 1,
+    "valid": true,
+    "volume": 2142.582687325118
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.1539,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 6.282917720016253e-09
+  },
+  "bool_box_spherical_cavity": {
+   "area_rel": 5.244942602149767e-16,
+   "category": "boolean",
+   "detail": "",
+   "freecad_area_rel": 5.244942602149767e-16,
+   "freecad_volume_rel": 7.05771661717025e-16,
+   "kern": {
+    "area": 2601.0619298297474,
+    "volume": 7731.917426893675
+   },
+   "reference": {
+    "area": 2601.061929829746,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     20.0
+    ],
+    "faces": 7,
+    "solids": 1,
+    "valid": true,
+    "volume": 7731.9174268936695
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0282,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 7.05771661717025e-16
+  },
+  "bool_cone_cut_cylinder": {
+   "area_rel": 6.658053524037382e-14,
+   "category": "boolean",
+   "detail": "",
+   "freecad_area_rel": 6.658053524037382e-14,
+   "freecad_volume_rel": 3.3406279973328034e-13,
+   "kern": {
+    "area": 961.3273519984126,
+    "volume": 1520.5308443369515
+   },
+   "reference": {
+    "area": 961.3273519984766,
+    "bbox": [
+     -9.0,
+     -9.0,
+     0.0,
+     9.0,
+     9.0,
+     12.0
+    ],
+    "faces": 4,
+    "solids": 1,
+    "valid": true,
+    "volume": 1520.5308443374595
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0278,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 3.3406279973328034e-13
+  },
+  "bool_cyl_cone_common": {
+   "area_rel": 3.1289259246967504e-13,
+   "category": "boolean",
+   "detail": "",
+   "freecad_area_rel": 3.1289259246967504e-13,
+   "freecad_volume_rel": 6.117257468998586e-13,
+   "kern": {
+    "area": 682.3551799546692,
+    "volume": 1422.09427452411
+   },
+   "reference": {
+    "area": 682.3551799548827,
+    "bbox": [
+     -7.0,
+     -7.0,
+     1.0,
+     7.0,
+     7.0,
+     15.0
+    ],
+    "faces": 4,
+    "solids": 1,
+    "valid": true,
+    "volume": 1422.09427452498
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0282,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 6.117257468998586e-13
+  },
+  "bool_cyl_cross_holes": {
+   "area_rel": 1.1090060845567562e-10,
+   "category": "boolean",
+   "detail": "",
+   "freecad_area_rel": 1.1037981905530489e-05,
+   "freecad_volume_rel": 1.650123092029479e-05,
+   "kern": {
+    "area": 1858.9838492005983,
+    "volume": 4173.52944966528
+   },
+   "reference": {
+    "area": 1859.004368857184,
+    "bbox": [
+     -9.0000001,
+     -9.0000001,
+     -1e-07,
+     9.0000001,
+     9.0000001,
+     18.0000001
+    ],
+    "faces": 7,
+    "solids": 1,
+    "valid": true,
+    "verified_area": 1858.9838494067608,
+    "verified_convergence_area": 0.0,
+    "verified_convergence_volume": 0.0,
+    "verified_method": "analytic cylinder cross holes",
+    "verified_volume": 4173.529450023089,
+    "volume": 4173.598319174913
+   },
+   "reference_kind": "verified",
+   "seconds": 0.0849,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 8.573313591706387e-11
+  },
+  "bool_cyl_side_hole": {
+   "area_rel": 1.0386086939397966e-10,
+   "category": "boolean",
+   "detail": "",
+   "freecad_area_rel": 1.5126675279775164e-06,
+   "freecad_volume_rel": 2.2766472383163596e-06,
+   "kern": {
+    "area": 1378.9202591140222,
+    "volume": 3017.512261869566
+   },
+   "reference": {
+    "area": 1378.9181732692778,
+    "bbox": [
+     -8.0000001,
+     -8.0000001,
+     -1e-07,
+     8.0000001,
+     8.0000001,
+     16.0000001
+    ],
+    "faces": 4,
+    "solids": 1,
+    "valid": true,
+    "verified_area": 1378.920259257238,
+    "verified_convergence_area": 0.0,
+    "verified_convergence_volume": 0.0,
+    "verified_method": "analytic cylinder side hole",
+    "verified_volume": 3017.51226208097,
+    "volume": 3017.5053920742484
+   },
+   "reference_kind": "verified",
+   "seconds": 0.0547,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 7.00589888668789e-11
+  },
+  "bool_l_bracket_holes": {
+   "area_rel": 1.4829759421790565e-16,
+   "category": "boolean",
+   "detail": "",
+   "freecad_area_rel": 1.4829759421790565e-16,
+   "freecad_volume_rel": 1.2198187318822986e-16,
+   "kern": {
+    "area": 1533.2256510455156,
+    "volume": 1863.995604431918
+   },
+   "reference": {
+    "area": 1533.2256510455154,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     30.0,
+     24.0,
+     6.0
+    ],
+    "faces": 15,
+    "solids": 2,
+    "valid": true,
+    "volume": 1863.9956044319179
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0271,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 1.2198187318822986e-16
+  },
+  "bool_plate_4_holes": {
+   "area_rel": 2.977802612628075e-16,
+   "category": "boolean",
+   "detail": "",
+   "freecad_area_rel": 2.977802612628075e-16,
+   "freecad_volume_rel": 2.0274788062570633e-16,
+   "kern": {
+    "area": 3054.2477796076932,
+    "volume": 4485.84073464102
+   },
+   "reference": {
+    "area": 3054.2477796076923,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     40.0,
+     30.0,
+     4.0
+    ],
+    "faces": 10,
+    "solids": 1,
+    "valid": true,
+    "volume": 4485.8407346410195
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0306,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 2.0274788062570633e-16
+  },
+  "bool_plate_blind_holes": {
+   "area_rel": 1.7138471633237769e-16,
+   "category": "boolean",
+   "detail": "",
+   "freecad_area_rel": 1.7138471633237769e-16,
+   "freecad_volume_rel": 1.4766237327118042e-16,
+   "kern": {
+    "area": 2653.37166941154,
+    "volume": 6159.285413235576
+   },
+   "reference": {
+    "area": 2653.3716694115396,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     36.0,
+     22.0,
+     8.0
+    ],
+    "faces": 12,
+    "solids": 1,
+    "valid": true,
+    "volume": 6159.285413235575
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0304,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 1.4766237327118042e-16
+  },
+  "bool_plate_counterbores": {
+   "area_rel": 1.5604563257309626e-16,
+   "category": "boolean",
+   "detail": "",
+   "freecad_area_rel": 1.5604563257309626e-16,
+   "freecad_volume_rel": 5.140701308349239e-16,
+   "kern": {
+    "area": 2914.194671058464,
+    "volume": 5307.6106578830695
+   },
+   "reference": {
+    "area": 2914.1946710584634,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     40.0,
+     24.0,
+     6.0
+    ],
+    "faces": 15,
+    "solids": 1,
+    "valid": true,
+    "volume": 5307.610657883067
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0323,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 5.140701308349239e-16
+  },
+  "bool_plate_countersunk": {
+   "area_rel": 1.5438246406623628e-14,
+   "category": "boolean",
+   "detail": "",
+   "freecad_area_rel": 1.5438246406623628e-14,
+   "freecad_volume_rel": 3.364249405155077e-15,
+   "kern": {
+    "area": 3328.5160306887446,
+    "volume": 5406.820911548925
+   },
+   "reference": {
+    "area": 3328.516030688796,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     44.0,
+     26.0,
+     5.000000000000001
+    ],
+    "faces": 15,
+    "solids": 1,
+    "valid": true,
+    "volume": 5406.8209115489435
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0339,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 3.364249405155077e-15
+  },
+  "bool_plate_slot": {
+   "area_rel": 6.162725753291532e-16,
+   "category": "boolean",
+   "detail": "",
+   "freecad_area_rel": 6.162725753291532e-16,
+   "freecad_volume_rel": 6.498937696676928e-16,
+   "kern": {
+    "area": 2213.6991118430788,
+    "volume": 3498.6283305884613
+   },
+   "reference": {
+    "area": 2213.6991118430774,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     40.0,
+     20.0,
+     5.0
+    ],
+    "faces": 11,
+    "solids": 1,
+    "valid": true,
+    "volume": 3498.628330588459
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0256,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 6.498937696676928e-16
+  },
+  "bool_shaft_keyway": {
+   "area_rel": 2.2294261929575123e-14,
+   "category": "boolean",
+   "detail": "",
+   "freecad_area_rel": 2.2294261929575123e-14,
+   "freecad_volume_rel": 4.308380032631394e-15,
+   "kern": {
+    "area": 1111.6641000092557,
+    "volume": 2322.088962377777
+   },
+   "reference": {
+    "area": 1111.6641000092804,
+    "bbox": [
+     -6.0,
+     -6.0,
+     0.0,
+     5.656854249492381,
+     6.0,
+     22.0
+    ],
+    "faces": 6,
+    "solids": 1,
+    "valid": true,
+    "volume": 2322.088962377787
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0291,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 4.308380032631394e-15
+  },
+  "bool_sphere_cut_box": {
+   "area_rel": 1.7939359351800512e-10,
+   "category": "boolean",
+   "detail": "",
+   "freecad_area_rel": 1.7939359351800512e-10,
+   "freecad_volume_rel": 2.2658795828420536e-10,
+   "kern": {
+    "area": 1291.2586291972343,
+    "volume": 3804.017239514589
+   },
+   "reference": {
+    "area": 1291.2586294288778,
+    "bbox": [
+     -10.0,
+     -10.0,
+     -10.0,
+     8.0,
+     10.0,
+     10.0
+    ],
+    "faces": 6,
+    "solids": 1,
+    "valid": true,
+    "volume": 3804.0172403765337
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0297,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 2.2658795828420536e-10
+  },
+  "bool_sphere_drilled": {
+   "area_rel": 1.2839524542577467e-14,
+   "category": "boolean",
+   "detail": "",
+   "freecad_area_rel": 1.2839524542577467e-14,
+   "freecad_volume_rel": 4.001929727556617e-15,
+   "kern": {
+    "area": 1558.3819613142778,
+    "volume": 3636.2245763999167
+   },
+   "reference": {
+    "area": 1558.3819613142578,
+    "bbox": [
+     -10.0,
+     -10.0,
+     -9.539392014169518,
+     10.0,
+     10.0,
+     9.539392014169518
+    ],
+    "faces": 2,
+    "solids": 1,
+    "valid": true,
+    "volume": 3636.2245763999313
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0305,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 4.001929727556617e-15
+  },
+  "bool_sphere_torus_groove": {
+   "area_rel": 6.567082781687441e-15,
+   "category": "boolean",
+   "detail": "",
+   "freecad_area_rel": 6.567082781687441e-15,
+   "freecad_volume_rel": 1.0294510335162126e-14,
+   "kern": {
+    "area": 1904.2781346155787,
+    "volume": 6891.108409108407
+   },
+   "reference": {
+    "area": 1904.2781346155662,
+    "bbox": [
+     -11.865,
+     -11.865,
+     -12.0,
+     11.865000000000023,
+     11.865,
+     12.0
+    ],
+    "faces": 3,
+    "solids": 1,
+    "valid": true,
+    "volume": 6891.108409108336
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0329,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 1.0294510335162126e-14
+  },
+  "bool_stepped_bore_block": {
+   "area_rel": 3.414155277551257e-16,
+   "category": "boolean",
+   "detail": "",
+   "freecad_area_rel": 3.414155277551257e-16,
+   "freecad_volume_rel": 4.239019169927312e-16,
+   "kern": {
+    "area": 2663.893782901543,
+    "volume": 6436.592985177682
+   },
+   "reference": {
+    "area": 2663.893782901542,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     30.0,
+     20.0,
+     12.0
+    ],
+    "faces": 9,
+    "solids": 1,
+    "valid": true,
+    "volume": 6436.592985177679
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0271,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 4.239019169927312e-16
+  },
+  "bool_torus_cut_cyl": {
+   "area_rel": 4.824269539545271e-07,
+   "category": "boolean",
+   "detail": "",
+   "freecad_area_rel": 4.824269539545271e-07,
+   "freecad_volume_rel": 4.7490070487057846e-07,
+   "kern": {
+    "area": 1222.5602471117595,
+    "volume": 1735.486399923499
+   },
+   "reference": {
+    "area": 1222.56083690806,
+    "bbox": [
+     -13.0000001,
+     -13.0000001,
+     -3.0000001,
+     13.0000001,
+     13.0000001,
+     3.0000001007239985
+    ],
+    "faces": 2,
+    "solids": 1,
+    "valid": true,
+    "volume": 1735.487224107605
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.062,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 4.7490070487057846e-07
+  },
+  "bool_two_boxes_fuse": {
+   "area_rel": 3.248195363474744e-16,
+   "category": "boolean",
+   "detail": "",
+   "freecad_area_rel": 3.248195363474744e-16,
+   "freecad_volume_rel": 6.06329801181952e-16,
+   "kern": {
+    "area": 1400.0000000000002,
+    "volume": 3000.0000000000023
+   },
+   "reference": {
+    "area": 1399.9999999999998,
+    "bbox": [
+     0.0,
+     -5.0,
+     0.0,
+     20.0,
+     15.0,
+     10.0
+    ],
+    "faces": 22,
+    "solids": 1,
+    "valid": true,
+    "volume": 3000.0000000000005
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0291,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 6.06329801181952e-16
+  },
+  "bspline_extrude_lobe": {
+   "area_rel": 5.302380235081689e-07,
+   "category": "bspline",
+   "detail": "",
+   "freecad_area_rel": 0.002356634997601176,
+   "freecad_volume_rel": 0.004829696852604587,
+   "kern": {
+    "area": 1017.2523793232936,
+    "volume": 2291.768475840363
+   },
+   "reference": {
+    "area": 1019.6553347707049,
+    "bbox": [
+     -9.500000100000774,
+     -5.040876930799392,
+     -1e-07,
+     9.500287491755673,
+     5.040876930799391,
+     14.0000001
+    ],
+    "faces": 3,
+    "solids": 1,
+    "valid": true,
+    "verified_area": 1017.2529187094706,
+    "verified_convergence_area": 3.799794929503561e-15,
+    "verified_convergence_volume": 5.95278850303748e-16,
+    "verified_method": "composite Gauss per knot span, tensor on B-spline faces, boundary integral on planar and trimmed faces; n=16 (n=12 control)",
+    "verified_volume": 2291.769734408121,
+    "volume": 2302.8907399992295
+   },
+   "reference_kind": "verified",
+   "seconds": 0.5119,
+   "spline": true,
+   "tol": 0.0001,
+   "verdict": "OK",
+   "volume_rel": 5.491685047227483e-07
+  },
+  "bspline_extrude_wavy": {
+   "area_rel": 1.2149061171787708e-06,
+   "category": "bspline",
+   "detail": "",
+   "freecad_area_rel": 0.0004656872426079516,
+   "freecad_volume_rel": 0.006566942891437769,
+   "kern": {
+    "area": 1525.260000835484,
+    "volume": 3825.3185406170087
+   },
+   "reference": {
+    "area": 1525.9706258885549,
+    "bbox": [
+     -11.361219353155247,
+     -10.096195526510746,
+     -1e-07,
+     11.4254462771206,
+     11.800000100554543,
+     12.0000001
+    ],
+    "faces": 3,
+    "solids": 1,
+    "valid": true,
+    "verified_area": 1525.25814779003,
+    "verified_convergence_area": 4.919384499272041e-15,
+    "verified_convergence_volume": 8.321488802632415e-16,
+    "verified_method": "composite Gauss per knot span, tensor on B-spline faces, boundary integral on planar and trimmed faces; n=16 (n=12 control)",
+    "verified_volume": 3825.314834526085,
+    "volume": 3850.6052453607635
+   },
+   "reference_kind": "verified",
+   "seconds": 0.635,
+   "spline": true,
+   "tol": 0.0001,
+   "verdict": "OK",
+   "volume_rel": 9.688329154152596e-07
+  },
+  "bspline_loft_bottle": {
+   "area_rel": 1.000470958287019e-08,
+   "category": "bspline",
+   "detail": "",
+   "freecad_area_rel": 7.257349708841908e-05,
+   "freecad_volume_rel": 0.09334644699456739,
+   "kern": {
+    "area": 1626.6476682325724,
+    "volume": 4531.692709607362
+   },
+   "reference": {
+    "area": 1626.7657283104195,
+    "bbox": [
+     -10.462681804155697,
+     -9.698647043772162,
+     -1.0000000177635683e-07,
+     10.664446075899045,
+     10.823311090417834,
+     22.00000010000001
+    ],
+    "faces": 3,
+    "solids": 1,
+    "valid": true,
+    "verified_area": 1626.647651958435,
+    "verified_convergence_area": 3.493115514281983e-13,
+    "verified_convergence_volume": 7.6264657242063e-15,
+    "verified_method": "composite Gauss per knot span, tensor on B-spline faces, boundary integral on planar and trimmed faces; n=16 (n=12 control)",
+    "verified_volume": 4531.692649935574,
+    "volume": 4998.262781395849
+   },
+   "reference_kind": "verified",
+   "seconds": 1.7611,
+   "spline": true,
+   "tol": 0.0001,
+   "verdict": "OK",
+   "volume_rel": 1.3167660040359831e-08
+  },
+  "bspline_loft_offset": {
+   "area_rel": 3.867709407497815e-08,
+   "category": "bspline",
+   "detail": "",
+   "freecad_area_rel": 4.125965556387041e-05,
+   "freecad_volume_rel": 0.003820154819834503,
+   "kern": {
+    "area": 938.0227205691466,
+    "volume": 2023.6758089739842
+   },
+   "reference": {
+    "area": 937.9840196715705,
+    "bbox": [
+     -9.677357506898275,
+     -9.677357933143954,
+     -1e-07,
+     9.675466116696505,
+     9.677347762835437,
+     11.000000100000003
+    ],
+    "faces": 3,
+    "solids": 1,
+    "valid": true,
+    "verified_area": 938.022684289155,
+    "verified_convergence_area": 4.847935540397695e-16,
+    "verified_convergence_volume": 4.2695573631459406e-15,
+    "verified_method": "composite Gauss per knot span, tensor on B-spline faces, boundary integral on planar and trimmed faces; n=16 (n=12 control)",
+    "verified_volume": 2023.6757424606785,
+    "volume": 2031.4362098020458
+   },
+   "reference_kind": "verified",
+   "seconds": 1.1568,
+   "spline": true,
+   "tol": 0.0001,
+   "verdict": "OK",
+   "volume_rel": 3.2867570770933207e-08
+  },
+  "bspline_loft_ruled_wavy": {
+   "area_rel": 2.9756225118494693e-07,
+   "category": "bspline",
+   "detail": "",
+   "freecad_area_rel": 3.6263436792158596e-05,
+   "freecad_volume_rel": 0.0219508506605257,
+   "kern": {
+    "area": 1148.6720308352626,
+    "volume": 2856.7185129541117
+   },
+   "reference": {
+    "area": 1148.6303775501688,
+    "bbox": [
+     -8.837615288992062,
+     -9.600000100579386,
+     -1e-07,
+     8.90565110708649,
+     7.864992024214983,
+     14.000000100000003
+    ],
+    "faces": 3,
+    "solids": 1,
+    "valid": true,
+    "verified_area": 1148.671689033929,
+    "verified_convergence_area": 1.1876692580512412e-15,
+    "verified_convergence_volume": 9.551115570828714e-16,
+    "verified_method": "composite Gauss per knot span, tensor on B-spline faces, boundary integral on planar and trimmed faces; n=16 (n=12 control)",
+    "verified_volume": 2856.71771541766,
+    "volume": 2920.833288269201
+   },
+   "reference_kind": "verified",
+   "seconds": 1.3151,
+   "spline": true,
+   "tol": 0.0001,
+   "verdict": "OK",
+   "volume_rel": 2.791792997943758e-07
+  },
+  "bspline_loft_two_wavy": {
+   "area_rel": 3.388636766646981e-07,
+   "category": "bspline",
+   "detail": "",
+   "freecad_area_rel": 0.0001147809151549498,
+   "freecad_volume_rel": 0.038094012289658453,
+   "kern": {
+    "area": 914.6697829810466,
+    "volume": 1895.9243740345564
+   },
+   "reference": {
+    "area": 914.5648083953705,
+    "bbox": [
+     -8.982291621648644,
+     -8.982289877252398,
+     -1e-07,
+     8.985598929876721,
+     8.982291729120625,
+     12.000000100000001
+    ],
+    "faces": 3,
+    "solids": 1,
+    "valid": true,
+    "verified_area": 914.6694730327861,
+    "verified_convergence_area": 3.6044914486926225e-15,
+    "verified_convergence_volume": 9.594211790298625e-16,
+    "verified_method": "composite Gauss per knot span, tensor on B-spline faces, boundary integral on planar and trimmed faces; n=16 (n=12 control)",
+    "verified_volume": 1895.9237541380555,
+    "volume": 1826.3513242435872
+   },
+   "reference_kind": "verified",
+   "seconds": 1.1936,
+   "spline": true,
+   "tol": 0.0001,
+   "verdict": "OK",
+   "volume_rel": 3.2696277977448006e-07
+  },
+  "bspline_revolve_profile": {
+   "area_rel": 8.396736600790254e-15,
+   "category": "bspline",
+   "detail": "",
+   "freecad_area_rel": 0.00026245050678286265,
+   "freecad_volume_rel": 8.890501425497303e-06,
+   "kern": {
+    "area": 1949.6746665093474,
+    "volume": 5791.411396458055
+   },
+   "reference": {
+    "area": 1950.1864939430038,
+    "bbox": [
+     -12.356433485911639,
+     -12.356433485911639,
+     -1e-07,
+     12.356433485911639,
+     12.356433485911639,
+     18.000000099999994
+    ],
+    "faces": 3,
+    "solids": 1,
+    "valid": true,
+    "verified_area": 1949.6746665093638,
+    "verified_convergence_area": 1.9931520263442512e-11,
+    "verified_convergence_volume": 1.5704197811420549e-15,
+    "verified_method": "composite Gauss per knot span, tensor on B-spline faces, boundary integral on planar and trimmed faces; n=24 (n=16 control)",
+    "verified_volume": 5791.411396458068,
+    "volume": 5791.462885467094
+   },
+   "reference_kind": "verified",
+   "seconds": 0.8825,
+   "spline": true,
+   "tol": 0.0001,
+   "verdict": "OK",
+   "volume_rel": 2.3556296717130825e-15
+  },
+  "bspline_sweep_circle": {
+   "area_rel": 9.734053995760098e-14,
+   "category": "bspline",
+   "detail": "",
+   "freecad_area_rel": 3.617853089763579e-07,
+   "freecad_volume_rel": 1.4029025593790388e-05,
+   "kern": {
+    "area": 839.7409379220431,
+    "volume": 964.2598211283691
+   },
+   "reference": {
+    "area": 839.7412417280877,
+    "bbox": [
+     -1.864962635679886,
+     -5.400011428186657,
+     -2.3998821064877633,
+     42.308171962712066,
+     7.708392759262365,
+     18.098637314822586
+    ],
+    "faces": 3,
+    "solids": 1,
+    "valid": true,
+    "verified_area": 839.7409379221249,
+    "verified_convergence_area": 9.612209091779791e-15,
+    "verified_convergence_volume": 1.4195235518224502e-13,
+    "verified_method": "composite Gauss per knot span, tensor on B-spline faces, boundary integral on planar and trimmed faces; n=24 (n=16 control)",
+    "verified_volume": 964.2598211286748,
+    "volume": 964.2462936924362
+   },
+   "reference_kind": "verified",
+   "seconds": 2.3827,
+   "spline": true,
+   "tol": 0.0001,
+   "verdict": "OK",
+   "volume_rel": 3.1703478661549573e-13
+  },
+  "bspline_sweep_rect": {
+   "area_rel": 8.950391521455127e-16,
+   "category": "bspline",
+   "detail": "",
+   "freecad_area_rel": 1.6054232470136578e-06,
+   "freecad_volume_rel": 4.964865569580052e-07,
+   "kern": {
+    "area": 444.5659511897715,
+    "volume": 304.5091219234315
+   },
+   "reference": {
+    "area": 444.56523747440446,
+    "bbox": [
+     -1.543553667898389,
+     -5.853967243296948,
+     -1.1620932185522033,
+     29.907634979236875,
+     6.484692919293774,
+     13.645750217455488
+    ],
+    "faces": 6,
+    "solids": 1,
+    "valid": true,
+    "verified_area": 444.5659511897711,
+    "verified_convergence_area": 2.4447355127174576e-13,
+    "verified_convergence_volume": 4.853479859800177e-15,
+    "verified_method": "composite Gauss per knot span, tensor on B-spline faces, boundary integral on planar and trimmed faces; n=16 (n=12 control)",
+    "verified_volume": 304.5091219234721,
+    "volume": 304.50897073882106
+   },
+   "reference_kind": "verified",
+   "seconds": 1.4509,
+   "spline": true,
+   "tol": 0.0001,
+   "verdict": "OK",
+   "volume_rel": 1.3328402384220487e-13
+  },
+  "bspline_twisted_square": {
+   "area_rel": 9.339112742818043e-16,
+   "category": "bspline",
+   "detail": "",
+   "freecad_area_rel": 3.645989614794831e-13,
+   "freecad_volume_rel": 2.5404974596510283e-14,
+   "kern": {
+    "area": 608.6597348824357,
+    "volume": 926.3215485209623
+   },
+   "reference": {
+    "area": 608.6597348826576,
+    "bbox": [
+     -5.0000001,
+     -5.0000001,
+     -1e-07,
+     5.0000001,
+     5.0000001,
+     14.0000001
+    ],
+    "faces": 6,
+    "solids": 1,
+    "valid": true,
+    "verified_area": 608.6597348824351,
+    "verified_convergence_area": 1.8678225485636084e-16,
+    "verified_convergence_volume": 0.0,
+    "verified_method": "composite Gauss per knot span, tensor on B-spline faces, boundary integral on planar and trimmed faces; n=16 (n=12 control)",
+    "verified_volume": 926.3215485209622,
+    "volume": 926.3215485209388
+   },
+   "reference_kind": "verified",
+   "seconds": 0.1261,
+   "spline": true,
+   "tol": 0.0001,
+   "verdict": "OK",
+   "volume_rel": 1.2272934587685816e-16
+  },
+  "chamfer_box_all": {
+   "area_rel": 0.0,
+   "category": "blend",
+   "detail": "",
+   "freecad_area_rel": 0.0,
+   "freecad_volume_rel": 3.119693694624727e-16,
+   "kern": {
+    "area": 1191.5455189604786,
+    "volume": 2915.333333333333
+   },
+   "reference": {
+    "area": 1191.5455189604786,
+    "bbox": [
+     -9.992007221626409e-16,
+     -1.8318679906315083e-15,
+     -9.43689570931383e-16,
+     20.0,
+     15.000000000000002,
+     10.0
+    ],
+    "faces": 26,
+    "solids": 1,
+    "valid": true,
+    "volume": 2915.333333333332
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.03,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 3.119693694624727e-16
+  },
+  "chamfer_box_one_edge": {
+   "area_rel": 1.786730284857242e-16,
+   "category": "blend",
+   "detail": "",
+   "freecad_area_rel": 1.786730284857242e-16,
+   "freecad_volume_rel": 6.145234471438707e-16,
+   "kern": {
+    "area": 1272.568542494924,
+    "volume": 2960.000000000001
+   },
+   "reference": {
+    "area": 1272.5685424949238,
+    "bbox": [
+     0.0,
+     -3.3306690738754696e-16,
+     -3.3306690738754696e-16,
+     20.0,
+     15.0,
+     10.0
+    ],
+    "faces": 7,
+    "solids": 1,
+    "valid": true,
+    "volume": 2959.999999999999
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0309,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 6.145234471438707e-16
+  },
+  "chamfer_cone_bottom_rim": {
+   "area_rel": 1.3291065676483896e-13,
+   "category": "blend",
+   "detail": "",
+   "freecad_area_rel": 1.3291065676483896e-13,
+   "freecad_volume_rel": 3.8964334291608876e-13,
+   "kern": {
+    "area": 841.677041111797,
+    "volume": 1872.006192541795
+   },
+   "reference": {
+    "area": 841.6770411119089,
+    "bbox": [
+     -8.683772233983163,
+     -8.683772233983163,
+     0.0,
+     8.683772233983163,
+     8.683772233983163,
+     12.000000000000002
+    ],
+    "faces": 4,
+    "solids": 1,
+    "valid": true,
+    "volume": 1872.0061925425243
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0307,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 3.8964334291608876e-13
+  },
+  "chamfer_cyl_top_rim": {
+   "area_rel": 3.747754917020049e-14,
+   "category": "blend",
+   "detail": "",
+   "freecad_area_rel": 3.747754917020049e-14,
+   "freecad_volume_rel": 2.784302173076663e-14,
+   "kern": {
+    "area": 867.5710207388416,
+    "volume": 1976.2377082965263
+   },
+   "reference": {
+    "area": 867.5710207388742,
+    "bbox": [
+     -8.0,
+     -8.0,
+     0.0,
+     8.0,
+     8.0,
+     10.0
+    ],
+    "faces": 4,
+    "solids": 1,
+    "valid": true,
+    "volume": 1976.2377082965813
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0308,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 2.784302173076663e-14
+  },
+  "chamfer_plate_hole_rim": {
+   "area_rel": 8.621745151589713e-15,
+   "category": "blend",
+   "detail": "",
+   "freecad_area_rel": 8.621745151589713e-15,
+   "freecad_volume_rel": 3.65113091702366e-15,
+   "kern": {
+    "area": 1714.1876318490915,
+    "volume": 2740.093945373404
+   },
+   "reference": {
+    "area": 1714.1876318491063,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     30.0,
+     20.0,
+     5.0
+    ],
+    "faces": 8,
+    "solids": 1,
+    "valid": true,
+    "volume": 2740.093945373414
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.03,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 3.65113091702366e-15
+  },
+  "extrude_bspline_closed": {
+   "area_rel": 8.592608030864611e-08,
+   "category": "extrusion",
+   "detail": "",
+   "freecad_area_rel": 0.00037809274482526994,
+   "freecad_volume_rel": 0.0005856296166729635,
+   "kern": {
+    "area": 1110.2757279235561,
+    "volume": 2575.184130622511
+   },
+   "reference": {
+    "area": 1110.6956738995664,
+    "bbox": [
+     -9.651034075169154,
+     -10.40000010032424,
+     -1e-07,
+     9.649745920323639,
+     7.8261740354360585,
+     10.0000001
+    ],
+    "faces": 3,
+    "solids": 1,
+    "valid": true,
+    "verified_area": 1110.2758233252057,
+    "verified_convergence_area": 2.0479026082209224e-16,
+    "verified_convergence_volume": 2.8254123961133413e-15,
+    "verified_method": "composite Gauss per knot span, tensor on B-spline faces, boundary integral on planar and trimmed faces; n=16 (n=12 control)",
+    "verified_volume": 2575.18428962522,
+    "volume": 2573.6769092007357
+   },
+   "reference_kind": "verified",
+   "seconds": 0.7623,
+   "spline": true,
+   "tol": 0.0001,
+   "verdict": "OK",
+   "volume_rel": 6.174420593413433e-08
+  },
+  "extrude_d_shape": {
+   "area_rel": 1.5158918769283322e-14,
+   "category": "extrusion",
+   "detail": "",
+   "freecad_area_rel": 1.5158918769283322e-14,
+   "freecad_volume_rel": 1.045379673611619e-14,
+   "kern": {
+    "area": 719.9679995244996,
+    "volume": 1261.5199538122167
+   },
+   "reference": {
+    "area": 719.9679995244887,
+    "bbox": [
+     -9.0,
+     -9.0,
+     0.0,
+     3.0000000000000004,
+     9.0,
+     7.0
+    ],
+    "faces": 4,
+    "solids": 1,
+    "valid": true,
+    "volume": 1261.5199538122035
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0298,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 1.045379673611619e-14
+  },
+  "extrude_ellipse": {
+   "area_rel": 2.155262968758536e-16,
+   "category": "extrusion",
+   "detail": "",
+   "freecad_area_rel": 6.888455156106054e-05,
+   "freecad_volume_rel": 2.8648551797478783e-15,
+   "kern": {
+    "area": 527.4847634351614,
+    "volume": 753.9822368615484
+   },
+   "reference": {
+    "area": 527.5211014896765,
+    "bbox": [
+     -10.0,
+     -4.0,
+     0.0,
+     10.0,
+     4.0,
+     6.0
+    ],
+    "faces": 3,
+    "solids": 1,
+    "valid": true,
+    "verified_area": 527.4847634351615,
+    "verified_convergence_area": 0.0,
+    "verified_convergence_volume": 0.0,
+    "verified_method": "analytic ellipse extrusion",
+    "verified_volume": 753.9822368615503,
+    "volume": 753.9822368615505
+   },
+   "reference_kind": "verified",
+   "seconds": 0.3872,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 2.5632914766165235e-15
+  },
+  "extrude_ellipse_oblique": {
+   "area_rel": 5.729063782649301e-14,
+   "category": "extrusion",
+   "detail": "",
+   "freecad_area_rel": 7.725989182542541e-05,
+   "freecad_volume_rel": 1.3364755025139624e-14,
+   "kern": {
+    "area": 704.4576377977206,
+    "volume": 1105.840614063622
+   },
+   "reference": {
+    "area": 704.512068323909,
+    "bbox": [
+     -11.0,
+     -4.0,
+     0.0,
+     15.0,
+     7.0,
+     8.0
+    ],
+    "faces": 3,
+    "solids": 1,
+    "valid": true,
+    "verified_area": 704.4576377976803,
+    "verified_convergence_area": 0.0,
+    "verified_convergence_volume": 0.0,
+    "verified_method": "analytic ellipse extrusion",
+    "verified_volume": 1105.840614063607,
+    "volume": 1105.8406140636073
+   },
+   "reference_kind": "verified",
+   "seconds": 0.408,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 1.3570366640911006e-14
+  },
+  "extrude_hexagon": {
+   "area_rel": 8.081833727514624e-15,
+   "category": "extrusion",
+   "detail": "",
+   "freecad_area_rel": 8.081833727514624e-15,
+   "freecad_volume_rel": 1.1354138476595562e-14,
+   "kern": {
+    "area": 548.6114687126204,
+    "volume": 891.1401404941772
+   },
+   "reference": {
+    "area": 548.6114687126249,
+    "bbox": [
+     -7.0,
+     -6.06217782649107,
+     0.0,
+     7.0,
+     6.062177826491071,
+     7.0
+    ],
+    "faces": 8,
+    "solids": 1,
+    "valid": true,
+    "volume": 891.1401404941873
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0291,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 1.1354138476595562e-14
+  },
+  "extrude_l_profile": {
+   "area_rel": 1.7544265080496305e-16,
+   "category": "extrusion",
+   "detail": "",
+   "freecad_area_rel": 1.7544265080496305e-16,
+   "freecad_volume_rel": 3.157967714489335e-16,
+   "kern": {
+    "area": 648.0,
+    "volume": 720.0000000000001
+   },
+   "reference": {
+    "area": 647.9999999999999,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     14.0,
+     6.0
+    ],
+    "faces": 8,
+    "solids": 1,
+    "valid": true,
+    "volume": 719.9999999999999
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0631,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 3.157967714489335e-16
+  },
+  "extrude_oblique": {
+   "area_rel": 0.0,
+   "category": "extrusion",
+   "detail": "",
+   "freecad_area_rel": 0.0,
+   "freecad_volume_rel": 6.432281607933538e-14,
+   "kern": {
+    "area": 807.1108649084213,
+    "volume": 1216.0000000000782
+   },
+   "reference": {
+    "area": 807.1108649084213,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     19.0,
+     16.0,
+     8.0
+    ],
+    "faces": 8,
+    "solids": 1,
+    "valid": true,
+    "volume": 1216.0
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0284,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 6.432281607933538e-14
+  },
+  "extrude_octagon": {
+   "area_rel": 1.146281207183264e-13,
+   "category": "extrusion",
+   "detail": "",
+   "freecad_area_rel": 1.146281207183264e-13,
+   "freecad_volume_rel": 1.4514632506943346e-13,
+   "kern": {
+    "area": 350.59719100996034,
+    "volume": 407.2935059635104
+   },
+   "reference": {
+    "area": 350.59719100992015,
+    "bbox": [
+     -5.543277195067721,
+     -5.54327719506772,
+     0.0,
+     5.54327719506772,
+     5.54327719506772,
+     4.0
+    ],
+    "faces": 10,
+    "solids": 1,
+    "valid": true,
+    "volume": 407.2935059634513
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0311,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 1.4514632506943346e-13
+  },
+  "extrude_rounded_rect": {
+   "area_rel": 0.0,
+   "category": "extrusion",
+   "detail": "",
+   "freecad_area_rel": 0.0,
+   "freecad_volume_rel": 3.463165590105947e-16,
+   "kern": {
+    "area": 1223.3451151369263,
+    "volume": 2626.1946710584643
+   },
+   "reference": {
+    "area": 1223.3451151369263,
+    "bbox": [
+     -12.0,
+     -7.000000000000001,
+     0.0,
+     12.0,
+     7.000000000000001,
+     8.0
+    ],
+    "faces": 10,
+    "solids": 1,
+    "valid": true,
+    "volume": 2626.1946710584652
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0334,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 3.463165590105947e-16
+  },
+  "extrude_slot_profile": {
+   "area_rel": 0.0,
+   "category": "extrusion",
+   "detail": "",
+   "freecad_area_rel": 0.0,
+   "freecad_volume_rel": 2.8024897470461553e-16,
+   "kern": {
+    "area": 590.1946710584651,
+    "volume": 811.3274122871837
+   },
+   "reference": {
+    "area": 590.1946710584651,
+    "bbox": [
+     -11.0,
+     -4.0,
+     0.0,
+     11.0,
+     4.0,
+     5.0
+    ],
+    "faces": 6,
+    "solids": 1,
+    "valid": true,
+    "volume": 811.3274122871835
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0296,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 2.8024897470461553e-16
+  },
+  "extrude_star": {
+   "area_rel": 2.5542598033600704e-14,
+   "category": "extrusion",
+   "detail": "",
+   "freecad_area_rel": 2.5542598033600704e-14,
+   "freecad_volume_rel": 8.417160405783987e-15,
+   "kern": {
+    "area": 398.3530556562786,
+    "volume": 317.40403623793287
+   },
+   "reference": {
+    "area": 398.35305565626845,
+    "bbox": [
+     -7.281152949374527,
+     -8.559508646656383,
+     0.0,
+     9.0,
+     8.559508646656381,
+     3.0
+    ],
+    "faces": 12,
+    "solids": 1,
+    "valid": true,
+    "volume": 317.40403623793554
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0286,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 8.417160405783987e-15
+  },
+  "extrude_t_profile": {
+   "area_rel": 3.424302341012531e-16,
+   "category": "extrusion",
+   "detail": "",
+   "freecad_area_rel": 3.424302341012531e-16,
+   "freecad_volume_rel": 2.9917588874109486e-16,
+   "kern": {
+    "area": 664.0000000000002,
+    "volume": 760.0000000000001
+   },
+   "reference": {
+    "area": 664.0,
+    "bbox": [
+     -10.0,
+     0.0,
+     0.0,
+     10.0,
+     16.0,
+     5.0
+    ],
+    "faces": 10,
+    "solids": 1,
+    "valid": true,
+    "volume": 759.9999999999999
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.026,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 2.9917588874109486e-16
+  },
+  "extrude_u_profile": {
+   "area_rel": 2.583791766400364e-16,
+   "category": "extrusion",
+   "detail": "",
+   "freecad_area_rel": 2.583791766400364e-16,
+   "freecad_volume_rel": 4.179663151530001e-16,
+   "kern": {
+    "area": 880.0000000000002,
+    "volume": 1088.0000000000005
+   },
+   "reference": {
+    "area": 880.0,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     18.0,
+     12.0,
+     8.0
+    ],
+    "faces": 10,
+    "solids": 1,
+    "valid": true,
+    "volume": 1088.0
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0285,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 4.179663151530001e-16
+  },
+  "fillet_box_all": {
+   "area_rel": 0.0,
+   "category": "blend",
+   "detail": "",
+   "freecad_area_rel": 0.0,
+   "freecad_volume_rel": 1.5921408270228919e-16,
+   "kern": {
+    "area": 1140.9557127312894,
+    "volume": 2856.2005519121444
+   },
+   "reference": {
+    "area": 1140.9557127312894,
+    "bbox": [
+     -4.440892098500626e-16,
+     -4.440892098500626e-16,
+     -4.440892098500626e-16,
+     20.0,
+     15.0,
+     10.0
+    ],
+    "faces": 26,
+    "solids": 1,
+    "valid": true,
+    "volume": 2856.200551912144
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0498,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 1.5921408270228919e-16
+  },
+  "fillet_box_one_edge": {
+   "area_rel": 1.7898013988666958e-16,
+   "category": "blend",
+   "detail": "",
+   "freecad_area_rel": 1.7898013988666958e-16,
+   "freecad_volume_rel": 3.07119403878695e-16,
+   "kern": {
+    "area": 1270.3849465488481,
+    "volume": 2961.3716694115415
+   },
+   "reference": {
+    "area": 1270.384946548848,
+    "bbox": [
+     0.0,
+     -4.440892098500626e-16,
+     -4.440892098500626e-16,
+     20.0,
+     15.0,
+     10.0
+    ],
+    "faces": 7,
+    "solids": 1,
+    "valid": true,
+    "volume": 2961.3716694115406
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0284,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 3.07119403878695e-16
+  },
+  "fillet_box_vertical": {
+   "area_rel": 2.6265820529331105e-16,
+   "category": "blend",
+   "detail": "",
+   "freecad_area_rel": 2.6265820529331105e-16,
+   "freecad_volume_rel": 1.29277993359001e-16,
+   "kern": {
+    "area": 1731.3274122871842,
+    "volume": 3517.5928947446205
+   },
+   "reference": {
+    "area": 1731.3274122871837,
+    "bbox": [
+     -8.881784197001252e-16,
+     -8.881784197001252e-16,
+     0.0,
+     30.0,
+     20.0,
+     6.0
+    ],
+    "faces": 10,
+    "solids": 1,
+    "valid": true,
+    "volume": 3517.59289474462
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0301,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 1.29277993359001e-16
+  },
+  "fillet_chamfer_combo": {
+   "area_rel": 3.1552187143064984e-16,
+   "category": "blend",
+   "detail": "",
+   "freecad_area_rel": 3.1552187143064984e-16,
+   "freecad_volume_rel": 1.3349284687422675e-16,
+   "kern": {
+    "area": 1441.2546072465075,
+    "volume": 3406.5297245096176
+   },
+   "reference": {
+    "area": 1441.254607246507,
+    "bbox": [
+     0.0,
+     -4.440892098500626e-16,
+     -4.440892098500626e-16,
+     24.0,
+     16.0,
+     9.0
+    ],
+    "faces": 8,
+    "solids": 1,
+    "valid": true,
+    "volume": 3406.529724509617
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0287,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 1.3349284687422675e-16
+  },
+  "fillet_cyl_top_rim": {
+   "area_rel": 0.0,
+   "category": "blend",
+   "detail": "",
+   "freecad_area_rel": 0.0,
+   "freecad_volume_rel": 4.576385041885257e-16,
+   "kern": {
+    "area": 871.4166301839026,
+    "volume": 1987.3649036276443
+   },
+   "reference": {
+    "area": 871.4166301839026,
+    "bbox": [
+     -8.0000001,
+     -8.0,
+     0.0,
+     8.0,
+     8.0000001,
+     10.0
+    ],
+    "faces": 4,
+    "solids": 1,
+    "valid": true,
+    "volume": 1987.3649036276433
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0268,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 4.576385041885257e-16
+  },
+  "fillet_l_bracket_all": {
+   "area_rel": 3.351221070546458e-16,
+   "category": "blend",
+   "detail": "",
+   "freecad_area_rel": 3.351221070546458e-16,
+   "freecad_volume_rel": 0.0,
+   "kern": {
+    "area": 1356.9601685880777,
+    "volume": 2196.4115008234617
+   },
+   "reference": {
+    "area": 1356.9601685880782,
+    "bbox": [
+     -2.220446049250313e-16,
+     -2.220446049250313e-16,
+     0.0,
+     30.0,
+     24.0,
+     6.0
+    ],
+    "faces": 14,
+    "solids": 1,
+    "valid": true,
+    "volume": 2196.4115008234617
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0344,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 0.0
+  },
+  "fillet_plate_hole_rim": {
+   "area_rel": 3.977867997341628e-16,
+   "category": "blend",
+   "detail": "",
+   "freecad_area_rel": 3.977867997341628e-16,
+   "freecad_volume_rel": 0.0,
+   "kern": {
+    "area": 1714.7905028159596,
+    "volume": 2742.9778697308393
+   },
+   "reference": {
+    "area": 1714.790502815959,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     30.0,
+     20.0,
+     5.0
+    ],
+    "faces": 8,
+    "solids": 1,
+    "valid": true,
+    "volume": 2742.9778697308393
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0286,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 0.0
+  },
+  "loft_bspline_three": {
+   "area_rel": 1.2315730174317772e-08,
+   "category": "loft",
+   "detail": "",
+   "freecad_area_rel": 4.0126271552851706e-05,
+   "freecad_volume_rel": 0.052384041894412085,
+   "kern": {
+    "area": 1386.055560782255,
+    "volume": 2975.112315834288
+   },
+   "reference": {
+    "area": 1386.1111802558764,
+    "bbox": [
+     -9.540779192998615,
+     -9.540785647895358,
+     -1.0000000355271367e-07,
+     9.556441601708645,
+     9.540778581364426,
+     18.00000010000001
+    ],
+    "faces": 3,
+    "solids": 1,
+    "valid": true,
+    "verified_area": 1386.0555778525415,
+    "verified_convergence_area": 5.999077846388936e-13,
+    "verified_convergence_volume": 1.8342057500360417e-15,
+    "verified_method": "composite Gauss per knot span, tensor on B-spline faces, boundary integral on planar and trimmed faces; n=16 (n=12 control)",
+    "verified_volume": 2975.112367045159,
+    "volume": 2827.021502985492
+   },
+   "reference_kind": "verified",
+   "seconds": 2.0402,
+   "spline": true,
+   "tol": 0.0001,
+   "verdict": "OK",
+   "volume_rel": 1.72130879647634e-08
+  },
+  "loft_bspline_wavy": {
+   "area_rel": 3.0290315982333086e-08,
+   "category": "loft",
+   "detail": "",
+   "freecad_area_rel": 5.500463927666377e-05,
+   "freecad_volume_rel": 0.021761612945692104,
+   "kern": {
+    "area": 853.9557750624592,
+    "volume": 1789.198700436602
+   },
+   "reference": {
+    "area": 853.9088061166036,
+    "bbox": [
+     -8.547562422393861,
+     -9.20000010026018,
+     -1e-07,
+     8.547021954470033,
+     6.967520353982892,
+     10.000000100000001
+    ],
+    "faces": 3,
+    "solids": 1,
+    "valid": true,
+    "verified_area": 853.9558009290503,
+    "verified_convergence_area": 1.331296509701461e-16,
+    "verified_convergence_volume": 2.5416256999197293e-15,
+    "verified_method": "composite Gauss per knot span, tensor on B-spline faces, boundary integral on planar and trimmed faces; n=16 (n=12 control)",
+    "verified_volume": 1789.198743547589,
+    "volume": 1829.000705875257
+   },
+   "reference_kind": "verified",
+   "seconds": 1.2706,
+   "spline": true,
+   "tol": 0.0001,
+   "verdict": "OK",
+   "volume_rel": 2.409513597262093e-08
+  },
+  "loft_circle_circle_smooth": {
+   "area_rel": 5.909886724613446e-13,
+   "category": "loft",
+   "detail": "",
+   "freecad_area_rel": 1.4637490339591195e-15,
+   "freecad_volume_rel": 2.3864110680396372e-09,
+   "kern": {
+    "area": 621.34606457293,
+    "volume": 1141.4453308326717
+   },
+   "reference": {
+    "area": 621.3460645729309,
+    "bbox": [
+     -7.0000001,
+     -7.0000001,
+     -1e-07,
+     7.000000100000006,
+     7.0000001,
+     10.0000001
+    ],
+    "faces": 3,
+    "solids": 1,
+    "valid": true,
+    "verified_area": 621.3460645725628,
+    "verified_convergence_area": 3.3583708929290195e-11,
+    "verified_convergence_volume": 2.1513388582398484e-14,
+    "verified_method": "composite Gauss per knot span, tensor on B-spline faces, boundary integral on planar and trimmed faces; n=16 (n=12 control)",
+    "verified_volume": 1141.4453308373852,
+    "volume": 1141.4453335566295
+   },
+   "reference_kind": "verified",
+   "seconds": 0.6103,
+   "spline": true,
+   "tol": 0.0001,
+   "verdict": "OK",
+   "volume_rel": 4.129375419565931e-12
+  },
+  "loft_circle_square_ruled": {
+   "area_rel": 1.6242928383037048e-15,
+   "category": "loft",
+   "detail": "",
+   "freecad_area_rel": 1.0370485044554547e-14,
+   "freecad_volume_rel": 8.1066699186264e-15,
+   "kern": {
+    "area": 454.94533237136267,
+    "volume": 715.2170721149686
+   },
+   "reference": {
+    "area": 454.94533237135795,
+    "bbox": [
+     -5.0000001,
+     -5.0000001,
+     -1e-07,
+     5.0000001,
+     5.0000001,
+     10.0000001
+    ],
+    "faces": 7,
+    "solids": 1,
+    "valid": true,
+    "verified_area": 454.9453323713634,
+    "verified_convergence_area": 2.4989120589287767e-16,
+    "verified_convergence_volume": 1.5895431212821105e-16,
+    "verified_method": "composite Gauss per knot span, tensor on B-spline faces, boundary integral on planar and trimmed faces; n=16 (n=12 control)",
+    "verified_volume": 715.2170721226946,
+    "volume": 715.2170721149628
+   },
+   "reference_kind": "verified",
+   "seconds": 0.2504,
+   "spline": true,
+   "tol": 0.0001,
+   "verdict": "OK",
+   "volume_rel": 1.0802376097921094e-11
+  },
+  "loft_ellipse_circle": {
+   "area_rel": 1.0185609226350211e-12,
+   "category": "loft",
+   "detail": "",
+   "freecad_area_rel": 4.449832086003046e-09,
+   "freecad_volume_rel": 1.3001351529645141e-09,
+   "kern": {
+    "area": 426.9279771304932,
+    "volume": 617.8465549519882
+   },
+   "reference": {
+    "area": 426.92797903025104,
+    "bbox": [
+     -8.0000001,
+     -4.0000001,
+     -1e-07,
+     8.0000001,
+     4.0000001,
+     10.0000001
+    ],
+    "faces": 3,
+    "solids": 1,
+    "valid": true,
+    "verified_area": 426.92797713092807,
+    "verified_convergence_area": 3.889491385148143e-11,
+    "verified_convergence_volume": 1.1040298286528259e-15,
+    "verified_method": "composite Gauss per knot span, tensor on B-spline faces, boundary integral on planar and trimmed faces; n=48 (n=40 control)",
+    "verified_volume": 617.8465550718345,
+    "volume": 617.8465541487042
+   },
+   "reference_kind": "verified",
+   "seconds": 0.6739,
+   "spline": true,
+   "tol": 0.0001,
+   "verdict": "OK",
+   "volume_rel": 1.9397417678990122e-10
+  },
+  "loft_hex_hex_twisted": {
+   "area_rel": 9.102107993113731e-15,
+   "category": "loft",
+   "detail": "",
+   "freecad_area_rel": 8.798704393343277e-15,
+   "freecad_volume_rel": 1.2463561923680021e-14,
+   "kern": {
+    "area": 749.4099464055511,
+    "volume": 1459.4458748504815
+   },
+   "reference": {
+    "area": 749.4099464055577,
+    "bbox": [
+     -7.0000001,
+     -7.0000001,
+     -1e-07,
+     7.0000001,
+     7.0000001,
+     12.0000001
+    ],
+    "faces": 8,
+    "solids": 1,
+    "valid": true,
+    "verified_area": 749.4099464055579,
+    "verified_convergence_area": 4.551053996556866e-16,
+    "verified_convergence_volume": 3.115890480920015e-16,
+    "verified_method": "composite Gauss per knot span, tensor on B-spline faces, boundary integral on planar and trimmed faces; n=16 (n=12 control)",
+    "verified_volume": 1459.445874850495,
+    "volume": 1459.4458748504996
+   },
+   "reference_kind": "verified",
+   "seconds": 0.1842,
+   "spline": true,
+   "tol": 0.0001,
+   "verdict": "OK",
+   "volume_rel": 9.347671442760045e-15
+  },
+  "loft_square_rect_ruled": {
+   "area_rel": 3.558066836932552e-16,
+   "category": "loft",
+   "detail": "",
+   "freecad_area_rel": 3.558066836932552e-16,
+   "freecad_volume_rel": 4.3391922794509933e-16,
+   "kern": {
+    "area": 639.0371116222575,
+    "volume": 1047.9999999999995
+   },
+   "reference": {
+    "area": 639.0371116222577,
+    "bbox": [
+     -1e-07,
+     -1e-07,
+     -1e-07,
+     14.0000001,
+     10.0000001,
+     12.0000001
+    ],
+    "faces": 6,
+    "solids": 1,
+    "valid": true,
+    "verified_area": 639.0371116222577,
+    "verified_convergence_area": 1.779033418466276e-16,
+    "verified_convergence_volume": 2.1695961397254972e-16,
+    "verified_method": "composite Gauss per knot span, tensor on B-spline faces, boundary integral on planar and trimmed faces; n=16 (n=12 control)",
+    "verified_volume": 1047.9999999999998,
+    "volume": 1048.0
+   },
+   "reference_kind": "verified",
+   "seconds": 0.1217,
+   "spline": true,
+   "tol": 0.0001,
+   "verdict": "OK",
+   "volume_rel": 2.1695961397254972e-16
+  },
+  "loft_three_circles": {
+   "area_rel": 5.951660439210056e-16,
+   "category": "loft",
+   "detail": "",
+   "freecad_area_rel": 1.236457456245737e-13,
+   "freecad_volume_rel": 6.18141192510812e-11,
+   "kern": {
+    "area": 764.0680370313951,
+    "volume": 1339.2266727757817
+   },
+   "reference": {
+    "area": 764.0680370314896,
+    "bbox": [
+     -8.00000009893988,
+     -8.00000008809734,
+     -1.0000000532907051e-07,
+     8.000000100000078,
+     8.000000088097343,
+     16.000000100000083
+    ],
+    "faces": 3,
+    "solids": 1,
+    "valid": true,
+    "verified_area": 764.0680370313955,
+    "verified_convergence_area": 2.0036264868600655e-12,
+    "verified_convergence_volume": 3.3955965792102996e-16,
+    "verified_method": "composite Gauss per knot span, tensor on B-spline faces, boundary integral on planar and trimmed faces; n=24 (n=16 control)",
+    "verified_volume": 1339.2266727757833,
+    "volume": 1339.2266726929986
+   },
+   "reference_kind": "verified",
+   "seconds": 0.2544,
+   "spline": true,
+   "tol": 0.0001,
+   "verdict": "OK",
+   "volume_rel": 1.188458802723605e-15
+  },
+  "pattern_grid_holes": {
+   "area_rel": 1.7742102283156834e-16,
+   "category": "pattern",
+   "detail": "",
+   "freecad_area_rel": 1.7742102283156834e-16,
+   "freecad_volume_rel": 3.7805003111443316e-16,
+   "kern": {
+    "area": 5126.194671058468,
+    "volume": 9623.00888156923
+   },
+   "reference": {
+    "area": 5126.194671058467,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     50.0,
+     40.0,
+     5.0
+    ],
+    "faces": 12,
+    "solids": 1,
+    "valid": true,
+    "volume": 9623.008881569227
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.071,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 3.7805003111443316e-16
+  },
+  "pattern_linear_holes": {
+   "area_rel": 0.0,
+   "category": "pattern",
+   "detail": "",
+   "freecad_area_rel": 0.0,
+   "freecad_volume_rel": 2.2638120334391592e-16,
+   "kern": {
+    "area": 5149.288482898584,
+    "volume": 8035.072597359011
+   },
+   "reference": {
+    "area": 5149.288482898584,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     70.0,
+     30.0,
+     4.0
+    ],
+    "faces": 12,
+    "solids": 1,
+    "valid": true,
+    "volume": 8035.072597359009
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0354,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 2.2638120334391592e-16
+  },
+  "pattern_linear_ribs": {
+   "area_rel": 0.0,
+   "category": "pattern",
+   "detail": "",
+   "freecad_area_rel": 0.0,
+   "freecad_volume_rel": 1.5627056731493614e-16,
+   "kern": {
+    "area": 3896.0,
+    "volume": 5820.000000000001
+   },
+   "reference": {
+    "area": 3896.0,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     60.0,
+     22.0,
+     7.0
+    ],
+    "faces": 31,
+    "solids": 1,
+    "valid": true,
+    "volume": 5820.0
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0308,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 1.5627056731493614e-16
+  },
+  "pattern_mirrored_lugs": {
+   "area_rel": 7.745182138841677e-16,
+   "category": "pattern",
+   "detail": "",
+   "freecad_area_rel": 7.745182138841677e-16,
+   "freecad_volume_rel": 3.0601526752681486e-15,
+   "kern": {
+    "area": 3522.814643229085,
+    "volume": 8321.758536903864
+   },
+   "reference": {
+    "area": 3522.814643229088,
+    "bbox": [
+     -7.0,
+     0.0,
+     0.0,
+     47.0,
+     24.0,
+     8.0
+    ],
+    "faces": 28,
+    "solids": 1,
+    "valid": true,
+    "volume": 8321.75853690389
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0375,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 3.0601526752681486e-15
+  },
+  "pattern_polar_bosses": {
+   "area_rel": 1.5584687500328445e-16,
+   "category": "pattern",
+   "detail": "",
+   "freecad_area_rel": 1.5584687500328445e-16,
+   "freecad_volume_rel": 9.863081050902879e-16,
+   "kern": {
+    "area": 2917.9112566542017,
+    "volume": 5532.721654090054
+   },
+   "reference": {
+    "area": 2917.911256654202,
+    "bbox": [
+     -18.0,
+     -18.0,
+     0.0,
+     18.0,
+     18.0,
+     8.0
+    ],
+    "faces": 21,
+    "solids": 1,
+    "valid": true,
+    "volume": 5532.721654090059
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0326,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 9.863081050902879e-16
+  },
+  "pattern_polar_holes": {
+   "area_rel": 2.478605779161826e-16,
+   "category": "pattern",
+   "detail": "",
+   "freecad_area_rel": 2.478605779161826e-16,
+   "freecad_volume_rel": 3.9334396060611607e-16,
+   "kern": {
+    "area": 3669.3802193928814,
+    "volume": 6936.636579126266
+   },
+   "reference": {
+    "area": 3669.3802193928805,
+    "bbox": [
+     -20.0,
+     -20.0,
+     0.0,
+     20.0,
+     20.0,
+     6.0
+    ],
+    "faces": 11,
+    "solids": 1,
+    "valid": true,
+    "volume": 6936.636579126263
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0335,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 3.9334396060611607e-16
+  },
+  "pattern_staggered_holes": {
+   "area_rel": 4.3582557954257854e-16,
+   "category": "pattern",
+   "detail": "",
+   "freecad_area_rel": 4.3582557954257854e-16,
+   "freecad_volume_rel": 2.8119979468446284e-16,
+   "kern": {
+    "area": 4173.663706143592,
+    "volume": 6468.6725877128165
+   },
+   "reference": {
+    "area": 4173.66370614359,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     56.0,
+     30.0,
+     4.0
+    ],
+    "faces": 11,
+    "solids": 1,
+    "valid": true,
+    "volume": 6468.672587712815
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0341,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 2.8119979468446284e-16
+  },
+  "prim_box_large": {
+   "area_rel": 2.3025182323365273e-16,
+   "category": "primitive",
+   "detail": "",
+   "freecad_area_rel": 2.3025182323365273e-16,
+   "freecad_volume_rel": 1.2126596023639044e-16,
+   "kern": {
+    "area": 15800.000000000004,
+    "volume": 120000.00000000001
+   },
+   "reference": {
+    "area": 15800.0,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     80.0,
+     50.0,
+     30.0
+    ],
+    "faces": 6,
+    "solids": 1,
+    "valid": true,
+    "volume": 120000.0
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0284,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 1.2126596023639044e-16
+  },
+  "prim_box_plain": {
+   "area_rel": 2.2920733411616134e-16,
+   "category": "primitive",
+   "detail": "",
+   "freecad_area_rel": 2.2920733411616134e-16,
+   "freecad_volume_rel": 2.3684757858670006e-16,
+   "kern": {
+    "area": 992.0000000000002,
+    "volume": 1920.0000000000005
+   },
+   "reference": {
+    "area": 992.0,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     12.0,
+     8.0
+    ],
+    "faces": 6,
+    "solids": 1,
+    "valid": true,
+    "volume": 1920.0
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0269,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 2.3684757858670006e-16
+  },
+  "prim_box_slender": {
+   "area_rel": 3.9750642560005605e-16,
+   "category": "primitive",
+   "detail": "",
+   "freecad_area_rel": 3.9750642560005605e-16,
+   "freecad_volume_rel": 0.0,
+   "kern": {
+    "area": 286.0000000000001,
+    "volume": 120.0
+   },
+   "reference": {
+    "area": 286.0,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     40.0,
+     2.0,
+     1.5
+    ],
+    "faces": 6,
+    "solids": 1,
+    "valid": true,
+    "volume": 120.0
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0275,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 0.0
+  },
+  "prim_box_tilted": {
+   "area_rel": 2.3226343190437685e-14,
+   "category": "primitive",
+   "detail": "",
+   "freecad_area_rel": 2.3226343190437685e-14,
+   "freecad_volume_rel": 6.063298011819522e-14,
+   "kern": {
+    "area": 558.000000000013,
+    "volume": 810.0000000000491
+   },
+   "reference": {
+    "area": 558.0,
+    "bbox": [
+     3.0,
+     -4.121320343559642,
+     -4.303300858899106,
+     19.719396554912958,
+     7.401923788646684,
+     9.378132938046097
+    ],
+    "faces": 6,
+    "solids": 1,
+    "valid": true,
+    "volume": 810.0
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0249,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 6.063298011819522e-14
+  },
+  "prim_cone_apex": {
+   "area_rel": 6.654534160090301e-13,
+   "category": "primitive",
+   "detail": "",
+   "freecad_area_rel": 6.654534160090301e-13,
+   "freecad_volume_rel": 1.0576844281160414e-12,
+   "kern": {
+    "area": 417.6212310658634,
+    "volume": 565.4866776467609
+   },
+   "reference": {
+    "area": 417.6212310655855,
+    "bbox": [
+     -6.0,
+     -6.0,
+     0.0,
+     6.0,
+     6.0,
+     14.999999999999998
+    ],
+    "faces": 2,
+    "solids": 1,
+    "valid": true,
+    "volume": 565.4866776461628
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0256,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 1.0576844281160414e-12
+  },
+  "prim_cone_frustum": {
+   "area_rel": 1.0638497304911716e-13,
+   "category": "primitive",
+   "detail": "",
+   "freecad_area_rel": 1.0638497304911716e-13,
+   "freecad_volume_rel": 3.5254973128964686e-13,
+   "kern": {
+    "area": 678.584013175323,
+    "volume": 1218.9379495924095
+   },
+   "reference": {
+    "area": 678.5840131753952,
+    "bbox": [
+     -8.0,
+     -8.0,
+     0.0,
+     8.0,
+     8.0,
+     12.0
+    ],
+    "faces": 3,
+    "solids": 1,
+    "valid": true,
+    "volume": 1218.9379495928392
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0257,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 3.5254973128964686e-13
+  },
+  "prim_cone_tilted": {
+   "area_rel": 2.3556127976015255e-15,
+   "category": "primitive",
+   "detail": "",
+   "freecad_area_rel": 2.3556127976015255e-15,
+   "freecad_volume_rel": 1.7240441917527532e-13,
+   "kern": {
+    "area": 482.62107353709285,
+    "volume": 701.6223593015995
+   },
+   "reference": {
+    "area": 482.6210735370917,
+    "bbox": [
+     -8.971323526218718,
+     -3.398417519648077,
+     -1.9087628877325122,
+     4.971323526218718,
+     9.398417519648078,
+     10.926835332225679
+    ],
+    "faces": 3,
+    "solids": 1,
+    "valid": true,
+    "volume": 701.6223593017205
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0291,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 1.7240441917527532e-13
+  },
+  "prim_cone_wide": {
+   "area_rel": 7.788734350427454e-14,
+   "category": "primitive",
+   "detail": "",
+   "freecad_area_rel": 7.788734350427454e-14,
+   "freecad_volume_rel": 1.1941922644001685e-13,
+   "kern": {
+    "area": 1007.1458917276318,
+    "volume": 1319.4689145078705
+   },
+   "reference": {
+    "area": 1007.1458917277103,
+    "bbox": [
+     -12.0,
+     -12.0,
+     0.0,
+     12.0,
+     12.0,
+     4.999999999999999
+    ],
+    "faces": 3,
+    "solids": 1,
+    "valid": true,
+    "volume": 1319.468914507713
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0246,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 1.1941922644001685e-13
+  },
+  "prim_cylinder_disc": {
+   "area_rel": 1.4191233088534382e-16,
+   "category": "primitive",
+   "detail": "",
+   "freecad_area_rel": 1.4191233088534382e-16,
+   "freecad_volume_rel": 0.0,
+   "kern": {
+    "area": 1602.212253330795,
+    "volume": 1413.716694115407
+   },
+   "reference": {
+    "area": 1602.2122533307947,
+    "bbox": [
+     -15.0,
+     -15.0,
+     0.0,
+     15.0,
+     15.0,
+     2.0
+    ],
+    "faces": 3,
+    "solids": 1,
+    "valid": true,
+    "volume": 1413.716694115407
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0261,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 0.0
+  },
+  "prim_cylinder_oblique": {
+   "area_rel": 1.4135798584282299e-14,
+   "category": "primitive",
+   "detail": "",
+   "freecad_area_rel": 1.4135798584282299e-14,
+   "freecad_volume_rel": 6.219751377084213e-15,
+   "kern": {
+    "area": 603.1857894892487,
+    "volume": 1005.3096491487397
+   },
+   "reference": {
+    "area": 603.1857894892402,
+    "bbox": [
+     -2.9814239699997196,
+     -2.981423969999719,
+     -3.771236166328254,
+     16.314757303333053,
+     16.314757303333053,
+     10.43790283299492
+    ],
+    "faces": 3,
+    "solids": 1,
+    "valid": true,
+    "volume": 1005.3096491487335
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0252,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 6.219751377084213e-15
+  },
+  "prim_cylinder_tilted": {
+   "area_rel": 4.523455546970335e-16,
+   "category": "primitive",
+   "detail": "",
+   "freecad_area_rel": 4.523455546970335e-16,
+   "freecad_volume_rel": 1.4360176339588365e-16,
+   "kern": {
+    "area": 753.9822368615507,
+    "volume": 1583.362697409256
+   },
+   "reference": {
+    "area": 753.9822368615504,
+    "bbox": [
+     -3.4378467222198994,
+     -9.0,
+     -1.5357095704441965,
+     13.354502386589692,
+     3.0,
+     16.224018588957296
+    ],
+    "faces": 3,
+    "solids": 1,
+    "valid": true,
+    "volume": 1583.3626974092558
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0306,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 1.4360176339588365e-16
+  },
+  "prim_cylinder_vertical": {
+   "area_rel": 1.5733758424244644e-16,
+   "category": "primitive",
+   "detail": "",
+   "freecad_area_rel": 1.5733758424244644e-16,
+   "freecad_volume_rel": 0.0,
+   "kern": {
+    "area": 722.5663103256525,
+    "volume": 1413.716694115407
+   },
+   "reference": {
+    "area": 722.5663103256524,
+    "bbox": [
+     -5.0,
+     -5.0,
+     0.0,
+     5.0,
+     5.0,
+     18.0
+    ],
+    "faces": 3,
+    "solids": 1,
+    "valid": true,
+    "volume": 1413.716694115407
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0308,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 0.0
+  },
+  "prim_cylinder_wide": {
+   "area_rel": 6.293503369697857e-16,
+   "category": "primitive",
+   "detail": "",
+   "freecad_area_rel": 6.293503369697857e-16,
+   "freecad_volume_rel": 0.0,
+   "kern": {
+    "area": 2890.265241302608,
+    "volume": 3769.9111843077512
+   },
+   "reference": {
+    "area": 2890.26524130261,
+    "bbox": [
+     -20.0,
+     -20.0,
+     0.0,
+     20.0,
+     20.0,
+     3.0
+    ],
+    "faces": 3,
+    "solids": 1,
+    "valid": true,
+    "volume": 3769.9111843077512
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0293,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 0.0
+  },
+  "prim_sphere_big": {
+   "area_rel": 0.0,
+   "category": "primitive",
+   "detail": "",
+   "freecad_area_rel": 0.0,
+   "freecad_volume_rel": 4.3425173250915206e-16,
+   "kern": {
+    "area": 5026.548245743669,
+    "volume": 33510.32163829112
+   },
+   "reference": {
+    "area": 5026.548245743669,
+    "bbox": [
+     -20.0,
+     -20.0,
+     -20.0,
+     20.0,
+     20.0,
+     20.0
+    ],
+    "faces": 1,
+    "solids": 1,
+    "valid": true,
+    "volume": 33510.321638291134
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0263,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 4.3425173250915206e-16
+  },
+  "prim_sphere_center": {
+   "area_rel": 0.0,
+   "category": "primitive",
+   "detail": "",
+   "freecad_area_rel": 0.0,
+   "freecad_volume_rel": 3.165100091174578e-16,
+   "kern": {
+    "area": 615.7521601035994,
+    "volume": 1436.7550402417316
+   },
+   "reference": {
+    "area": 615.7521601035994,
+    "bbox": [
+     -7.0,
+     -7.0,
+     -7.0,
+     7.0,
+     7.0,
+     7.0
+    ],
+    "faces": 1,
+    "solids": 1,
+    "valid": true,
+    "volume": 1436.755040241732
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0263,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 3.165100091174578e-16
+  },
+  "prim_sphere_offset": {
+   "area_rel": 0.0,
+   "category": "primitive",
+   "detail": "",
+   "freecad_area_rel": 0.0,
+   "freecad_volume_rel": 4.3425173250915206e-16,
+   "kern": {
+    "area": 314.1592653589793,
+    "volume": 523.5987755982987
+   },
+   "reference": {
+    "area": 314.1592653589793,
+    "bbox": [
+     -9.0,
+     1.0,
+     -2.0,
+     1.0,
+     11.0,
+     8.0
+    ],
+    "faces": 1,
+    "solids": 1,
+    "valid": true,
+    "volume": 523.598775598299
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0278,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 4.3425173250915206e-16
+  },
+  "prim_torus_fat": {
+   "area_rel": 1.9198141604180852e-16,
+   "category": "primitive",
+   "detail": "",
+   "freecad_area_rel": 1.9198141604180852e-16,
+   "freecad_volume_rel": 6.143405313337873e-16,
+   "kern": {
+    "area": 592.1762640653614,
+    "volume": 740.2203300817014
+   },
+   "reference": {
+    "area": 592.1762640653615,
+    "bbox": [
+     -8.5000001,
+     -8.5000001,
+     -2.5000001,
+     8.5000001,
+     8.5000001,
+     2.5000001
+    ],
+    "faces": 1,
+    "solids": 1,
+    "valid": true,
+    "volume": 740.2203300817018
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0279,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 6.143405313337873e-16
+  },
+  "prim_torus_horizontal": {
+   "area_rel": 1.5358513283344682e-15,
+   "category": "primitive",
+   "detail": "",
+   "freecad_area_rel": 1.5358513283344682e-15,
+   "freecad_volume_rel": 5.119504427781561e-16,
+   "kern": {
+    "area": 1184.3525281307247,
+    "volume": 1776.5287921960853
+   },
+   "reference": {
+    "area": 1184.352528130723,
+    "bbox": [
+     -13.0000001,
+     -13.0000001,
+     -3.0000001,
+     13.0000001,
+     13.0000001,
+     3.0000001
+    ],
+    "faces": 1,
+    "solids": 1,
+    "valid": true,
+    "volume": 1776.5287921960844
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0291,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 5.119504427781561e-16
+  },
+  "prim_torus_thin": {
+   "area_rel": 4.799535401045214e-16,
+   "category": "primitive",
+   "detail": "",
+   "freecad_area_rel": 4.799535401045214e-16,
+   "freecad_volume_rel": 2.399767700522607e-16,
+   "kern": {
+    "area": 473.74101125228884,
+    "volume": 236.8705056261446
+   },
+   "reference": {
+    "area": 473.74101125228907,
+    "bbox": [
+     -13.0000001,
+     -13.0000001,
+     -1.0000001,
+     13.0000001,
+     13.0000001,
+     1.0000001
+    ],
+    "faces": 1,
+    "solids": 1,
+    "valid": true,
+    "volume": 236.87050562614453
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0262,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 2.399767700522607e-16
+  },
+  "prim_torus_tilted": {
+   "area_rel": 1.7998257753919546e-16,
+   "category": "primitive",
+   "detail": "",
+   "freecad_area_rel": 1.7998257753919546e-16,
+   "freecad_volume_rel": 8.999128876959778e-16,
+   "kern": {
+    "area": 631.6546816697191,
+    "volume": 631.6546816697193
+   },
+   "reference": {
+    "area": 631.654681669719,
+    "bbox": [
+     -7.867002041832923,
+     -7.732330209176943,
+     -3.58861159080837,
+     9.867002041832922,
+     11.732330209176943,
+     9.588611590808368
+    ],
+    "faces": 1,
+    "solids": 1,
+    "valid": true,
+    "volume": 631.6546816697187
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.027,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 8.999128876959778e-16
+  },
+  "revolve_arc_handle": {
+   "area_rel": 7.634016281562635e-15,
+   "category": "revolution",
+   "detail": "",
+   "freecad_area_rel": 7.634016281562635e-15,
+   "freecad_volume_rel": 2.1319262140995228e-14,
+   "kern": {
+    "area": 1548.782539487586,
+    "volume": 4650.016583014043
+   },
+   "reference": {
+    "area": 1548.7825394875742,
+    "bbox": [
+     -13.0000001,
+     -13.0000001,
+     -8.881784197001252e-16,
+     13.0,
+     13.0000001,
+     10.000000000000002
+    ],
+    "faces": 3,
+    "solids": 1,
+    "valid": true,
+    "volume": 4650.016583013944
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0317,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 2.1319262140995228e-14
+  },
+  "revolve_double_cone": {
+   "area_rel": 1.9526970763439253e-16,
+   "category": "revolution",
+   "detail": "",
+   "freecad_area_rel": 1.9526970763439253e-16,
+   "freecad_volume_rel": 2.736858141307681e-13,
+   "kern": {
+    "area": 582.2041682700434,
+    "volume": 848.230016469012
+   },
+   "reference": {
+    "area": 582.2041682700433,
+    "bbox": [
+     -9.0,
+     -9.0,
+     0.0,
+     9.0,
+     9.0,
+     10.0
+    ],
+    "faces": 2,
+    "solids": 1,
+    "valid": true,
+    "volume": 848.2300164692441
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0279,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 2.736858141307681e-13
+  },
+  "revolve_flange": {
+   "area_rel": 2.1508258172815856e-16,
+   "category": "revolution",
+   "detail": "",
+   "freecad_area_rel": 2.1508258172815856e-16,
+   "freecad_volume_rel": 1.515712853435086e-16,
+   "kern": {
+    "area": 4228.583711731862,
+    "volume": 6000.441968356504
+   },
+   "reference": {
+    "area": 4228.5837117318615,
+    "bbox": [
+     -18.0,
+     -18.0,
+     0.0,
+     18.0,
+     18.0,
+     10.0
+    ],
+    "faces": 8,
+    "solids": 1,
+    "valid": true,
+    "volume": 6000.441968356505
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.033,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 1.515712853435086e-16
+  },
+  "revolve_funnel": {
+   "area_rel": 2.2454316386940097e-13,
+   "category": "revolution",
+   "detail": "",
+   "freecad_area_rel": 2.2454316386940097e-13,
+   "freecad_volume_rel": 2.7507975826691896e-13,
+   "kern": {
+    "area": 1833.8288244093771,
+    "volume": 4519.704630965758
+   },
+   "reference": {
+    "area": 1833.8288244089654,
+    "bbox": [
+     -14.0,
+     -14.0,
+     0.0,
+     14.0,
+     14.0,
+     17.0
+    ],
+    "faces": 6,
+    "solids": 1,
+    "valid": true,
+    "volume": 4519.704630964515
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0332,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 2.7507975826691896e-13
+  },
+  "revolve_half_180": {
+   "area_rel": 3.4885576699257236e-16,
+   "category": "revolution",
+   "detail": "",
+   "freecad_area_rel": 3.4885576699257236e-16,
+   "freecad_volume_rel": 2.5848317411259053e-16,
+   "kern": {
+    "area": 651.7698629533422,
+    "volume": 879.6459430051425
+   },
+   "reference": {
+    "area": 651.7698629533425,
+    "bbox": [
+     -11.0,
+     0.0,
+     0.0,
+     11.0,
+     11.0,
+     5.0
+    ],
+    "faces": 6,
+    "solids": 1,
+    "valid": true,
+    "volume": 879.6459430051423
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0423,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 2.5848317411259053e-16
+  },
+  "revolve_half_round_ring": {
+   "area_rel": 0.0,
+   "category": "revolution",
+   "detail": "",
+   "freecad_area_rel": 0.0,
+   "freecad_volume_rel": 4.54128949133568e-16,
+   "kern": {
+    "area": 1082.2647180253691,
+    "volume": 1001.361731627275
+   },
+   "reference": {
+    "area": 1082.2647180253691,
+    "bbox": [
+     -13.0000001,
+     -13.0000001,
+     0.0,
+     13.0000001,
+     13.0000001,
+     6.0
+    ],
+    "faces": 2,
+    "solids": 1,
+    "valid": true,
+    "volume": 1001.3617316272746
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0327,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 4.54128949133568e-16
+  },
+  "revolve_o_ring_groove": {
+   "area_rel": 3.3411016791364674e-14,
+   "category": "revolution",
+   "detail": "",
+   "freecad_area_rel": 3.3411016791364674e-14,
+   "freecad_volume_rel": 1.1664754536761013e-14,
+   "kern": {
+    "area": 1919.1088040026793,
+    "volume": 4366.290189714265
+   },
+   "reference": {
+    "area": 1919.1088040027435,
+    "bbox": [
+     -10.0,
+     -10.0,
+     0.0,
+     10.0,
+     10.0,
+     16.0
+    ],
+    "faces": 9,
+    "solids": 1,
+    "valid": true,
+    "volume": 4366.290189714214
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0323,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 1.1664754536761013e-14
+  },
+  "revolve_quarter_90": {
+   "area_rel": 0.0,
+   "category": "revolution",
+   "detail": "",
+   "freecad_area_rel": 0.0,
+   "freecad_volume_rel": 0.0,
+   "kern": {
+    "area": 429.59289474462014,
+    "volume": 603.1857894892403
+   },
+   "reference": {
+    "area": 429.59289474462014,
+    "bbox": [
+     1.2246467991473532e-16,
+     0.0,
+     0.0,
+     10.0,
+     10.0,
+     8.0
+    ],
+    "faces": 6,
+    "solids": 1,
+    "valid": true,
+    "volume": 603.1857894892403
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.055,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 0.0
+  },
+  "revolve_spline_profile": {
+   "area_rel": 1.3603126750317722e-16,
+   "category": "revolution",
+   "detail": "",
+   "freecad_area_rel": 1.8493240347020224e-05,
+   "freecad_volume_rel": 1.9332316677571722e-05,
+   "kern": {
+    "area": 1671.4809735777947,
+    "volume": 4737.4883796328095
+   },
+   "reference": {
+    "area": 1671.4500630500506,
+    "bbox": [
+     -12.021909110964364,
+     -12.021909110964364,
+     -1e-07,
+     12.021909110964364,
+     12.021909110964364,
+     18.00000009999999
+    ],
+    "faces": 3,
+    "solids": 1,
+    "valid": true,
+    "verified_area": 1671.4809735777944,
+    "verified_convergence_area": 9.658219992725582e-15,
+    "verified_convergence_volume": 7.679129774189926e-16,
+    "verified_method": "composite Gauss per knot span, tensor on B-spline faces, boundary integral on planar and trimmed faces; n=16 (n=12 control)",
+    "verified_volume": 4737.488379632814,
+    "volume": 4737.3967947777455
+   },
+   "reference_kind": "verified",
+   "seconds": 0.8225,
+   "spline": true,
+   "tol": 0.0001,
+   "verdict": "OK",
+   "volume_rel": 9.598912217737408e-16
+  },
+  "revolve_stepped_profile": {
+   "area_rel": 3.066749523369719e-16,
+   "category": "revolution",
+   "detail": "",
+   "freecad_area_rel": 3.066749523369719e-16,
+   "freecad_volume_rel": 4.232473026404992e-16,
+   "kern": {
+    "area": 741.4158662471909,
+    "volume": 1074.4246875277097
+   },
+   "reference": {
+    "area": 741.4158662471912,
+    "bbox": [
+     -8.0,
+     -8.0,
+     0.0,
+     8.0,
+     8.0,
+     9.0
+    ],
+    "faces": 5,
+    "solids": 1,
+    "valid": true,
+    "volume": 1074.4246875277092
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0309,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 4.232473026404992e-16
+  },
+  "revolve_vpulley": {
+   "area_rel": 1.1465610516557163e-13,
+   "category": "revolution",
+   "detail": "",
+   "freecad_area_rel": 1.1465610516557163e-13,
+   "freecad_volume_rel": 3.493471167843485e-14,
+   "kern": {
+    "area": 1419.8943124945558,
+    "volume": 3085.0439858252844
+   },
+   "reference": {
+    "area": 1419.894312494393,
+    "bbox": [
+     -10.0,
+     -10.0,
+     0.0,
+     10.0,
+     10.0,
+     12.0
+    ],
+    "faces": 7,
+    "solids": 1,
+    "valid": true,
+    "volume": 3085.0439858251766
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0419,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 3.493471167843485e-14
+  },
+  "shell_box_open_bottom": {
+   "area_rel": 4.306319610667274e-16,
+   "category": "shell",
+   "detail": "",
+   "freecad_area_rel": 4.306319610667274e-16,
+   "freecad_volume_rel": 2.329648313967541e-16,
+   "kern": {
+    "area": 2112.000000000001,
+    "volume": 1952.0000000000007
+   },
+   "reference": {
+    "area": 2112.0,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     10.0
+    ],
+    "faces": 11,
+    "solids": 1,
+    "valid": true,
+    "volume": 1952.0000000000002
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0686,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 2.329648313967541e-16
+  },
+  "shell_box_open_top": {
+   "area_rel": 2.0879125385053449e-16,
+   "category": "shell",
+   "detail": "",
+   "freecad_area_rel": 2.0879125385053449e-16,
+   "freecad_volume_rel": 1.4731044732311763e-16,
+   "kern": {
+    "area": 2178.0000000000005,
+    "volume": 1543.5000000000002
+   },
+   "reference": {
+    "area": 2178.0,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     10.0
+    ],
+    "faces": 11,
+    "solids": 1,
+    "valid": true,
+    "volume": 1543.5
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0279,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 1.4731044732311763e-16
+  },
+  "shell_box_side_open": {
+   "area_rel": 1.901117687652442e-16,
+   "category": "shell",
+   "detail": "",
+   "freecad_area_rel": 1.901117687652442e-16,
+   "freecad_volume_rel": 1.0007644165635216e-15,
+   "kern": {
+    "area": 2392.0000000000005,
+    "volume": 2272.000000000002
+   },
+   "reference": {
+    "area": 2392.0,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     10.0
+    ],
+    "faces": 11,
+    "solids": 1,
+    "valid": true,
+    "volume": 2271.9999999999995
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0292,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 1.0007644165635216e-15
+  },
+  "shell_cone_open_top": {
+   "area_rel": 7.840258017333599e-14,
+   "category": "shell",
+   "detail": "",
+   "freecad_area_rel": 7.840258017333599e-14,
+   "freecad_volume_rel": 5.006733403772333e-14,
+   "kern": {
+    "area": 1542.8420221421275,
+    "volume": 903.7301922069428
+   },
+   "reference": {
+    "area": 1542.8420221422484,
+    "bbox": [
+     -10.0,
+     -10.0,
+     0.0,
+     10.0,
+     10.0,
+     12.000000000000004
+    ],
+    "faces": 5,
+    "solids": 1,
+    "valid": true,
+    "volume": 903.730192206988
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0298,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 5.006733403772333e-14
+  },
+  "shell_cyl_open_bottom": {
+   "area_rel": 0.0,
+   "category": "shell",
+   "detail": "",
+   "freecad_area_rel": 0.0,
+   "freecad_volume_rel": 1.0078369190812938e-15,
+   "kern": {
+    "area": 1889.6679811342606,
+    "volume": 1353.6337346155026
+   },
+   "reference": {
+    "area": 1889.6679811342606,
+    "bbox": [
+     -9.0,
+     -9.0,
+     0.0,
+     9.0,
+     9.0,
+     14.0
+    ],
+    "faces": 5,
+    "solids": 1,
+    "valid": true,
+    "volume": 1353.6337346155012
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0287,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 1.0078369190812938e-15
+  },
+  "shell_cyl_open_top": {
+   "area_rel": 3.7769230920561175e-16,
+   "category": "shell",
+   "detail": "",
+   "freecad_area_rel": 3.7769230920561175e-16,
+   "freecad_volume_rel": 7.861538493037374e-16,
+   "kern": {
+    "area": 2408.030768976576,
+    "volume": 1735.3372420266642
+   },
+   "reference": {
+    "area": 2408.030768976577,
+    "bbox": [
+     -10.0,
+     -10.0,
+     0.0,
+     10.0,
+     10.0,
+     16.0
+    ],
+    "faces": 5,
+    "solids": 1,
+    "valid": true,
+    "volume": 1735.3372420266628
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0261,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 7.861538493037374e-16
+  },
+  "sweep_circle_arc90": {
+   "area_rel": 0.0,
+   "category": "sweep",
+   "detail": "",
+   "freecad_area_rel": 0.0,
+   "freecad_volume_rel": 1.1998838502613033e-16,
+   "kern": {
+    "area": 262.00324685486294,
+    "volume": 236.87050562614462
+   },
+   "reference": {
+    "area": 262.00324685486294,
+    "bbox": [
+     -1e-07,
+     -1e-07,
+     -2.0000001,
+     14.0000001,
+     14.0000001,
+     2.0000001
+    ],
+    "faces": 3,
+    "solids": 1,
+    "valid": true,
+    "volume": 236.8705056261446
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0302,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 1.1998838502613033e-16
+  },
+  "sweep_circle_spline": {
+   "area_rel": 5.242570343883285e-14,
+   "category": "sweep",
+   "detail": "",
+   "freecad_area_rel": 1.18204336985144e-09,
+   "freecad_volume_rel": 1.168887857758749e-07,
+   "kern": {
+    "area": 440.2120819306385,
+    "volume": 377.869105750744
+   },
+   "reference": {
+    "area": 440.2120814102887,
+    "bbox": [
+     -1.3125127552933975,
+     -4.2828942268232755,
+     -2.382427850510552,
+     31.609704510513062,
+     5.296034661661732,
+     10.771811840144856
+    ],
+    "faces": 3,
+    "solids": 1,
+    "valid": true,
+    "verified_area": 440.21208193066155,
+    "verified_convergence_area": 4.002947799516794e-15,
+    "verified_convergence_volume": 2.0217994481745923e-13,
+    "verified_method": "composite Gauss per knot span, tensor on B-spline faces, boundary integral on planar and trimmed faces; n=24 (n=16 control)",
+    "verified_volume": 377.86910575083243,
+    "volume": 377.8690615820882
+   },
+   "reference_kind": "verified",
+   "seconds": 0.6865,
+   "spline": true,
+   "tol": 0.0001,
+   "verdict": "OK",
+   "volume_rel": 2.340714242083085e-13
+  },
+  "sweep_circle_straight": {
+   "area_rel": 2.954093418429606e-16,
+   "category": "sweep",
+   "detail": "",
+   "freecad_area_rel": 2.954093418429606e-16,
+   "freecad_volume_rel": 0.0,
+   "kern": {
+    "area": 384.8451000647496,
+    "volume": 431.9689898685966
+   },
+   "reference": {
+    "area": 384.8451000647497,
+    "bbox": [
+     0.0,
+     -2.5,
+     -2.5,
+     22.0,
+     2.5,
+     2.5
+    ],
+    "faces": 3,
+    "solids": 1,
+    "valid": true,
+    "volume": 431.9689898685966
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0272,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 0.0
+  },
+  "sweep_circle_ubend": {
+   "area_rel": 0.0,
+   "category": "sweep",
+   "detail": "",
+   "freecad_area_rel": 0.0,
+   "freecad_volume_rel": 3.838546811790709e-16,
+   "kern": {
+    "area": 310.30872168788466,
+    "volume": 222.12866606004806
+   },
+   "reference": {
+    "area": 310.30872168788466,
+    "bbox": [
+     0.0,
+     -1.5000001,
+     -1.5000001,
+     17.5000001,
+     18.0,
+     1.5000001
+    ],
+    "faces": 5,
+    "solids": 1,
+    "valid": true,
+    "volume": 222.12866606004798
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0308,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 3.838546811790709e-16
+  },
+  "sweep_closed_ring": {
+   "area_rel": 2.3997677005226065e-16,
+   "category": "sweep",
+   "detail": "",
+   "freecad_area_rel": 2.3997677005226065e-16,
+   "freecad_volume_rel": 3.199690267363475e-16,
+   "kern": {
+    "area": 473.7410112522891,
+    "volume": 355.305758439217
+   },
+   "reference": {
+    "area": 473.74101125228924,
+    "bbox": [
+     -9.5000001,
+     -9.5000001,
+     -1.5000001,
+     9.5000001,
+     9.5000001,
+     1.5000001
+    ],
+    "faces": 1,
+    "solids": 1,
+    "valid": true,
+    "volume": 355.3057584392169
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0553,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 3.199690267363475e-16
+  },
+  "sweep_hex_straight": {
+   "area_rel": 6.777631543510951e-14,
+   "category": "sweep",
+   "detail": "",
+   "freecad_area_rel": 6.777631543510951e-14,
+   "freecad_volume_rel": 1.2142868376950078e-13,
+   "kern": {
+    "area": 406.7653718043322,
+    "volume": 467.6537180435401
+   },
+   "reference": {
+    "area": 406.76537180435975,
+    "bbox": [
+     0.0,
+     -3.0,
+     -2.598076211353316,
+     20.0,
+     3.0,
+     2.598076211353316
+    ],
+    "faces": 8,
+    "solids": 1,
+    "valid": true,
+    "volume": 467.6537180435969
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0331,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 1.2142868376950078e-13
+  },
+  "sweep_rect_lpath": {
+   "area_rel": 1.8219044506669235e-16,
+   "category": "sweep",
+   "detail": "",
+   "freecad_area_rel": 1.8219044506669235e-16,
+   "freecad_volume_rel": 0.0,
+   "kern": {
+    "area": 312.00000000000006,
+    "volume": 180.0
+   },
+   "reference": {
+    "area": 312.0,
+    "bbox": [
+     0.0,
+     -1.5,
+     -1.0,
+     17.5,
+     14.0,
+     1.0
+    ],
+    "faces": 10,
+    "solids": 1,
+    "valid": true,
+    "volume": 180.0
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0282,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 0.0
+  },
+  "sweep_rect_spline": {
+   "area_rel": 1.2371899973514536e-15,
+   "category": "sweep",
+   "detail": "",
+   "freecad_area_rel": 1.8203099017197715e-06,
+   "freecad_volume_rel": 5.818235630538056e-07,
+   "kern": {
+    "area": 367.56468437344046,
+    "volume": 235.44142049300058
+   },
+   "reference": {
+    "area": 367.5653534562929,
+    "bbox": [
+     -1.3591781531061502,
+     -1.9523473706828656,
+     -1.185405763109482,
+     27.769333566272213,
+     5.93262743390042,
+     11.554619511870728
+    ],
+    "faces": 6,
+    "solids": 1,
+    "valid": true,
+    "verified_area": 367.56468437344,
+    "verified_convergence_area": 9.495433229672406e-14,
+    "verified_convergence_volume": 2.29361714708879e-15,
+    "verified_method": "composite Gauss per knot span, tensor on B-spline faces, boundary integral on planar and trimmed faces; n=16 (n=12 control)",
+    "verified_volume": 235.44142049299532,
+    "volume": 235.44155747844644
+   },
+   "reference_kind": "verified",
+   "seconds": 1.5054,
+   "spline": true,
+   "tol": 0.0001,
+   "verdict": "OK",
+   "volume_rel": 2.2332588011127693e-14
+  },
+  "thread_grooved_block": {
+   "area_rel": 3.3563430731340023e-16,
+   "category": "thread",
+   "detail": "",
+   "freecad_area_rel": 3.3563430731340023e-16,
+   "freecad_volume_rel": 1.6198739077876834e-16,
+   "kern": {
+    "area": 2709.778714378215,
+    "volume": 5614.601836602555
+   },
+   "reference": {
+    "area": 2709.7787143782143,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     40.0,
+     20.0,
+     8.0
+    ],
+    "faces": 14,
+    "solids": 1,
+    "valid": true,
+    "volume": 5614.601836602554
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0303,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 1.6198739077876834e-16
+  },
+  "thread_helical_groove_shaft": {
+   "area_rel": 1.317442786575785e-14,
+   "category": "thread",
+   "detail": "",
+   "freecad_area_rel": 7.396749951381291e-07,
+   "freecad_volume_rel": 2.278978732642302e-08,
+   "kern": {
+    "area": 2347.185029617311,
+    "volume": 3778.337698657045
+   },
+   "reference": {
+    "area": 2347.18329346452,
+    "bbox": [
+     -8.000000102187343,
+     -8.0000001,
+     -1e-07,
+     8.0000001,
+     8.0000001,
+     22.0000001
+    ],
+    "faces": 7,
+    "solids": 1,
+    "valid": true,
+    "verified_area": 2347.18502961728,
+    "verified_convergence_area": 2.9084293187936803e-11,
+    "verified_convergence_volume": 4.245489898415896e-11,
+    "verified_method": "composite Gauss per knot span, tensor on B-spline faces, boundary integral on planar and trimmed faces; n=16 (n=12 control)",
+    "verified_volume": 3778.3376861548254,
+    "volume": 3778.3377847645597
+   },
+   "reference_kind": "verified",
+   "seconds": 11.3436,
+   "spline": true,
+   "tol": 0.0001,
+   "verdict": "OK",
+   "volume_rel": 3.308920694569745e-09
+  },
+  "thread_helical_rib_shaft": {
+   "area_rel": 1.0871613601060415e-07,
+   "category": "thread",
+   "detail": "",
+   "freecad_area_rel": 1.865432913692241e-07,
+   "freecad_volume_rel": 1.45330749368799e-07,
+   "kern": {
+    "area": 1032.8881212745198,
+    "volume": 2325.9679282609427
+   },
+   "reference": {
+    "area": 1032.8883139529055,
+    "bbox": [
+     -6.645890377389902,
+     -6.6081747275250455,
+     -0.0055552937600928075,
+     7.000956193688281,
+     6.820445011367357,
+     20.0000001
+    ],
+    "faces": 11,
+    "solids": 1,
+    "valid": true,
+    "verified_area": 1032.8880089829265,
+    "verified_convergence_area": 2.6297416957013906e-11,
+    "verified_convergence_volume": 2.2679616613022328e-11,
+    "verified_method": "composite Gauss per knot span, tensor on B-spline faces, boundary integral on planar and trimmed faces; n=16 (n=12 control)",
+    "verified_volume": 2325.9677553187994,
+    "volume": 2325.968266295654
+   },
+   "reference_kind": "verified",
+   "seconds": 22.8396,
+   "spline": true,
+   "tol": 0.0001,
+   "verdict": "OK",
+   "volume_rel": 7.43527690411234e-08
+  },
+  "thread_internal_ring_grooves": {
+   "area_rel": 7.31804908028888e-16,
+   "category": "thread",
+   "detail": "",
+   "freecad_area_rel": 7.31804908028888e-16,
+   "freecad_volume_rel": 0.0,
+   "kern": {
+    "area": 3728.431000371317,
+    "volume": 5782.421018651899
+   },
+   "reference": {
+    "area": 3728.4310003713144,
+    "bbox": [
+     -12.0,
+     -12.0,
+     0.0,
+     12.0,
+     12.0,
+     24.0
+    ],
+    "faces": 13,
+    "solids": 1,
+    "valid": true,
+    "volume": 5782.421018651899
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0462,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 0.0
+  },
+  "thread_ring_grooved_shaft": {
+   "area_rel": 4.26304002548012e-15,
+   "category": "thread",
+   "detail": "",
+   "freecad_area_rel": 4.26304002548012e-15,
+   "freecad_volume_rel": 6.049769558094732e-16,
+   "kern": {
+    "area": 3413.5065918664227,
+    "volume": 12026.83431875191
+   },
+   "reference": {
+    "area": 3413.5065918664372,
+    "bbox": [
+     -10.0,
+     -10.0,
+     0.0,
+     10.00000000000003,
+     10.0,
+     40.0
+    ],
+    "faces": 11,
+    "solids": 1,
+    "valid": true,
+    "volume": 12026.834318751902
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0397,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 6.049769558094732e-16
+  },
+  "thread_vgroove_pulley": {
+   "area_rel": 1.2868992370913933e-13,
+   "category": "thread",
+   "detail": "",
+   "freecad_area_rel": 1.2868992370913933e-13,
+   "freecad_volume_rel": 7.331059781647808e-15,
+   "kern": {
+    "area": 2385.2252997069995,
+    "volume": 6327.083828525794
+   },
+   "reference": {
+    "area": 2385.2252997066926,
+    "bbox": [
+     -10.0,
+     -10.0,
+     0.0,
+     10.0,
+     10.0,
+     24.0
+    ],
+    "faces": 11,
+    "solids": 1,
+    "valid": true,
+    "volume": 6327.083828525748
+   },
+   "reference_kind": "freecad",
+   "seconds": 0.0321,
+   "spline": false,
+   "tol": 1e-06,
+   "verdict": "OK",
+   "volume_rel": 7.331059781647808e-15
+  }
+ },
+ "tolerance_analytic": 1e-06,
+ "tolerance_spline": 0.0001,
+ "total": 120
+}

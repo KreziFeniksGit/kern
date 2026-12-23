@@ -1,0 +1,60 @@
+{
+ "ops": [
+  {
+   "id": "bar",
+   "line": 1,
+   "op": "box",
+   "size": [
+    90,
+    30,
+    8
+   ]
+  },
+  {
+   "id": "notch",
+   "line": 2,
+   "op": "prism",
+   "vector": [
+    0,
+    30,
+    0
+   ],
+   "polygon": [
+    [
+     20,
+     0,
+     10
+    ],
+    [
+     30,
+     0,
+     10
+    ],
+    [
+     25,
+     0,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "notched",
+   "line": 3,
+   "op": "mirror",
+   "base": "bar",
+   "tool": "notch",
+   "at": [
+    45,
+    0,
+    0
+   ],
+   "normal": [
+    1,
+    0,
+    0
+   ],
+   "mode": "cut"
+  }
+ ],
+ "result": "notched"
+}

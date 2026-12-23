@@ -1,0 +1,1 @@
+{"ops":[{"id":"p","op":"import","path":"evidence/round4/parts/wrist_shelf.step","line":1},{"id":"c","op":"box","size":[80,25,20],"at":[-40,5,-2],"line":2},{"id":"u","op":"cut","base":"p","tools":["c"],"line":3}],"result":"u"}

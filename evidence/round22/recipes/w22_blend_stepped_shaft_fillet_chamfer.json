@@ -1,0 +1,65 @@
+{
+ "ops": [
+  {
+   "id": "lower",
+   "line": 1,
+   "op": "cylinder",
+   "radius": 10,
+   "height": 20
+  },
+  {
+   "id": "upper",
+   "line": 2,
+   "op": "cylinder",
+   "radius": 6,
+   "height": 30,
+   "at": [
+    0,
+    0,
+    20
+   ]
+  },
+  {
+   "id": "blank",
+   "line": 3,
+   "op": "fuse",
+   "base": "lower",
+   "tools": [
+    "upper"
+   ]
+  },
+  {
+   "id": "neck",
+   "line": 4,
+   "op": "fillet",
+   "base": "blank",
+   "radius": 2,
+   "edges": [
+    {
+     "near": [
+      6,
+      0,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shaft",
+   "line": 5,
+   "op": "chamfer",
+   "base": "neck",
+   "distance": 1,
+   "edges": [
+    {
+     "near": [
+      6,
+      0,
+      50
+     ]
+    }
+   ]
+  }
+ ],
+ "result": "shaft"
+}

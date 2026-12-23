@@ -1,0 +1,68 @@
+{
+ "ops": [
+  {
+   "id": "block",
+   "line": 1,
+   "op": "box",
+   "size": [
+    40,
+    30,
+    20
+   ]
+  },
+  {
+   "id": "rounded",
+   "line": 2,
+   "op": "fillet",
+   "base": "block",
+   "radius": 4,
+   "edges": [
+    {
+     "near": [
+      0,
+      0,
+      10
+     ]
+    },
+    {
+     "near": [
+      40,
+      0,
+      10
+     ]
+    },
+    {
+     "near": [
+      40,
+      30,
+      10
+     ]
+    },
+    {
+     "near": [
+      0,
+      30,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "id": "part",
+   "line": 3,
+   "op": "chamfer",
+   "base": "rounded",
+   "distance": 2,
+   "edges": [
+    {
+     "face": [
+      20,
+      15,
+      20
+     ]
+    }
+   ]
+  }
+ ],
+ "result": "part"
+}

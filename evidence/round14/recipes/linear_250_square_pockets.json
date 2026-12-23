@@ -1,0 +1,41 @@
+{
+ "ops": [
+  {
+   "id": "plate",
+   "op": "box",
+   "size": [
+    300,
+    10,
+    2
+   ]
+  },
+  {
+   "id": "tool",
+   "op": "box",
+   "size": [
+    0.8,
+    0.8,
+    1.0
+   ],
+   "at": [
+    0.4,
+    4.6,
+    1.4
+   ]
+  },
+  {
+   "id": "pocketed",
+   "op": "linear",
+   "base": "plate",
+   "tool": "tool",
+   "count": 250,
+   "step": [
+    1,
+    0,
+    0
+   ],
+   "mode": "cut"
+  }
+ ],
+ "result": "pocketed"
+}

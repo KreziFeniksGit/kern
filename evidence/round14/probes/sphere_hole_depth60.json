@@ -1,0 +1,1 @@
+{"ops":[{"id":"ball","op":"sphere","radius":30},{"id":"drilled","op":"hole","base":"ball","diameter":10,"at":[0,0,30],"depth":60}],"result":"drilled"}

@@ -1,0 +1,629 @@
+{
+ "name": "p29_00295",
+ "case": 295,
+ "family": "feature_after_boolean",
+ "recipe": {
+  "ops": [
+   {
+    "id": "plate",
+    "op": "box",
+    "size": [
+     140,
+     75,
+     7.5
+    ],
+    "at": [
+     -70.0,
+     -37.5,
+     0
+    ],
+    "line": 1
+   },
+   {
+    "id": "b0",
+    "op": "cylinder",
+    "radius": 4.5,
+    "height": 18.0,
+    "at": [
+     -27.0,
+     -13.5,
+     7.5
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 2
+   },
+   {
+    "id": "b1",
+    "op": "cylinder",
+    "radius": 4.5,
+    "height": 18.0,
+    "at": [
+     -27.0,
+     0.0,
+     7.5
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 3
+   },
+   {
+    "id": "b2",
+    "op": "cylinder",
+    "radius": 4.5,
+    "height": 18.0,
+    "at": [
+     -27.0,
+     13.5,
+     7.5
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 4
+   },
+   {
+    "id": "b3",
+    "op": "cylinder",
+    "radius": 4.5,
+    "height": 18.0,
+    "at": [
+     -13.5,
+     -13.5,
+     7.5
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 5
+   },
+   {
+    "id": "b4",
+    "op": "cylinder",
+    "radius": 4.5,
+    "height": 18.0,
+    "at": [
+     -13.5,
+     0.0,
+     7.5
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 6
+   },
+   {
+    "id": "b5",
+    "op": "cylinder",
+    "radius": 4.5,
+    "height": 18.0,
+    "at": [
+     -13.5,
+     13.5,
+     7.5
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 7
+   },
+   {
+    "id": "b6",
+    "op": "cylinder",
+    "radius": 4.5,
+    "height": 18.0,
+    "at": [
+     -0.0,
+     -13.5,
+     7.5
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 8
+   },
+   {
+    "id": "b7",
+    "op": "cylinder",
+    "radius": 4.5,
+    "height": 18.0,
+    "at": [
+     -0.0,
+     0.0,
+     7.5
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 9
+   },
+   {
+    "id": "b8",
+    "op": "cylinder",
+    "radius": 4.5,
+    "height": 18.0,
+    "at": [
+     0.0,
+     13.5,
+     7.5
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 10
+   },
+   {
+    "id": "b9",
+    "op": "cylinder",
+    "radius": 4.5,
+    "height": 18.0,
+    "at": [
+     13.5,
+     -13.5,
+     7.5
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 11
+   },
+   {
+    "id": "b10",
+    "op": "cylinder",
+    "radius": 4.5,
+    "height": 18.0,
+    "at": [
+     13.5,
+     -0.0,
+     7.5
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 12
+   },
+   {
+    "id": "b11",
+    "op": "cylinder",
+    "radius": 4.5,
+    "height": 18.0,
+    "at": [
+     13.5,
+     13.5,
+     7.5
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 13
+   },
+   {
+    "id": "b12",
+    "op": "cylinder",
+    "radius": 4.5,
+    "height": 18.0,
+    "at": [
+     27.0,
+     -13.5,
+     7.5
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 14
+   },
+   {
+    "id": "b13",
+    "op": "cylinder",
+    "radius": 4.5,
+    "height": 18.0,
+    "at": [
+     27.0,
+     -0.0,
+     7.5
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 15
+   },
+   {
+    "id": "b14",
+    "op": "cylinder",
+    "radius": 4.5,
+    "height": 18.0,
+    "at": [
+     27.0,
+     13.5,
+     7.5
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 16
+   },
+   {
+    "id": "body",
+    "op": "fuse",
+    "base": "plate",
+    "tools": [
+     "b0",
+     "b1",
+     "b2",
+     "b3",
+     "b4",
+     "b5",
+     "b6",
+     "b7",
+     "b8",
+     "b9",
+     "b10",
+     "b11",
+     "b12",
+     "b13",
+     "b14"
+    ],
+    "line": 17
+   },
+   {
+    "id": "h0",
+    "op": "cylinder",
+    "radius": 2.0,
+    "height": 27.5,
+    "at": [
+     -27.0,
+     -13.5,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 18
+   },
+   {
+    "id": "h1",
+    "op": "cylinder",
+    "radius": 1.5,
+    "height": 27.5,
+    "at": [
+     -27.0,
+     0.0,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 19
+   },
+   {
+    "id": "h2",
+    "op": "cylinder",
+    "radius": 2.0,
+    "height": 27.5,
+    "at": [
+     -27.0,
+     13.5,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 20
+   },
+   {
+    "id": "h3",
+    "op": "cylinder",
+    "radius": 1.5,
+    "height": 27.5,
+    "at": [
+     -13.5,
+     -13.5,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 21
+   },
+   {
+    "id": "c3",
+    "op": "cylinder",
+    "radius": 3.0,
+    "height": 7.0,
+    "at": [
+     -13.5,
+     -13.5,
+     19.5
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 22
+   },
+   {
+    "id": "h4",
+    "op": "cylinder",
+    "radius": 2.0,
+    "height": 27.5,
+    "at": [
+     -13.5,
+     0.0,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 23
+   },
+   {
+    "id": "h5",
+    "op": "cylinder",
+    "radius": 2.0,
+    "height": 27.5,
+    "at": [
+     -13.5,
+     13.5,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 24
+   },
+   {
+    "id": "h6",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 27.5,
+    "at": [
+     -0.0,
+     -13.5,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 25
+   },
+   {
+    "id": "h7",
+    "op": "cylinder",
+    "radius": 2.0,
+    "height": 27.5,
+    "at": [
+     -0.0,
+     0.0,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 26
+   },
+   {
+    "id": "h8",
+    "op": "cylinder",
+    "radius": 2.0,
+    "height": 27.5,
+    "at": [
+     0.0,
+     13.5,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 27
+   },
+   {
+    "id": "c8",
+    "op": "cylinder",
+    "radius": 3.0,
+    "height": 6.0,
+    "at": [
+     0.0,
+     13.5,
+     20.5
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 28
+   },
+   {
+    "id": "h10",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 27.5,
+    "at": [
+     13.5,
+     -0.0,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 29
+   },
+   {
+    "id": "h11",
+    "op": "cylinder",
+    "radius": 2.0,
+    "height": 27.5,
+    "at": [
+     13.5,
+     13.5,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 30
+   },
+   {
+    "id": "h12",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 27.5,
+    "at": [
+     27.0,
+     -13.5,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 31
+   },
+   {
+    "id": "h13",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 27.5,
+    "at": [
+     27.0,
+     -0.0,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 32
+   },
+   {
+    "id": "h14",
+    "op": "cylinder",
+    "radius": 1.5,
+    "height": 27.5,
+    "at": [
+     27.0,
+     13.5,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 33
+   },
+   {
+    "id": "part",
+    "op": "cut",
+    "base": "body",
+    "tools": [
+     "h0",
+     "h1",
+     "h2",
+     "h3",
+     "c3",
+     "h4",
+     "h5",
+     "h6",
+     "h7",
+     "h8",
+     "c8",
+     "h10",
+     "h11",
+     "h12",
+     "h13",
+     "h14"
+    ],
+    "line": 34
+   },
+   {
+    "id": "featured",
+    "op": "chamfer",
+    "base": "part",
+    "distance": 1.5,
+    "edges": [
+     {
+      "near": [
+       -15.0,
+       -13.5,
+       19.5
+      ]
+     }
+    ],
+    "line": 35
+   }
+  ],
+  "result": "featured"
+ },
+ "expected_volume": null,
+ "occt": "error",
+ "kern": "step",
+ "kern_volume": 91040.9457584224,
+ "class": "WRONG",
+ "problems": [
+  "OpenCASCADE says the shape is not valid",
+  "self-check failed: Invalid imbrication of wires\nNo error\nNo error\n",
+  "OCCT: {'op': 'featured', 'message': 'class StdFail_NotDone BRep_API: command not done'}"
+ ],
+ "seed": 29,
+ "note": "kern wrote a shape that disagrees with OpenCASCADE. A STEP file was written, so a user would print the wrong part; the volume and point checks above say where the material went.",
+ "status": "validate.rs fixed 2026-12-18 (now BOTH_FAIL)",
+ "diagnosis": " FIXED: validate.rs now measures wire clearance on the exact curves and refuses coincident wires (BOTH_FAIL: both kernels refuse), regression kern-topo/tests/wire_clearance.rs."
+}

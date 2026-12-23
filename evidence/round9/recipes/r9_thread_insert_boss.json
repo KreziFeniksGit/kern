@@ -1,0 +1,62 @@
+{
+ "ops": [
+  {
+   "id": "plate",
+   "op": "box",
+   "size": [
+    36,
+    36,
+    4
+   ],
+   "at": [
+    -18,
+    -18,
+    0
+   ],
+   "line": 1
+  },
+  {
+   "id": "boss",
+   "op": "cylinder",
+   "radius": 9,
+   "height": 14,
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "line": 2
+  },
+  {
+   "id": "body",
+   "op": "fuse",
+   "base": "plate",
+   "tools": [
+    "boss"
+   ],
+   "line": 3
+  },
+  {
+   "id": "insert_bore",
+   "op": "hole",
+   "base": "body",
+   "diameter": 5.6,
+   "at": [
+    0,
+    0,
+    14
+   ],
+   "depth": 10,
+   "line": 4
+  },
+  {
+   "id": "thread",
+   "op": "thread",
+   "base": "insert_bore",
+   "pitch": 1.5,
+   "depth": 9,
+   "line": 5
+  }
+ ],
+ "result": "thread"
+}

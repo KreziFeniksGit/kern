@@ -1,0 +1,82 @@
+{
+ "ops": [
+  {
+   "id": "plate",
+   "op": "box",
+   "size": [
+    80,
+    30,
+    5
+   ],
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "tool",
+   "op": "box",
+   "size": [
+    6,
+    20,
+    10
+   ],
+   "at": [
+    8,
+    5,
+    3
+   ]
+  },
+  {
+   "id": "tool_c",
+   "op": "chamfer",
+   "base": "tool",
+   "distance": 1.5,
+   "edges": [
+    {
+     "near": [
+      8,
+      5,
+      8.0
+     ]
+    },
+    {
+     "near": [
+      14,
+      5,
+      8.0
+     ]
+    },
+    {
+     "near": [
+      14,
+      25,
+      8.0
+     ]
+    },
+    {
+     "near": [
+      8,
+      25,
+      8.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "part",
+   "op": "linear",
+   "base": "plate",
+   "tool": "tool_c",
+   "count": 4,
+   "step": [
+    18,
+    0,
+    0
+   ],
+   "mode": "fuse"
+  }
+ ],
+ "result": "part"
+}

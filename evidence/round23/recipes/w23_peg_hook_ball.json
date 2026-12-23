@@ -1,0 +1,78 @@
+{
+ "ops": [
+  {
+   "id": "plate",
+   "op": "box",
+   "size": [
+    36,
+    4,
+    36
+   ],
+   "line": 1
+  },
+  {
+   "id": "arm",
+   "op": "cylinder",
+   "radius": 4,
+   "height": 34,
+   "at": [
+    18,
+    3,
+    22
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "line": 2
+  },
+  {
+   "id": "ball",
+   "op": "sphere",
+   "radius": 5,
+   "at": [
+    18,
+    36,
+    22
+   ],
+   "line": 3
+  },
+  {
+   "id": "body",
+   "op": "fuse",
+   "base": "plate",
+   "tools": [
+    "arm",
+    "ball"
+   ],
+   "line": 4
+  },
+  {
+   "id": "screws",
+   "op": "hole",
+   "base": "body",
+   "diameter": 4,
+   "depth": 4,
+   "positions": [
+    [
+     9,
+     0,
+     8
+    ],
+    [
+     27,
+     0,
+     8
+    ]
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "line": 5
+  }
+ ],
+ "result": "screws"
+}

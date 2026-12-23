@@ -1,0 +1,63 @@
+{
+ "ops": [
+  {
+   "id": "base",
+   "op": "box",
+   "size": [
+    38.0,
+    26.0,
+    10.0
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "line": 1
+  },
+  {
+   "id": "tool",
+   "op": "sphere",
+   "radius": 2.000651611,
+   "at": [
+    14.361872014,
+    14.708230684,
+    10.600195483
+   ],
+   "line": 2
+  },
+  {
+   "id": "pattern",
+   "op": "polar",
+   "base": "base",
+   "tool": "tool",
+   "count": 3,
+   "at": [
+    19.0,
+    13.0,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "angle_deg": 360,
+   "mode": "cut",
+   "line": 3
+  },
+  {
+   "id": "finish",
+   "op": "chamfer",
+   "base": "pattern",
+   "distance": 0.718,
+   "edges": [
+    {
+     "all_edges": true
+    }
+   ],
+   "line": 4
+  }
+ ],
+ "result": "finish"
+}

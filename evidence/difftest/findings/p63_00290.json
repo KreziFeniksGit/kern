@@ -1,0 +1,93 @@
+{
+ "name": "p63_00290",
+ "case": 290,
+ "family": "cone_wall_breakout",
+ "recipe": {
+  "ops": [
+   {
+    "id": "plate",
+    "line": 1,
+    "op": "prism",
+    "polygon": [
+     [
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      30.310889132455344,
+      -17.500000000000014,
+      0.0
+     ],
+     [
+      50.31088913245536,
+      17.14101615137752,
+      0.0
+     ],
+     [
+      20.000000000000018,
+      34.641016151377535,
+      0.0
+     ]
+    ],
+    "vector": [
+     0.0,
+     0.0,
+     8.0
+    ]
+   },
+   {
+    "id": "hole",
+    "op": "cone",
+    "radius1": 2.5,
+    "radius2": 7.5,
+    "height": 37.0,
+    "at": [
+     6.633974596215569,
+     13.490381056766577,
+     4.5
+    ],
+    "dir": [
+     0.8660254037844384,
+     -0.5000000000000004,
+     0.0
+    ]
+   },
+   {
+    "id": "part",
+    "op": "cut",
+    "base": "plate",
+    "tools": [
+     "hole"
+    ],
+    "line": 3
+   }
+  ],
+  "result": "part"
+ },
+ "expected_volume": null,
+ "occt": "ok",
+ "kern": "step",
+ "kern_seconds": 3.219,
+ "kern_volume": 8818.439611391424,
+ "occt_volume": 8816.039360636321,
+ "occt_bbox": [
+  -7.794653811288299e-12,
+  -17.500000000006494,
+  -1.199040866595169e-13,
+  50.3108891324628,
+  34.64101615138449,
+  8.000000000000304
+ ],
+ "occt_solids": 1,
+ "class": "WRONG",
+ "problems": [
+  "volume 8818.43961, expected 8816.03936 (off by 2.7e-04, allowed 1e-06)",
+  "area 4153.35287, expected 4150.90074 (off by 5.9e-04, allowed 1e-06)",
+  "centre of mass is off by 0.00267",
+  "moments of inertia differ by 1.3e-04 (relative): material is in the wrong place",
+  "STEP round trip: kern read exited 1: {\"ok\":false,\"error\":{\"op\":\"\",\"line\":0,\"code\":\"BAD_INPUT\",\"message\":\"the STEP file 'C:\\\\Users\\\\user\\\\AppData\\\\Local\\\\Temp\\\\tmphu96asvb\\\\b63_275\\\\p63_00290\\\\out.step' could not be read: the file does not describe a valid solid: face 7 does not lie on the boundary: the material is not behind it\"}}"
+ ],
+ "seed": 63,
+ "note": "kern wrote a shape that disagrees with OpenCASCADE. A STEP file was written, so a user would print the wrong part; the volume and point checks above say where the material went."
+}

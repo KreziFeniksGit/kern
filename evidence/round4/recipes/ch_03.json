@@ -1,0 +1,1 @@
+{"ops":[{"id":"b","op":"box","size":[60,40,8],"line":1},{"id":"u","op":"hole","base":"b","diameter":6,"positions":[[15,15,8],[45,15,8],[15,25,8],[45,25,8]],"line":2},{"id":"c","op":"chamfer","base":"u","distance":1.0,"edges":[{"face":[30,20,8]}],"line":3}],"result":"c"}

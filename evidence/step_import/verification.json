@@ -1,0 +1,494 @@
+{
+ "corpus": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/corpus",
+ "freecad": "1.1",
+ "results": {
+  "bool_cyl_cross_holes": {
+   "convergence_area": 0.0,
+   "convergence_volume": 0.0,
+   "freecad_area": 1858.997318152898,
+   "freecad_area_rel": 7.245219554530248e-06,
+   "freecad_volume": 4173.575105683052,
+   "freecad_volume_rel": 1.0939340553269919e-05,
+   "method": "analytic cylinder cross holes",
+   "quad_error_area": 2.686266789316161e-12,
+   "quad_error_volume": 6.783056126250155e-12,
+   "seconds": 0.001,
+   "verified_area": 1858.9838494067608,
+   "verified_volume": 4173.529450023089
+  },
+  "bool_cyl_side_hole": {
+   "convergence_area": 0.0,
+   "convergence_volume": 0.0,
+   "freecad_area": 1378.9192643654674,
+   "freecad_area_rel": 7.215005827993297e-07,
+   "freecad_volume": 3017.5087519809604,
+   "freecad_volume_rel": 1.163242997722452e-06,
+   "method": "analytic cylinder side hole",
+   "quad_error_area": 2.4781996210655843e-12,
+   "quad_error_volume": 2.2146575150980672e-12,
+   "seconds": 0.001,
+   "verified_area": 1378.920259257238,
+   "verified_volume": 3017.51226208097
+  },
+  "bspline_extrude_lobe": {
+   "convergence_area": 3.799794929503561e-15,
+   "convergence_volume": 5.95278850303748e-16,
+   "face_types": {
+    "Plane": 2,
+    "SurfaceOfExtrusion": 1
+   },
+   "freecad_area": 1019.6553347706904,
+   "freecad_area_rel": 0.0023616703545737824,
+   "freecad_volume": 2302.8907399991886,
+   "freecad_volume_rel": 0.004852584194694206,
+   "gauss12_area": 1017.2529187094744,
+   "gauss12_volume": 2291.7697344081225,
+   "method": "composite Gauss per knot span, tensor on B-spline faces, boundary integral on planar and trimmed faces; n=16 (n=12 control)",
+   "seconds": 0.185,
+   "verified_area": 1017.2529187094706,
+   "verified_volume": 2291.769734408121
+  },
+  "bspline_extrude_wavy": {
+   "convergence_area": 4.919384499272041e-15,
+   "convergence_volume": 8.321488802632415e-16,
+   "face_types": {
+    "Plane": 2,
+    "SurfaceOfExtrusion": 1
+   },
+   "freecad_area": 1525.9706258882286,
+   "freecad_area_rel": 0.00046711968018714554,
+   "freecad_volume": 3850.605245360183,
+   "freecad_volume_rel": 0.00661132793720255,
+   "gauss12_area": 1525.2581477900226,
+   "gauss12_volume": 3825.314834526082,
+   "method": "composite Gauss per knot span, tensor on B-spline faces, boundary integral on planar and trimmed faces; n=16 (n=12 control)",
+   "seconds": 0.242,
+   "verified_area": 1525.25814779003,
+   "verified_volume": 3825.314834526085
+  },
+  "bspline_loft_bottle": {
+   "convergence_area": 3.493115514281983e-13,
+   "convergence_volume": 7.6264657242063e-15,
+   "face_types": {
+    "BSplineSurface": 1,
+    "Plane": 2
+   },
+   "freecad_area": 1626.765728310829,
+   "freecad_area_rel": 7.258877007062179e-05,
+   "freecad_volume": 4998.262781377627,
+   "freecad_volume_rel": 0.10295714371730089,
+   "gauss12_area": 1626.6476519578669,
+   "gauss12_volume": 4531.692649935609,
+   "method": "composite Gauss per knot span, tensor on B-spline faces, boundary integral on planar and trimmed faces; n=16 (n=12 control)",
+   "seconds": 0.852,
+   "verified_area": 1626.647651958435,
+   "verified_volume": 4531.692649935574
+  },
+  "bspline_loft_offset": {
+   "convergence_area": 4.847935540397695e-16,
+   "convergence_volume": 4.2695573631459406e-15,
+   "face_types": {
+    "BSplineSurface": 1,
+    "Plane": 2
+   },
+   "freecad_area": 937.9840196715783,
+   "freecad_area_rel": 4.121927776835029e-05,
+   "freecad_volume": 2031.4362098022295,
+   "freecad_volume_rel": 0.0038348373599194894,
+   "gauss12_area": 938.0226842891545,
+   "gauss12_volume": 2023.6757424606699,
+   "method": "composite Gauss per knot span, tensor on B-spline faces, boundary integral on planar and trimmed faces; n=16 (n=12 control)",
+   "seconds": 0.411,
+   "verified_area": 938.022684289155,
+   "verified_volume": 2023.6757424606785
+  },
+  "bspline_loft_ruled_wavy": {
+   "convergence_area": 1.1876692580512412e-15,
+   "convergence_volume": 9.551115570828714e-16,
+   "face_types": {
+    "BSplineSurface": 1,
+    "Plane": 2
+   },
+   "freecad_area": 1148.6303775501585,
+   "freecad_area_rel": 3.596457035095781e-05,
+   "freecad_volume": 2920.833288269397,
+   "freecad_volume_rel": 0.02244379012518675,
+   "gauss12_area": 1148.6716890339276,
+   "gauss12_volume": 2856.7177154176575,
+   "method": "composite Gauss per knot span, tensor on B-spline faces, boundary integral on planar and trimmed faces; n=16 (n=12 control)",
+   "seconds": 0.418,
+   "verified_area": 1148.671689033929,
+   "verified_volume": 2856.71771541766
+  },
+  "bspline_loft_two_wavy": {
+   "convergence_area": 3.6044914486926225e-15,
+   "convergence_volume": 9.594211790298625e-16,
+   "face_types": {
+    "BSplineSurface": 1,
+    "Plane": 2
+   },
+   "freecad_area": 914.5648083953696,
+   "freecad_area_rel": 0.00011442891722344045,
+   "freecad_volume": 1826.3513242436788,
+   "freecad_volume_rel": 0.03669579525153764,
+   "gauss12_area": 914.6694730327828,
+   "gauss12_volume": 1895.9237541380537,
+   "method": "composite Gauss per knot span, tensor on B-spline faces, boundary integral on planar and trimmed faces; n=16 (n=12 control)",
+   "seconds": 0.467,
+   "verified_area": 914.6694730327861,
+   "verified_volume": 1895.9237541380555
+  },
+  "bspline_revolve_profile": {
+   "convergence_area": 1.9931520263442512e-11,
+   "convergence_volume": 1.5704197811420549e-15,
+   "face_types": {
+    "Plane": 2,
+    "SurfaceOfRevolution": 1
+   },
+   "freecad_area": 1950.1864939429752,
+   "freecad_area_rel": 0.00026251940511068714,
+   "freecad_volume": 5791.4628854669745,
+   "freecad_volume_rel": 8.890580444287471e-06,
+   "gauss12_area": 1949.6746665482237,
+   "gauss12_volume": 5791.411396458059,
+   "method": "composite Gauss per knot span, tensor on B-spline faces, boundary integral on planar and trimmed faces; n=24 (n=16 control)",
+   "seconds": 0.129,
+   "verified_area": 1949.6746665093638,
+   "verified_volume": 5791.411396458068
+  },
+  "bspline_sweep_circle": {
+   "convergence_area": 9.612209091779791e-15,
+   "convergence_volume": 1.4195235518224502e-13,
+   "face_types": {
+    "BSplineSurface": 1,
+    "Plane": 2
+   },
+   "freecad_area": 839.7412417281721,
+   "freecad_area_rel": 3.6178544297879405e-07,
+   "freecad_volume": 964.2462936923985,
+   "freecad_volume_rel": 1.4028829139165688e-05,
+   "gauss12_area": 839.7409379221168,
+   "gauss12_volume": 964.259821128538,
+   "method": "composite Gauss per knot span, tensor on B-spline faces, boundary integral on planar and trimmed faces; n=24 (n=16 control)",
+   "seconds": 2.961,
+   "verified_area": 839.7409379221249,
+   "verified_volume": 964.2598211286748
+  },
+  "bspline_sweep_rect": {
+   "convergence_area": 2.4447355127174576e-13,
+   "convergence_volume": 4.853479859800177e-15,
+   "face_types": {
+    "BSplineSurface": 4,
+    "Plane": 2
+   },
+   "freecad_area": 444.5652374744032,
+   "freecad_area_rel": 1.605420671551936e-06,
+   "freecad_volume": 304.5089707388061,
+   "freecad_volume_rel": 4.964864928379996e-07,
+   "gauss12_area": 444.5659511896624,
+   "gauss12_volume": 304.5091219234706,
+   "method": "composite Gauss per knot span, tensor on B-spline faces, boundary integral on planar and trimmed faces; n=16 (n=12 control)",
+   "seconds": 0.881,
+   "verified_area": 444.5659511897711,
+   "verified_volume": 304.5091219234721
+  },
+  "bspline_twisted_square": {
+   "convergence_area": 1.8678225485636084e-16,
+   "convergence_volume": 0.0,
+   "face_types": {
+    "BSplineSurface": 4,
+    "Plane": 2
+   },
+   "freecad_area": 608.659734882667,
+   "freecad_area_rel": 3.8084901765211976e-13,
+   "freecad_volume": 926.3215485209622,
+   "freecad_volume_rel": 0.0,
+   "gauss12_area": 608.6597348824353,
+   "gauss12_volume": 926.3215485209622,
+   "method": "composite Gauss per knot span, tensor on B-spline faces, boundary integral on planar and trimmed faces; n=16 (n=12 control)",
+   "seconds": 0.199,
+   "verified_area": 608.6597348824351,
+   "verified_volume": 926.3215485209622
+  },
+  "extrude_bspline_closed": {
+   "convergence_area": 2.0479026082209224e-16,
+   "convergence_volume": 2.8254123961133413e-15,
+   "face_types": {
+    "Plane": 2,
+    "SurfaceOfExtrusion": 1
+   },
+   "freecad_area": 1110.6956738994872,
+   "freecad_area_rel": 0.0003781497943674287,
+   "freecad_volume": 2573.676909200662,
+   "freecad_volume_rel": 0.0005853485634526868,
+   "gauss12_area": 1110.2758233252055,
+   "gauss12_volume": 2575.1842896252274,
+   "method": "composite Gauss per knot span, tensor on B-spline faces, boundary integral on planar and trimmed faces; n=16 (n=12 control)",
+   "seconds": 0.253,
+   "verified_area": 1110.2758233252057,
+   "verified_volume": 2575.18428962522
+  },
+  "extrude_ellipse": {
+   "convergence_area": 0.0,
+   "convergence_volume": 0.0,
+   "freecad_area": 527.5211014896765,
+   "freecad_area_rel": 6.888929696917409e-05,
+   "freecad_volume": 753.9822368615505,
+   "freecad_volume_rel": 3.015637031313557e-16,
+   "method": "analytic ellipse extrusion",
+   "quad_error_area": 6.1338123460926196e-12,
+   "seconds": 0.001,
+   "verified_area": 527.4847634351615,
+   "verified_volume": 753.9822368615503
+  },
+  "extrude_ellipse_oblique": {
+   "convergence_area": 0.0,
+   "convergence_volume": 0.0,
+   "freecad_area": 704.5120683238358,
+   "freecad_area_rel": 7.726586133088224e-05,
+   "freecad_volume": 1105.8406140634218,
+   "freecad_volume_rel": 1.675734668536738e-13,
+   "method": "analytic ellipse extrusion",
+   "quad_error_area": 5.123345102519514e-12,
+   "seconds": 0.0,
+   "verified_area": 704.4576377976803,
+   "verified_volume": 1105.840614063607
+  },
+  "loft_bspline_three": {
+   "convergence_area": 5.999077846388936e-13,
+   "convergence_volume": 1.8342057500360417e-15,
+   "face_types": {
+    "BSplineSurface": 1,
+    "Plane": 2
+   },
+   "freecad_area": 1386.111180255643,
+   "freecad_area_rel": 4.0115565342279695e-05,
+   "freecad_volume": 2827.0215029980727,
+   "freecad_volume_rel": 0.04977656161409728,
+   "gauss12_area": 1386.055577853373,
+   "gauss12_volume": 2975.1123670451643,
+   "method": "composite Gauss per knot span, tensor on B-spline faces, boundary integral on planar and trimmed faces; n=16 (n=12 control)",
+   "seconds": 0.763,
+   "verified_area": 1386.0555778525415,
+   "verified_volume": 2975.112367045159
+  },
+  "loft_bspline_wavy": {
+   "convergence_area": 1.331296509701461e-16,
+   "convergence_volume": 2.5416256999197293e-15,
+   "face_types": {
+    "BSplineSurface": 1,
+    "Plane": 2
+   },
+   "freecad_area": 853.9088061166092,
+   "freecad_area_rel": 5.5031902576172474e-05,
+   "freecad_volume": 1829.0007058751821,
+   "freecad_volume_rel": 0.022245690967049644,
+   "gauss12_area": 853.9558009290504,
+   "gauss12_volume": 1789.1987435475935,
+   "method": "composite Gauss per knot span, tensor on B-spline faces, boundary integral on planar and trimmed faces; n=16 (n=12 control)",
+   "seconds": 0.412,
+   "verified_area": 853.9558009290503,
+   "verified_volume": 1789.198743547589
+  },
+  "loft_circle_circle_smooth": {
+   "convergence_area": 3.3583708929290195e-11,
+   "convergence_volume": 2.1513388582398484e-14,
+   "face_types": {
+    "BSplineSurface": 1,
+    "Plane": 2
+   },
+   "freecad_area": 621.3460645729305,
+   "freecad_area_rel": 5.917205469783246e-13,
+   "freecad_volume": 1141.4453335566297,
+   "freecad_volume_rel": 2.3822818975032173e-09,
+   "gauss12_area": 621.3460645516957,
+   "gauss12_volume": 1141.4453308374098,
+   "method": "composite Gauss per knot span, tensor on B-spline faces, boundary integral on planar and trimmed faces; n=16 (n=12 control)",
+   "seconds": 0.078,
+   "verified_area": 621.3460645725628,
+   "verified_volume": 1141.4453308373852
+  },
+  "loft_circle_square_ruled": {
+   "convergence_area": 2.4989120589287767e-16,
+   "convergence_volume": 1.5895431212821105e-16,
+   "face_types": {
+    "BSplineSurface": 5,
+    "Plane": 2
+   },
+   "freecad_area": 454.9453323713628,
+   "freecad_area_rel": 1.374401632410827e-15,
+   "freecad_volume": 715.2170721149682,
+   "freecad_volume_rel": 1.0802852960857479e-11,
+   "gauss12_area": 454.9453323713633,
+   "gauss12_volume": 715.2170721226945,
+   "method": "composite Gauss per knot span, tensor on B-spline faces, boundary integral on planar and trimmed faces; n=16 (n=12 control)",
+   "seconds": 0.216,
+   "verified_area": 454.9453323713634,
+   "verified_volume": 715.2170721226946
+  },
+  "loft_ellipse_circle": {
+   "convergence_area": 3.889491385148143e-11,
+   "convergence_volume": 1.1040298286528259e-15,
+   "face_types": {
+    "BSplineSurface": 1,
+    "Plane": 2
+   },
+   "freecad_area": 426.9279790302193,
+   "freecad_area_rel": 4.44873924984488e-09,
+   "freecad_volume": 617.8465541486405,
+   "freecad_volume_rel": 1.4942123705958787e-09,
+   "gauss12_area": 426.9279771475334,
+   "gauss12_volume": 617.8465550718352,
+   "method": "composite Gauss per knot span, tensor on B-spline faces, boundary integral on planar and trimmed faces; n=48 (n=40 control)",
+   "seconds": 0.328,
+   "verified_area": 426.92797713092807,
+   "verified_volume": 617.8465550718345
+  },
+  "loft_hex_hex_twisted": {
+   "convergence_area": 4.551053996556866e-16,
+   "convergence_volume": 3.115890480920015e-16,
+   "face_types": {
+    "BSplineSurface": 6,
+    "Plane": 2
+   },
+   "freecad_area": 749.4099464055518,
+   "freecad_area_rel": 8.191897193802359e-15,
+   "freecad_volume": 1459.4458748504826,
+   "freecad_volume_rel": 8.568698822530042e-15,
+   "gauss12_area": 749.4099464055575,
+   "gauss12_volume": 1459.4458748504946,
+   "method": "composite Gauss per knot span, tensor on B-spline faces, boundary integral on planar and trimmed faces; n=16 (n=12 control)",
+   "seconds": 0.281,
+   "verified_area": 749.4099464055579,
+   "verified_volume": 1459.445874850495
+  },
+  "loft_square_rect_ruled": {
+   "convergence_area": 1.779033418466276e-16,
+   "convergence_volume": 2.1695961397254972e-16,
+   "face_types": {
+    "BSplineSurface": 4,
+    "Plane": 2
+   },
+   "freecad_area": 639.0371116222577,
+   "freecad_area_rel": 0.0,
+   "freecad_volume": 1048.0,
+   "freecad_volume_rel": 2.1695961397254972e-16,
+   "gauss12_area": 639.0371116222578,
+   "gauss12_volume": 1048.0,
+   "method": "composite Gauss per knot span, tensor on B-spline faces, boundary integral on planar and trimmed faces; n=16 (n=12 control)",
+   "seconds": 0.188,
+   "verified_area": 639.0371116222577,
+   "verified_volume": 1047.9999999999998
+  },
+  "loft_three_circles": {
+   "convergence_area": 2.0036264868600655e-12,
+   "convergence_volume": 3.3955965792102996e-16,
+   "face_types": {
+    "BSplineSurface": 1,
+    "Plane": 2
+   },
+   "freecad_area": 764.0680370313946,
+   "freecad_area_rel": 1.1903320878420112e-15,
+   "freecad_volume": 1339.226672692803,
+   "freecad_volume_rel": 6.19613183589689e-11,
+   "gauss12_area": 764.0680370329264,
+   "gauss12_volume": 1339.2266727757838,
+   "method": "composite Gauss per knot span, tensor on B-spline faces, boundary integral on planar and trimmed faces; n=24 (n=16 control)",
+   "seconds": 0.112,
+   "verified_area": 764.0680370313955,
+   "verified_volume": 1339.2266727757833
+  },
+  "revolve_spline_profile": {
+   "convergence_area": 9.658219992725582e-15,
+   "convergence_volume": 7.679129774189926e-16,
+   "face_types": {
+    "Plane": 2,
+    "SurfaceOfRevolution": 1
+   },
+   "freecad_area": 1671.4500630500456,
+   "freecad_area_rel": 1.849289835626292e-05,
+   "freecad_volume": 4737.396794777697,
+   "freecad_volume_rel": 1.9331942957463413e-05,
+   "gauss12_area": 1671.4809735778106,
+   "gauss12_volume": 4737.48837963281,
+   "method": "composite Gauss per knot span, tensor on B-spline faces, boundary integral on planar and trimmed faces; n=16 (n=12 control)",
+   "seconds": 0.042,
+   "verified_area": 1671.4809735777944,
+   "verified_volume": 4737.488379632814
+  },
+  "sweep_circle_spline": {
+   "convergence_area": 4.002947799516794e-15,
+   "convergence_volume": 2.0217994481745923e-13,
+   "face_types": {
+    "BSplineSurface": 1,
+    "Plane": 2
+   },
+   "freecad_area": 440.21208141030064,
+   "freecad_area_rel": 1.182068677414432e-09,
+   "freecad_volume": 377.86906158209376,
+   "freecad_volume_rel": 1.1688899144199746e-07,
+   "gauss12_area": 440.2120819306633,
+   "gauss12_volume": 377.86910575075603,
+   "method": "composite Gauss per knot span, tensor on B-spline faces, boundary integral on planar and trimmed faces; n=24 (n=16 control)",
+   "seconds": 0.947,
+   "verified_area": 440.21208193066155,
+   "verified_volume": 377.86910575083243
+  },
+  "sweep_rect_spline": {
+   "convergence_area": 9.495433229672406e-14,
+   "convergence_volume": 2.29361714708879e-15,
+   "face_types": {
+    "BSplineSurface": 4,
+    "Plane": 2
+   },
+   "freecad_area": 367.5653534562951,
+   "freecad_area_rel": 1.820313222522435e-06,
+   "freecad_volume": 235.44155747845386,
+   "freecad_volume_rel": 5.818239554123186e-07,
+   "gauss12_area": 367.5646843734749,
+   "gauss12_volume": 235.44142049299478,
+   "method": "composite Gauss per knot span, tensor on B-spline faces, boundary integral on planar and trimmed faces; n=16 (n=12 control)",
+   "seconds": 0.894,
+   "verified_area": 367.56468437344,
+   "verified_volume": 235.44142049299532
+  },
+  "thread_helical_groove_shaft": {
+   "convergence_area": 2.9084293187936803e-11,
+   "convergence_volume": 4.245489898415896e-11,
+   "face_types": {
+    "BSplineSurface": 1,
+    "Cylinder": 2,
+    "Plane": 4
+   },
+   "freecad_area": 2347.181693191612,
+   "freecad_area_rel": 1.4214583112088168e-06,
+   "freecad_volume": 3778.337872819251,
+   "freecad_volume_rel": 4.9403849301026144e-08,
+   "gauss12_area": 2347.185029549014,
+   "gauss12_volume": 3778.3376863152344,
+   "method": "composite Gauss per knot span, tensor on B-spline faces, boundary integral on planar and trimmed faces; n=16 (n=12 control)",
+   "seconds": 17.112,
+   "verified_area": 2347.18502961728,
+   "verified_volume": 3778.3376861548254
+  },
+  "thread_helical_rib_shaft": {
+   "convergence_area": 2.6297416957013906e-11,
+   "convergence_volume": 2.2679616613022328e-11,
+   "face_types": {
+    "BSplineSurface": 2,
+    "Cylinder": 5,
+    "Plane": 4
+   },
+   "freecad_area": 1032.8882095482215,
+   "freecad_area_rel": 1.9417913004424869e-07,
+   "freecad_volume": 2325.96794276889,
+   "freecad_volume_rel": 8.0590150231307e-08,
+   "gauss12_area": 1032.8880090100888,
+   "gauss12_volume": 2325.9677552660473,
+   "method": "composite Gauss per knot span, tensor on B-spline faces, boundary integral on planar and trimmed faces; n=16 (n=12 control)",
+   "seconds": 29.35,
+   "verified_area": 1032.8880089829265,
+   "verified_volume": 2325.9677553187994
+  }
+ }
+}

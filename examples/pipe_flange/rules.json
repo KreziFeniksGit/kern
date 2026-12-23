@@ -1,0 +1,12 @@
+{
+ "rules": [
+  {"type": "valid"},
+  {"type": "volume", "min": 95800, "max": 96200},
+  {"type": "size", "axis": "x", "min": 99.9, "max": 100.1},
+  {"type": "size", "axis": "z", "min": 31.9, "max": 32.1},
+  {"type": "solids", "count": 1},
+  {"type": "hole", "diameter": 30, "at": [0, 0, 0], "count": 1},
+  {"type": "hole", "diameter": 10, "count": 4},
+  {"type": "distance", "from": "bore.side", "to": "hub.side", "min": 9.9}
+ ]
+}

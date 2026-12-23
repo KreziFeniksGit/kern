@@ -1,0 +1,93 @@
+{
+ "ops": [
+  {
+   "id": "body",
+   "op": "box",
+   "size": [
+    100,
+    60,
+    14
+   ],
+   "line": 1
+  },
+  {
+   "id": "recess",
+   "op": "box",
+   "size": [
+    90,
+    50,
+    11
+   ],
+   "at": [
+    5,
+    5,
+    4
+   ],
+   "line": 2
+  },
+  {
+   "id": "dish",
+   "op": "cut",
+   "base": "body",
+   "tools": [
+    "recess"
+   ],
+   "line": 3
+  },
+  {
+   "id": "s1",
+   "op": "slot",
+   "base": "dish",
+   "from": [
+    20,
+    30,
+    4
+   ],
+   "to": [
+    20,
+    48,
+    4
+   ],
+   "width": 4,
+   "depth": 4,
+   "line": 4
+  },
+  {
+   "id": "s2",
+   "op": "slot",
+   "base": "s1",
+   "from": [
+    50,
+    30,
+    4
+   ],
+   "to": [
+    50,
+    48,
+    4
+   ],
+   "width": 4,
+   "depth": 4,
+   "line": 5
+  },
+  {
+   "id": "s3",
+   "op": "slot",
+   "base": "s2",
+   "from": [
+    80,
+    30,
+    4
+   ],
+   "to": [
+    80,
+    48,
+    4
+   ],
+   "width": 4,
+   "depth": 4,
+   "line": 6
+  }
+ ],
+ "result": "s3"
+}

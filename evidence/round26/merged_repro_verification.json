@@ -1,0 +1,250 @@
+{
+ "kernel": "target\\release\\kern.exe",
+ "probes_checked": 15,
+ "probes_met": 15,
+ "probes_missed": 0,
+ "probes": [
+  {
+   "label": "chamfer_d7",
+   "recipe": "evidence/round26/repros/min_chamfer_distance_exceeds_radius_cyl_r6_d7.json",
+   "expect": "wrong_funnel",
+   "returncode": 0,
+   "ok": true,
+   "volume": 654.4984694978735,
+   "area": 418.51127675117164,
+   "error": null,
+   "exact_volume": 565.4866776461628,
+   "volume_rel_vs_exact": 0.15740740740740733,
+   "expected_behaviour_met": true,
+   "check_note": "wrong by +15.741%"
+  },
+  {
+   "label": "chamfer_d8",
+   "recipe": "evidence/round26/repros/min_chamfer_distance_exceeds_radius_cyl_r6_d8.json",
+   "expect": "wrong_funnel",
+   "returncode": 0,
+   "ok": true,
+   "volume": 661.8288523562501,
+   "area": 425.85600122305027,
+   "error": null,
+   "exact_volume": 452.3893421169302,
+   "volume_rel_vs_exact": 0.4629629629629637,
+   "expected_behaviour_met": true,
+   "check_note": "wrong by +46.296%"
+  },
+  {
+   "label": "chamfer_d9",
+   "recipe": "evidence/round26/repros/min_chamfer_distance_exceeds_radius_cyl_r6_d9.json",
+   "expect": "wrong_funnel",
+   "returncode": 0,
+   "ok": true,
+   "volume": 706.8583470577034,
+   "area": 447.30466443111294,
+   "error": null,
+   "exact_volume": 339.29200658769764,
+   "volume_rel_vs_exact": 1.0833333333333335,
+   "expected_behaviour_met": true,
+   "check_note": "wrong by +108.333%"
+  },
+  {
+   "label": "w22_chamfer_d8",
+   "recipe": "evidence/round26/repros/min_wrong_analytic_w22_blend_stepped_shaft_fillet_chamfer.json",
+   "expect": "wrong_funnel",
+   "returncode": 0,
+   "ok": true,
+   "volume": 9241.731549123233,
+   "area": 2808.0172703820544,
+   "error": null,
+   "exact_volume": 9032.292038815489,
+   "volume_rel_vs_exact": 0.023187858564326307,
+   "expected_behaviour_met": true,
+   "check_note": "wrong by +2.319%"
+  },
+  {
+   "label": "w24_angled_edge_breakout",
+   "recipe": "evidence/round24/repro_angled_edge_breakout.json",
+   "expect": "fixed_builds",
+   "returncode": 0,
+   "ok": true,
+   "volume": 12664.295018558143,
+   "area": 3702.737673933445,
+   "error": null,
+   "recorded_volume": 12664.295018558143,
+   "recorded_area": 3702.737673933445,
+   "recorded_rel_v": 0.0,
+   "recorded_rel_a": 0.0,
+   "expected_behaviour_met": true,
+   "check_note": "recorded rel vol 0.00e+00 area 0.00e+00"
+  },
+  {
+   "label": "w24_shell_rrect",
+   "recipe": "evidence/round24/repro_shell_rrect.json",
+   "expect": "fixed_builds",
+   "returncode": 0,
+   "ok": true,
+   "volume": 5360.265440915712,
+   "area": 5623.097295090281,
+   "error": null,
+   "recorded_volume": 5360.265440915712,
+   "recorded_area": 5623.097295090281,
+   "recorded_rel_v": 0.0,
+   "recorded_rel_a": 0.0,
+   "expected_behaviour_met": true,
+   "check_note": "recorded rel vol 0.00e+00 area 0.00e+00"
+  },
+  {
+   "label": "w24_curved_ball_cbore_offcenter",
+   "recipe": "evidence/round24/repro_curved_ball_cbore_offcenter.json",
+   "expect": "refused_NOT_IMPLEMENTED",
+   "returncode": 1,
+   "ok": false,
+   "volume": null,
+   "area": null,
+   "error": {
+    "op": "part",
+    "code": "NOT_IMPLEMENTED",
+    "message": "the 'part' (hole) has a counterbore on a sphere face at [6, 0, 18]. A counterbore seats on a plane, so this one is not built: put the hole on a planar face."
+   },
+   "expected_behaviour_met": true,
+   "check_note": "code NOT_IMPLEMENTED"
+  },
+  {
+   "label": "w24_curved_tube_radial_cbore",
+   "recipe": "evidence/round24/repro_curved_tube_radial_cbore.json",
+   "expect": "refused_NOT_IMPLEMENTED",
+   "returncode": 1,
+   "ok": false,
+   "volume": null,
+   "area": null,
+   "error": {
+    "op": "part",
+    "code": "NOT_IMPLEMENTED",
+    "message": "the 'part' (hole) has a counterbore on a cylinder face at [10, 0, 10]. A counterbore seats on a plane, so this one is not built: put the hole on a planar face."
+   },
+   "expected_behaviour_met": true,
+   "check_note": "code NOT_IMPLEMENTED"
+  },
+  {
+   "label": "w24_slot_shell_side_repro",
+   "recipe": "evidence/round24/repro_slot_shell_side.json",
+   "expect": "fixed_builds",
+   "returncode": 0,
+   "ok": true,
+   "volume": 3990.0554944622518,
+   "area": 4395.70479500151,
+   "error": null,
+   "expected_behaviour_met": true,
+   "check_note": "builds (repro; no recorded value in NOTES.md)"
+  },
+  {
+   "label": "w24_slot_fillet_shell_side",
+   "recipe": "evidence/round24/recipes/w24_slot_fillet_shell_side.json",
+   "expect": "fixed_builds",
+   "returncode": 0,
+   "ok": true,
+   "volume": 10629.096443686585,
+   "area": 11291.138886595973,
+   "error": null,
+   "recorded_volume": 10629.096426452621,
+   "recorded_area": 11291.138885217197,
+   "recorded_rel_v": 1.6213950349816913e-09,
+   "recorded_rel_a": 1.22111311534647e-10,
+   "expected_behaviour_met": true,
+   "check_note": "recorded rel vol 1.62e-09 area 1.22e-10"
+  },
+  {
+   "label": "w24_slot_fillet_shell_vertical_corner",
+   "recipe": "evidence/round24/recipes/w24_slot_fillet_shell_vertical_corner.json",
+   "expect": "fixed_builds",
+   "returncode": 0,
+   "ok": true,
+   "volume": 7773.037981592322,
+   "area": 8300.206422184125,
+   "error": null,
+   "recorded_volume": 7773.037947474894,
+   "recorded_area": 8300.20642014054,
+   "recorded_rel_v": 4.389201172920786e-09,
+   "recorded_rel_a": 2.462089951415054e-10,
+   "expected_behaviour_met": true,
+   "check_note": "recorded rel vol 4.39e-09 area 2.46e-10"
+  },
+  {
+   "label": "w22_twisted_sweep",
+   "recipe": "evidence/round22/min_twisted_sweep.json",
+   "expect": "measure_ok_mesh_ok",
+   "measure_rc": 0,
+   "measure_ok": true,
+   "volume": 213.33333333333317,
+   "area": 267.96213449009883,
+   "mesh_rc": 0,
+   "mesh_ok": true,
+   "mesh_triangles": 1268,
+   "mesh_bytes": 323445,
+   "mesh_error": null,
+   "expected_behaviour_met": true,
+   "check_note": "measure_ok=True mesh_ok=True"
+  },
+  {
+   "label": "w22_smooth_loft_bbox",
+   "recipe": "evidence/round22/min_smooth_loft_bbox.json",
+   "expect": "builds_bbox_low",
+   "returncode": 0,
+   "ok": true,
+   "volume": 104686.24479801628,
+   "area": 11025.562015781277,
+   "error": null,
+   "bbox": {
+    "min": [
+     -28.204545454545453,
+     -28.0,
+     0.0
+    ],
+    "max": [
+     28.204545454545453,
+     28.0,
+     55.0
+    ],
+    "size": [
+     56.40909090909091,
+     56.0,
+     55.0
+    ]
+   },
+   "bbox_ymax": 28.0,
+   "expected_behaviour_met": true,
+   "check_note": "bbox y max 28.000000"
+  },
+  {
+   "label": "w25_tangent_boss_cut",
+   "recipe": "evidence/round25/repro_tangent_boss_cut.json",
+   "expect": "refused_NOT_IMPLEMENTED",
+   "returncode": 1,
+   "ok": false,
+   "volume": null,
+   "area": null,
+   "error": {
+    "op": "part",
+    "code": "NOT_IMPLEMENTED",
+    "message": "'part' (cut) cannot be built by this kernel yet: this combination of solids or surface pairs has no supported construction path in this build (usually a boolean where a cone, sphere or torus face meets another face, or a solid that already carries an exact tangency); reorder the features (for example cut the curved feature from the stock before fusing or shelling) or change the size slightly."
+   },
+   "expected_behaviour_met": true,
+   "check_note": "code NOT_IMPLEMENTED"
+  },
+  {
+   "label": "w25_tangent_boss_hole",
+   "recipe": "evidence/round25/repro_tangent_boss_hole.json",
+   "expect": "refused_NOT_IMPLEMENTED",
+   "returncode": 1,
+   "ok": false,
+   "volume": null,
+   "area": null,
+   "error": {
+    "op": "part",
+    "code": "NOT_IMPLEMENTED",
+    "message": "'part' (hole) cannot cut this solid: this build trims a cone or torus only along circles about its own axis, and the hole meets the base in a different curve (for example, a vertical hole through the tube of a torus). Holes in boxes, cylinders, prisms and spheres build; put the hole in one of those bodies, or drill the stock before adding the cone or torus."
+   },
+   "expected_behaviour_met": true,
+   "check_note": "code NOT_IMPLEMENTED"
+  }
+ ]
+}

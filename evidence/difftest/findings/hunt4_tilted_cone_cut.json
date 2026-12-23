@@ -1,0 +1,60 @@
+{
+ "name": "p63_00006",
+ "case": 6,
+ "family": "cone_tilted_cut",
+ "recipe": {
+  "ops": [
+   {
+    "id": "body",
+    "op": "box",
+    "size": [
+     25,
+     30,
+     14.0
+    ],
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "line": 1
+   },
+   {
+    "id": "hole",
+    "op": "cone",
+    "radius1": 0.5,
+    "radius2": 2.5,
+    "height": 82.96987405076617,
+    "at": [
+     45.198026733661145,
+     37.101960300205484,
+     -5.780547664827271
+    ],
+    "dir": [
+     -0.7881903427659646,
+     -0.5327707328248352,
+     0.3080768245353086
+    ]
+   },
+   {
+    "id": "part",
+    "op": "cut",
+    "base": "body",
+    "tools": [
+     "hole"
+    ],
+    "line": 3
+   }
+  ],
+  "result": "part"
+ },
+ "expected_volume": null,
+ "occt": "ok",
+ "kern": "error",
+ "kern_seconds": 2.297,
+ "class": "REFUSED",
+ "problems": [
+  "INVALID_RESULT: the shape built by 'part' is not a valid closed solid: edge 13 is used 1 times; a closed solid needs exactly 2"
+ ],
+ "seed": 63
+}

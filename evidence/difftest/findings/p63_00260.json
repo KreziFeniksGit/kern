@@ -1,0 +1,93 @@
+{
+ "name": "p63_00260",
+ "case": 260,
+ "family": "cone_wall_breakout",
+ "recipe": {
+  "ops": [
+   {
+    "id": "plate",
+    "line": 1,
+    "op": "prism",
+    "polygon": [
+     [
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      2.1431318985078682e-15,
+      35.0,
+      0.0
+     ],
+     [
+      -24.999999999999996,
+      35.0,
+      0.0
+     ],
+     [
+      -25.0,
+      1.5308084989341915e-15,
+      0.0
+     ]
+    ],
+    "vector": [
+     0.0,
+     0.0,
+     7.5
+    ]
+   },
+   {
+    "id": "hole",
+    "op": "cone",
+    "radius1": 2.0,
+    "radius2": 5.5,
+    "height": 27.0,
+    "at": [
+     1.000000000000002,
+     31.5,
+     3.5
+    ],
+    "dir": [
+     -1.0,
+     6.123233995736766e-17,
+     0.0
+    ]
+   },
+   {
+    "id": "part",
+    "op": "cut",
+    "base": "plate",
+    "tools": [
+     "hole"
+    ],
+    "line": 3
+   }
+  ],
+  "result": "part"
+ },
+ "expected_volume": null,
+ "occt": "ok",
+ "kern": "step",
+ "kern_seconds": 2.438,
+ "kern_volume": 5536.0768449436955,
+ "occt_volume": 5533.95205609452,
+ "occt_bbox": [
+  -25.000000000001194,
+  -2.5006890695506074e-28,
+  0.0,
+  2.143131898508e-15,
+  35.0,
+  7.5
+ ],
+ "occt_solids": 1,
+ "class": "WRONG",
+ "problems": [
+  "volume 5536.07684, expected 5533.95206 (off by 3.8e-04, allowed 1e-06)",
+  "area 2755.10906, expected 2754.31483 (off by 2.9e-04, allowed 1e-06)",
+  "centre of mass is off by 0.00399",
+  "moments of inertia differ by 5.6e-04 (relative): material is in the wrong place",
+  "STEP round trip: kern read exited 1: {\"ok\":false,\"error\":{\"op\":\"\",\"line\":0,\"code\":\"BAD_INPUT\",\"message\":\"the STEP file 'C:\\\\Users\\\\user\\\\AppData\\\\Local\\\\Temp\\\\tmphu96asvb\\\\b63_250\\\\p63_00260\\\\out.step' could not be read: the file does not describe a valid solid: this solid type is not supported yet\"}}"
+ ],
+ "seed": 63,
+ "note": "kern wrote a shape that disagrees with OpenCASCADE. A STEP file was written, so a user would print the wrong part; the volume and point checks above say where the material went."
+}

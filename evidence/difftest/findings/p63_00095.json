@@ -1,0 +1,89 @@
+{
+ "name": "p63_00095",
+ "case": 95,
+ "family": "cone_wall_breakout",
+ "recipe": {
+  "ops": [
+   {
+    "id": "plate",
+    "line": 1,
+    "op": "prism",
+    "polygon": [
+     [
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      -21.65063509461097,
+      12.499999999999998,
+      0.0
+     ],
+     [
+      -31.65063509461097,
+      -4.820508075688776,
+      0.0
+     ],
+     [
+      -9.999999999999998,
+      -17.320508075688775,
+      0.0
+     ]
+    ],
+    "vector": [
+     0.0,
+     0.0,
+     9.0
+    ]
+   },
+   {
+    "id": "hole",
+    "op": "cone",
+    "radius1": 1.5,
+    "radius2": 9.298635722755758,
+    "height": 11.0,
+    "at": [
+     -6.098076211353316,
+     -4.562177826491071,
+     -1.0
+    ],
+    "dir": [
+     0.0,
+     0.0,
+     1.0
+    ]
+   },
+   {
+    "id": "part",
+    "op": "cut",
+    "base": "plate",
+    "tools": [
+     "hole"
+    ],
+    "line": 3
+   }
+  ],
+  "result": "part"
+ },
+ "expected_volume": null,
+ "occt": "ok",
+ "kern": "step",
+ "kern_seconds": 14.516,
+ "kern_volume": 3777.185549983366,
+ "occt_volume": 3777.185530247275,
+ "occt_bbox": [
+  -31.650635094613897,
+  -17.32050807569108,
+  -1.0957901253050295e-13,
+  1.3997691894473974e-12,
+  12.500000000004329,
+  9.000000000000558
+ ],
+ "occt_solids": 1,
+ "class": "ROUNDTRIP",
+ "problems": [
+  "kern read exited 1: {\"ok\":false,\"error\":{\"op\":\"\",\"line\":0,\"code\":\"BAD_INPUT\",\"message\":\"the STEP file 'C:\\\\Users\\\\user\\\\AppData\\\\Local\\\\Temp\\\\tmphu96asvb\\\\b63_75\\\\p63_00095\\\\out.step' could not be read: the file does not describe a valid solid: this solid type is not supported yet\"}}"
+ ],
+ "seed": 63,
+ "note": "kern wrote a STEP it cannot read back as the same shape. The file leaves the kernel correct but comes back different, so a downstream tool that re-imports it gets another part."
+}

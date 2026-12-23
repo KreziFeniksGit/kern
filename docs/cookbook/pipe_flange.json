@@ -1,0 +1,107 @@
+{
+  "ops": [
+    {
+      "id": "body",
+      "op": "revolve",
+      "angle_deg": 360,
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "dir": [
+        0,
+        0,
+        1
+      ],
+      "polygon": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          28,
+          0,
+          0
+        ],
+        [
+          28,
+          0,
+          8
+        ],
+        [
+          18,
+          0,
+          8
+        ],
+        [
+          18,
+          0,
+          22
+        ],
+        [
+          10,
+          0,
+          22
+        ]
+      ]
+    },
+    {
+      "id": "bolt_a",
+      "op": "cylinder",
+      "radius": 2.5,
+      "height": 10,
+      "at": [
+        22,
+        0,
+        -1
+      ]
+    },
+    {
+      "id": "bolt_b",
+      "op": "cylinder",
+      "radius": 2.5,
+      "height": 10,
+      "at": [
+        0,
+        22,
+        -1
+      ]
+    },
+    {
+      "id": "bolt_c",
+      "op": "cylinder",
+      "radius": 2.5,
+      "height": 10,
+      "at": [
+        -22,
+        0,
+        -1
+      ]
+    },
+    {
+      "id": "bolt_d",
+      "op": "cylinder",
+      "radius": 2.5,
+      "height": 10,
+      "at": [
+        0,
+        -22,
+        -1
+      ]
+    },
+    {
+      "id": "flange",
+      "op": "cut",
+      "base": "body",
+      "tools": [
+        "bolt_a",
+        "bolt_b",
+        "bolt_c",
+        "bolt_d"
+      ]
+    }
+  ],
+  "result": "flange"
+}

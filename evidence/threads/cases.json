@@ -1,0 +1,1056 @@
+{
+ "description": "ISO metric coarse threads M3..M12, external bolt and internal nut",
+ "sizes": [
+  "M3",
+  "M3.5",
+  "M4",
+  "M5",
+  "M6",
+  "M7",
+  "M8",
+  "M10",
+  "M12"
+ ],
+ "tolerance": {
+  "volume_rel": 0.0001,
+  "area_rel": 0.0001,
+  "center_abs": 0.001
+ },
+ "cases": [
+  {
+   "name": "M3_bolt_full",
+   "size": "M3",
+   "kind": "external",
+   "major_diameter": 3.0,
+   "radius": 1.5,
+   "pitch": 0.5,
+   "depth": 0.27063293868263705,
+   "height": 10.0,
+   "outer": null,
+   "bore": 1.5,
+   "overrun_pitch": 1.25,
+   "ideal_volume": 63.19440571462721,
+   "recipe": {
+    "ops": [
+     {
+      "id": "shaft",
+      "op": "cylinder",
+      "radius": 1.5,
+      "height": 10.0,
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 1
+     },
+     {
+      "id": "part",
+      "op": "thread",
+      "base": "shaft",
+      "pitch": 0.5,
+      "depth": 0.27063293868263705,
+      "internal": false,
+      "hand": "right",
+      "profile": "iso",
+      "line": 2
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "M3_nut_full",
+   "size": "M3",
+   "kind": "internal",
+   "major_diameter": 3.0,
+   "radius": 1.5,
+   "pitch": 0.5,
+   "depth": 0.27063293868263705,
+   "height": 3.0,
+   "outer": 3.0,
+   "bore": 1.5,
+   "overrun_pitch": 1.25,
+   "ideal_volume": 61.08220114012181,
+   "recipe": {
+    "ops": [
+     {
+      "id": "blank",
+      "op": "revolve",
+      "angle_deg": 360,
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "polygon": [
+       [
+        1.5,
+        0,
+        0
+       ],
+       [
+        3.0,
+        0,
+        0
+       ],
+       [
+        3.0,
+        0,
+        3.0
+       ],
+       [
+        1.5,
+        0,
+        3.0
+       ]
+      ],
+      "line": 1
+     },
+     {
+      "id": "part",
+      "op": "thread",
+      "base": "blank",
+      "pitch": 0.5,
+      "depth": 0.27063293868263705,
+      "internal": true,
+      "hand": "right",
+      "profile": "iso",
+      "line": 2
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "M3.5_bolt_full",
+   "size": "M3.5",
+   "kind": "external",
+   "major_diameter": 3.5,
+   "radius": 1.75,
+   "pitch": 0.6,
+   "depth": 0.32475952641916445,
+   "height": 12.0,
+   "outer": null,
+   "bore": 1.75,
+   "overrun_pitch": 1.25,
+   "ideal_volume": 102.89093902612271,
+   "recipe": {
+    "ops": [
+     {
+      "id": "shaft",
+      "op": "cylinder",
+      "radius": 1.75,
+      "height": 12.0,
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 1
+     },
+     {
+      "id": "part",
+      "op": "thread",
+      "base": "shaft",
+      "pitch": 0.6,
+      "depth": 0.32475952641916445,
+      "internal": false,
+      "hand": "right",
+      "profile": "iso",
+      "line": 2
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "M3.5_nut_full",
+   "size": "M3.5",
+   "kind": "internal",
+   "major_diameter": 3.5,
+   "radius": 1.75,
+   "pitch": 0.6,
+   "depth": 0.32475952641916445,
+   "height": 4.0,
+   "outer": 3.5,
+   "bore": 1.75,
+   "overrun_pitch": 1.25,
+   "ideal_volume": 110.71376660468535,
+   "recipe": {
+    "ops": [
+     {
+      "id": "blank",
+      "op": "revolve",
+      "angle_deg": 360,
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "polygon": [
+       [
+        1.75,
+        0,
+        0
+       ],
+       [
+        3.5,
+        0,
+        0
+       ],
+       [
+        3.5,
+        0,
+        4.0
+       ],
+       [
+        1.75,
+        0,
+        4.0
+       ]
+      ],
+      "line": 1
+     },
+     {
+      "id": "part",
+      "op": "thread",
+      "base": "blank",
+      "pitch": 0.6,
+      "depth": 0.32475952641916445,
+      "internal": true,
+      "hand": "right",
+      "profile": "iso",
+      "line": 2
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "M4_bolt_full",
+   "size": "M4",
+   "kind": "external",
+   "major_diameter": 4.0,
+   "radius": 2.0,
+   "pitch": 0.7,
+   "depth": 0.37888611415569184,
+   "height": 12.0,
+   "outer": null,
+   "bore": 2.0,
+   "overrun_pitch": 1.25,
+   "ideal_volume": 134.06933575972545,
+   "recipe": {
+    "ops": [
+     {
+      "id": "shaft",
+      "op": "cylinder",
+      "radius": 2.0,
+      "height": 12.0,
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 1
+     },
+     {
+      "id": "part",
+      "op": "thread",
+      "base": "shaft",
+      "pitch": 0.7,
+      "depth": 0.37888611415569184,
+      "internal": false,
+      "hand": "right",
+      "profile": "iso",
+      "line": 2
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "M4_nut_full",
+   "size": "M4",
+   "kind": "internal",
+   "major_diameter": 4.0,
+   "radius": 2.0,
+   "pitch": 0.7,
+   "depth": 0.37888611415569184,
+   "height": 4.0,
+   "outer": 4.0,
+   "bore": 2.0,
+   "overrun_pitch": 1.25,
+   "ideal_volume": 144.46909291538455,
+   "recipe": {
+    "ops": [
+     {
+      "id": "blank",
+      "op": "revolve",
+      "angle_deg": 360,
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "polygon": [
+       [
+        2.0,
+        0,
+        0
+       ],
+       [
+        4.0,
+        0,
+        0
+       ],
+       [
+        4.0,
+        0,
+        4.0
+       ],
+       [
+        2.0,
+        0,
+        4.0
+       ]
+      ],
+      "line": 1
+     },
+     {
+      "id": "part",
+      "op": "thread",
+      "base": "blank",
+      "pitch": 0.7,
+      "depth": 0.37888611415569184,
+      "internal": true,
+      "hand": "right",
+      "profile": "iso",
+      "line": 2
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "M5_bolt_full",
+   "size": "M5",
+   "kind": "external",
+   "major_diameter": 5.0,
+   "radius": 2.5,
+   "pitch": 0.8,
+   "depth": 0.4330127018922193,
+   "height": 16.0,
+   "outer": null,
+   "bore": 2.5,
+   "overrun_pitch": 1.25,
+   "ideal_volume": 282.1140226880814,
+   "recipe": {
+    "ops": [
+     {
+      "id": "shaft",
+      "op": "cylinder",
+      "radius": 2.5,
+      "height": 16.0,
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 1
+     },
+     {
+      "id": "part",
+      "op": "thread",
+      "base": "shaft",
+      "pitch": 0.8,
+      "depth": 0.4330127018922193,
+      "internal": false,
+      "hand": "right",
+      "profile": "iso",
+      "line": 2
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "M5_nut_full",
+   "size": "M5",
+   "kind": "internal",
+   "major_diameter": 5.0,
+   "radius": 2.5,
+   "pitch": 0.8,
+   "depth": 0.4330127018922193,
+   "height": 5.0,
+   "outer": 4.5,
+   "bore": 2.5,
+   "overrun_pitch": 1.25,
+   "ideal_volume": 208.67016278632138,
+   "recipe": {
+    "ops": [
+     {
+      "id": "blank",
+      "op": "revolve",
+      "angle_deg": 360,
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "polygon": [
+       [
+        2.5,
+        0,
+        0
+       ],
+       [
+        4.5,
+        0,
+        0
+       ],
+       [
+        4.5,
+        0,
+        5.0
+       ],
+       [
+        2.5,
+        0,
+        5.0
+       ]
+      ],
+      "line": 1
+     },
+     {
+      "id": "part",
+      "op": "thread",
+      "base": "blank",
+      "pitch": 0.8,
+      "depth": 0.4330127018922193,
+      "internal": true,
+      "hand": "right",
+      "profile": "iso",
+      "line": 2
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "M6_bolt_full",
+   "size": "M6",
+   "kind": "external",
+   "major_diameter": 6.0,
+   "radius": 3.0,
+   "pitch": 1.0,
+   "depth": 0.5412658773652741,
+   "height": 16.0,
+   "outer": null,
+   "bore": 3.0,
+   "overrun_pitch": 1.25,
+   "ideal_volume": 404.44419657361414,
+   "recipe": {
+    "ops": [
+     {
+      "id": "shaft",
+      "op": "cylinder",
+      "radius": 3.0,
+      "height": 16.0,
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 1
+     },
+     {
+      "id": "part",
+      "op": "thread",
+      "base": "shaft",
+      "pitch": 1.0,
+      "depth": 0.5412658773652741,
+      "internal": false,
+      "hand": "right",
+      "profile": "iso",
+      "line": 2
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "M6_nut_full",
+   "size": "M6",
+   "kind": "internal",
+   "major_diameter": 6.0,
+   "radius": 3.0,
+   "pitch": 1.0,
+   "depth": 0.5412658773652741,
+   "height": 6.0,
+   "outer": 5.0,
+   "bore": 3.0,
+   "overrun_pitch": 1.25,
+   "ideal_volume": 281.31249398404816,
+   "recipe": {
+    "ops": [
+     {
+      "id": "blank",
+      "op": "revolve",
+      "angle_deg": 360,
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "polygon": [
+       [
+        3.0,
+        0,
+        0
+       ],
+       [
+        5.0,
+        0,
+        0
+       ],
+       [
+        5.0,
+        0,
+        6.0
+       ],
+       [
+        3.0,
+        0,
+        6.0
+       ]
+      ],
+      "line": 1
+     },
+     {
+      "id": "part",
+      "op": "thread",
+      "base": "blank",
+      "pitch": 1.0,
+      "depth": 0.5412658773652741,
+      "internal": true,
+      "hand": "right",
+      "profile": "iso",
+      "line": 2
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "M7_bolt_full",
+   "size": "M7",
+   "kind": "external",
+   "major_diameter": 7.0,
+   "radius": 3.5,
+   "pitch": 1.0,
+   "depth": 0.5412658773652741,
+   "height": 16.0,
+   "outer": null,
+   "bore": 3.5,
+   "overrun_pitch": 1.25,
+   "ideal_volume": 559.3048300404354,
+   "recipe": {
+    "ops": [
+     {
+      "id": "shaft",
+      "op": "cylinder",
+      "radius": 3.5,
+      "height": 16.0,
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 1
+     },
+     {
+      "id": "part",
+      "op": "thread",
+      "base": "shaft",
+      "pitch": 1.0,
+      "depth": 0.5412658773652741,
+      "internal": false,
+      "hand": "right",
+      "profile": "iso",
+      "line": 2
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "M7_nut_full",
+   "size": "M7",
+   "kind": "internal",
+   "major_diameter": 7.0,
+   "radius": 3.5,
+   "pitch": 1.0,
+   "depth": 0.5412658773652741,
+   "height": 6.0,
+   "outer": 6.0,
+   "bore": 3.5,
+   "overrun_pitch": 1.25,
+   "ideal_volume": 424.2082331810306,
+   "recipe": {
+    "ops": [
+     {
+      "id": "blank",
+      "op": "revolve",
+      "angle_deg": 360,
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "polygon": [
+       [
+        3.5,
+        0,
+        0
+       ],
+       [
+        6.0,
+        0,
+        0
+       ],
+       [
+        6.0,
+        0,
+        6.0
+       ],
+       [
+        3.5,
+        0,
+        6.0
+       ]
+      ],
+      "line": 1
+     },
+     {
+      "id": "part",
+      "op": "thread",
+      "base": "blank",
+      "pitch": 1.0,
+      "depth": 0.5412658773652741,
+      "internal": true,
+      "hand": "right",
+      "profile": "iso",
+      "line": 2
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "M8_bolt_full",
+   "size": "M8",
+   "kind": "external",
+   "major_diameter": 8.0,
+   "radius": 4.0,
+   "pitch": 1.25,
+   "depth": 0.6765823467065926,
+   "height": 20.0,
+   "outer": null,
+   "bore": 4.0,
+   "overrun_pitch": 1.25,
+   "ideal_volume": 905.0244551033134,
+   "recipe": {
+    "ops": [
+     {
+      "id": "shaft",
+      "op": "cylinder",
+      "radius": 4.0,
+      "height": 20.0,
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 1
+     },
+     {
+      "id": "part",
+      "op": "thread",
+      "base": "shaft",
+      "pitch": 1.25,
+      "depth": 0.6765823467065926,
+      "internal": false,
+      "hand": "right",
+      "profile": "iso",
+      "line": 2
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "M8_nut_full",
+   "size": "M8",
+   "kind": "internal",
+   "major_diameter": 8.0,
+   "radius": 4.0,
+   "pitch": 1.25,
+   "depth": 0.6765823467065926,
+   "height": 8.0,
+   "outer": 7.0,
+   "bore": 4.0,
+   "overrun_pitch": 1.25,
+   "ideal_volume": 784.4726929673947,
+   "recipe": {
+    "ops": [
+     {
+      "id": "blank",
+      "op": "revolve",
+      "angle_deg": 360,
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "polygon": [
+       [
+        4.0,
+        0,
+        0
+       ],
+       [
+        7.0,
+        0,
+        0
+       ],
+       [
+        7.0,
+        0,
+        8.0
+       ],
+       [
+        4.0,
+        0,
+        8.0
+       ]
+      ],
+      "line": 1
+     },
+     {
+      "id": "part",
+      "op": "thread",
+      "base": "blank",
+      "pitch": 1.25,
+      "depth": 0.6765823467065926,
+      "internal": true,
+      "hand": "right",
+      "profile": "iso",
+      "line": 2
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "M10_bolt_full",
+   "size": "M10",
+   "kind": "external",
+   "major_diameter": 10.0,
+   "radius": 5.0,
+   "pitch": 1.5,
+   "depth": 0.8118988160479111,
+   "height": 25.0,
+   "outer": null,
+   "bore": 5.0,
+   "overrun_pitch": 1.25,
+   "ideal_volume": 1775.0112612245066,
+   "recipe": {
+    "ops": [
+     {
+      "id": "shaft",
+      "op": "cylinder",
+      "radius": 5.0,
+      "height": 25.0,
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 1
+     },
+     {
+      "id": "part",
+      "op": "thread",
+      "base": "shaft",
+      "pitch": 1.5,
+      "depth": 0.8118988160479111,
+      "internal": false,
+      "hand": "right",
+      "profile": "iso",
+      "line": 2
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "M10_nut_full",
+   "size": "M10",
+   "kind": "internal",
+   "major_diameter": 10.0,
+   "radius": 5.0,
+   "pitch": 1.5,
+   "depth": 0.8118988160479111,
+   "height": 10.0,
+   "outer": 8.5,
+   "bore": 5.0,
+   "overrun_pitch": 1.25,
+   "ideal_volume": 1400.380227981675,
+   "recipe": {
+    "ops": [
+     {
+      "id": "blank",
+      "op": "revolve",
+      "angle_deg": 360,
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "polygon": [
+       [
+        5.0,
+        0,
+        0
+       ],
+       [
+        8.5,
+        0,
+        0
+       ],
+       [
+        8.5,
+        0,
+        10.0
+       ],
+       [
+        5.0,
+        0,
+        10.0
+       ]
+      ],
+      "line": 1
+     },
+     {
+      "id": "part",
+      "op": "thread",
+      "base": "blank",
+      "pitch": 1.5,
+      "depth": 0.8118988160479111,
+      "internal": true,
+      "hand": "right",
+      "profile": "iso",
+      "line": 2
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "M12_bolt_full",
+   "size": "M12",
+   "kind": "external",
+   "major_diameter": 12.0,
+   "radius": 6.0,
+   "pitch": 1.75,
+   "depth": 0.9472152853892297,
+   "height": 30.0,
+   "outer": null,
+   "bore": 6.0,
+   "overrun_pitch": 1.25,
+   "ideal_volume": 3075.7633610188395,
+   "recipe": {
+    "ops": [
+     {
+      "id": "shaft",
+      "op": "cylinder",
+      "radius": 6.0,
+      "height": 30.0,
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 1
+     },
+     {
+      "id": "part",
+      "op": "thread",
+      "base": "shaft",
+      "pitch": 1.75,
+      "depth": 0.9472152853892297,
+      "internal": false,
+      "hand": "right",
+      "profile": "iso",
+      "line": 2
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "M12_nut_full",
+   "size": "M12",
+   "kind": "internal",
+   "major_diameter": 12.0,
+   "radius": 6.0,
+   "pitch": 1.75,
+   "depth": 0.9472152853892297,
+   "height": 12.0,
+   "outer": 10.0,
+   "bore": 6.0,
+   "overrun_pitch": 1.25,
+   "ideal_volume": 2271.787027525007,
+   "recipe": {
+    "ops": [
+     {
+      "id": "blank",
+      "op": "revolve",
+      "angle_deg": 360,
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "polygon": [
+       [
+        6.0,
+        0,
+        0
+       ],
+       [
+        10.0,
+        0,
+        0
+       ],
+       [
+        10.0,
+        0,
+        12.0
+       ],
+       [
+        6.0,
+        0,
+        12.0
+       ]
+      ],
+      "line": 1
+     },
+     {
+      "id": "part",
+      "op": "thread",
+      "base": "blank",
+      "pitch": 1.75,
+      "depth": 0.9472152853892297,
+      "internal": true,
+      "hand": "right",
+      "profile": "iso",
+      "line": 2
+     }
+    ],
+    "result": "part"
+   }
+  }
+ ]
+}

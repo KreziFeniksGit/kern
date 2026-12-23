@@ -1,0 +1,176 @@
+{
+ "name": "p24_00443",
+ "seed": 24,
+ "case": 443,
+ "family": "feature_after_boolean",
+ "recipe": {
+  "ops": [
+   {
+    "id": "plate",
+    "op": "box",
+    "size": [
+     105,
+     85,
+     6.5
+    ],
+    "at": [
+     -52.5,
+     -42.5,
+     0
+    ],
+    "line": 1
+   },
+   {
+    "id": "b0",
+    "op": "cylinder",
+    "radius": 6.5,
+    "height": 17.5,
+    "at": [
+     -17.5,
+     -0.0,
+     6.5
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 2
+   },
+   {
+    "id": "b1",
+    "op": "cylinder",
+    "radius": 6.5,
+    "height": 17.5,
+    "at": [
+     0.0,
+     0.0,
+     6.5
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 3
+   },
+   {
+    "id": "b2",
+    "op": "cylinder",
+    "radius": 6.5,
+    "height": 17.5,
+    "at": [
+     17.5,
+     0.0,
+     6.5
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 4
+   },
+   {
+    "id": "body",
+    "op": "fuse",
+    "base": "plate",
+    "tools": [
+     "b0",
+     "b1",
+     "b2"
+    ],
+    "line": 5
+   },
+   {
+    "id": "h2",
+    "op": "cylinder",
+    "radius": 3.0,
+    "height": 26.0,
+    "at": [
+     17.5,
+     0.0,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 6
+   },
+   {
+    "id": "c2",
+    "op": "cylinder",
+    "radius": 4.5,
+    "height": 8.0,
+    "at": [
+     17.5,
+     0.0,
+     17.0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 7
+   },
+   {
+    "id": "part",
+    "op": "cut",
+    "base": "body",
+    "tools": [
+     "h2",
+     "c2"
+    ],
+    "line": 8
+   },
+   {
+    "id": "featured",
+    "op": "fillet",
+    "base": "part",
+    "radius": 1.5,
+    "edges": [
+     {
+      "near": [
+       14.5,
+       0.0,
+       17.0
+      ]
+     },
+     {
+      "near": [
+       -6.5,
+       0.0,
+       24.0
+      ]
+     },
+     {
+      "near": [
+       11.0,
+       0.0,
+       24.0
+      ]
+     }
+    ],
+    "line": 9
+   }
+  ],
+  "result": "featured"
+ },
+ "expected_volume": null,
+ "occt": "error",
+ "kern": "step",
+ "kern_volume": 64241.01058330881,
+ "class": "WRONG",
+ "problems": [
+  "OpenCASCADE says the shape is not valid",
+  "self-check failed: Invalid imbrication of wires\nNo error\nNo error\n",
+  "OCCT: {'op': 'featured', 'message': 'class StdFail_NotDone BRep_API: command not done'}"
+ ],
+ "note": "kern wrote a shape that disagrees with OpenCASCADE. A STEP file was written, so a user would print the wrong part; the volume and point checks above say where the material went.",
+ "status": "validate.rs fixed 2026-12-18 (now BOTH_FAIL)",
+ "owner_file": "crates/kern-topo/src/features.rs",
+ "diagnosis": "fillet 1.5 on the top rim of a 3 mm drill where the counterbore is 4.5 mm. The opening becomes 4.5 and coincides with the counterbore wall, leaving a zero-width shoulder. Same class as p21_00138 and p22_00328; the minimal recipe is p21_00138_min.json. FIXED: validate.rs now measures wire clearance on the exact curves and refuses coincident wires (BOTH_FAIL: both kernels refuse), regression kern-topo/tests/wire_clearance.rs."
+}

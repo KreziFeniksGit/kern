@@ -1,0 +1,159 @@
+{
+ "name": "p24_00085",
+ "seed": 24,
+ "case": 85,
+ "family": "feature_after_boolean",
+ "recipe": {
+  "ops": [
+   {
+    "id": "plate",
+    "op": "box",
+    "size": [
+     80,
+     60,
+     6.5
+    ],
+    "at": [
+     -40.0,
+     -30.0,
+     0
+    ],
+    "line": 1
+   },
+   {
+    "id": "h0",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 8.5,
+    "at": [
+     -15.0,
+     0.0,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 2
+   },
+   {
+    "id": "h1",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 8.5,
+    "at": [
+     -7.5,
+     0.0,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 3
+   },
+   {
+    "id": "h2",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 8.5,
+    "at": [
+     -0.0,
+     0.0,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 4
+   },
+   {
+    "id": "h3",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 8.5,
+    "at": [
+     7.5,
+     -0.0,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 5
+   },
+   {
+    "id": "h4",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 8.5,
+    "at": [
+     15.0,
+     -0.0,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 6
+   },
+   {
+    "id": "part",
+    "op": "cut",
+    "base": "plate",
+    "tools": [
+     "h0",
+     "h1",
+     "h2",
+     "h3",
+     "h4"
+    ],
+    "line": 7
+   },
+   {
+    "id": "featured",
+    "op": "chamfer",
+    "base": "part",
+    "distance": 1.5,
+    "edges": [
+     {
+      "near": [
+       -40.0,
+       -30.0,
+       3.25
+      ]
+     },
+     {
+      "near": [
+       -17.5,
+       0.0,
+       0.0
+      ]
+     }
+    ],
+    "line": 8
+   }
+  ],
+  "result": "featured"
+ },
+ "expected_volume": null,
+ "occt": "ok",
+ "kern": "step",
+ "kern_volume": 30533.34574182785,
+ "occt_volume": 30533.34574182783,
+ "class": "ROUNDTRIP",
+ "problems": [
+  "kern read exited 1: {\"ok\":false,\"error\":{\"op\":\"\",\"line\":0,\"code\":\"BAD_INPUT\",\"message\":\"the STEP file 'C:\\\\Users\\\\user\\\\AppData\\\\Local\\\\Temp\\\\tmp9w0q4sgr\\\\b24_75\\\\p24_00085\\\\out.step' could not be read: the file does not describe a valid solid: this solid type is not supported yet\"}}"
+ ],
+ "note": "kern wrote a STEP it cannot read back as the same shape. The file leaves the kernel correct but comes back different, so a downstream tool that re-imports it gets another part.",
+ "status": "fixed",
+ "fix": "same cone band reader bug as p22_00045; replays OK after the fix"
+}

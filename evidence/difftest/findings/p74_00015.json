@@ -1,0 +1,108 @@
+{
+ "name": "p74_00015",
+ "case": 15,
+ "family": "h6_import_feature",
+ "recipe": {
+  "ops": [
+   {
+    "id": "raw",
+    "op": "import",
+    "path": "@SOURCE@",
+    "line": 1
+   },
+   {
+    "id": "tool1",
+    "op": "cylinder",
+    "radius": 2.0,
+    "height": 29.0,
+    "at": [
+     -8.5,
+     -2.0,
+     -2
+    ],
+    "line": 2
+   },
+   {
+    "id": "cut1",
+    "op": "cut",
+    "base": "raw",
+    "tools": [
+     "tool1"
+    ],
+    "line": 3
+   },
+   {
+    "id": "part",
+    "op": "chamfer",
+    "base": "cut1",
+    "edges": [
+     {
+      "near": [
+       28.414213562,
+       -0.0,
+       0.585786438
+      ]
+     },
+     {
+      "near": [
+       -10.5,
+       -2.0,
+       25.0
+      ]
+     }
+    ],
+    "distance": 1.0,
+    "line": 4
+   }
+  ],
+  "result": "part",
+  "import_source": {
+   "ops": [
+    {
+     "id": "body",
+     "op": "cylinder",
+     "radius": 29.0,
+     "height": 25.0,
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "dir": [
+      0,
+      0,
+      1
+     ],
+     "line": 1
+    },
+    {
+     "id": "blended",
+     "op": "fillet",
+     "base": "body",
+     "edges": [
+      {
+       "near": [
+        0.0,
+        29.0,
+        0.0
+       ]
+      }
+     ],
+     "radius": 2.0,
+     "line": 2
+    }
+   ],
+   "result": "blended"
+  }
+ },
+ "expected_volume": null,
+ "occt": "ok",
+ "kern": "error",
+ "kern_seconds": 0.125,
+ "class": "REFUSED",
+ "problems": [
+  "SELECTOR_NO_MATCH: 'part' (chamfer) has near = 1.5307337292584413: no edge passes through the selector point. Run inspect on the base shape and copy the \"near\" point of the edge or face you meant: a point on a corner, or on the surface at large, belongs to more than one entity and selects none of them."
+ ],
+ "seed": 74,
+ "note": "An edge selector point resolved on OpenCASCADE's imported+cut shape has no edge passing through it in kern's shape, so kern returns `SELECTOR_NO_MATCH`. A direct build without STEP round-trip produces the same no-match, so the difference is in the blended/cut edge topology, not the STEP reader. 5 REFUSED cases in h6_import."
+}

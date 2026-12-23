@@ -1,0 +1,29 @@
+start 05:44:51
+=== build
+EXIT build 0
+   Compiling kern-cli v0.1.0 (C:\kern\w6\code\crates\kern-cli)
+    Finished `release` profile [optimized] target(s) in 1m 58s
+=== oracle selftest
+EXIT oracle_selftest 0
+mistake 'fillet radius off by 0.01': caught: volume 3598.53206, expected 3598.55144 (off by 5.4e-06, allowed 1e-06)
+mistake 'one face missing': caught: not a closed solid (there is a gap, or no solid at all)
+selftest PASS: 27 correct shapes accepted, 4 deliberate mistakes caught
+=== oracle run
+EXIT oracle_run 0
+PASS fillet_exact_width
+PASS fillet_too_big
+30 passed, 0 failed
+=== bench50
+EXIT bench50 0
+**50 of 50 PASS**  PASS 50, REFUSED 0, WRONG 0, CRASH 0, TOO_SLOW 0
+- easy: 15/15 pass
+- medium: 20/20 pass
+- hard: 15/15 pass
+# Real-parts benchmark
+
+kern: `C:\kern\w6\code\target\release\kern.exe` w6_r23_finalmerge
+
+**50 of 50 PASS**  PASS 50, REFUSED 0, WRONG 0, CRASH 0, TOO_SLOW 0
+
+- easy: 15/15 pass
+GATES_FAST_DONE 05:47:57

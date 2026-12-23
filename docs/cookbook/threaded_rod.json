@@ -1,0 +1,31 @@
+{
+  "ops": [
+    {
+      "id": "blank",
+      "op": "cylinder",
+      "radius": 5,
+      "height": 20,
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "dir": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "rod",
+      "op": "thread",
+      "base": "blank",
+      "pitch": 2,
+      "depth": 1.0825317547305482,
+      "internal": false,
+      "hand": "right",
+      "profile": "iso"
+    }
+  ],
+  "result": "rod"
+}

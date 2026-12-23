@@ -1,0 +1,1 @@
+{"ops":[{"id":"b","op":"box","size":[60,40,6],"line":1},{"id":"h","op":"cylinder","radius":8,"height":5,"at":[30,20,5],"line":2},{"id":"u","op":"fuse","base":"b","tools":["h"],"line":3},{"id":"c","op":"chamfer","base":"u","distance":1.0,"edges":[{"near":[35.65685424949238,25.65685424949238,10]}],"line":4}],"result":"c"}

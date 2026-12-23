@@ -1,0 +1,8131 @@
+{
+ "description": "100 random booleans after fillets: 34 cut, 33 fuse, 33 common",
+ "seed": 20261227,
+ "cases": [
+  {
+   "name": "bb_001_cut_box_vertical_sphere",
+   "family": "cut",
+   "base_kind": "box_vertical",
+   "tool_kind": "sphere",
+   "radius": 2.049238,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       40.211891,
+       36.820199,
+       20.141219
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 2.049238,
+      "edges": [
+       {
+        "near": [
+         0.0,
+         0.0,
+         10.070609
+        ]
+       },
+       {
+        "near": [
+         40.211891,
+         0.0,
+         10.070609
+        ]
+       },
+       {
+        "near": [
+         40.211891,
+         36.820199,
+         10.070609
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         36.820199,
+         10.070609
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "sphere",
+      "radius": 4.346596,
+      "at": [
+       0.50623,
+       36.313969,
+       8.708609
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "cut",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_002_cut_box_bottom_box",
+   "family": "cut",
+   "base_kind": "box_bottom",
+   "tool_kind": "box",
+   "radius": 3.438704,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       50.798672,
+       33.474003,
+       16.477495
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 3.438704,
+      "edges": [
+       {
+        "near": [
+         25.399336,
+         0.0,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         50.798672,
+         16.737002,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         25.399336,
+         33.474003,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         16.737002,
+         0.0
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "box",
+      "size": [
+       7.556059,
+       6.700382,
+       8.724324
+      ],
+      "at": [
+       46.216597,
+       11.928716,
+       -3.145894
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "cut",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_003_cut_cyl_top_sphere",
+   "family": "cut",
+   "base_kind": "cyl_top",
+   "tool_kind": "sphere",
+   "radius": 3.12989,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "cylinder",
+      "radius": 23.491396,
+      "height": 17.341079,
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 3.12989,
+      "edges": [
+       {
+        "near": [
+         17.505187,
+         15.665699,
+         17.341079
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "sphere",
+      "radius": 6.366963,
+      "at": [
+       -22.287488,
+       -5.144311,
+       17.130192
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "cut",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_004_cut_box_bottom_box",
+   "family": "cut",
+   "base_kind": "box_bottom",
+   "tool_kind": "box",
+   "radius": 2.425957,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       48.840851,
+       46.012311,
+       16.314382
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 2.425957,
+      "edges": [
+       {
+        "near": [
+         24.420426,
+         0.0,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         48.840851,
+         23.006155,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         24.420426,
+         46.012311,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         23.006155,
+         0.0
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "box",
+      "size": [
+       5.394515,
+       4.785273,
+       15.016419
+      ],
+      "at": [
+       -2.049916,
+       -1.818404,
+       -6.360527
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "cut",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_005_cut_box_bottom_sphere",
+   "family": "cut",
+   "base_kind": "box_bottom",
+   "tool_kind": "sphere",
+   "radius": 2.39121,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       50.814163,
+       50.563745,
+       21.7392
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 2.39121,
+      "edges": [
+       {
+        "near": [
+         25.407082,
+         0.0,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         50.814163,
+         25.281872,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         25.407082,
+         50.563745,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         25.281872,
+         0.0
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "sphere",
+      "radius": 4.754775,
+      "at": [
+       49.149992,
+       1.664171,
+       0.412373
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "cut",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_006_cut_cyl_top_cone",
+   "family": "cut",
+   "base_kind": "cyl_top",
+   "tool_kind": "cone",
+   "radius": 1.078071,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "cylinder",
+      "radius": 14.863887,
+      "height": 11.414862,
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 1.078071,
+      "edges": [
+       {
+        "near": [
+         11.076188,
+         9.912275,
+         11.414862
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "cone",
+      "radius1": 2.920323,
+      "radius2": 0.874901,
+      "height": 7.378512,
+      "at": [
+       13.046446,
+       -7.361428,
+       6.890596
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "cut",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_007_cut_box_top_sphere",
+   "family": "cut",
+   "base_kind": "box_top",
+   "tool_kind": "sphere",
+   "radius": 2.144098,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       50.046553,
+       35.302233,
+       13.953634
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 2.144098,
+      "edges": [
+       {
+        "near": [
+         25.023277,
+         0.0,
+         13.953634
+        ]
+       },
+       {
+        "near": [
+         50.046553,
+         17.651117,
+         13.953634
+        ]
+       },
+       {
+        "near": [
+         25.023277,
+         35.302233,
+         13.953634
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         17.651117,
+         13.953634
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "sphere",
+      "radius": 4.52301,
+      "at": [
+       24.503371,
+       38.004761,
+       12.845561
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "cut",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_008_cut_box_vertical_box",
+   "family": "cut",
+   "base_kind": "box_vertical",
+   "tool_kind": "box",
+   "radius": 2.884589,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       63.38747,
+       33.523786,
+       12.726084
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 2.884589,
+      "edges": [
+       {
+        "near": [
+         0.0,
+         0.0,
+         6.363042
+        ]
+       },
+       {
+        "near": [
+         63.38747,
+         0.0,
+         6.363042
+        ]
+       },
+       {
+        "near": [
+         63.38747,
+         33.523786,
+         6.363042
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         33.523786,
+         6.363042
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "box",
+      "size": [
+       7.509486,
+       8.613947,
+       9.174366
+      ],
+      "at": [
+       -1.126423,
+       26.201931,
+       1.775859
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "cut",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_009_cut_cyl_top_cylinder",
+   "family": "cut",
+   "base_kind": "cyl_top",
+   "tool_kind": "cylinder",
+   "radius": 1.727656,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "cylinder",
+      "radius": 14.589176,
+      "height": 15.813703,
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 1.727656,
+      "edges": [
+       {
+        "near": [
+         10.871481,
+         9.729078,
+         15.813703
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "cylinder",
+      "radius": 3.524759,
+      "height": 9.553628,
+      "at": [
+       11.492484,
+       7.503046,
+       11.309339
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "cut",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_010_cut_box_vertical_sphere",
+   "family": "cut",
+   "base_kind": "box_vertical",
+   "tool_kind": "sphere",
+   "radius": 2.369186,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       41.792311,
+       38.868731,
+       12.639692
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 2.369186,
+      "edges": [
+       {
+        "near": [
+         0.0,
+         0.0,
+         6.319846
+        ]
+       },
+       {
+        "near": [
+         41.792311,
+         0.0,
+         6.319846
+        ]
+       },
+       {
+        "near": [
+         41.792311,
+         38.868731,
+         6.319846
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         38.868731,
+         6.319846
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "sphere",
+      "radius": 4.674372,
+      "at": [
+       40.752819,
+       37.829239,
+       8.140883
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "cut",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_011_cut_box_top_box",
+   "family": "cut",
+   "base_kind": "box_top",
+   "tool_kind": "box",
+   "radius": 2.628264,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       40.353009,
+       47.209078,
+       15.340854
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 2.628264,
+      "edges": [
+       {
+        "near": [
+         20.176505,
+         0.0,
+         15.340854
+        ]
+       },
+       {
+        "near": [
+         40.353009,
+         23.604539,
+         15.340854
+        ]
+       },
+       {
+        "near": [
+         20.176505,
+         47.209078,
+         15.340854
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         23.604539,
+         15.340854
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "box",
+      "size": [
+       6.569661,
+       5.838602,
+       13.664715
+      ],
+      "at": [
+       36.279819,
+       43.589145,
+       7.522814
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "cut",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_012_cut_box_top_cylinder",
+   "family": "cut",
+   "base_kind": "box_top",
+   "tool_kind": "cylinder",
+   "radius": 3.132083,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       52.974235,
+       49.096074,
+       13.890616
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 3.132083,
+      "edges": [
+       {
+        "near": [
+         26.487118,
+         0.0,
+         13.890616
+        ]
+       },
+       {
+        "near": [
+         52.974235,
+         24.548037,
+         13.890616
+        ]
+       },
+       {
+        "near": [
+         26.487118,
+         49.096074,
+         13.890616
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         24.548037,
+         13.890616
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "cylinder",
+      "radius": 5.741181,
+      "height": 11.736145,
+      "at": [
+       -3.287188,
+       34.196403,
+       7.232454
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "cut",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_013_cut_cyl_bottom_box",
+   "family": "cut",
+   "base_kind": "cyl_bottom",
+   "tool_kind": "box",
+   "radius": 2.821792,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "cylinder",
+      "radius": 24.764654,
+      "height": 17.783429,
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 2.821792,
+      "edges": [
+       {
+        "near": [
+         18.453986,
+         16.514796,
+         0.0
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "box",
+      "size": [
+       5.606952,
+       7.523284,
+       10.086511
+      ],
+      "at": [
+       0.367397,
+       20.257991,
+       -4.484445
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "cut",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_014_cut_box_bottom_cone",
+   "family": "cut",
+   "base_kind": "box_bottom",
+   "tool_kind": "cone",
+   "radius": 2.610784,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       53.943082,
+       43.321489,
+       10.169704
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 2.610784,
+      "edges": [
+       {
+        "near": [
+         26.971541,
+         0.0,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         53.943082,
+         21.660744,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         26.971541,
+         43.321489,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         21.660744,
+         0.0
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "cone",
+      "radius1": 4.850869,
+      "radius2": 2.234433,
+      "height": 11.059218,
+      "at": [
+       23.004062,
+       -2.153779,
+       -3.639115
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "cut",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_015_cut_box_top_box",
+   "family": "cut",
+   "base_kind": "box_top",
+   "tool_kind": "box",
+   "radius": 2.300642,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       64.210046,
+       42.294694,
+       12.78397
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 2.300642,
+      "edges": [
+       {
+        "near": [
+         32.105023,
+         0.0,
+         12.78397
+        ]
+       },
+       {
+        "near": [
+         64.210046,
+         21.147347,
+         12.78397
+        ]
+       },
+       {
+        "near": [
+         32.105023,
+         42.294694,
+         12.78397
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         21.147347,
+         12.78397
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "box",
+      "size": [
+       4.42832,
+       6.08958,
+       8.291414
+      ],
+      "at": [
+       17.312761,
+       38.718506,
+       7.588215
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "cut",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_016_cut_box_vertical_cylinder",
+   "family": "cut",
+   "base_kind": "box_vertical",
+   "tool_kind": "cylinder",
+   "radius": 1.385787,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       66.210969,
+       42.94066,
+       19.584148
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 1.385787,
+      "edges": [
+       {
+        "near": [
+         0.0,
+         0.0,
+         9.792074
+        ]
+       },
+       {
+        "near": [
+         66.210969,
+         0.0,
+         9.792074
+        ]
+       },
+       {
+        "near": [
+         66.210969,
+         42.94066,
+         9.792074
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         42.94066,
+         9.792074
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "cylinder",
+      "radius": 3.168734,
+      "height": 27.417807,
+      "at": [
+       0.607141,
+       42.333519,
+       -3.91683
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "cut",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_017_cut_box_bottom_cylinder",
+   "family": "cut",
+   "base_kind": "box_bottom",
+   "tool_kind": "cylinder",
+   "radius": 2.684228,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       42.176641,
+       38.263132,
+       11.332931
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 2.684228,
+      "edges": [
+       {
+        "near": [
+         21.08832,
+         0.0,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         42.176641,
+         19.131566,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         21.08832,
+         38.263132,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         19.131566,
+         0.0
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "cylinder",
+      "radius": 4.696474,
+      "height": 10.680508,
+      "at": [
+       11.477642,
+       -3.211556,
+       -4.340072
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "cut",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_018_cut_box_bottom_cylinder",
+   "family": "cut",
+   "base_kind": "box_bottom",
+   "tool_kind": "cylinder",
+   "radius": 1.125626,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       58.544008,
+       47.219531,
+       21.031307
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 1.125626,
+      "edges": [
+       {
+        "near": [
+         29.272004,
+         0.0,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         58.544008,
+         23.609766,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         29.272004,
+         47.219531,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         23.609766,
+         0.0
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "cylinder",
+      "radius": 2.937999,
+      "height": 7.118973,
+      "at": [
+       57.515708,
+       46.191231,
+       -2.918327
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "cut",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_019_cut_box_vertical_sphere",
+   "family": "cut",
+   "base_kind": "box_vertical",
+   "tool_kind": "sphere",
+   "radius": 3.418278,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       61.884147,
+       28.109176,
+       12.06592
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 3.418278,
+      "edges": [
+       {
+        "near": [
+         0.0,
+         0.0,
+         6.03296
+        ]
+       },
+       {
+        "near": [
+         61.884147,
+         0.0,
+         6.03296
+        ]
+       },
+       {
+        "near": [
+         61.884147,
+         28.109176,
+         6.03296
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         28.109176,
+         6.03296
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "sphere",
+      "radius": 5.586427,
+      "at": [
+       60.256588,
+       1.627559,
+       4.299803
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "cut",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_020_cut_box_vertical_cylinder",
+   "family": "cut",
+   "base_kind": "box_vertical",
+   "tool_kind": "cylinder",
+   "radius": 4.718954,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       45.702933,
+       48.64605,
+       10.332902
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 4.718954,
+      "edges": [
+       {
+        "near": [
+         0.0,
+         0.0,
+         5.166451
+        ]
+       },
+       {
+        "near": [
+         45.702933,
+         0.0,
+         5.166451
+        ]
+       },
+       {
+        "near": [
+         45.702933,
+         48.64605,
+         5.166451
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         48.64605,
+         5.166451
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "cylinder",
+      "radius": 9.488669,
+      "height": 14.466063,
+      "at": [
+       42.614997,
+       45.558114,
+       -2.06658
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "cut",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_021_cut_box_bottom_cylinder",
+   "family": "cut",
+   "base_kind": "box_bottom",
+   "tool_kind": "cylinder",
+   "radius": 2.880435,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       45.160117,
+       44.86486,
+       12.331254
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 2.880435,
+      "edges": [
+       {
+        "near": [
+         22.580058,
+         0.0,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         45.160117,
+         22.43243,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         22.580058,
+         44.86486,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         22.43243,
+         0.0
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "cylinder",
+      "radius": 5.542542,
+      "height": 11.942008,
+      "at": [
+       29.95764,
+       -3.314326,
+       -4.481756
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "cut",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_022_cut_cyl_top_sphere",
+   "family": "cut",
+   "base_kind": "cyl_top",
+   "tool_kind": "sphere",
+   "radius": 2.69995,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "cylinder",
+      "radius": 21.462056,
+      "height": 18.098066,
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 2.69995,
+      "edges": [
+       {
+        "near": [
+         15.992975,
+         14.312393,
+         18.098066
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "sphere",
+      "radius": 5.618493,
+      "at": [
+       19.6918,
+       7.012838,
+       17.70621
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "cut",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_023_cut_cyl_bottom_box",
+   "family": "cut",
+   "base_kind": "cyl_bottom",
+   "tool_kind": "box",
+   "radius": 3.658839,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "cylinder",
+      "radius": 22.048589,
+      "height": 13.410391,
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 3.658839,
+      "edges": [
+       {
+        "near": [
+         16.430044,
+         14.703534,
+         0.0
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "box",
+      "size": [
+       8.212874,
+       7.086502,
+       7.169011
+      ],
+      "at": [
+       4.542631,
+       15.710573,
+       -2.768895
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "cut",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_024_cut_box_top_sphere",
+   "family": "cut",
+   "base_kind": "box_top",
+   "tool_kind": "sphere",
+   "radius": 3.520379,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       67.79218,
+       46.048539,
+       13.807287
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 3.520379,
+      "edges": [
+       {
+        "near": [
+         33.89609,
+         0.0,
+         13.807287
+        ]
+       },
+       {
+        "near": [
+         67.79218,
+         23.024269,
+         13.807287
+        ]
+       },
+       {
+        "near": [
+         33.89609,
+         46.048539,
+         13.807287
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         23.024269,
+         13.807287
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "sphere",
+      "radius": 6.969733,
+      "at": [
+       2.439407,
+       2.439407,
+       12.579772
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "cut",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_025_cut_cyl_top_box",
+   "family": "cut",
+   "base_kind": "cyl_top",
+   "tool_kind": "box",
+   "radius": 2.792551,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "cylinder",
+      "radius": 13.157404,
+      "height": 17.443663,
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 2.792551,
+      "edges": [
+       {
+        "near": [
+         9.804561,
+         8.774273,
+         17.443663
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "box",
+      "size": [
+       5.986974,
+       5.710833,
+       9.798398
+      ],
+      "at": [
+       -12.799249,
+       5.53337,
+       10.779444
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "cut",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_026_cut_cyl_bottom_cylinder",
+   "family": "cut",
+   "base_kind": "cyl_bottom",
+   "tool_kind": "cylinder",
+   "radius": 2.356828,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "cylinder",
+      "radius": 19.672978,
+      "height": 21.230602,
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 2.356828,
+      "edges": [
+       {
+        "near": [
+         14.6598,
+         13.119312,
+         0.0
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "cylinder",
+      "radius": 3.717536,
+      "height": 24.656355,
+      "at": [
+       -10.938372,
+       -15.345814,
+       -12.675992
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "cut",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_027_cut_box_top_cylinder",
+   "family": "cut",
+   "base_kind": "box_top",
+   "tool_kind": "cylinder",
+   "radius": 1.591051,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       64.483549,
+       40.648713,
+       18.62866
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 1.591051,
+      "edges": [
+       {
+        "near": [
+         32.241774,
+         0.0,
+         18.62866
+        ]
+       },
+       {
+        "near": [
+         64.483549,
+         20.324357,
+         18.62866
+        ]
+       },
+       {
+        "near": [
+         32.241774,
+         40.648713,
+         18.62866
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         20.324357,
+         18.62866
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "cylinder",
+      "radius": 4.285913,
+      "height": 8.563773,
+      "at": [
+       62.983479,
+       39.148643,
+       13.746022
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "cut",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_028_cut_box_vertical_sphere",
+   "family": "cut",
+   "base_kind": "box_vertical",
+   "tool_kind": "sphere",
+   "radius": 3.266297,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       53.340076,
+       30.961612,
+       13.845348
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 3.266297,
+      "edges": [
+       {
+        "near": [
+         0.0,
+         0.0,
+         6.922674
+        ]
+       },
+       {
+        "near": [
+         53.340076,
+         0.0,
+         6.922674
+        ]
+       },
+       {
+        "near": [
+         53.340076,
+         30.961612,
+         6.922674
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         30.961612,
+         6.922674
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "sphere",
+      "radius": 5.446203,
+      "at": [
+       51.098477,
+       28.720013,
+       8.867528
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "cut",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_029_cut_box_vertical_cylinder",
+   "family": "cut",
+   "base_kind": "box_vertical",
+   "tool_kind": "cylinder",
+   "radius": 4.379974,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       40.380952,
+       31.476238,
+       19.014056
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 4.379974,
+      "edges": [
+       {
+        "near": [
+         0.0,
+         0.0,
+         9.507028
+        ]
+       },
+       {
+        "near": [
+         40.380952,
+         0.0,
+         9.507028
+        ]
+       },
+       {
+        "near": [
+         40.380952,
+         31.476238,
+         9.507028
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         31.476238,
+         9.507028
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "cylinder",
+      "radius": 8.2189,
+      "height": 26.619678,
+      "at": [
+       38.465629,
+       29.560915,
+       -3.802811
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "cut",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_030_cut_box_vertical_cylinder",
+   "family": "cut",
+   "base_kind": "box_vertical",
+   "tool_kind": "cylinder",
+   "radius": 3.683891,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       38.951111,
+       29.889204,
+       20.437169
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 3.683891,
+      "edges": [
+       {
+        "near": [
+         0.0,
+         0.0,
+         10.218585
+        ]
+       },
+       {
+        "near": [
+         38.951111,
+         0.0,
+         10.218585
+        ]
+       },
+       {
+        "near": [
+         38.951111,
+         29.889204,
+         10.218585
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         29.889204,
+         10.218585
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "cylinder",
+      "radius": 5.271914,
+      "height": 28.612037,
+      "at": [
+       36.480103,
+       27.418196,
+       -4.087434
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "cut",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_031_cut_cyl_top_sphere",
+   "family": "cut",
+   "base_kind": "cyl_top",
+   "tool_kind": "sphere",
+   "radius": 1.489343,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "cylinder",
+      "radius": 19.991209,
+      "height": 12.235579,
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 1.489343,
+      "edges": [
+       {
+        "near": [
+         14.896937,
+         13.33153,
+         12.235579
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "sphere",
+      "radius": 4.117935,
+      "at": [
+       -19.612543,
+       -4.229302,
+       11.700353
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "cut",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_032_cut_box_top_box",
+   "family": "cut",
+   "base_kind": "box_top",
+   "tool_kind": "box",
+   "radius": 1.388723,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       62.035003,
+       28.931078,
+       20.057649
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 1.388723,
+      "edges": [
+       {
+        "near": [
+         31.017502,
+         0.0,
+         20.057649
+        ]
+       },
+       {
+        "near": [
+         62.035003,
+         14.465539,
+         20.057649
+        ]
+       },
+       {
+        "near": [
+         31.017502,
+         28.931078,
+         20.057649
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         14.465539,
+         20.057649
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "box",
+      "size": [
+       3.683861,
+       3.870311,
+       18.423394
+      ],
+      "at": [
+       -1.399867,
+       26.531485,
+       10.100452
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "cut",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_033_cut_cyl_top_sphere",
+   "family": "cut",
+   "base_kind": "cyl_top",
+   "tool_kind": "sphere",
+   "radius": 3.338111,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "cylinder",
+      "radius": 19.859509,
+      "height": 21.260895,
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 3.338111,
+      "edges": [
+       {
+        "near": [
+         14.798798,
+         13.243704,
+         21.260895
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "sphere",
+      "radius": 5.97781,
+      "at": [
+       -4.013144,
+       -19.518155,
+       20.501468
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "cut",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_034_cut_cyl_bottom_sphere",
+   "family": "cut",
+   "base_kind": "cyl_bottom",
+   "tool_kind": "sphere",
+   "radius": 1.338239,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "cylinder",
+      "radius": 23.755164,
+      "height": 17.24168,
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 1.338239,
+      "edges": [
+       {
+        "near": [
+         17.70174,
+         15.841598,
+         0.0
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "sphere",
+      "radius": 3.520771,
+      "at": [
+       -23.436852,
+       4.960352,
+       0.596898
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "cut",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_035_fuse_cyl_top_cylinder",
+   "family": "fuse",
+   "base_kind": "cyl_top",
+   "tool_kind": "cylinder",
+   "radius": 2.784713,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "cylinder",
+      "radius": 17.939553,
+      "height": 10.072631,
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 2.784713,
+      "edges": [
+       {
+        "near": [
+         13.368096,
+         11.963343,
+         10.072631
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "cylinder",
+      "radius": 4.198916,
+      "height": 12.201994,
+      "at": [
+       -15.672157,
+       9.422233,
+       5.196975
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "fuse",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_036_fuse_cyl_bottom_cylinder",
+   "family": "fuse",
+   "base_kind": "cyl_bottom",
+   "tool_kind": "cylinder",
+   "radius": 1.328552,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "cylinder",
+      "radius": 13.506942,
+      "height": 19.69836,
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 1.328552,
+      "edges": [
+       {
+        "near": [
+         10.065027,
+         9.007369,
+         0.0
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "cylinder",
+      "radius": 3.642791,
+      "height": 15.197206,
+      "at": [
+       -5.441519,
+       -12.518299,
+       -10.118411
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "fuse",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_037_fuse_box_bottom_cylinder",
+   "family": "fuse",
+   "base_kind": "box_bottom",
+   "tool_kind": "cylinder",
+   "radius": 3.658728,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       40.33083,
+       31.284673,
+       21.352391
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 3.658728,
+      "edges": [
+       {
+        "near": [
+         20.165415,
+         0.0,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         40.33083,
+         15.642337,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         20.165415,
+         31.284673,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         15.642337,
+         0.0
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "cylinder",
+      "radius": 4.994244,
+      "height": 14.070145,
+      "at": [
+       23.681264,
+       34.660531,
+       -5.178154
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "fuse",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_038_fuse_box_top_sphere",
+   "family": "fuse",
+   "base_kind": "box_top",
+   "tool_kind": "sphere",
+   "radius": 2.369521,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       62.583852,
+       28.953867,
+       13.789077
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 2.369521,
+      "edges": [
+       {
+        "near": [
+         31.291926,
+         0.0,
+         13.789077
+        ]
+       },
+       {
+        "near": [
+         62.583852,
+         14.476933,
+         13.789077
+        ]
+       },
+       {
+        "near": [
+         31.291926,
+         28.953867,
+         13.789077
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         14.476933,
+         13.789077
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "sphere",
+      "radius": 4.785228,
+      "at": [
+       1.67483,
+       27.279037,
+       12.632543
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "fuse",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_039_fuse_box_bottom_box",
+   "family": "fuse",
+   "base_kind": "box_bottom",
+   "tool_kind": "box",
+   "radius": 1.843717,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       49.03403,
+       32.759402,
+       14.314714
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 1.843717,
+      "edges": [
+       {
+        "near": [
+         24.517015,
+         0.0,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         49.03403,
+         16.379701,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         24.517015,
+         32.759402,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         16.379701,
+         0.0
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "box",
+      "size": [
+       4.83714,
+       4.326716,
+       10.197901
+      ],
+      "at": [
+       14.882628,
+       -1.582901,
+       -4.487314
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "fuse",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_040_fuse_cyl_bottom_box",
+   "family": "fuse",
+   "base_kind": "cyl_bottom",
+   "tool_kind": "box",
+   "radius": 1.903057,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "cylinder",
+      "radius": 15.129077,
+      "height": 11.723988,
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 1.903057,
+      "edges": [
+       {
+        "near": [
+         11.273801,
+         10.089122,
+         0.0
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "box",
+      "size": [
+       4.491921,
+       5.790743,
+       9.824818
+      ],
+      "at": [
+       4.880122,
+       -16.042501,
+       -2.969349
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "fuse",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_041_fuse_cyl_bottom_cone",
+   "family": "fuse",
+   "base_kind": "cyl_bottom",
+   "tool_kind": "cone",
+   "radius": 2.816555,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "cylinder",
+      "radius": 23.396317,
+      "height": 20.795719,
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 2.816555,
+      "edges": [
+       {
+        "near": [
+         17.434337,
+         15.602293,
+         0.0
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "cone",
+      "radius1": 4.335295,
+      "radius2": 2.027719,
+      "height": 9.484606,
+      "at": [
+       -5.012447,
+       -22.723097,
+       -5.270964
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "fuse",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_042_fuse_box_bottom_cone",
+   "family": "fuse",
+   "base_kind": "box_bottom",
+   "tool_kind": "cone",
+   "radius": 3.306557,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       43.282795,
+       30.278584,
+       14.183828
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 3.306557,
+      "edges": [
+       {
+        "near": [
+         21.641398,
+         0.0,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         43.282795,
+         15.139292,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         21.641398,
+         30.278584,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         15.139292,
+         0.0
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "cone",
+      "radius1": 5.671078,
+      "radius2": 2.54762,
+      "height": 11.595762,
+      "at": [
+       21.741974,
+       -1.960439,
+       -3.758538
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "fuse",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_043_fuse_cyl_top_box",
+   "family": "fuse",
+   "base_kind": "cyl_top",
+   "tool_kind": "box",
+   "radius": 1.68386,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "cylinder",
+      "radius": 14.085687,
+      "height": 16.944176,
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 1.68386,
+      "edges": [
+       {
+        "near": [
+         10.496293,
+         9.393317,
+         16.944176
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "box",
+      "size": [
+       5.092652,
+       5.347652,
+       12.228177
+      ],
+      "at": [
+       -0.585661,
+       -16.247641,
+       9.342048
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "fuse",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_044_fuse_box_top_cylinder",
+   "family": "fuse",
+   "base_kind": "box_top",
+   "tool_kind": "cylinder",
+   "radius": 1.823551,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       61.201146,
+       41.182706,
+       12.567608
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 1.823551,
+      "edges": [
+       {
+        "near": [
+         30.600573,
+         0.0,
+         12.567608
+        ]
+       },
+       {
+        "near": [
+         61.201146,
+         20.591353,
+         12.567608
+        ]
+       },
+       {
+        "near": [
+         30.600573,
+         41.182706,
+         12.567608
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         20.591353,
+         12.567608
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "cylinder",
+      "radius": 3.555003,
+      "height": 9.781773,
+      "at": [
+       59.956895,
+       39.938455,
+       6.931457
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "fuse",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_045_fuse_cyl_top_box",
+   "family": "fuse",
+   "base_kind": "cyl_top",
+   "tool_kind": "box",
+   "radius": 1.439421,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "cylinder",
+      "radius": 12.05839,
+      "height": 12.389762,
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 1.439421,
+      "edges": [
+       {
+        "near": [
+         8.985604,
+         8.041374,
+         12.389762
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "box",
+      "size": [
+       4.120968,
+       4.457716,
+       10.737318
+      ],
+      "at": [
+       -13.789175,
+       1.012977,
+       5.006536
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "fuse",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_046_fuse_cyl_top_cone",
+   "family": "fuse",
+   "base_kind": "cyl_top",
+   "tool_kind": "cone",
+   "radius": 2.075273,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "cylinder",
+      "radius": 18.2671,
+      "height": 10.359692,
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 2.075273,
+      "edges": [
+       {
+        "near": [
+         13.612175,
+         12.181774,
+         10.359692
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "cone",
+      "radius1": 4.68817,
+      "radius2": 2.650892,
+      "height": 9.262217,
+      "at": [
+       -17.497653,
+       5.626874,
+       6.33044
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "fuse",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_047_fuse_box_bottom_cylinder",
+   "family": "fuse",
+   "base_kind": "box_bottom",
+   "tool_kind": "cylinder",
+   "radius": 1.602093,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       65.525939,
+       32.370086,
+       12.552402
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 1.602093,
+      "edges": [
+       {
+        "near": [
+         32.762969,
+         0.0,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         65.525939,
+         16.185043,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         32.762969,
+         32.370086,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         16.185043,
+         0.0
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "cylinder",
+      "radius": 3.617037,
+      "height": 8.22826,
+      "at": [
+       44.430953,
+       34.805016,
+       -3.569517
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "fuse",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_048_fuse_box_bottom_cylinder",
+   "family": "fuse",
+   "base_kind": "box_bottom",
+   "tool_kind": "cylinder",
+   "radius": 1.96758,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       51.698193,
+       29.065841,
+       16.097412
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 1.96758,
+      "edges": [
+       {
+        "near": [
+         25.849097,
+         0.0,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         51.698193,
+         14.53292,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         25.849097,
+         29.065841,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         14.53292,
+         0.0
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "cylinder",
+      "radius": 4.040321,
+      "height": 9.002286,
+      "at": [
+       50.284081,
+       27.651729,
+       -3.154451
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "fuse",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_049_fuse_cyl_bottom_cone",
+   "family": "fuse",
+   "base_kind": "cyl_bottom",
+   "tool_kind": "cone",
+   "radius": 1.506558,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "cylinder",
+      "radius": 18.648565,
+      "height": 19.48698,
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 1.506558,
+      "edges": [
+       {
+        "near": [
+         13.896433,
+         12.436162,
+         0.0
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "cone",
+      "radius1": 3.837716,
+      "radius2": 1.680443,
+      "height": 7.324151,
+      "at": [
+       -12.681603,
+       13.682232,
+       -4.382657
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "fuse",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_050_fuse_cyl_top_cone",
+   "family": "fuse",
+   "base_kind": "cyl_top",
+   "tool_kind": "cone",
+   "radius": 1.1896,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "cylinder",
+      "radius": 18.829003,
+      "height": 22.265571,
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 1.1896,
+      "edges": [
+       {
+        "near": [
+         14.030891,
+         12.55649,
+         22.265571
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "cone",
+      "radius1": 3.14737,
+      "radius2": 1.863499,
+      "height": 7.000996,
+      "at": [
+       1.381562,
+       -18.842429,
+       18.604012
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "fuse",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_051_fuse_box_bottom_cylinder",
+   "family": "fuse",
+   "base_kind": "box_bottom",
+   "tool_kind": "cylinder",
+   "radius": 2.566599,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       63.096576,
+       46.962568,
+       13.866335
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 2.566599,
+      "edges": [
+       {
+        "near": [
+         31.548288,
+         0.0,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         63.096576,
+         23.481284,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         31.548288,
+         46.962568,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         23.481284,
+         0.0
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "cylinder",
+      "radius": 5.595213,
+      "height": 9.84158,
+      "at": [
+       35.867345,
+       -3.319973,
+       -3.59655
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "fuse",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_052_fuse_box_top_sphere",
+   "family": "fuse",
+   "base_kind": "box_top",
+   "tool_kind": "sphere",
+   "radius": 3.361988,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       66.20205,
+       30.00905,
+       14.920778
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 3.361988,
+      "edges": [
+       {
+        "near": [
+         33.101025,
+         0.0,
+         14.920778
+        ]
+       },
+       {
+        "near": [
+         66.20205,
+         15.004525,
+         14.920778
+        ]
+       },
+       {
+        "near": [
+         33.101025,
+         30.00905,
+         14.920778
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         15.004525,
+         14.920778
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "sphere",
+      "radius": 5.212383,
+      "at": [
+       69.827228,
+       17.393523,
+       13.398882
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "fuse",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_053_fuse_box_bottom_box",
+   "family": "fuse",
+   "base_kind": "box_bottom",
+   "tool_kind": "box",
+   "radius": 2.829826,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       39.500769,
+       42.629,
+       19.477167
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 2.829826,
+      "edges": [
+       {
+        "near": [
+         19.750384,
+         0.0,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         39.500769,
+         21.3145,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         19.750384,
+         42.629,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         21.3145,
+         0.0
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "box",
+      "size": [
+       5.579248,
+       5.380348,
+       14.304924
+      ],
+      "at": [
+       12.658409,
+       39.269316,
+       -5.921302
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "fuse",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_054_fuse_box_vertical_cylinder",
+   "family": "fuse",
+   "base_kind": "box_vertical",
+   "tool_kind": "cylinder",
+   "radius": 1.706736,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       60.413817,
+       46.395822,
+       12.312073
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 1.706736,
+      "edges": [
+       {
+        "near": [
+         0.0,
+         0.0,
+         6.156036
+        ]
+       },
+       {
+        "near": [
+         60.413817,
+         0.0,
+         6.156036
+        ]
+       },
+       {
+        "near": [
+         60.413817,
+         46.395822,
+         6.156036
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         46.395822,
+         6.156036
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "cylinder",
+      "radius": 4.297567,
+      "height": 17.236902,
+      "at": [
+       59.190468,
+       1.223349,
+       -2.462415
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "fuse",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_055_fuse_cyl_top_box",
+   "family": "fuse",
+   "base_kind": "cyl_top",
+   "tool_kind": "box",
+   "radius": 2.097484,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "cylinder",
+      "radius": 12.877283,
+      "height": 20.542232,
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 2.097484,
+      "edges": [
+       {
+        "near": [
+         9.595822,
+         8.587469,
+         20.542232
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "box",
+      "size": [
+       5.519845,
+       5.759851,
+       16.845202
+      ],
+      "at": [
+       -13.782277,
+       -8.403322,
+       9.228844
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "fuse",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_056_fuse_cyl_bottom_box",
+   "family": "fuse",
+   "base_kind": "cyl_bottom",
+   "tool_kind": "box",
+   "radius": 2.059833,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "cylinder",
+      "radius": 16.144721,
+      "height": 22.237538,
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 2.059833,
+      "edges": [
+       {
+        "near": [
+         12.030633,
+         10.766424,
+         0.0
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "box",
+      "size": [
+       5.96389,
+       5.769794,
+       17.573572
+      ],
+      "at": [
+       -9.478107,
+       11.444475,
+       -5.304475
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "fuse",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_057_fuse_box_top_box",
+   "family": "fuse",
+   "base_kind": "box_top",
+   "tool_kind": "box",
+   "radius": 1.696595,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       40.053412,
+       41.635907,
+       18.322404
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 1.696595,
+      "edges": [
+       {
+        "near": [
+         20.026706,
+         0.0,
+         18.322404
+        ]
+       },
+       {
+        "near": [
+         40.053412,
+         20.817954,
+         18.322404
+        ]
+       },
+       {
+        "near": [
+         20.026706,
+         41.635907,
+         18.322404
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         20.817954,
+         18.322404
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "box",
+      "size": [
+       4.01703,
+       3.801297,
+       9.391129
+      ],
+      "at": [
+       -1.552359,
+       20.110622,
+       12.896772
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "fuse",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_058_fuse_box_bottom_sphere",
+   "family": "fuse",
+   "base_kind": "box_bottom",
+   "tool_kind": "sphere",
+   "radius": 1.318762,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       43.729267,
+       30.515448,
+       13.813377
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 1.318762,
+      "edges": [
+       {
+        "near": [
+         21.864634,
+         0.0,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         43.729267,
+         15.257724,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         21.864634,
+         30.515448,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         15.257724,
+         0.0
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "sphere",
+      "radius": 4.137014,
+      "at": [
+       45.674143,
+       20.44542,
+       0.709111
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "fuse",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_059_fuse_box_bottom_sphere",
+   "family": "fuse",
+   "base_kind": "box_bottom",
+   "tool_kind": "sphere",
+   "radius": 1.200503,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       38.468697,
+       44.694313,
+       10.83433
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 1.200503,
+      "edges": [
+       {
+        "near": [
+         19.234348,
+         0.0,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         38.468697,
+         22.347157,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         19.234348,
+         44.694313,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         22.347157,
+         0.0
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "sphere",
+      "radius": 3.992033,
+      "at": [
+       9.869343,
+       46.875346,
+       0.269661
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "fuse",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_060_fuse_box_top_cone",
+   "family": "fuse",
+   "base_kind": "box_top",
+   "tool_kind": "cone",
+   "radius": 3.833631,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       49.71399,
+       31.606657,
+       20.302923
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 3.833631,
+      "edges": [
+       {
+        "near": [
+         24.856995,
+         0.0,
+         20.302923
+        ]
+       },
+       {
+        "near": [
+         49.71399,
+         15.803328,
+         20.302923
+        ]
+       },
+       {
+        "near": [
+         24.856995,
+         31.606657,
+         20.302923
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         15.803328,
+         20.302923
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "cone",
+      "radius1": 6.957757,
+      "radius2": 2.977999,
+      "height": 12.200931,
+      "at": [
+       47.278775,
+       29.171442,
+       12.10806
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "fuse",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_061_fuse_box_bottom_cylinder",
+   "family": "fuse",
+   "base_kind": "box_bottom",
+   "tool_kind": "cylinder",
+   "radius": 1.726076,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       48.154832,
+       47.101361,
+       10.591924
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 1.726076,
+      "edges": [
+       {
+        "near": [
+         24.077416,
+         0.0,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         48.154832,
+         23.55068,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         24.077416,
+         47.101361,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         23.55068,
+         0.0
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "cylinder",
+      "radius": 4.152078,
+      "height": 8.317495,
+      "at": [
+       46.701605,
+       1.453227,
+       -3.750415
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "fuse",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_062_fuse_box_vertical_sphere",
+   "family": "fuse",
+   "base_kind": "box_vertical",
+   "tool_kind": "sphere",
+   "radius": 4.846101,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       61.494596,
+       50.850065,
+       14.368175
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 4.846101,
+      "edges": [
+       {
+        "near": [
+         0.0,
+         0.0,
+         7.184088
+        ]
+       },
+       {
+        "near": [
+         61.494596,
+         0.0,
+         7.184088
+        ]
+       },
+       {
+        "near": [
+         61.494596,
+         50.850065,
+         7.184088
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         50.850065,
+         7.184088
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "sphere",
+      "radius": 7.302103,
+      "at": [
+       1.779257,
+       49.070808,
+       8.463927
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "fuse",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_063_fuse_cyl_top_cylinder",
+   "family": "fuse",
+   "base_kind": "cyl_top",
+   "tool_kind": "cylinder",
+   "radius": 3.188876,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "cylinder",
+      "radius": 14.639233,
+      "height": 13.506358,
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 3.188876,
+      "edges": [
+       {
+        "near": [
+         10.908782,
+         9.76246,
+         13.506358
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "cylinder",
+      "radius": 4.810652,
+      "height": 17.61506,
+      "at": [
+       -10.916675,
+       -6.230838,
+       2.253888
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "fuse",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_064_fuse_box_vertical_box",
+   "family": "fuse",
+   "base_kind": "box_vertical",
+   "tool_kind": "box",
+   "radius": 2.141083,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       56.49787,
+       50.820576,
+       16.958247
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 2.141083,
+      "edges": [
+       {
+        "near": [
+         0.0,
+         0.0,
+         8.479124
+        ]
+       },
+       {
+        "near": [
+         56.49787,
+         0.0,
+         8.479124
+        ]
+       },
+       {
+        "near": [
+         56.49787,
+         50.820576,
+         8.479124
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         50.820576,
+         8.479124
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "box",
+      "size": [
+       6.713728,
+       7.037001,
+       12.550021
+      ],
+      "at": [
+       -2.349805,
+       44.839125,
+       2.204113
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "fuse",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_065_fuse_box_top_cylinder",
+   "family": "fuse",
+   "base_kind": "box_top",
+   "tool_kind": "cylinder",
+   "radius": 1.717037,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       59.309117,
+       39.254687,
+       12.091323
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 1.717037,
+      "edges": [
+       {
+        "near": [
+         29.654559,
+         0.0,
+         12.091323
+        ]
+       },
+       {
+        "near": [
+         59.309117,
+         19.627343,
+         12.091323
+        ]
+       },
+       {
+        "near": [
+         29.654559,
+         39.254687,
+         12.091323
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         19.627343,
+         12.091323
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "cylinder",
+      "radius": 3.850721,
+      "height": 8.467154,
+      "at": [
+       1.347752,
+       37.906935,
+       6.960227
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "fuse",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_066_fuse_box_vertical_cylinder",
+   "family": "fuse",
+   "base_kind": "box_vertical",
+   "tool_kind": "cylinder",
+   "radius": 1.3358,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       38.367173,
+       49.547701,
+       13.953842
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 1.3358,
+      "edges": [
+       {
+        "near": [
+         0.0,
+         0.0,
+         6.976921
+        ]
+       },
+       {
+        "near": [
+         38.367173,
+         0.0,
+         6.976921
+        ]
+       },
+       {
+        "near": [
+         38.367173,
+         49.547701,
+         6.976921
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         49.547701,
+         6.976921
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "cylinder",
+      "radius": 3.259911,
+      "height": 19.535379,
+      "at": [
+       0.981974,
+       0.981974,
+       -2.790768
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "fuse",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_067_fuse_cyl_top_box",
+   "family": "fuse",
+   "base_kind": "cyl_top",
+   "tool_kind": "box",
+   "radius": 3.776512,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "cylinder",
+      "radius": 18.861175,
+      "height": 22.790066,
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 3.776512,
+      "edges": [
+       {
+        "near": [
+         14.054865,
+         12.577945,
+         22.790066
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "box",
+      "size": [
+       6.292319,
+       6.744688,
+       16.000284
+      ],
+      "at": [
+       8.795815,
+       10.483396,
+       12.34501
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "fuse",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_068_common_box_bottom_box",
+   "family": "common",
+   "base_kind": "box_bottom",
+   "tool_kind": "box",
+   "radius": 3.893702,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       62.489878,
+       48.421146,
+       19.568086
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 3.893702,
+      "edges": [
+       {
+        "near": [
+         31.244939,
+         0.0,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         62.489878,
+         24.210573,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         31.244939,
+         48.421146,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         24.210573,
+         0.0
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "box",
+      "size": [
+       6.934649,
+       6.88662,
+       12.317255
+      ],
+      "at": [
+       55.128851,
+       21.808752,
+       -5.351577
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "common",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_069_common_box_top_cylinder",
+   "family": "common",
+   "base_kind": "box_top",
+   "tool_kind": "cylinder",
+   "radius": 3.204178,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       40.562592,
+       39.975891,
+       12.680131
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 3.204178,
+      "edges": [
+       {
+        "near": [
+         20.281296,
+         0.0,
+         12.680131
+        ]
+       },
+       {
+        "near": [
+         40.562592,
+         19.987945,
+         12.680131
+        ]
+       },
+       {
+        "near": [
+         20.281296,
+         39.975891,
+         12.680131
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         19.987945,
+         12.680131
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "cylinder",
+      "radius": 5.805865,
+      "height": 12.180675,
+      "at": [
+       44.375622,
+       29.423161,
+       5.647505
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "common",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_070_common_box_vertical_box",
+   "family": "common",
+   "base_kind": "box_vertical",
+   "tool_kind": "box",
+   "radius": 4.977313,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       64.817532,
+       44.106355,
+       21.444499
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 4.977313,
+      "edges": [
+       {
+        "near": [
+         0.0,
+         0.0,
+         10.72225
+        ]
+       },
+       {
+        "near": [
+         64.817532,
+         0.0,
+         10.72225
+        ]
+       },
+       {
+        "near": [
+         64.817532,
+         44.106355,
+         10.72225
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         44.106355,
+         10.72225
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "box",
+      "size": [
+       10.623969,
+       7.278698,
+       11.904718
+      ],
+      "at": [
+       54.193563,
+       36.827657,
+       4.76989
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "common",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_071_common_box_bottom_sphere",
+   "family": "common",
+   "base_kind": "box_bottom",
+   "tool_kind": "sphere",
+   "radius": 1.406919,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       50.923864,
+       44.242288,
+       21.716417
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 1.406919,
+      "edges": [
+       {
+        "near": [
+         25.461932,
+         0.0,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         50.923864,
+         22.121144,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         25.461932,
+         44.242288,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         22.121144,
+         0.0
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "sphere",
+      "radius": 4.126311,
+      "at": [
+       14.064844,
+       46.314431,
+       0.605944
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "common",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_072_common_box_top_box",
+   "family": "common",
+   "base_kind": "box_top",
+   "tool_kind": "box",
+   "radius": 3.866593,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       38.769165,
+       34.296525,
+       15.797317
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 3.866593,
+      "edges": [
+       {
+        "near": [
+         19.384583,
+         0.0,
+         15.797317
+        ]
+       },
+       {
+        "near": [
+         38.769165,
+         17.148263,
+         15.797317
+        ]
+       },
+       {
+        "near": [
+         19.384583,
+         34.296525,
+         15.797317
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         17.148263,
+         15.797317
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "box",
+      "size": [
+       6.275401,
+       8.359671,
+       12.979201
+      ],
+      "at": [
+       31.764871,
+       10.177143,
+       8.433604
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "common",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_073_common_box_top_cone",
+   "family": "common",
+   "base_kind": "box_top",
+   "tool_kind": "cone",
+   "radius": 2.464538,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       56.279086,
+       39.725875,
+       16.044073
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 2.464538,
+      "edges": [
+       {
+        "near": [
+         28.139543,
+         0.0,
+         16.044073
+        ]
+       },
+       {
+        "near": [
+         56.279086,
+         19.862938,
+         16.044073
+        ]
+       },
+       {
+        "near": [
+         28.139543,
+         39.725875,
+         16.044073
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         19.862938,
+         16.044073
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "cone",
+      "radius1": 4.674784,
+      "radius2": 2.862986,
+      "height": 10.123765,
+      "at": [
+       54.642912,
+       1.636174,
+       9.079349
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "common",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_074_common_box_top_cone",
+   "family": "common",
+   "base_kind": "box_top",
+   "tool_kind": "cone",
+   "radius": 1.548344,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       40.656456,
+       28.172214,
+       21.647614
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 1.548344,
+      "edges": [
+       {
+        "near": [
+         20.328228,
+         0.0,
+         21.647614
+        ]
+       },
+       {
+        "near": [
+         40.656456,
+         14.086107,
+         21.647614
+        ]
+       },
+       {
+        "near": [
+         20.328228,
+         28.172214,
+         21.647614
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         14.086107,
+         21.647614
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "cone",
+      "radius1": 3.407705,
+      "radius2": 1.435498,
+      "height": 7.41962,
+      "at": [
+       -1.50212,
+       16.843788,
+       16.868262
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "common",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_075_common_box_vertical_cone",
+   "family": "common",
+   "base_kind": "box_vertical",
+   "tool_kind": "cone",
+   "radius": 3.260281,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       62.488489,
+       44.325788,
+       10.940087
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 3.260281,
+      "edges": [
+       {
+        "near": [
+         0.0,
+         0.0,
+         5.470044
+        ]
+       },
+       {
+        "near": [
+         62.488489,
+         0.0,
+         5.470044
+        ]
+       },
+       {
+        "near": [
+         62.488489,
+         44.325788,
+         5.470044
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         44.325788,
+         5.470044
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "box",
+      "size": [
+       6.367452,
+       5.757172,
+       6.573558
+      ],
+      "at": [
+       0.0,
+       38.568616,
+       2.183264
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "common",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_076_common_cyl_bottom_box",
+   "family": "common",
+   "base_kind": "cyl_bottom",
+   "tool_kind": "box",
+   "radius": 2.579406,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "cylinder",
+      "radius": 13.641911,
+      "height": 21.232218,
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 2.579406,
+      "edges": [
+       {
+        "near": [
+         10.165603,
+         9.097376,
+         0.0
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "box",
+      "size": [
+       14.196552,
+       14.196552,
+       13.566757
+      ],
+      "at": [
+       -10.715374,
+       -20.251919,
+       -3.391689
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "common",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_077_common_cyl_bottom_box",
+   "family": "common",
+   "base_kind": "cyl_bottom",
+   "tool_kind": "box",
+   "radius": 1.165295,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "cylinder",
+      "radius": 22.75082,
+      "height": 16.32965,
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 1.165295,
+      "edges": [
+       {
+        "near": [
+         16.953329,
+         15.171831,
+         0.0
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "box",
+      "size": [
+       38.126572,
+       38.126572,
+       16.14271
+      ],
+      "at": [
+       -12.886618,
+       -40.9596,
+       -4.035678
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "common",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_078_common_cyl_bottom_box",
+   "family": "common",
+   "base_kind": "cyl_bottom",
+   "tool_kind": "box",
+   "radius": 1.937821,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "cylinder",
+      "radius": 18.387816,
+      "height": 14.556361,
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 1.937821,
+      "edges": [
+       {
+        "near": [
+         13.70213,
+         12.262276,
+         0.0
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "box",
+      "size": [
+       25.36743,
+       25.36743,
+       12.244554
+      ],
+      "at": [
+       -30.126712,
+       -6.865327,
+       -3.061139
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "common",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_079_common_box_bottom_cylinder",
+   "family": "common",
+   "base_kind": "box_bottom",
+   "tool_kind": "cylinder",
+   "radius": 3.475265,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       42.727231,
+       32.54554,
+       21.2036
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 3.475265,
+      "edges": [
+       {
+        "near": [
+         21.363616,
+         0.0,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         42.727231,
+         16.27277,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         21.363616,
+         32.54554,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         16.27277,
+         0.0
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "cylinder",
+      "radius": 6.330036,
+      "height": 14.05365,
+      "at": [
+       19.408474,
+       35.85338,
+       -4.51667
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "common",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_080_common_cyl_bottom_box",
+   "family": "common",
+   "base_kind": "cyl_bottom",
+   "tool_kind": "box",
+   "radius": 3.634343,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "cylinder",
+      "radius": 16.380853,
+      "height": 23.815501,
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 3.634343,
+      "edges": [
+       {
+        "near": [
+         12.206592,
+         10.923893,
+         0.0
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "box",
+      "size": [
+       19.535892,
+       19.535892,
+       22.929462
+      ],
+      "at": [
+       -19.831087,
+       3.157437,
+       -5.732366
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "common",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_081_common_cyl_top_box",
+   "family": "common",
+   "base_kind": "cyl_top",
+   "tool_kind": "box",
+   "radius": 2.346999,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "cylinder",
+      "radius": 14.20802,
+      "height": 21.384023,
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 2.346999,
+      "edges": [
+       {
+        "near": [
+         10.587453,
+         9.474897,
+         21.384023
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "box",
+      "size": [
+       17.257546,
+       17.257546,
+       19.76354
+      ],
+      "at": [
+       -8.001439,
+       -22.822937,
+       6.561368
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "common",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_082_common_box_bottom_box",
+   "family": "common",
+   "base_kind": "box_bottom",
+   "tool_kind": "box",
+   "radius": 2.264942,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       58.026596,
+       34.34861,
+       13.308485
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 2.264942,
+      "edges": [
+       {
+        "near": [
+         29.013298,
+         0.0,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         58.026596,
+         17.174305,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         29.013298,
+         34.34861,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         17.174305,
+         0.0
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "box",
+      "size": [
+       5.748734,
+       5.473666,
+       7.83558
+      ],
+      "at": [
+       52.887287,
+       11.355639,
+       -3.005084
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "common",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_083_common_box_vertical_box",
+   "family": "common",
+   "base_kind": "box_vertical",
+   "tool_kind": "box",
+   "radius": 4.229709,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       59.717732,
+       39.879956,
+       15.505935
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 4.229709,
+      "edges": [
+       {
+        "near": [
+         0.0,
+         0.0,
+         7.752967
+        ]
+       },
+       {
+        "near": [
+         59.717732,
+         0.0,
+         7.752967
+        ]
+       },
+       {
+        "near": [
+         59.717732,
+         39.879956,
+         7.752967
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         39.879956,
+         7.752967
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "box",
+      "size": [
+       6.314448,
+       6.208427,
+       10.158923
+      ],
+      "at": [
+       0.0,
+       0.0,
+       2.673506
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "common",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_084_common_box_top_cone",
+   "family": "common",
+   "base_kind": "box_top",
+   "tool_kind": "cone",
+   "radius": 3.152172,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       44.132346,
+       36.689788,
+       11.84908
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 3.152172,
+      "edges": [
+       {
+        "near": [
+         22.066173,
+         0.0,
+         11.84908
+        ]
+       },
+       {
+        "near": [
+         44.132346,
+         18.344894,
+         11.84908
+        ]
+       },
+       {
+        "near": [
+         22.066173,
+         36.689788,
+         11.84908
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         18.344894,
+         11.84908
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "cone",
+      "radius1": 5.63564,
+      "radius2": 2.428315,
+      "height": 10.961963,
+      "at": [
+       -2.271757,
+       10.970426,
+       4.501983
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "common",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_085_common_box_top_sphere",
+   "family": "common",
+   "base_kind": "box_top",
+   "tool_kind": "sphere",
+   "radius": 2.417234,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       52.01502,
+       49.919876,
+       21.427226
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 2.417234,
+      "edges": [
+       {
+        "near": [
+         26.00751,
+         0.0,
+         21.427226
+        ]
+       },
+       {
+        "near": [
+         52.01502,
+         24.959938,
+         21.427226
+        ]
+       },
+       {
+        "near": [
+         26.00751,
+         49.919876,
+         21.427226
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         24.959938,
+         21.427226
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "sphere",
+      "radius": 4.724861,
+      "at": [
+       16.727655,
+       52.417288,
+       20.746811
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "common",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_086_common_box_vertical_sphere",
+   "family": "common",
+   "base_kind": "box_vertical",
+   "tool_kind": "sphere",
+   "radius": 2.288176,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       52.214821,
+       34.684203,
+       14.687962
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 2.288176,
+      "edges": [
+       {
+        "near": [
+         0.0,
+         0.0,
+         7.343981
+        ]
+       },
+       {
+        "near": [
+         52.214821,
+         0.0,
+         7.343981
+        ]
+       },
+       {
+        "near": [
+         52.214821,
+         34.684203,
+         7.343981
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         34.684203,
+         7.343981
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "box",
+      "size": [
+       6.018884,
+       4.711982,
+       10.830909
+      ],
+      "at": [
+       0.0,
+       29.972221,
+       1.928527
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "common",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_087_common_box_vertical_box",
+   "family": "common",
+   "base_kind": "box_vertical",
+   "tool_kind": "box",
+   "radius": 3.111816,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       49.969154,
+       42.786952,
+       14.043299
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 3.111816,
+      "edges": [
+       {
+        "near": [
+         0.0,
+         0.0,
+         7.021649
+        ]
+       },
+       {
+        "near": [
+         49.969154,
+         0.0,
+         7.021649
+        ]
+       },
+       {
+        "near": [
+         49.969154,
+         42.786952,
+         7.021649
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         42.786952,
+         7.021649
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "box",
+      "size": [
+       6.118498,
+       5.56338,
+       11.012966
+      ],
+      "at": [
+       43.850656,
+       0.0,
+       1.515166
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "common",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_088_common_box_vertical_cylinder",
+   "family": "common",
+   "base_kind": "box_vertical",
+   "tool_kind": "cylinder",
+   "radius": 3.067574,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       40.009135,
+       31.84738,
+       15.084004
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 3.067574,
+      "edges": [
+       {
+        "near": [
+         0.0,
+         0.0,
+         7.542002
+        ]
+       },
+       {
+        "near": [
+         40.009135,
+         0.0,
+         7.542002
+        ]
+       },
+       {
+        "near": [
+         40.009135,
+         31.84738,
+         7.542002
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         31.84738,
+         7.542002
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "box",
+      "size": [
+       5.093907,
+       6.714388,
+       11.704018
+      ],
+      "at": [
+       34.915228,
+       0.0,
+       1.689993
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "common",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_089_common_cyl_top_box",
+   "family": "common",
+   "base_kind": "cyl_top",
+   "tool_kind": "box",
+   "radius": 1.171941,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "cylinder",
+      "radius": 24.378337,
+      "height": 15.665086,
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 1.171941,
+      "edges": [
+       {
+        "near": [
+         18.166113,
+         16.257173,
+         15.665086
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "box",
+      "size": [
+       34.03087,
+       34.03087,
+       11.68669
+      ],
+      "at": [
+       5.113016,
+       -6.786312,
+       6.900069
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "common",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_090_common_box_bottom_box",
+   "family": "common",
+   "base_kind": "box_bottom",
+   "tool_kind": "box",
+   "radius": 2.655211,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       39.503643,
+       28.41446,
+       15.315011
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 2.655211,
+      "edges": [
+       {
+        "near": [
+         19.751821,
+         0.0,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         39.503643,
+         14.20723,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         19.751821,
+         28.41446,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         14.20723,
+         0.0
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "box",
+      "size": [
+       6.606918,
+       5.605725,
+       9.938007
+      ],
+      "at": [
+       -0.648248,
+       15.943411,
+       -3.682699
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "common",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_091_common_cyl_top_box",
+   "family": "common",
+   "base_kind": "cyl_top",
+   "tool_kind": "box",
+   "radius": 1.92626,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "cylinder",
+      "radius": 12.924155,
+      "height": 13.496016,
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 1.92626,
+      "edges": [
+       {
+        "near": [
+         9.630749,
+         8.618727,
+         13.496016
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "box",
+      "size": [
+       14.840844,
+       14.840844,
+       10.171502
+      ],
+      "at": [
+       -18.922355,
+       -1.526415,
+       5.867389
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "common",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_092_common_cyl_bottom_box",
+   "family": "common",
+   "base_kind": "cyl_bottom",
+   "tool_kind": "box",
+   "radius": 2.76735,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "cylinder",
+      "radius": 15.982201,
+      "height": 12.668479,
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 2.76735,
+      "edges": [
+       {
+        "near": [
+         11.909527,
+         10.658045,
+         0.0
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "box",
+      "size": [
+       28.081464,
+       28.081464,
+       13.120823
+      ],
+      "at": [
+       -23.87425,
+       -1.441816,
+       -3.280206
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "common",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_093_common_box_bottom_sphere",
+   "family": "common",
+   "base_kind": "box_bottom",
+   "tool_kind": "sphere",
+   "radius": 3.415428,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       63.862525,
+       28.496024,
+       20.144574
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 3.415428,
+      "edges": [
+       {
+        "near": [
+         31.931262,
+         0.0,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         63.862525,
+         14.248012,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         31.931262,
+         28.496024,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         14.248012,
+         0.0
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "sphere",
+      "radius": 6.21738,
+      "at": [
+       61.686442,
+       26.319941,
+       0.945709
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "common",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_094_common_box_vertical_cone",
+   "family": "common",
+   "base_kind": "box_vertical",
+   "tool_kind": "cone",
+   "radius": 4.880616,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       40.839757,
+       29.394249,
+       14.016263
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 4.880616,
+      "edges": [
+       {
+        "near": [
+         0.0,
+         0.0,
+         7.008132
+        ]
+       },
+       {
+        "near": [
+         40.839757,
+         0.0,
+         7.008132
+        ]
+       },
+       {
+        "near": [
+         40.839757,
+         29.394249,
+         7.008132
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         29.394249,
+         7.008132
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "box",
+      "size": [
+       9.458278,
+       9.521019,
+       10.756137
+      ],
+      "at": [
+       0.0,
+       0.0,
+       1.630063
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "common",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_095_common_cyl_bottom_box",
+   "family": "common",
+   "base_kind": "cyl_bottom",
+   "tool_kind": "box",
+   "radius": 2.149334,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "cylinder",
+      "radius": 18.96975,
+      "height": 18.440864,
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 2.149334,
+      "edges": [
+       {
+        "near": [
+         14.135772,
+         12.65035,
+         0.0
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "box",
+      "size": [
+       25.475102,
+       25.475102,
+       11.76708
+      ],
+      "at": [
+       -7.547664,
+       -30.98355,
+       -2.94177
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "common",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_096_common_box_top_cone",
+   "family": "common",
+   "base_kind": "box_top",
+   "tool_kind": "cone",
+   "radius": 2.56191,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       42.055754,
+       43.103441,
+       10.376073
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 2.56191,
+      "edges": [
+       {
+        "near": [
+         21.027877,
+         0.0,
+         10.376073
+        ]
+       },
+       {
+        "near": [
+         42.055754,
+         21.55172,
+         10.376073
+        ]
+       },
+       {
+        "near": [
+         21.027877,
+         43.103441,
+         10.376073
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         21.55172,
+         10.376073
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "cone",
+      "radius1": 4.537984,
+      "radius2": 1.389032,
+      "height": 10.300963,
+      "at": [
+       16.379677,
+       -1.909971,
+       4.603985
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "common",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_097_common_box_bottom_cone",
+   "family": "common",
+   "base_kind": "box_bottom",
+   "tool_kind": "cone",
+   "radius": 2.413112,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       65.81202,
+       34.265043,
+       15.244935
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 2.413112,
+      "edges": [
+       {
+        "near": [
+         32.90601,
+         0.0,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         65.81202,
+         17.132521,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         32.90601,
+         34.265043,
+         0.0
+        ]
+       },
+       {
+        "near": [
+         0.0,
+         17.132521,
+         0.0
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "cone",
+      "radius1": 4.590682,
+      "radius2": 1.486349,
+      "height": 9.834235,
+      "at": [
+       31.315562,
+       36.004099,
+       -4.382368
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "common",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_098_common_cyl_bottom_box",
+   "family": "common",
+   "base_kind": "cyl_bottom",
+   "tool_kind": "box",
+   "radius": 2.111298,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "cylinder",
+      "radius": 14.179702,
+      "height": 14.086878,
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 2.111298,
+      "edges": [
+       {
+        "near": [
+         10.566351,
+         9.456013,
+         0.0
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "box",
+      "size": [
+       15.13002,
+       15.13002,
+       12.803597
+      ],
+      "at": [
+       -6.502873,
+       6.574856,
+       -3.200899
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "common",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_099_common_cyl_top_box",
+   "family": "common",
+   "base_kind": "cyl_top",
+   "tool_kind": "box",
+   "radius": 2.794632,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "cylinder",
+      "radius": 14.685339,
+      "height": 20.000391,
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 2.794632,
+      "edges": [
+       {
+        "near": [
+         10.943139,
+         9.793207,
+         20.000391
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "box",
+      "size": [
+       19.018464,
+       19.018464,
+       13.351243
+      ],
+      "at": [
+       -9.269331,
+       -24.192611,
+       9.986959
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "common",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  },
+  {
+   "name": "bb_100_common_cyl_top_box",
+   "family": "common",
+   "base_kind": "cyl_top",
+   "tool_kind": "box",
+   "radius": 2.657709,
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "cylinder",
+      "radius": 15.119471,
+      "height": 18.545647,
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "dir": [
+       0,
+       0,
+       1
+      ],
+      "line": 1
+     },
+     {
+      "id": "blend",
+      "op": "fillet",
+      "base": "base",
+      "radius": 2.657709,
+      "edges": [
+       {
+        "near": [
+         11.266643,
+         10.082716,
+         18.545647
+        ]
+       }
+      ],
+      "line": 2
+     },
+     {
+      "id": "tool",
+      "op": "box",
+      "size": [
+       20.571266,
+       20.571266,
+       13.650464
+      ],
+      "at": [
+       -19.718411,
+       -22.10177,
+       8.307799
+      ],
+      "line": 3
+     },
+     {
+      "id": "part",
+      "op": "common",
+      "base": "blend",
+      "tools": [
+       "tool"
+      ],
+      "line": 4
+     }
+    ],
+    "result": "part"
+   }
+  }
+ ]
+}

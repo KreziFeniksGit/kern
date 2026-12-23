@@ -1,0 +1,55 @@
+{
+ "ops": [
+  {
+   "id": "body",
+   "op": "box",
+   "size": [
+    80,
+    50,
+    30
+   ],
+   "line": 1
+  },
+  {
+   "id": "cavity",
+   "op": "box",
+   "size": [
+    74,
+    44,
+    28
+   ],
+   "at": [
+    3,
+    3,
+    2
+   ],
+   "line": 2
+  },
+  {
+   "id": "label",
+   "op": "box",
+   "size": [
+    40,
+    2,
+    10
+   ],
+   "at": [
+    20,
+    -0.5,
+    16
+   ],
+   "line": 3
+  },
+  {
+   "id": "bin",
+   "op": "cut",
+   "base": "body",
+   "tools": [
+    "cavity",
+    "label"
+   ],
+   "line": 4
+  }
+ ],
+ "result": "bin"
+}

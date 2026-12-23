@@ -1,0 +1,106 @@
+{
+ "tol_E1_full": {
+  "build_s": 3.8166,
+  "validate_s": 0.0108,
+  "measure_s": 3.831,
+  "ok": true,
+  "volume": 17060.504180724394,
+  "area": 13455.682640520507
+ },
+ "tol_E1_nofillet_allr1.5": {
+  "build_s": 3.536,
+  "validate_s": 0.0118,
+  "measure_s": 3.5345,
+  "ok": true,
+  "volume": 20472.47790459661,
+  "area": 15205.74334485195
+ },
+ "tol_E1_fillet_only": {
+  "build_s": 0.0337,
+  "validate_s": 0.0104,
+  "measure_s": 0.03,
+  "ok": true,
+  "volume": 20784.82300164692,
+  "area": 14963.097335529228
+ },
+ "plate60_grid_n0": {
+  "build_s": 0.0113,
+  "validate_s": 0.0101,
+  "measure_s": 0.0102,
+  "ok": true,
+  "volume": 14400.0,
+  "area": 8160.0
+ },
+ "plate60_grid_n1": {
+  "build_s": 0.0494,
+  "validate_s": 0.01,
+  "measure_s": 0.0604,
+  "ok": true,
+  "volume": 14371.725666117693,
+  "area": 8183.561944901925
+ },
+ "plate60_grid_n2": {
+  "build_s": 0.1051,
+  "validate_s": 0.0105,
+  "measure_s": 0.0987,
+  "ok": true,
+  "volume": 14343.451332235385,
+  "area": 8207.123889803848
+ },
+ "plate60_grid_n4": {
+  "build_s": 0.2969,
+  "validate_s": 0.0119,
+  "measure_s": 0.2876,
+  "ok": true,
+  "volume": 14286.902664470766,
+  "area": 8254.247779607696
+ },
+ "plate60_grid_n5": {
+  "build_s": 0.4341,
+  "validate_s": 0.0105,
+  "measure_s": 0.4272,
+  "ok": true,
+  "volume": 14258.628330588459,
+  "area": 8277.809724509621
+ },
+ "plate60_grid_n8": {
+  "build_s": 1.0359,
+  "validate_s": 0.0108,
+  "measure_s": 1.0379,
+  "ok": true,
+  "volume": 14173.805328941533,
+  "area": 8348.495559215393
+ },
+ "plate60_grid_n11": {
+  "build_s": 1.8787,
+  "validate_s": 0.011,
+  "measure_s": 1.8706,
+  "ok": true,
+  "volume": 14088.98232729461,
+  "area": 8419.181393921166
+ },
+ "plate60_grid_n12": {
+  "build_s": 0.6241,
+  "validate_s": 0.0109,
+  "measure_s": 0.5919,
+  "ok": true,
+  "volume": 14060.7079934123,
+  "area": 8442.74333882309
+ },
+ "plate60_grid_n15": {
+  "build_s": 0.6941,
+  "validate_s": 0.0108,
+  "measure_s": 0.6865,
+  "ok": true,
+  "volume": 13975.884991765377,
+  "area": 8513.429173528863
+ },
+ "plate60_grid_n20": {
+  "build_s": 0.8543,
+  "validate_s": 0.0287,
+  "measure_s": 0.8483,
+  "ok": true,
+  "volume": 13834.513322353832,
+  "area": 8631.238898038482
+ }
+}

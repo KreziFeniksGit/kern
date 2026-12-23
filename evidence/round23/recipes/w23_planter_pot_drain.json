@@ -1,0 +1,75 @@
+{
+ "ops": [
+  {
+   "id": "outer",
+   "op": "cone",
+   "radius1": 22,
+   "radius2": 30,
+   "height": 60,
+   "line": 1
+  },
+  {
+   "id": "inner",
+   "op": "cone",
+   "radius1": 18,
+   "radius2": 26,
+   "height": 62,
+   "at": [
+    0,
+    0,
+    4
+   ],
+   "line": 2
+  },
+  {
+   "id": "hollow",
+   "op": "cut",
+   "base": "outer",
+   "tools": [
+    "inner"
+   ],
+   "line": 3
+  },
+  {
+   "id": "drains",
+   "op": "hole",
+   "base": "hollow",
+   "diameter": 4,
+   "depth": 4,
+   "positions": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     12,
+     0,
+     0
+    ],
+    [
+     -12,
+     0,
+     0
+    ],
+    [
+     0,
+     12,
+     0
+    ],
+    [
+     0,
+     -12,
+     0
+    ]
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "line": 4
+  }
+ ],
+ "result": "drains"
+}

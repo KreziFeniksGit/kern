@@ -1,0 +1,26 @@
+
+suite               OK   REFUSED-expected   WRONG   HANG    seconds
+--------------- ------ ------------------ ------- ------ ----------
+round6              59                  1       0      0       8.25
+round7              60                  0       0      0       3.11
+tangent_family      12                  0       0      0       0.45
+random20            20                  0       0      0       0.66
+round8              83                  2       1      0      17.05
+round9              39                  1       0      0      14.83
+TOTAL              273                  4       1      0      44.34
+
+expected refusals (allow-listed in tools/release_gate_refusals.json):
+  round6   pipe_sweep_diagonal_round        BAD_INPUT         'tube' (sweep) has a profile that cannot be built: the first path segment is not perpendicular to the profile'
+  round8   new_brk_fillet_exact_max         FILLET_TOO_LARGE  'f' (fillet) has radius = 10: the radius is too large for the faces beside the edge
+  round8   new_brk_fillet_too_big           FILLET_TOO_LARGE  'f' (fillet) has radius = 12: the radius is too large for the faces beside the edge
+  round9   r9_thread_insert_boss            NOT_IMPLEMENTED   the 'thread' operation is not built yet: a true helical thread needs a swept solid, which this kernel does not
+
+note: allow-list entries not refused this run (now build OK?): round8:new_brk_fillet_hole_beside, round8:r_magnet_hub
+
+failures:
+  round8   new_brk_fillet_hole_beside       WRONG   volume 3857.80753 vs ref 3858.85514 (rel 2.715e-04); area 1679.53217 vs ref 1682.98055 (rel 2.049e-03)
+
+note: allow-list entries not hit or not present in run: round8:new_brk_fillet_hole_beside, round8:r_magnet_hub
+
+release_gate: FAIL in 44.3 s (278 recipes: 273 OK, 4 expected refusals, 1 WRONG, 0 HANG)
+worst relative differences vs stored references: round6 vol 6.65e-05 (gear_m1_5_t9_t8_b5), area 2.95e-05 (gear_m1_t10_t4_b3); round7 vol 4.19e-08 (hole_side_meets_blind_floor_rim), area 8.04e-08 (hole_side_meets_blind_floor_rim); tangent_family vol 8.42e-11 (box_cut_cone_tangent_side), area 1.12e-10 (box_cut_cone_tangent_side); random20 vol 5.17e-08 (r08_side_drilled_cyl), area 1.30e-07 (r08_side_drilled_cyl); round8 vol 2.71e-04 (new_brk_fillet_hole_beside), area 2.05e-03 (new_brk_fillet_hole_beside); round9 vol 3.09e-05 (r9_gear_on_shaft), area 1.67e-05 (r9_gear_on_shaft)

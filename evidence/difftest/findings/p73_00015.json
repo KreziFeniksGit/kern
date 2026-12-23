@@ -1,0 +1,76 @@
+{
+ "name": "p73_00015",
+ "case": 15,
+ "family": "h6_scale_10",
+ "recipe": {
+  "ops": [
+   {
+    "id": "body",
+    "op": "cylinder",
+    "radius": 43.0,
+    "height": 31.0,
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 1
+   },
+   {
+    "id": "blended",
+    "op": "fillet",
+    "base": "body",
+    "edges": [
+     {
+      "near": [
+       0.0,
+       43.0,
+       0.0
+      ]
+     }
+    ],
+    "radius": 4.5,
+    "line": 2
+   },
+   {
+    "id": "part",
+    "op": "scale",
+    "base": "blended",
+    "factor": 10.0,
+    "at": [
+     -3.5,
+     9.5,
+     13.0
+    ],
+    "line": 3
+   }
+  ],
+  "result": "part"
+ },
+ "expected_volume": null,
+ "occt": "ok",
+ "kern": "step",
+ "kern_seconds": 0.062,
+ "kern_volume": 178926290.2547503,
+ "occt_volume": 178926290.2547503,
+ "occt_bbox": [
+  -398.5,
+  -515.5000001,
+  -117.0,
+  461.5,
+  344.5000001,
+  193.0
+ ],
+ "occt_solids": 1,
+ "class": "WRONG",
+ "problems": [
+  "self-check failed: BOP check found the following errors:\nError in Edge: BOPAlgo_InvalidCurveOnSurface\nError in Face: BOPAlgo_InvalidCurveOnSurface\nError in Edge: BOPAlgo_InvalidCurveOnSurface\nError in Face: BOPAlgo_InvalidCurveOnSurface\n"
+ ],
+ "seed": 73,
+ "note": "Only OpenCASCADE's `shape.check(True)` BOP check fails (`BOPAlgo_InvalidCurveOnSurface`); `isValid()` is true and volume, area, centre of mass, inertia and inside-point checks agree with OpenCASCADE. The recipe is a cylinder r43 h31 filleted r4.5 at the bottom rim then scaled 10x about (-3.5, 9.5, 13): an exact annular torus band between two latitude circles. OCCT's own `makeCylinder(430,310)+makeFillet(45)` also passes only because its torus face carries a meridian seam edge; adding that same out-and-back quarter-circle seam edge to kern's STEP makes the BOP check pass while volume (4466786.935030437) and area (144043.4111781275) are unchanged. This is an OCCT heuristic on a seamless torus face, not a geometry error; the scale-family run was 309 OK, 1 WRONG (this BOP-only case), 0 CRASH/HANG."
+}

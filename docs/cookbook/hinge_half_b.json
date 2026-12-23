@@ -1,0 +1,101 @@
+{
+  "ops": [
+    {
+      "id": "leaf",
+      "op": "box",
+      "size": [
+        40,
+        30,
+        3
+      ]
+    },
+    {
+      "id": "barrel",
+      "op": "cylinder",
+      "radius": 6,
+      "height": 30,
+      "at": [
+        40,
+        0,
+        1.5
+      ],
+      "dir": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "body",
+      "op": "fuse",
+      "base": "leaf",
+      "tools": [
+        "barrel"
+      ]
+    },
+    {
+      "id": "pin",
+      "op": "cylinder",
+      "radius": 2.2,
+      "height": 36,
+      "at": [
+        40,
+        -3,
+        1.5
+      ],
+      "dir": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "screw_a",
+      "op": "cylinder",
+      "radius": 2,
+      "height": 5,
+      "at": [
+        12,
+        8,
+        -1
+      ]
+    },
+    {
+      "id": "screw_b",
+      "op": "cylinder",
+      "radius": 2,
+      "height": 5,
+      "at": [
+        12,
+        22,
+        -1
+      ]
+    },
+    {
+      "id": "half_a",
+      "op": "cut",
+      "base": "body",
+      "tools": [
+        "pin",
+        "screw_a",
+        "screw_b"
+      ]
+    },
+    {
+      "id": "part",
+      "op": "mirror",
+      "base": "half_a",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "normal": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "result": "part"
+}

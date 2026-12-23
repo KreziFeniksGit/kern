@@ -1,0 +1,1 @@
+{"ops":[{"id":"b","op":"cylinder","radius":6,"height":10,"at":[20,0,0],"line":1},{"id":"h","op":"cylinder","radius":2,"height":12,"at":[20,0,-1],"line":2},{"id":"u","op":"cut","base":"b","tools":["h"],"line":3},{"id":"m","op":"mirror","base":"u","at":[0,0,0],"normal":[3,1,0],"line":4}],"result":"m"}

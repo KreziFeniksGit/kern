@@ -1,0 +1,106 @@
+{
+ "ops": [
+  {
+   "id": "base",
+   "op": "box",
+   "size": [
+    90,
+    50,
+    6
+   ],
+   "line": 1
+  },
+  {
+   "id": "wall_l",
+   "op": "box",
+   "size": [
+    6,
+    50,
+    46
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "line": 2
+  },
+  {
+   "id": "wall_r",
+   "op": "box",
+   "size": [
+    6,
+    50,
+    46
+   ],
+   "at": [
+    84,
+    0,
+    0
+   ],
+   "line": 3
+  },
+  {
+   "id": "u_body",
+   "op": "fuse",
+   "base": "base",
+   "tools": [
+    "wall_l",
+    "wall_r"
+   ],
+   "line": 4
+  },
+  {
+   "id": "axle",
+   "op": "hole",
+   "base": "u_body",
+   "diameter": 10,
+   "at": [
+    0,
+    25,
+    26
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "line": 5
+  },
+  {
+   "id": "slot_l",
+   "op": "slot",
+   "base": "axle",
+   "from": [
+    30,
+    12,
+    6
+   ],
+   "to": [
+    30,
+    38,
+    6
+   ],
+   "width": 6,
+   "line": 6
+  },
+  {
+   "id": "slot_r",
+   "op": "slot",
+   "base": "slot_l",
+   "from": [
+    60,
+    12,
+    6
+   ],
+   "to": [
+    60,
+    38,
+    6
+   ],
+   "width": 6,
+   "line": 7
+  }
+ ],
+ "result": "slot_r"
+}

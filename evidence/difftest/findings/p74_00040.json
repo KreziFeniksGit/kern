@@ -1,0 +1,105 @@
+{
+ "name": "p74_00040",
+ "case": 40,
+ "family": "h6_import_feature",
+ "recipe": {
+  "ops": [
+   {
+    "id": "raw",
+    "op": "import",
+    "path": "@SOURCE@",
+    "line": 1
+   },
+   {
+    "id": "part",
+    "op": "chamfer",
+    "base": "raw",
+    "edges": [
+     {
+      "near": [
+       8.767766953,
+       49.267766953,
+       26.5
+      ]
+     }
+    ],
+    "distance": 0.5,
+    "line": 2
+   }
+  ],
+  "result": "part",
+  "import_source": {
+   "ops": [
+    {
+     "id": "body",
+     "op": "prism",
+     "polygon": [
+      [
+       0,
+       0,
+       0.0
+      ],
+      [
+       50,
+       0,
+       0.0
+      ],
+      [
+       50,
+       10.5,
+       0.0
+      ],
+      [
+       9.5,
+       10.5,
+       0.0
+      ],
+      [
+       9.5,
+       50,
+       0.0
+      ],
+      [
+       0,
+       50,
+       0.0
+      ]
+     ],
+     "vector": [
+      0.0,
+      0.0,
+      26.5
+     ],
+     "line": 1
+    },
+    {
+     "id": "blended",
+     "op": "fillet",
+     "base": "body",
+     "edges": [
+      {
+       "near": [
+        9.5,
+        50,
+        13.25
+       ]
+      }
+     ],
+     "radius": 2.5,
+     "line": 2
+    }
+   ],
+   "result": "blended"
+  }
+ },
+ "expected_volume": null,
+ "occt": "ok",
+ "kern": "error",
+ "kern_seconds": 0.032,
+ "class": "REFUSED",
+ "problems": [
+  "NOT_IMPLEMENTED: 'part' (chamfer) cannot be built by this kernel yet: the blend of the edge through (8.768, 49.268, 26.500) is not built: the exact circular blend cannot be built here: it would leave no strip of one of the faces beside the edge, or the two faces are not surfaces of revolution about the edge's axis."
+ ],
+ "seed": 74,
+ "note": "A chamfer on a circular edge after import+cut: kern refuses because the adjacent faces are not surfaces of revolution about the edge axis (or no strip would remain). Direct build without import refuses identically. 30 REFUSED cases in h6_import."
+}

@@ -1,0 +1,1 @@
+{"ops":[{"id":"b","op":"box","size":[100,30,8],"line":1},{"id":"h","op":"prism","polygon":[[12,12,8],[20,12,8],[16,20,8]],"vector":[0,0,-10],"line":2},{"id":"u","op":"linear","base":"b","tool":"h","count":4,"step":[20,0,0],"mode":"cut","line":3}],"result":"u"}

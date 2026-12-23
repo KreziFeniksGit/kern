@@ -1,0 +1,79 @@
+{
+  "ops": [
+    {
+      "id": "ring",
+      "op": "cylinder",
+      "radius": 15.5,
+      "height": 12
+    },
+    {
+      "id": "tab",
+      "op": "box",
+      "size": [
+        26,
+        18,
+        5
+      ],
+      "at": [
+        -30,
+        -9,
+        -5
+      ]
+    },
+    {
+      "id": "body",
+      "op": "fuse",
+      "base": "ring",
+      "tools": [
+        "tab"
+      ]
+    },
+    {
+      "id": "bore",
+      "op": "cylinder",
+      "radius": 10.4,
+      "height": 14,
+      "at": [
+        0,
+        0,
+        -1
+      ]
+    },
+    {
+      "id": "mouth",
+      "op": "box",
+      "size": [
+        20,
+        4.5,
+        12
+      ],
+      "at": [
+        -20,
+        -2.25,
+        0
+      ]
+    },
+    {
+      "id": "screw",
+      "op": "cylinder",
+      "radius": 2.2,
+      "height": 8,
+      "at": [
+        -23,
+        0,
+        -6
+      ]
+    },
+    {
+      "id": "clip",
+      "op": "cut",
+      "base": "body",
+      "tools": [
+        "bore",
+        "mouth",
+        "screw"
+      ]
+    }
+  ],
+  "result": "clip"
+}

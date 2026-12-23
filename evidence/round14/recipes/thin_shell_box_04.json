@@ -1,0 +1,29 @@
+{
+ "ops": [
+  {
+   "id": "outer",
+   "op": "box",
+   "size": [
+    60,
+    40,
+    20
+   ]
+  },
+  {
+   "id": "tray",
+   "op": "shell",
+   "base": "outer",
+   "thickness": 0.4,
+   "open_faces": [
+    {
+     "near": [
+      30,
+      20,
+      20
+     ]
+    }
+   ]
+  }
+ ],
+ "result": "tray"
+}

@@ -1,0 +1,76 @@
+{
+ "ops": [
+  {
+   "id": "plate",
+   "op": "box",
+   "size": [
+    50,
+    40,
+    8
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "ball",
+   "op": "sphere",
+   "radius": 16,
+   "at": [
+    25,
+    20,
+    8
+   ]
+  },
+  {
+   "id": "fused",
+   "op": "fuse",
+   "base": "plate",
+   "tools": [
+    "ball"
+   ]
+  },
+  {
+   "id": "pocket",
+   "op": "box",
+   "size": [
+    20,
+    20,
+    18
+   ],
+   "at": [
+    15,
+    10,
+    18
+   ]
+  },
+  {
+   "id": "hole",
+   "op": "cylinder",
+   "radius": 3,
+   "height": 50,
+   "at": [
+    25,
+    20,
+    -5
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "body",
+   "op": "cut",
+   "base": "fused",
+   "tools": [
+    "pocket",
+    "hole"
+   ]
+  }
+ ],
+ "result": "body"
+}

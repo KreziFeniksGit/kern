@@ -1,0 +1,97 @@
+{
+ "ops": [
+  {
+   "id": "plate",
+   "op": "box",
+   "size": [
+    100,
+    30,
+    5
+   ],
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "tool",
+   "op": "box",
+   "size": [
+    12,
+    12,
+    12
+   ],
+   "at": [
+    8,
+    9,
+    2
+   ]
+  },
+  {
+   "id": "tool_f",
+   "op": "fillet",
+   "base": "tool",
+   "radius": 3,
+   "edges": [
+    {
+     "near": [
+      8,
+      9,
+      8.0
+     ]
+    },
+    {
+     "near": [
+      20,
+      9,
+      8.0
+     ]
+    },
+    {
+     "near": [
+      20,
+      21,
+      8.0
+     ]
+    },
+    {
+     "near": [
+      8,
+      21,
+      8.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tool_s",
+   "op": "shell",
+   "base": "tool_f",
+   "thickness": 1.5,
+   "open_faces": [
+    {
+     "near": [
+      14,
+      15,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "id": "part",
+   "op": "linear",
+   "base": "plate",
+   "tool": "tool_s",
+   "count": 4,
+   "step": [
+    20,
+    0,
+    0
+   ],
+   "mode": "fuse"
+  }
+ ],
+ "result": "part"
+}

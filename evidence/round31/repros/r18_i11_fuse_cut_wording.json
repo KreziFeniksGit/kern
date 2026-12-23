@@ -1,0 +1,23 @@
+{
+ "ops": [
+  {
+   "id": "ball",
+   "op": "import",
+   "path": "evidence/round31/step/trimmed_sphere_bite.step"
+  },
+  {
+   "id": "ring",
+   "op": "import",
+   "path": "evidence/round31/step/trimmed_torus_sector.step"
+  },
+  {
+   "id": "part",
+   "op": "fuse",
+   "base": "ball",
+   "tools": [
+    "ring"
+   ]
+  }
+ ],
+ "result": "part"
+}

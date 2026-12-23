@@ -1,0 +1,3608 @@
+{
+ "suite": "draft-50",
+ "seed": 20261228,
+ "description": "50 draft cases on boxes, straight prisms and plain cylinders",
+ "cases": [
+  {
+   "name": "dr_box_all_pos",
+   "group": "box",
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       30.0,
+       18.0,
+       10.0
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "drafted",
+      "op": "draft",
+      "base": "base",
+      "angle_deg": 5.0,
+      "faces": [
+       {
+        "face": [
+         0.0,
+         9.0,
+         5.0
+        ]
+       },
+       {
+        "face": [
+         30.0,
+         9.0,
+         5.0
+        ]
+       },
+       {
+        "face": [
+         15.0,
+         0.0,
+         5.0
+        ]
+       },
+       {
+        "face": [
+         15.0,
+         18.0,
+         5.0
+        ]
+       }
+      ],
+      "neutral_at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "neutral_normal": [
+       0,
+       0,
+       1
+      ],
+      "pull": [
+       0,
+       0,
+       1
+      ],
+      "line": 2
+     }
+    ],
+    "result": "drafted"
+   }
+  },
+  {
+   "name": "dr_box_all_neg",
+   "group": "box",
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       30.0,
+       18.0,
+       10.0
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "drafted",
+      "op": "draft",
+      "base": "base",
+      "angle_deg": -5.0,
+      "faces": [
+       {
+        "face": [
+         0.0,
+         9.0,
+         5.0
+        ]
+       },
+       {
+        "face": [
+         30.0,
+         9.0,
+         5.0
+        ]
+       },
+       {
+        "face": [
+         15.0,
+         0.0,
+         5.0
+        ]
+       },
+       {
+        "face": [
+         15.0,
+         18.0,
+         5.0
+        ]
+       }
+      ],
+      "neutral_at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "neutral_normal": [
+       0,
+       0,
+       1
+      ],
+      "pull": [
+       0,
+       0,
+       1
+      ],
+      "line": 2
+     }
+    ],
+    "result": "drafted"
+   }
+  },
+  {
+   "name": "dr_box_all_top_pos",
+   "group": "box",
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       30.0,
+       18.0,
+       10.0
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "drafted",
+      "op": "draft",
+      "base": "base",
+      "angle_deg": 5.0,
+      "faces": [
+       {
+        "face": [
+         0.0,
+         9.0,
+         5.0
+        ]
+       },
+       {
+        "face": [
+         30.0,
+         9.0,
+         5.0
+        ]
+       },
+       {
+        "face": [
+         15.0,
+         0.0,
+         5.0
+        ]
+       },
+       {
+        "face": [
+         15.0,
+         18.0,
+         5.0
+        ]
+       }
+      ],
+      "neutral_at": [
+       0.0,
+       0.0,
+       10.0
+      ],
+      "neutral_normal": [
+       0,
+       0,
+       1
+      ],
+      "pull": [
+       0,
+       0,
+       1
+      ],
+      "line": 2
+     }
+    ],
+    "result": "drafted"
+   }
+  },
+  {
+   "name": "dr_box_all_top_neg",
+   "group": "box",
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       30.0,
+       18.0,
+       10.0
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "drafted",
+      "op": "draft",
+      "base": "base",
+      "angle_deg": -5.0,
+      "faces": [
+       {
+        "face": [
+         0.0,
+         9.0,
+         5.0
+        ]
+       },
+       {
+        "face": [
+         30.0,
+         9.0,
+         5.0
+        ]
+       },
+       {
+        "face": [
+         15.0,
+         0.0,
+         5.0
+        ]
+       },
+       {
+        "face": [
+         15.0,
+         18.0,
+         5.0
+        ]
+       }
+      ],
+      "neutral_at": [
+       0.0,
+       0.0,
+       10.0
+      ],
+      "neutral_normal": [
+       0,
+       0,
+       1
+      ],
+      "pull": [
+       0,
+       0,
+       1
+      ],
+      "line": 2
+     }
+    ],
+    "result": "drafted"
+   }
+  },
+  {
+   "name": "dr_box_all_reversed",
+   "group": "box",
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       24.0,
+       16.0,
+       12.0
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "drafted",
+      "op": "draft",
+      "base": "base",
+      "angle_deg": 6.0,
+      "faces": [
+       {
+        "face": [
+         0.0,
+         8.0,
+         6.0
+        ]
+       },
+       {
+        "face": [
+         24.0,
+         8.0,
+         6.0
+        ]
+       },
+       {
+        "face": [
+         12.0,
+         0.0,
+         6.0
+        ]
+       },
+       {
+        "face": [
+         12.0,
+         16.0,
+         6.0
+        ]
+       }
+      ],
+      "neutral_at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "neutral_normal": [
+       0,
+       0,
+       1
+      ],
+      "pull": [
+       0,
+       0,
+       1
+      ],
+      "reversed": true,
+      "line": 2
+     }
+    ],
+    "result": "drafted"
+   }
+  },
+  {
+   "name": "dr_box_one_xmin",
+   "group": "box",
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       40.0,
+       25.0,
+       8.0
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "drafted",
+      "op": "draft",
+      "base": "base",
+      "angle_deg": 7.0,
+      "faces": [
+       {
+        "face": [
+         0.0,
+         12.5,
+         4.0
+        ]
+       }
+      ],
+      "neutral_at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "neutral_normal": [
+       0,
+       0,
+       1
+      ],
+      "pull": [
+       0,
+       0,
+       1
+      ],
+      "line": 2
+     }
+    ],
+    "result": "drafted"
+   }
+  },
+  {
+   "name": "dr_box_one_ymax",
+   "group": "box",
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       40.0,
+       25.0,
+       8.0
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "drafted",
+      "op": "draft",
+      "base": "base",
+      "angle_deg": 6.0,
+      "faces": [
+       {
+        "face": [
+         20.0,
+         25.0,
+         4.0
+        ]
+       }
+      ],
+      "neutral_at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "neutral_normal": [
+       0,
+       0,
+       1
+      ],
+      "pull": [
+       0,
+       0,
+       1
+      ],
+      "line": 2
+     }
+    ],
+    "result": "drafted"
+   }
+  },
+  {
+   "name": "dr_box_two_adjacent",
+   "group": "box",
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       36.0,
+       22.0,
+       10.0
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "drafted",
+      "op": "draft",
+      "base": "base",
+      "angle_deg": 5.0,
+      "faces": [
+       {
+        "face": [
+         0.0,
+         11.0,
+         5.0
+        ]
+       },
+       {
+        "face": [
+         18.0,
+         0.0,
+         5.0
+        ]
+       }
+      ],
+      "neutral_at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "neutral_normal": [
+       0,
+       0,
+       1
+      ],
+      "pull": [
+       0,
+       0,
+       1
+      ],
+      "line": 2
+     }
+    ],
+    "result": "drafted"
+   }
+  },
+  {
+   "name": "dr_box_two_opposite",
+   "group": "box",
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       36.0,
+       22.0,
+       10.0
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "drafted",
+      "op": "draft",
+      "base": "base",
+      "angle_deg": 4.0,
+      "faces": [
+       {
+        "face": [
+         0.0,
+         11.0,
+         5.0
+        ]
+       },
+       {
+        "face": [
+         36.0,
+         11.0,
+         5.0
+        ]
+       }
+      ],
+      "neutral_at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "neutral_normal": [
+       0,
+       0,
+       1
+      ],
+      "pull": [
+       0,
+       0,
+       1
+      ],
+      "line": 2
+     }
+    ],
+    "result": "drafted"
+   }
+  },
+  {
+   "name": "dr_box_three_faces",
+   "group": "box",
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       32.0,
+       20.0,
+       9.0
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "drafted",
+      "op": "draft",
+      "base": "base",
+      "angle_deg": -4.0,
+      "faces": [
+       {
+        "face": [
+         0.0,
+         10.0,
+         4.5
+        ]
+       },
+       {
+        "face": [
+         16.0,
+         0.0,
+         4.5
+        ]
+       },
+       {
+        "face": [
+         16.0,
+         20.0,
+         4.5
+        ]
+       }
+      ],
+      "neutral_at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "neutral_normal": [
+       0,
+       0,
+       1
+      ],
+      "pull": [
+       0,
+       0,
+       1
+      ],
+      "line": 2
+     }
+    ],
+    "result": "drafted"
+   }
+  },
+  {
+   "name": "dr_box_side_ymin",
+   "group": "box",
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       20.0,
+       10.0,
+       5.0
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "drafted",
+      "op": "draft",
+      "base": "base",
+      "angle_deg": 5.0,
+      "faces": [
+       {
+        "face": [
+         0.0,
+         5.0,
+         2.5
+        ]
+       }
+      ],
+      "neutral_at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "neutral_normal": [
+       0,
+       -1,
+       0
+      ],
+      "pull": [
+       0,
+       1,
+       0
+      ],
+      "line": 2
+     }
+    ],
+    "result": "drafted"
+   }
+  },
+  {
+   "name": "dr_box_side_ymin_neg",
+   "group": "box",
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       24.0,
+       14.0,
+       8.0
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "drafted",
+      "op": "draft",
+      "base": "base",
+      "angle_deg": -3.0,
+      "faces": [
+       {
+        "face": [
+         0.0,
+         7.0,
+         4.0
+        ]
+       }
+      ],
+      "neutral_at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "neutral_normal": [
+       0,
+       -1,
+       0
+      ],
+      "pull": [
+       0,
+       1,
+       0
+      ],
+      "line": 2
+     }
+    ],
+    "result": "drafted"
+   }
+  },
+  {
+   "name": "dr_box_side_opposite",
+   "group": "box",
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       26.0,
+       16.0,
+       8.0
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "drafted",
+      "op": "draft",
+      "base": "base",
+      "angle_deg": 4.0,
+      "faces": [
+       {
+        "face": [
+         0.0,
+         8.0,
+         4.0
+        ]
+       },
+       {
+        "face": [
+         26.0,
+         8.0,
+         4.0
+        ]
+       }
+      ],
+      "neutral_at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "neutral_normal": [
+       0,
+       -1,
+       0
+      ],
+      "pull": [
+       0,
+       1,
+       0
+      ],
+      "line": 2
+     }
+    ],
+    "result": "drafted"
+   }
+  },
+  {
+   "name": "dr_box_side_xmin",
+   "group": "box",
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       22.0,
+       12.0,
+       6.0
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "drafted",
+      "op": "draft",
+      "base": "base",
+      "angle_deg": 4.0,
+      "faces": [
+       {
+        "face": [
+         11.0,
+         0.0,
+         3.0
+        ]
+       }
+      ],
+      "neutral_at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "neutral_normal": [
+       -1,
+       0,
+       0
+      ],
+      "pull": [
+       1,
+       0,
+       0
+      ],
+      "line": 2
+     }
+    ],
+    "result": "drafted"
+   }
+  },
+  {
+   "name": "dr_box_offset_all",
+   "group": "box",
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       20.0,
+       10.0,
+       6.0
+      ],
+      "at": [
+       5.0,
+       -3.0,
+       2.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "drafted",
+      "op": "draft",
+      "base": "base",
+      "angle_deg": 4.0,
+      "faces": [
+       {
+        "face": [
+         5.0,
+         2.0,
+         5.0
+        ]
+       },
+       {
+        "face": [
+         25.0,
+         2.0,
+         5.0
+        ]
+       },
+       {
+        "face": [
+         15.0,
+         -3.0,
+         5.0
+        ]
+       },
+       {
+        "face": [
+         15.0,
+         7.0,
+         5.0
+        ]
+       }
+      ],
+      "neutral_at": [
+       5.0,
+       -3.0,
+       2.0
+      ],
+      "neutral_normal": [
+       0,
+       0,
+       1
+      ],
+      "pull": [
+       0,
+       0,
+       1
+      ],
+      "line": 2
+     }
+    ],
+    "result": "drafted"
+   }
+  },
+  {
+   "name": "dr_box_offset_top",
+   "group": "box",
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       22.0,
+       14.0,
+       8.0
+      ],
+      "at": [
+       -7.0,
+       6.0,
+       3.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "drafted",
+      "op": "draft",
+      "base": "base",
+      "angle_deg": -3.5,
+      "faces": [
+       {
+        "face": [
+         -7.0,
+         13.0,
+         7.0
+        ]
+       },
+       {
+        "face": [
+         4.0,
+         6.0,
+         7.0
+        ]
+       }
+      ],
+      "neutral_at": [
+       -7.0,
+       6.0,
+       11.0
+      ],
+      "neutral_normal": [
+       0,
+       0,
+       1
+      ],
+      "pull": [
+       0,
+       0,
+       1
+      ],
+      "line": 2
+     }
+    ],
+    "result": "drafted"
+   }
+  },
+  {
+   "name": "dr_box_angle_tiny",
+   "group": "box",
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       50.0,
+       40.0,
+       15.0
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "drafted",
+      "op": "draft",
+      "base": "base",
+      "angle_deg": 0.5,
+      "faces": [
+       {
+        "face": [
+         0.0,
+         20.0,
+         7.5
+        ]
+       },
+       {
+        "face": [
+         50.0,
+         20.0,
+         7.5
+        ]
+       },
+       {
+        "face": [
+         25.0,
+         0.0,
+         7.5
+        ]
+       },
+       {
+        "face": [
+         25.0,
+         40.0,
+         7.5
+        ]
+       }
+      ],
+      "neutral_at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "neutral_normal": [
+       0,
+       0,
+       1
+      ],
+      "pull": [
+       0,
+       0,
+       1
+      ],
+      "line": 2
+     }
+    ],
+    "result": "drafted"
+   }
+  },
+  {
+   "name": "dr_box_angle_large",
+   "group": "box",
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "box",
+      "size": [
+       36.0,
+       28.0,
+       8.0
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "drafted",
+      "op": "draft",
+      "base": "base",
+      "angle_deg": 15.0,
+      "faces": [
+       {
+        "face": [
+         0.0,
+         14.0,
+         4.0
+        ]
+       },
+       {
+        "face": [
+         36.0,
+         14.0,
+         4.0
+        ]
+       },
+       {
+        "face": [
+         18.0,
+         0.0,
+         4.0
+        ]
+       },
+       {
+        "face": [
+         18.0,
+         28.0,
+         4.0
+        ]
+       }
+      ],
+      "neutral_at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "neutral_normal": [
+       0,
+       0,
+       1
+      ],
+      "pull": [
+       0,
+       0,
+       1
+      ],
+      "line": 2
+     }
+    ],
+    "result": "drafted"
+   }
+  },
+  {
+   "name": "dr_prism_rect_all_pos",
+   "group": "prism",
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "prism",
+      "polygon": [
+       [
+        0.0,
+        0.0,
+        0.0
+       ],
+       [
+        28.0,
+        0.0,
+        0.0
+       ],
+       [
+        28.0,
+        16.0,
+        0.0
+       ],
+       [
+        0.0,
+        16.0,
+        0.0
+       ]
+      ],
+      "vector": [
+       0,
+       0,
+       8.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "drafted",
+      "op": "draft",
+      "base": "base",
+      "angle_deg": 5.0,
+      "faces": [
+       {
+        "face": [
+         14.0,
+         0.0,
+         4.0
+        ]
+       },
+       {
+        "face": [
+         28.0,
+         8.0,
+         4.0
+        ]
+       },
+       {
+        "face": [
+         14.0,
+         16.0,
+         4.0
+        ]
+       },
+       {
+        "face": [
+         0.0,
+         8.0,
+         4.0
+        ]
+       }
+      ],
+      "neutral_at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "neutral_normal": [
+       0,
+       0,
+       1
+      ],
+      "pull": [
+       0,
+       0,
+       1
+      ],
+      "line": 2
+     }
+    ],
+    "result": "drafted"
+   }
+  },
+  {
+   "name": "dr_prism_rect_all_neg",
+   "group": "prism",
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "prism",
+      "polygon": [
+       [
+        0.0,
+        0.0,
+        0.0
+       ],
+       [
+        28.0,
+        0.0,
+        0.0
+       ],
+       [
+        28.0,
+        16.0,
+        0.0
+       ],
+       [
+        0.0,
+        16.0,
+        0.0
+       ]
+      ],
+      "vector": [
+       0,
+       0,
+       8.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "drafted",
+      "op": "draft",
+      "base": "base",
+      "angle_deg": -4.0,
+      "faces": [
+       {
+        "face": [
+         14.0,
+         0.0,
+         4.0
+        ]
+       },
+       {
+        "face": [
+         28.0,
+         8.0,
+         4.0
+        ]
+       },
+       {
+        "face": [
+         14.0,
+         16.0,
+         4.0
+        ]
+       },
+       {
+        "face": [
+         0.0,
+         8.0,
+         4.0
+        ]
+       }
+      ],
+      "neutral_at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "neutral_normal": [
+       0,
+       0,
+       1
+      ],
+      "pull": [
+       0,
+       0,
+       1
+      ],
+      "line": 2
+     }
+    ],
+    "result": "drafted"
+   }
+  },
+  {
+   "name": "dr_prism_rect_top",
+   "group": "prism",
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "prism",
+      "polygon": [
+       [
+        0.0,
+        0.0,
+        0.0
+       ],
+       [
+        28.0,
+        0.0,
+        0.0
+       ],
+       [
+        28.0,
+        16.0,
+        0.0
+       ],
+       [
+        0.0,
+        16.0,
+        0.0
+       ]
+      ],
+      "vector": [
+       0,
+       0,
+       8.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "drafted",
+      "op": "draft",
+      "base": "base",
+      "angle_deg": 4.0,
+      "faces": [
+       {
+        "face": [
+         14.0,
+         0.0,
+         4.0
+        ]
+       },
+       {
+        "face": [
+         28.0,
+         8.0,
+         4.0
+        ]
+       },
+       {
+        "face": [
+         14.0,
+         16.0,
+         4.0
+        ]
+       },
+       {
+        "face": [
+         0.0,
+         8.0,
+         4.0
+        ]
+       }
+      ],
+      "neutral_at": [
+       0.0,
+       0.0,
+       8.0
+      ],
+      "neutral_normal": [
+       0,
+       0,
+       1
+      ],
+      "pull": [
+       0,
+       0,
+       1
+      ],
+      "line": 2
+     }
+    ],
+    "result": "drafted"
+   }
+  },
+  {
+   "name": "dr_prism_rect_reversed",
+   "group": "prism",
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "prism",
+      "polygon": [
+       [
+        0.0,
+        0.0,
+        0.0
+       ],
+       [
+        28.0,
+        0.0,
+        0.0
+       ],
+       [
+        28.0,
+        16.0,
+        0.0
+       ],
+       [
+        0.0,
+        16.0,
+        0.0
+       ]
+      ],
+      "vector": [
+       0,
+       0,
+       10.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "drafted",
+      "op": "draft",
+      "base": "base",
+      "angle_deg": 3.0,
+      "faces": [
+       {
+        "face": [
+         14.0,
+         0.0,
+         5.0
+        ]
+       },
+       {
+        "face": [
+         28.0,
+         8.0,
+         5.0
+        ]
+       },
+       {
+        "face": [
+         14.0,
+         16.0,
+         5.0
+        ]
+       },
+       {
+        "face": [
+         0.0,
+         8.0,
+         5.0
+        ]
+       }
+      ],
+      "neutral_at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "neutral_normal": [
+       0,
+       0,
+       1
+      ],
+      "pull": [
+       0,
+       0,
+       1
+      ],
+      "reversed": true,
+      "line": 2
+     }
+    ],
+    "result": "drafted"
+   }
+  },
+  {
+   "name": "dr_prism_rect_one",
+   "group": "prism",
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "prism",
+      "polygon": [
+       [
+        0.0,
+        0.0,
+        0.0
+       ],
+       [
+        28.0,
+        0.0,
+        0.0
+       ],
+       [
+        28.0,
+        16.0,
+        0.0
+       ],
+       [
+        0.0,
+        16.0,
+        0.0
+       ]
+      ],
+      "vector": [
+       0,
+       0,
+       10.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "drafted",
+      "op": "draft",
+      "base": "base",
+      "angle_deg": 6.0,
+      "faces": [
+       {
+        "face": [
+         14.0,
+         0.0,
+         5.0
+        ]
+       }
+      ],
+      "neutral_at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "neutral_normal": [
+       0,
+       0,
+       1
+      ],
+      "pull": [
+       0,
+       0,
+       1
+      ],
+      "line": 2
+     }
+    ],
+    "result": "drafted"
+   }
+  },
+  {
+   "name": "dr_prism_rect_two",
+   "group": "prism",
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "prism",
+      "polygon": [
+       [
+        0.0,
+        0.0,
+        0.0
+       ],
+       [
+        28.0,
+        0.0,
+        0.0
+       ],
+       [
+        28.0,
+        16.0,
+        0.0
+       ],
+       [
+        0.0,
+        16.0,
+        0.0
+       ]
+      ],
+      "vector": [
+       0,
+       0,
+       8.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "drafted",
+      "op": "draft",
+      "base": "base",
+      "angle_deg": 5.0,
+      "faces": [
+       {
+        "face": [
+         14.0,
+         0.0,
+         4.0
+        ]
+       },
+       {
+        "face": [
+         28.0,
+         8.0,
+         4.0
+        ]
+       }
+      ],
+      "neutral_at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "neutral_normal": [
+       0,
+       0,
+       1
+      ],
+      "pull": [
+       0,
+       0,
+       1
+      ],
+      "line": 2
+     }
+    ],
+    "result": "drafted"
+   }
+  },
+  {
+   "name": "dr_prism_triangle_all",
+   "group": "prism",
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "prism",
+      "polygon": [
+       [
+        0.0,
+        0.0,
+        0.0
+       ],
+       [
+        30.0,
+        0.0,
+        0.0
+       ],
+       [
+        10.0,
+        22.0,
+        0.0
+       ]
+      ],
+      "vector": [
+       0,
+       0,
+       9.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "drafted",
+      "op": "draft",
+      "base": "base",
+      "angle_deg": 5.0,
+      "faces": [
+       {
+        "face": [
+         15.0,
+         0.0,
+         4.5
+        ]
+       },
+       {
+        "face": [
+         20.0,
+         11.0,
+         4.5
+        ]
+       },
+       {
+        "face": [
+         5.0,
+         11.0,
+         4.5
+        ]
+       }
+      ],
+      "neutral_at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "neutral_normal": [
+       0,
+       0,
+       1
+      ],
+      "pull": [
+       0,
+       0,
+       1
+      ],
+      "line": 2
+     }
+    ],
+    "result": "drafted"
+   }
+  },
+  {
+   "name": "dr_prism_triangle_subset",
+   "group": "prism",
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "prism",
+      "polygon": [
+       [
+        0.0,
+        0.0,
+        0.0
+       ],
+       [
+        30.0,
+        0.0,
+        0.0
+       ],
+       [
+        10.0,
+        22.0,
+        0.0
+       ]
+      ],
+      "vector": [
+       0,
+       0,
+       9.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "drafted",
+      "op": "draft",
+      "base": "base",
+      "angle_deg": -6.0,
+      "faces": [
+       {
+        "face": [
+         15.0,
+         0.0,
+         4.5
+        ]
+       },
+       {
+        "face": [
+         5.0,
+         11.0,
+         4.5
+        ]
+       }
+      ],
+      "neutral_at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "neutral_normal": [
+       0,
+       0,
+       1
+      ],
+      "pull": [
+       0,
+       0,
+       1
+      ],
+      "line": 2
+     }
+    ],
+    "result": "drafted"
+   }
+  },
+  {
+   "name": "dr_prism_pentagon_all",
+   "group": "prism",
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "prism",
+      "polygon": [
+       [
+        0.0,
+        0.0,
+        0.0
+       ],
+       [
+        24.0,
+        0.0,
+        0.0
+       ],
+       [
+        31.0,
+        10.0,
+        0.0
+       ],
+       [
+        20.0,
+        24.0,
+        0.0
+       ],
+       [
+        3.0,
+        18.0,
+        0.0
+       ]
+      ],
+      "vector": [
+       0,
+       0,
+       10.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "drafted",
+      "op": "draft",
+      "base": "base",
+      "angle_deg": 4.0,
+      "faces": [
+       {
+        "face": [
+         12.0,
+         0.0,
+         5.0
+        ]
+       },
+       {
+        "face": [
+         27.5,
+         5.0,
+         5.0
+        ]
+       },
+       {
+        "face": [
+         25.5,
+         17.0,
+         5.0
+        ]
+       },
+       {
+        "face": [
+         11.5,
+         21.0,
+         5.0
+        ]
+       },
+       {
+        "face": [
+         1.5,
+         9.0,
+         5.0
+        ]
+       }
+      ],
+      "neutral_at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "neutral_normal": [
+       0,
+       0,
+       1
+      ],
+      "pull": [
+       0,
+       0,
+       1
+      ],
+      "line": 2
+     }
+    ],
+    "result": "drafted"
+   }
+  },
+  {
+   "name": "dr_prism_hexagon_top",
+   "group": "prism",
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "prism",
+      "polygon": [
+       [
+        36.0,
+        18.0,
+        0.0
+       ],
+       [
+        28.0,
+        31.856406461,
+        0.0
+       ],
+       [
+        12.0,
+        31.856406461,
+        0.0
+       ],
+       [
+        4.0,
+        18.0,
+        0.0
+       ],
+       [
+        12.0,
+        4.143593539,
+        0.0
+       ],
+       [
+        28.0,
+        4.143593539,
+        0.0
+       ]
+      ],
+      "vector": [
+       0,
+       0,
+       8.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "drafted",
+      "op": "draft",
+      "base": "base",
+      "angle_deg": -4.0,
+      "faces": [
+       {
+        "face": [
+         32.0,
+         24.92820323,
+         4.0
+        ]
+       },
+       {
+        "face": [
+         20.0,
+         31.856406461,
+         4.0
+        ]
+       },
+       {
+        "face": [
+         8.0,
+         24.92820323,
+         4.0
+        ]
+       },
+       {
+        "face": [
+         8.0,
+         11.07179677,
+         4.0
+        ]
+       },
+       {
+        "face": [
+         20.0,
+         4.143593539,
+         4.0
+        ]
+       },
+       {
+        "face": [
+         32.0,
+         11.07179677,
+         4.0
+        ]
+       }
+      ],
+      "neutral_at": [
+       0.0,
+       0.0,
+       8.0
+      ],
+      "neutral_normal": [
+       0,
+       0,
+       1
+      ],
+      "pull": [
+       0,
+       0,
+       1
+      ],
+      "line": 2
+     }
+    ],
+    "result": "drafted"
+   }
+  },
+  {
+   "name": "dr_prism_octagon_all",
+   "group": "prism",
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "prism",
+      "polygon": [
+       [
+        6.0,
+        0.0,
+        0.0
+       ],
+       [
+        22.0,
+        0.0,
+        0.0
+       ],
+       [
+        28.0,
+        6.0,
+        0.0
+       ],
+       [
+        28.0,
+        20.0,
+        0.0
+       ],
+       [
+        22.0,
+        26.0,
+        0.0
+       ],
+       [
+        6.0,
+        26.0,
+        0.0
+       ],
+       [
+        0.0,
+        20.0,
+        0.0
+       ],
+       [
+        0.0,
+        6.0,
+        0.0
+       ]
+      ],
+      "vector": [
+       0,
+       0,
+       7.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "drafted",
+      "op": "draft",
+      "base": "base",
+      "angle_deg": 5.0,
+      "faces": [
+       {
+        "face": [
+         14.0,
+         0.0,
+         3.5
+        ]
+       },
+       {
+        "face": [
+         25.0,
+         3.0,
+         3.5
+        ]
+       },
+       {
+        "face": [
+         28.0,
+         13.0,
+         3.5
+        ]
+       },
+       {
+        "face": [
+         25.0,
+         23.0,
+         3.5
+        ]
+       },
+       {
+        "face": [
+         14.0,
+         26.0,
+         3.5
+        ]
+       },
+       {
+        "face": [
+         3.0,
+         23.0,
+         3.5
+        ]
+       },
+       {
+        "face": [
+         0.0,
+         13.0,
+         3.5
+        ]
+       },
+       {
+        "face": [
+         3.0,
+         3.0,
+         3.5
+        ]
+       }
+      ],
+      "neutral_at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "neutral_normal": [
+       0,
+       0,
+       1
+      ],
+      "pull": [
+       0,
+       0,
+       1
+      ],
+      "line": 2
+     }
+    ],
+    "result": "drafted"
+   }
+  },
+  {
+   "name": "dr_prism_L_all",
+   "group": "prism",
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "prism",
+      "polygon": [
+       [
+        0.0,
+        0.0,
+        0.0
+       ],
+       [
+        20.0,
+        0.0,
+        0.0
+       ],
+       [
+        20.0,
+        8.0,
+        0.0
+       ],
+       [
+        8.0,
+        8.0,
+        0.0
+       ],
+       [
+        8.0,
+        18.0,
+        0.0
+       ],
+       [
+        0.0,
+        18.0,
+        0.0
+       ]
+      ],
+      "vector": [
+       0,
+       0,
+       10.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "drafted",
+      "op": "draft",
+      "base": "base",
+      "angle_deg": 3.0,
+      "faces": [
+       {
+        "face": [
+         10.0,
+         0.0,
+         5.0
+        ]
+       },
+       {
+        "face": [
+         20.0,
+         4.0,
+         5.0
+        ]
+       },
+       {
+        "face": [
+         14.0,
+         8.0,
+         5.0
+        ]
+       },
+       {
+        "face": [
+         8.0,
+         13.0,
+         5.0
+        ]
+       },
+       {
+        "face": [
+         4.0,
+         18.0,
+         5.0
+        ]
+       },
+       {
+        "face": [
+         0.0,
+         9.0,
+         5.0
+        ]
+       }
+      ],
+      "neutral_at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "neutral_normal": [
+       0,
+       0,
+       1
+      ],
+      "pull": [
+       0,
+       0,
+       1
+      ],
+      "line": 2
+     }
+    ],
+    "result": "drafted"
+   }
+  },
+  {
+   "name": "dr_prism_U_subset",
+   "group": "prism",
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "prism",
+      "polygon": [
+       [
+        0.0,
+        0.0,
+        0.0
+       ],
+       [
+        20.0,
+        0.0,
+        0.0
+       ],
+       [
+        20.0,
+        18.0,
+        0.0
+       ],
+       [
+        14.0,
+        18.0,
+        0.0
+       ],
+       [
+        14.0,
+        6.0,
+        0.0
+       ],
+       [
+        6.0,
+        6.0,
+        0.0
+       ],
+       [
+        6.0,
+        18.0,
+        0.0
+       ],
+       [
+        0.0,
+        18.0,
+        0.0
+       ]
+      ],
+      "vector": [
+       0,
+       0,
+       9.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "drafted",
+      "op": "draft",
+      "base": "base",
+      "angle_deg": 3.0,
+      "faces": [
+       {
+        "face": [
+         10.0,
+         0.0,
+         4.5
+        ]
+       },
+       {
+        "face": [
+         20.0,
+         9.0,
+         4.5
+        ]
+       },
+       {
+        "face": [
+         17.0,
+         18.0,
+         4.5
+        ]
+       },
+       {
+        "face": [
+         3.0,
+         18.0,
+         4.5
+        ]
+       }
+      ],
+      "neutral_at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "neutral_normal": [
+       0,
+       0,
+       1
+      ],
+      "pull": [
+       0,
+       0,
+       1
+      ],
+      "line": 2
+     }
+    ],
+    "result": "drafted"
+   }
+  },
+  {
+   "name": "dr_prism_cross_all",
+   "group": "prism",
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "prism",
+      "polygon": [
+       [
+        0.0,
+        6.0,
+        0.0
+       ],
+       [
+        6.0,
+        6.0,
+        0.0
+       ],
+       [
+        6.0,
+        0.0,
+        0.0
+       ],
+       [
+        14.0,
+        0.0,
+        0.0
+       ],
+       [
+        14.0,
+        6.0,
+        0.0
+       ],
+       [
+        20.0,
+        6.0,
+        0.0
+       ],
+       [
+        20.0,
+        14.0,
+        0.0
+       ],
+       [
+        14.0,
+        14.0,
+        0.0
+       ],
+       [
+        14.0,
+        20.0,
+        0.0
+       ],
+       [
+        6.0,
+        20.0,
+        0.0
+       ],
+       [
+        6.0,
+        14.0,
+        0.0
+       ],
+       [
+        0.0,
+        14.0,
+        0.0
+       ]
+      ],
+      "vector": [
+       0,
+       0,
+       8.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "drafted",
+      "op": "draft",
+      "base": "base",
+      "angle_deg": 2.5,
+      "faces": [
+       {
+        "face": [
+         3.0,
+         6.0,
+         4.0
+        ]
+       },
+       {
+        "face": [
+         6.0,
+         3.0,
+         4.0
+        ]
+       },
+       {
+        "face": [
+         10.0,
+         0.0,
+         4.0
+        ]
+       },
+       {
+        "face": [
+         14.0,
+         3.0,
+         4.0
+        ]
+       },
+       {
+        "face": [
+         17.0,
+         6.0,
+         4.0
+        ]
+       },
+       {
+        "face": [
+         20.0,
+         10.0,
+         4.0
+        ]
+       },
+       {
+        "face": [
+         17.0,
+         14.0,
+         4.0
+        ]
+       },
+       {
+        "face": [
+         14.0,
+         17.0,
+         4.0
+        ]
+       },
+       {
+        "face": [
+         10.0,
+         20.0,
+         4.0
+        ]
+       },
+       {
+        "face": [
+         6.0,
+         17.0,
+         4.0
+        ]
+       },
+       {
+        "face": [
+         3.0,
+         14.0,
+         4.0
+        ]
+       },
+       {
+        "face": [
+         0.0,
+         10.0,
+         4.0
+        ]
+       }
+      ],
+      "neutral_at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "neutral_normal": [
+       0,
+       0,
+       1
+      ],
+      "pull": [
+       0,
+       0,
+       1
+      ],
+      "line": 2
+     }
+    ],
+    "result": "drafted"
+   }
+  },
+  {
+   "name": "dr_cyl_pos",
+   "group": "cylinder",
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "cylinder",
+      "radius": 10.0,
+      "height": 5.0,
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "drafted",
+      "op": "draft",
+      "base": "base",
+      "angle_deg": 5.0,
+      "faces": [
+       {
+        "face": [
+         8.253356149,
+         5.646424734,
+         2.5
+        ]
+       }
+      ],
+      "neutral_at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "neutral_normal": [
+       0,
+       0,
+       1
+      ],
+      "pull": [
+       0,
+       0,
+       1
+      ],
+      "line": 2
+     }
+    ],
+    "result": "drafted"
+   }
+  },
+  {
+   "name": "dr_cyl_neg",
+   "group": "cylinder",
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "cylinder",
+      "radius": 10.0,
+      "height": 5.0,
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "drafted",
+      "op": "draft",
+      "base": "base",
+      "angle_deg": -5.0,
+      "faces": [
+       {
+        "face": [
+         8.253356149,
+         5.646424734,
+         2.5
+        ]
+       }
+      ],
+      "neutral_at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "neutral_normal": [
+       0,
+       0,
+       1
+      ],
+      "pull": [
+       0,
+       0,
+       1
+      ],
+      "line": 2
+     }
+    ],
+    "result": "drafted"
+   }
+  },
+  {
+   "name": "dr_cyl_top_pos",
+   "group": "cylinder",
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "cylinder",
+      "radius": 10.0,
+      "height": 5.0,
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "drafted",
+      "op": "draft",
+      "base": "base",
+      "angle_deg": 5.0,
+      "faces": [
+       {
+        "face": [
+         8.253356149,
+         5.646424734,
+         2.5
+        ]
+       }
+      ],
+      "neutral_at": [
+       0.0,
+       0.0,
+       5.0
+      ],
+      "neutral_normal": [
+       0,
+       0,
+       1
+      ],
+      "pull": [
+       0,
+       0,
+       1
+      ],
+      "line": 2
+     }
+    ],
+    "result": "drafted"
+   }
+  },
+  {
+   "name": "dr_cyl_top_neg",
+   "group": "cylinder",
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "cylinder",
+      "radius": 10.0,
+      "height": 5.0,
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "drafted",
+      "op": "draft",
+      "base": "base",
+      "angle_deg": -5.0,
+      "faces": [
+       {
+        "face": [
+         8.253356149,
+         5.646424734,
+         2.5
+        ]
+       }
+      ],
+      "neutral_at": [
+       0.0,
+       0.0,
+       5.0
+      ],
+      "neutral_normal": [
+       0,
+       0,
+       1
+      ],
+      "pull": [
+       0,
+       0,
+       1
+      ],
+      "line": 2
+     }
+    ],
+    "result": "drafted"
+   }
+  },
+  {
+   "name": "dr_cyl_reversed",
+   "group": "cylinder",
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "cylinder",
+      "radius": 12.0,
+      "height": 7.0,
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "drafted",
+      "op": "draft",
+      "base": "base",
+      "angle_deg": 6.0,
+      "faces": [
+       {
+        "face": [
+         9.904027379,
+         6.775709681,
+         3.5
+        ]
+       }
+      ],
+      "neutral_at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "neutral_normal": [
+       0,
+       0,
+       1
+      ],
+      "pull": [
+       0,
+       0,
+       1
+      ],
+      "reversed": true,
+      "line": 2
+     }
+    ],
+    "result": "drafted"
+   }
+  },
+  {
+   "name": "dr_cyl_angle_zero",
+   "group": "cylinder",
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "cylinder",
+      "radius": 10.0,
+      "height": 5.0,
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "drafted",
+      "op": "draft",
+      "base": "base",
+      "angle_deg": 0.0,
+      "faces": [
+       {
+        "face": [
+         8.253356149,
+         5.646424734,
+         2.5
+        ]
+       }
+      ],
+      "neutral_at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "neutral_normal": [
+       0,
+       0,
+       1
+      ],
+      "pull": [
+       0,
+       0,
+       1
+      ],
+      "line": 2
+     }
+    ],
+    "result": "drafted"
+   }
+  },
+  {
+   "name": "dr_cyl_r20_pos10",
+   "group": "cylinder",
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "cylinder",
+      "radius": 20.0,
+      "height": 10.0,
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "drafted",
+      "op": "draft",
+      "base": "base",
+      "angle_deg": 10.0,
+      "faces": [
+       {
+        "face": [
+         16.506712298,
+         11.292849468,
+         5.0
+        ]
+       }
+      ],
+      "neutral_at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "neutral_normal": [
+       0,
+       0,
+       1
+      ],
+      "pull": [
+       0,
+       0,
+       1
+      ],
+      "line": 2
+     }
+    ],
+    "result": "drafted"
+   }
+  },
+  {
+   "name": "dr_cyl_r15_neg8",
+   "group": "cylinder",
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "cylinder",
+      "radius": 15.0,
+      "height": 12.0,
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "drafted",
+      "op": "draft",
+      "base": "base",
+      "angle_deg": -8.0,
+      "faces": [
+       {
+        "face": [
+         12.380034224,
+         8.469637101,
+         6.0
+        ]
+       }
+      ],
+      "neutral_at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "neutral_normal": [
+       0,
+       0,
+       1
+      ],
+      "pull": [
+       0,
+       0,
+       1
+      ],
+      "line": 2
+     }
+    ],
+    "result": "drafted"
+   }
+  },
+  {
+   "name": "dr_cyl_r8_pos12",
+   "group": "cylinder",
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "cylinder",
+      "radius": 8.0,
+      "height": 14.0,
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "drafted",
+      "op": "draft",
+      "base": "base",
+      "angle_deg": 12.0,
+      "faces": [
+       {
+        "face": [
+         6.602684919,
+         4.517139787,
+         7.0
+        ]
+       }
+      ],
+      "neutral_at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "neutral_normal": [
+       0,
+       0,
+       1
+      ],
+      "pull": [
+       0,
+       0,
+       1
+      ],
+      "line": 2
+     }
+    ],
+    "result": "drafted"
+   }
+  },
+  {
+   "name": "dr_cyl_r25_neg6",
+   "group": "cylinder",
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "cylinder",
+      "radius": 25.0,
+      "height": 18.0,
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "drafted",
+      "op": "draft",
+      "base": "base",
+      "angle_deg": -6.0,
+      "faces": [
+       {
+        "face": [
+         20.633390373,
+         14.116061835,
+         9.0
+        ]
+       }
+      ],
+      "neutral_at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "neutral_normal": [
+       0,
+       0,
+       1
+      ],
+      "pull": [
+       0,
+       0,
+       1
+      ],
+      "line": 2
+     }
+    ],
+    "result": "drafted"
+   }
+  },
+  {
+   "name": "dr_cyl_offset_pos",
+   "group": "cylinder",
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "cylinder",
+      "radius": 12.0,
+      "height": 8.0,
+      "at": [
+       10.0,
+       15.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "drafted",
+      "op": "draft",
+      "base": "base",
+      "angle_deg": 7.0,
+      "faces": [
+       {
+        "face": [
+         19.904027379,
+         21.775709681,
+         4.0
+        ]
+       }
+      ],
+      "neutral_at": [
+       10.0,
+       15.0,
+       0.0
+      ],
+      "neutral_normal": [
+       0,
+       0,
+       1
+      ],
+      "pull": [
+       0,
+       0,
+       1
+      ],
+      "line": 2
+     }
+    ],
+    "result": "drafted"
+   }
+  },
+  {
+   "name": "dr_cyl_offset_top",
+   "group": "cylinder",
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "cylinder",
+      "radius": 9.0,
+      "height": 10.0,
+      "at": [
+       -5.0,
+       8.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "drafted",
+      "op": "draft",
+      "base": "base",
+      "angle_deg": -9.0,
+      "faces": [
+       {
+        "face": [
+         2.428020534,
+         13.081782261,
+         5.0
+        ]
+       }
+      ],
+      "neutral_at": [
+       -5.0,
+       8.0,
+       10.0
+      ],
+      "neutral_normal": [
+       0,
+       0,
+       1
+      ],
+      "pull": [
+       0,
+       0,
+       1
+      ],
+      "line": 2
+     }
+    ],
+    "result": "drafted"
+   }
+  },
+  {
+   "name": "dr_cyl_top_reversed",
+   "group": "cylinder",
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "cylinder",
+      "radius": 18.0,
+      "height": 6.0,
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "drafted",
+      "op": "draft",
+      "base": "base",
+      "angle_deg": 3.0,
+      "faces": [
+       {
+        "face": [
+         14.856041068,
+         10.163564521,
+         3.0
+        ]
+       }
+      ],
+      "neutral_at": [
+       0.0,
+       0.0,
+       6.0
+      ],
+      "neutral_normal": [
+       0,
+       0,
+       1
+      ],
+      "pull": [
+       0,
+       0,
+       1
+      ],
+      "reversed": true,
+      "line": 2
+     }
+    ],
+    "result": "drafted"
+   }
+  },
+  {
+   "name": "dr_cyl_small_reversed",
+   "group": "cylinder",
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "cylinder",
+      "radius": 7.0,
+      "height": 9.0,
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "drafted",
+      "op": "draft",
+      "base": "base",
+      "angle_deg": 10.0,
+      "faces": [
+       {
+        "face": [
+         5.777349304,
+         3.952497314,
+         4.5
+        ]
+       }
+      ],
+      "neutral_at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "neutral_normal": [
+       0,
+       0,
+       1
+      ],
+      "pull": [
+       0,
+       0,
+       1
+      ],
+      "reversed": true,
+      "line": 2
+     }
+    ],
+    "result": "drafted"
+   }
+  },
+  {
+   "name": "dr_cyl_pull_down",
+   "group": "cylinder",
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "cylinder",
+      "radius": 22.0,
+      "height": 11.0,
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "drafted",
+      "op": "draft",
+      "base": "base",
+      "angle_deg": 6.0,
+      "faces": [
+       {
+        "face": [
+         18.157383528,
+         12.422134415,
+         5.5
+        ]
+       }
+      ],
+      "neutral_at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "neutral_normal": [
+       0,
+       0,
+       1
+      ],
+      "pull": [
+       0,
+       0,
+       -1
+      ],
+      "line": 2
+     }
+    ],
+    "result": "drafted"
+   }
+  },
+  {
+   "name": "dr_cyl_r14_angle1p5",
+   "group": "cylinder",
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "cylinder",
+      "radius": 14.0,
+      "height": 7.0,
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "drafted",
+      "op": "draft",
+      "base": "base",
+      "angle_deg": 1.5,
+      "faces": [
+       {
+        "face": [
+         11.554698609,
+         7.904994628,
+         3.5
+        ]
+       }
+      ],
+      "neutral_at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "neutral_normal": [
+       0,
+       0,
+       1
+      ],
+      "pull": [
+       0,
+       0,
+       1
+      ],
+      "line": 2
+     }
+    ],
+    "result": "drafted"
+   }
+  },
+  {
+   "name": "dr_cyl_r30_pos4",
+   "group": "cylinder",
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "cylinder",
+      "radius": 30.0,
+      "height": 20.0,
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "drafted",
+      "op": "draft",
+      "base": "base",
+      "angle_deg": 4.0,
+      "faces": [
+       {
+        "face": [
+         24.760068447,
+         16.939274202,
+         10.0
+        ]
+       }
+      ],
+      "neutral_at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "neutral_normal": [
+       0,
+       0,
+       1
+      ],
+      "pull": [
+       0,
+       0,
+       1
+      ],
+      "line": 2
+     }
+    ],
+    "result": "drafted"
+   }
+  },
+  {
+   "name": "dr_cyl_r6_tall",
+   "group": "cylinder",
+   "recipe": {
+    "ops": [
+     {
+      "id": "base",
+      "op": "cylinder",
+      "radius": 6.0,
+      "height": 15.0,
+      "at": [
+       3.0,
+       -4.0,
+       0.0
+      ],
+      "line": 1
+     },
+     {
+      "id": "drafted",
+      "op": "draft",
+      "base": "base",
+      "angle_deg": 5.0,
+      "faces": [
+       {
+        "face": [
+         7.952013689,
+         -0.61214516,
+         7.5
+        ]
+       }
+      ],
+      "neutral_at": [
+       3.0,
+       -4.0,
+       0.0
+      ],
+      "neutral_normal": [
+       0,
+       0,
+       1
+      ],
+      "pull": [
+       0,
+       0,
+       1
+      ],
+      "line": 2
+     }
+    ],
+    "result": "drafted"
+   }
+  }
+ ]
+}

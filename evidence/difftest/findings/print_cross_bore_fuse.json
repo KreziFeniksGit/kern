@@ -1,0 +1,37 @@
+{
+ "name": "print_cross_bore_fuse",
+ "family": "cross_bore",
+ "case": 1,
+ "recipe": {
+  "ops": [
+   {
+    "id": "main",
+    "op": "cylinder",
+    "radius": 7,
+    "height": 50,
+    "at": [0, 0, 0],
+    "dir": [0, 0, 1],
+    "line": 1
+   },
+   {
+    "id": "branch",
+    "op": "cylinder",
+    "radius": 7.5,
+    "height": 36,
+    "at": [-2, 0, 25],
+    "dir": [1, 0, 0],
+    "line": 2
+   },
+   {
+    "id": "body",
+    "op": "fuse",
+    "base": "main",
+    "tools": ["branch"],
+    "line": 3
+   }
+  ],
+  "result": "body"
+ },
+ "expected_volume": null,
+ "note": "the same shape without the block: a 14 mm pipe joined by a 15 mm pipe whose flat end stops 2 mm past the axis"
+}

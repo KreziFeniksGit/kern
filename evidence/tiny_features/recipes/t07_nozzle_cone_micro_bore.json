@@ -1,0 +1,72 @@
+{
+ "ops": [
+  {
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "height": 1.5,
+   "id": "flange",
+   "op": "cylinder",
+   "radius": 3
+  },
+  {
+   "at": [
+    0,
+    0,
+    1.5
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "height": 4,
+   "id": "cone",
+   "op": "cone",
+   "radius1": 1.2,
+   "radius2": 0.25
+  },
+  {
+   "base": "flange",
+   "id": "fused",
+   "op": "fuse",
+   "tools": [
+    "cone"
+   ]
+  },
+  {
+   "at": [
+    0,
+    0,
+    5.5
+   ],
+   "base": "fused",
+   "diameter": 0.05,
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "id": "bore",
+   "op": "hole"
+  },
+  {
+   "base": "bore",
+   "distance": 0.1,
+   "edges": [
+    {
+     "near": [
+      0,
+      3,
+      0
+     ]
+    }
+   ],
+   "id": "rim",
+   "op": "chamfer"
+  }
+ ],
+ "result": "rim"
+}

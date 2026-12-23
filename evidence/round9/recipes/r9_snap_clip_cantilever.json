@@ -1,0 +1,98 @@
+{
+ "ops": [
+  {
+   "id": "boss",
+   "op": "box",
+   "size": [
+    20,
+    10,
+    10
+   ],
+   "line": 1
+  },
+  {
+   "id": "beam",
+   "op": "box",
+   "size": [
+    38,
+    6,
+    3
+   ],
+   "at": [
+    18,
+    2,
+    4
+   ],
+   "line": 2
+  },
+  {
+   "id": "hook",
+   "op": "prism",
+   "vector": [
+    0,
+    6,
+    0
+   ],
+   "polygon": [
+    [
+     54,
+     2,
+     4
+    ],
+    [
+     64,
+     2,
+     4
+    ],
+    [
+     64,
+     2,
+     9
+    ],
+    [
+     60,
+     2,
+     9
+    ],
+    [
+     60,
+     2,
+     6.5
+    ],
+    [
+     54,
+     2,
+     6.5
+    ]
+   ],
+   "line": 3
+  },
+  {
+   "id": "clip",
+   "op": "fuse",
+   "base": "boss",
+   "tools": [
+    "beam",
+    "hook"
+   ],
+   "line": 4
+  },
+  {
+   "id": "mount",
+   "op": "hole",
+   "base": "clip",
+   "diameter": 3.4,
+   "at": [
+    10,
+    5,
+    10
+   ],
+   "counterbore": {
+    "diameter": 6.4,
+    "depth": 3
+   },
+   "line": 5
+  }
+ ],
+ "result": "mount"
+}

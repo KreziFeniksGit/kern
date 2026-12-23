@@ -1,0 +1,74 @@
+{
+ "ops": [
+  {
+   "id": "body",
+   "op": "box",
+   "size": [
+    90,
+    50,
+    26
+   ],
+   "line": 1
+  },
+  {
+   "id": "cavity",
+   "op": "box",
+   "size": [
+    84,
+    44,
+    24
+   ],
+   "at": [
+    3,
+    3,
+    2
+   ],
+   "line": 2
+  },
+  {
+   "id": "hollow",
+   "op": "cut",
+   "base": "body",
+   "tools": [
+    "cavity"
+   ],
+   "line": 3
+  },
+  {
+   "id": "holes",
+   "op": "hole",
+   "base": "hollow",
+   "diameter": 6,
+   "depth": 6,
+   "positions": [
+    [
+     15,
+     0,
+     12
+    ],
+    [
+     35,
+     0,
+     12
+    ],
+    [
+     55,
+     0,
+     12
+    ],
+    [
+     75,
+     0,
+     12
+    ]
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "line": 4
+  }
+ ],
+ "result": "holes"
+}

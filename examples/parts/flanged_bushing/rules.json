@@ -1,0 +1,16 @@
+{
+ "rules": [
+  {
+   "type": "valid"
+  },
+  {
+   "type": "solids",
+   "count": 1
+  },
+  {
+   "type": "volume",
+   "min": 5564.074749,
+   "max": 5619.995098
+  }
+ ]
+}

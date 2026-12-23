@@ -1,0 +1,47 @@
+{
+ "ops": [
+  {
+   "id": "core",
+   "line": 1,
+   "op": "cylinder",
+   "radius": 28,
+   "height": 40
+  },
+  {
+   "id": "rib",
+   "line": 2,
+   "op": "box",
+   "size": [
+    6,
+    3,
+    40
+   ],
+   "at": [
+    25,
+    -1.5,
+    0
+   ]
+  },
+  {
+   "id": "sleeve",
+   "line": 3,
+   "op": "polar",
+   "base": "core",
+   "tool": "rib",
+   "count": 1,
+   "angle_deg": 360,
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "mode": "fuse"
+  }
+ ],
+ "result": "sleeve"
+}

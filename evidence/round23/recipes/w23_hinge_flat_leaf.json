@@ -1,0 +1,114 @@
+{
+ "ops": [
+  {
+   "id": "plate",
+   "op": "box",
+   "size": [
+    70,
+    32,
+    3
+   ],
+   "line": 1
+  },
+  {
+   "id": "k1",
+   "op": "cylinder",
+   "radius": 5,
+   "height": 14,
+   "at": [
+    4,
+    32,
+    1.5
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "line": 2
+  },
+  {
+   "id": "k2",
+   "op": "cylinder",
+   "radius": 5,
+   "height": 14,
+   "at": [
+    52,
+    32,
+    1.5
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "line": 3
+  },
+  {
+   "id": "body",
+   "op": "fuse",
+   "base": "plate",
+   "tools": [
+    "k1",
+    "k2"
+   ],
+   "line": 4
+  },
+  {
+   "id": "bore",
+   "op": "cylinder",
+   "radius": 2.2,
+   "height": 72,
+   "at": [
+    -1,
+    32,
+    1.5
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "line": 5
+  },
+  {
+   "id": "hinged",
+   "op": "cut",
+   "base": "body",
+   "tools": [
+    "bore"
+   ],
+   "line": 6
+  },
+  {
+   "id": "holes",
+   "op": "hole",
+   "base": "hinged",
+   "diameter": 4.5,
+   "depth": 3,
+   "positions": [
+    [
+     22,
+     16,
+     3
+    ],
+    [
+     42,
+     16,
+     3
+    ],
+    [
+     62,
+     16,
+     3
+    ]
+   ],
+   "countersink": {
+    "diameter": 8,
+    "angle_deg": 90
+   },
+   "line": 7
+  }
+ ],
+ "result": "holes"
+}

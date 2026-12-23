@@ -1,0 +1,89 @@
+{
+ "ops": [
+  {
+   "id": "base",
+   "op": "box",
+   "size": [
+    32.0,
+    46.0,
+    18.0
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "line": 1
+  },
+  {
+   "id": "tool",
+   "op": "cylinder",
+   "radius": 2.3281,
+   "height": 22.0,
+   "at": [
+    11.1207452,
+    31.020554482,
+    -2
+   ],
+   "line": 2
+  },
+  {
+   "id": "pattern",
+   "op": "polar",
+   "base": "base",
+   "tool": "tool",
+   "count": 6,
+   "at": [
+    16.0,
+    23.0,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "angle_deg": 360,
+   "mode": "cut",
+   "line": 3
+  },
+  {
+   "id": "finish",
+   "op": "fillet",
+   "base": "pattern",
+   "radius": 1.309,
+   "edges": [
+    {
+     "near": [
+      16.0,
+      0.0,
+      18.0
+     ]
+    },
+    {
+     "near": [
+      32.0,
+      23.0,
+      18.0
+     ]
+    },
+    {
+     "near": [
+      16.0,
+      46.0,
+      18.0
+     ]
+    },
+    {
+     "near": [
+      0.0,
+      23.0,
+      18.0
+     ]
+    }
+   ],
+   "line": 4
+  }
+ ],
+ "result": "finish"
+}

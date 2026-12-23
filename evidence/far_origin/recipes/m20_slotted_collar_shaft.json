@@ -1,0 +1,84 @@
+{
+ "ops": [
+  {
+   "at": [
+    -10013.5,
+    -10136.25,
+    10079.0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "height": 20,
+   "id": "collar",
+   "op": "cylinder",
+   "radius": 15
+  },
+  {
+   "at": [
+    -10013.5,
+    -10136.25,
+    10089.0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "height": 45,
+   "id": "shaft",
+   "op": "cylinder",
+   "radius": 8
+  },
+  {
+   "base": "collar",
+   "id": "fused",
+   "op": "fuse",
+   "tools": [
+    "shaft"
+   ]
+  },
+  {
+   "at": [
+    -10028.5,
+    -10139.25,
+    10117.0
+   ],
+   "id": "cross_slot",
+   "op": "box",
+   "size": [
+    30,
+    6,
+    8
+   ]
+  },
+  {
+   "at": [
+    -10013.5,
+    -10156.25,
+    10109.0
+   ],
+   "dir": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "height": 40,
+   "id": "radial",
+   "op": "cylinder",
+   "radius": 3.0
+  },
+  {
+   "base": "fused",
+   "id": "body",
+   "op": "cut",
+   "tools": [
+    "cross_slot",
+    "radial"
+   ]
+  }
+ ],
+ "result": "body"
+}

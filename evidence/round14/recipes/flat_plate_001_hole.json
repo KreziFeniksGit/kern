@@ -1,0 +1,26 @@
+{
+ "ops": [
+  {
+   "id": "plate",
+   "op": "box",
+   "size": [
+    100,
+    50,
+    0.01
+   ]
+  },
+  {
+   "id": "drilled",
+   "op": "hole",
+   "base": "plate",
+   "diameter": 10,
+   "at": [
+    25,
+    25,
+    0.01
+   ],
+   "depth": 0.01
+  }
+ ],
+ "result": "drilled"
+}

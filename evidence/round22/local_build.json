@@ -1,0 +1,602 @@
+[
+ {
+  "name": "w22_exhaust_pipe_mitred_elbow",
+  "category": "sweep",
+  "ok": true,
+  "build_s": 0.0625,
+  "exit": 0,
+  "error": null,
+  "volume": 7916.813487046281,
+  "measure_error": null
+ },
+ {
+  "name": "w22_twin_bend_pipe",
+  "category": "sweep",
+  "ok": true,
+  "build_s": 0.0532,
+  "exit": 0,
+  "error": null,
+  "volume": 4272.56600888212,
+  "measure_error": null
+ },
+ {
+  "name": "w22_handle_s_bend",
+  "category": "sweep",
+  "ok": true,
+  "build_s": 0.0985,
+  "exit": 0,
+  "error": null,
+  "volume": 2301.981090213449,
+  "measure_error": null
+ },
+ {
+  "name": "w22_quarter_arc_hollow_spout",
+  "category": "sweep",
+  "ok": true,
+  "build_s": 0.0419,
+  "exit": 0,
+  "error": null,
+  "volume": 1480.4406601634034,
+  "measure_error": null
+ },
+ {
+  "name": "w22_rectangular_loop_pull",
+  "category": "sweep",
+  "ok": true,
+  "build_s": 0.0624,
+  "exit": 0,
+  "error": null,
+  "volume": 1759.2918860102839,
+  "measure_error": null
+ },
+ {
+  "name": "w22_wall_coat_hook_arc",
+  "category": "sweep",
+  "ok": true,
+  "build_s": 0.0324,
+  "exit": 0,
+  "error": null,
+  "volume": 835.78873257532,
+  "measure_error": null
+ },
+ {
+  "name": "w22_twisted_handle_bar",
+  "category": "sweep",
+  "ok": true,
+  "build_s": 0.0575,
+  "exit": 0,
+  "error": null,
+  "volume": 853.3333333333327,
+  "measure_error": null
+ },
+ {
+  "name": "w22_torus_ring_handle",
+  "category": "sweep",
+  "ok": true,
+  "build_s": 0.1002,
+  "exit": 0,
+  "error": null,
+  "volume": 2010.619298297469,
+  "measure_error": null
+ },
+ {
+  "name": "w22_mitred_hex_drain_spout",
+  "category": "sweep",
+  "ok": true,
+  "build_s": 0.0303,
+  "exit": 0,
+  "error": null,
+  "volume": 12990.381056766579,
+  "measure_error": null
+ },
+ {
+  "name": "w22_twisted_hex_lamp_stem",
+  "category": "sweep",
+  "ok": true,
+  "build_s": 0.0627,
+  "exit": 0,
+  "error": null,
+  "volume": 4156.921938165306,
+  "measure_error": null
+ },
+ {
+  "name": "w22_square_to_round_duct",
+  "category": "loft",
+  "ok": true,
+  "build_s": 0.1145,
+  "exit": 0,
+  "error": null,
+  "volume": 45163.17235257406,
+  "measure_error": null
+ },
+ {
+  "name": "w22_round_to_square_adapter",
+  "category": "loft",
+  "ok": true,
+  "build_s": 0.1082,
+  "exit": 0,
+  "error": null,
+  "volume": 28902.176412083223,
+  "measure_error": null
+ },
+ {
+  "name": "w22_solid_funnel_blank",
+  "category": "loft",
+  "ok": true,
+  "build_s": 0.03,
+  "exit": 0,
+  "error": null,
+  "volume": 34908.33036913859,
+  "measure_error": null
+ },
+ {
+  "name": "w22_vase_smooth_round_loft",
+  "category": "loft",
+  "ok": true,
+  "build_s": 0.0868,
+  "exit": 0,
+  "error": null,
+  "volume": 110803.18058689983,
+  "measure_error": null
+ },
+ {
+  "name": "w22_pendant_lamp_smooth_square",
+  "category": "loft",
+  "ok": true,
+  "build_s": 0.0748,
+  "exit": 0,
+  "error": null,
+  "volume": 73210.2899243821,
+  "measure_error": null
+ },
+ {
+  "name": "w22_offset_circle_transition_loft",
+  "category": "loft",
+  "ok": true,
+  "build_s": 0.1214,
+  "exit": 0,
+  "error": null,
+  "volume": 11833.332328682542,
+  "measure_error": null
+ },
+ {
+  "name": "w22_square_twist_loft",
+  "category": "loft",
+  "ok": true,
+  "build_s": 0.0897,
+  "exit": 0,
+  "error": null,
+  "volume": 15285.468820183676,
+  "measure_error": null
+ },
+ {
+  "name": "w22_rectangular_hopper_loft",
+  "category": "loft",
+  "ok": true,
+  "build_s": 0.0274,
+  "exit": 0,
+  "error": null,
+  "volume": 61333.33333333336,
+  "measure_error": null
+ },
+ {
+  "name": "w22_stepped_post_loft",
+  "category": "loft",
+  "ok": true,
+  "build_s": 0.0314,
+  "exit": 0,
+  "error": null,
+  "volume": 9047.786842338606,
+  "measure_error": null
+ },
+ {
+  "name": "w22_hex_tower_smooth_loft",
+  "category": "loft",
+  "ok": true,
+  "build_s": 0.0814,
+  "exit": 0,
+  "error": null,
+  "volume": 26078.084162200354,
+  "measure_error": null
+ },
+ {
+  "name": "w22_arc_dome_cover",
+  "category": "revolve_arc",
+  "ok": true,
+  "build_s": 0.1207,
+  "exit": 0,
+  "error": null,
+  "volume": 24294.983187761063,
+  "measure_error": null
+ },
+ {
+  "name": "w22_arc_bowl_thick_wall",
+  "category": "revolve_arc",
+  "ok": true,
+  "build_s": 0.0416,
+  "exit": 0,
+  "error": null,
+  "volume": 20080.178506307446,
+  "measure_error": null
+ },
+ {
+  "name": "w22_arc_bulge_lamp_base",
+  "category": "revolve_arc",
+  "ok": true,
+  "build_s": 0.0393,
+  "exit": 0,
+  "error": null,
+  "volume": 53344.27911226581,
+  "measure_error": null
+ },
+ {
+  "name": "w22_partial_revolve_arc_handle",
+  "category": "revolve_arc",
+  "ok": true,
+  "build_s": 0.0436,
+  "exit": 0,
+  "error": null,
+  "volume": 7365.749669063052,
+  "measure_error": null
+ },
+ {
+  "name": "w22_revolve_arc_knob_grip",
+  "category": "revolve_arc",
+  "ok": true,
+  "build_s": 0.0835,
+  "exit": 0,
+  "error": null,
+  "volume": 22956.548093559904,
+  "measure_error": null
+ },
+ {
+  "name": "w22_revolve_arc_pulley_groove",
+  "category": "revolve_arc",
+  "ok": true,
+  "build_s": 0.0432,
+  "exit": 0,
+  "error": null,
+  "volume": 63784.00676628724,
+  "measure_error": null
+ },
+ {
+  "name": "w22_revolve_arc_spun_cup",
+  "category": "revolve_arc",
+  "ok": true,
+  "build_s": 0.0617,
+  "exit": 0,
+  "error": null,
+  "volume": 12996.777729853373,
+  "measure_error": null
+ },
+ {
+  "name": "w22_revolve_arc_finial",
+  "category": "revolve_arc",
+  "ok": true,
+  "build_s": 0.0403,
+  "exit": 0,
+  "error": null,
+  "volume": 7113.495110686075,
+  "measure_error": null
+ },
+ {
+  "name": "w22_vent_grille_linear_holes",
+  "category": "pattern",
+  "ok": true,
+  "build_s": 0.0463,
+  "exit": 0,
+  "error": null,
+  "volume": 20657.52220392307,
+  "measure_error": null
+ },
+ {
+  "name": "w22_boss_row_linear_fuse",
+  "category": "pattern",
+  "ok": true,
+  "build_s": 0.0433,
+  "exit": 0,
+  "error": null,
+  "volume": 13616.349420271948,
+  "measure_error": null
+ },
+ {
+  "name": "w22_polar_holes_flange",
+  "category": "pattern",
+  "ok": true,
+  "build_s": 0.0422,
+  "exit": 0,
+  "error": null,
+  "volume": 38855.21793959856,
+  "measure_error": null
+ },
+ {
+  "name": "w22_polar_bosses_hub",
+  "category": "pattern",
+  "ok": true,
+  "build_s": 0.0624,
+  "exit": 0,
+  "error": null,
+  "volume": 34808.84660177492,
+  "measure_error": null
+ },
+ {
+  "name": "w22_polar_partial_arc_levers",
+  "category": "pattern",
+  "ok": true,
+  "build_s": 0.0433,
+  "exit": 0,
+  "error": null,
+  "volume": 13646.293089030672,
+  "measure_error": null
+ },
+ {
+  "name": "w22_dual_pattern_filter_plate",
+  "category": "pattern",
+  "ok": true,
+  "build_s": 0.0488,
+  "exit": 0,
+  "error": null,
+  "volume": 28802.121448111215,
+  "measure_error": null
+ },
+ {
+  "name": "w22_linear_square_pockets",
+  "category": "pattern",
+  "ok": true,
+  "build_s": 0.034,
+  "exit": 0,
+  "error": null,
+  "volume": 23280.000000000007,
+  "measure_error": null
+ },
+ {
+  "name": "w22_polar_radial_ribs_vase",
+  "category": "pattern",
+  "ok": true,
+  "build_s": 0.1045,
+  "exit": 0,
+  "error": null,
+  "volume": 102859.63964158767,
+  "measure_error": null
+ },
+ {
+  "name": "w22_linear_prism_fins_heatsink",
+  "category": "pattern",
+  "ok": true,
+  "build_s": 0.0387,
+  "exit": 0,
+  "error": null,
+  "volume": 23940.000000000004,
+  "measure_error": null
+ },
+ {
+  "name": "w22_linear_countersunk_strip",
+  "category": "pattern",
+  "ok": true,
+  "build_s": 0.0487,
+  "exit": 0,
+  "error": null,
+  "volume": 23195.752280681005,
+  "measure_error": null
+ },
+ {
+  "name": "w22_mirror_left_bracket_hand",
+  "category": "mirror",
+  "ok": true,
+  "build_s": 0.0339,
+  "exit": 0,
+  "error": null,
+  "volume": 4500.000000000002,
+  "measure_error": null
+ },
+ {
+  "name": "w22_mirror_tool_bosses_dual",
+  "category": "mirror",
+  "ok": true,
+  "build_s": 0.0347,
+  "exit": 0,
+  "error": null,
+  "volume": 25570.796326794898,
+  "measure_error": null
+ },
+ {
+  "name": "w22_mirror_angled_gusset",
+  "category": "mirror",
+  "ok": true,
+  "build_s": 0.1134,
+  "exit": 0,
+  "error": null,
+  "volume": 2016.000000000001,
+  "measure_error": null
+ },
+ {
+  "name": "w22_mirror_v_notch_bar",
+  "category": "mirror",
+  "ok": true,
+  "build_s": 0.0417,
+  "exit": 0,
+  "error": null,
+  "volume": 19679.999999999993,
+  "measure_error": null
+ },
+ {
+  "name": "w22_mirror_hinge_leaf_holes",
+  "category": "mirror",
+  "ok": true,
+  "build_s": 0.0319,
+  "exit": 0,
+  "error": null,
+  "volume": 11717.256661176918,
+  "measure_error": null
+ },
+ {
+  "name": "w22_mirror_tool_box_pockets",
+  "category": "mirror",
+  "ok": true,
+  "build_s": 0.0339,
+  "exit": 0,
+  "error": null,
+  "volume": 30000.00000000001,
+  "measure_error": null
+ },
+ {
+  "name": "w22_thread_m10_bolt_shaft",
+  "category": "thread",
+  "ok": true,
+  "build_s": 5.7438,
+  "exit": 0,
+  "error": null,
+  "volume": 1723.321930963246,
+  "measure_error": null
+ },
+ {
+  "name": "w22_thread_square_lead_screw",
+  "category": "thread",
+  "ok": true,
+  "build_s": 3.4311,
+  "exit": 0,
+  "error": null,
+  "volume": 3709.592605430855,
+  "measure_error": null
+ },
+ {
+  "name": "w22_thread_left_hand_spindle",
+  "category": "thread",
+  "ok": true,
+  "build_s": 5.3706,
+  "exit": 0,
+  "error": null,
+  "volume": 924.4931342734428,
+  "measure_error": null
+ },
+ {
+  "name": "w22_thread_internal_nut_sleeve",
+  "category": "thread",
+  "ok": true,
+  "build_s": 3.9103,
+  "exit": 0,
+  "error": null,
+  "volume": 2306.3761591643306,
+  "measure_error": null
+ },
+ {
+  "name": "w22_thread_partial_length_shoulder",
+  "category": "thread",
+  "ok": true,
+  "build_s": 4.3713,
+  "exit": 0,
+  "error": null,
+  "volume": 2227.294264329955,
+  "measure_error": null
+ },
+ {
+  "name": "w22_thread_internal_coupling_long",
+  "category": "thread",
+  "ok": true,
+  "build_s": 5.0771,
+  "exit": 0,
+  "error": null,
+  "volume": 9978.284324015418,
+  "measure_error": null
+ },
+ {
+  "name": "w22_blend_rounded_box_chamfer_rim",
+  "category": "blend",
+  "ok": true,
+  "build_s": 0.0381,
+  "exit": 0,
+  "error": null,
+  "volume": 23467.421747100885,
+  "measure_error": null
+ },
+ {
+  "name": "w22_blend_base_fillet_top_chamfer_plate",
+  "category": "blend",
+  "ok": true,
+  "build_s": 0.0668,
+  "exit": 0,
+  "error": null,
+  "volume": 27554.425986923125,
+  "measure_error": null
+ },
+ {
+  "name": "w22_blend_stepped_shaft_fillet_chamfer",
+  "category": "blend",
+  "ok": true,
+  "build_s": 0.0385,
+  "exit": 0,
+  "error": null,
+  "volume": 9693.073693688966,
+  "measure_error": null
+ },
+ {
+  "name": "w22_blend_hex_prism_fillet_chamfer",
+  "category": "blend",
+  "ok": true,
+  "build_s": 0.0412,
+  "exit": 0,
+  "error": null,
+  "volume": 5566.49090006444,
+  "measure_error": null
+ },
+ {
+  "name": "w22_blend_l_bracket_fillet_chamfer",
+  "category": "blend",
+  "ok": true,
+  "build_s": 0.0382,
+  "exit": 0,
+  "error": null,
+  "volume": 13523.275829216023,
+  "measure_error": null
+ },
+ {
+  "name": "w22_shell_open_tray",
+  "category": "shell",
+  "ok": true,
+  "build_s": 0.033,
+  "exit": 0,
+  "error": null,
+  "volume": 11711.999999999982,
+  "measure_error": null
+ },
+ {
+  "name": "w22_shell_cylindrical_cup",
+  "category": "shell",
+  "ok": true,
+  "build_s": 0.0314,
+  "exit": 0,
+  "error": null,
+  "volume": 22629.284582888962,
+  "measure_error": null
+ },
+ {
+  "name": "w22_shell_cone_funnel_cup",
+  "category": "shell",
+  "ok": true,
+  "build_s": 0.0659,
+  "exit": 0,
+  "error": null,
+  "volume": 15673.577943574173,
+  "measure_error": null
+ },
+ {
+  "name": "w22_shell_rounded_tray",
+  "category": "shell",
+  "ok": true,
+  "build_s": 0.0382,
+  "exit": 0,
+  "error": null,
+  "volume": 7197.875899185689,
+  "measure_error": null
+ },
+ {
+  "name": "w22_shell_prism_boss_hole",
+  "category": "shell",
+  "ok": true,
+  "build_s": 0.0576,
+  "exit": 0,
+  "error": null,
+  "volume": 15209.07951210208,
+  "measure_error": null
+ }
+]

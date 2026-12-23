@@ -1,0 +1,52 @@
+{
+ "ops": [
+  {
+   "id": "wedge",
+   "op": "prism",
+   "vector": [
+    0,
+    40,
+    0
+   ],
+   "polygon": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     60,
+     0,
+     0
+    ],
+    [
+     60,
+     0,
+     30
+    ],
+    [
+     0,
+     0,
+     10
+    ]
+   ]
+  },
+  {
+   "id": "part",
+   "op": "hole",
+   "base": "wedge",
+   "diameter": 6,
+   "depth": 12,
+   "at": [
+    30,
+    20,
+    20
+   ],
+   "counterbore": {
+    "diameter": 10,
+    "depth": 12
+   }
+  }
+ ],
+ "result": "part"
+}

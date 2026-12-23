@@ -1,0 +1,65 @@
+{
+ "ops": [
+  {
+   "id": "block",
+   "line": 1,
+   "op": "prism",
+   "vector": [
+    0,
+    0,
+    25
+   ],
+   "polygon": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     60,
+     0,
+     0
+    ],
+    [
+     60,
+     40,
+     0
+    ],
+    [
+     0,
+     40,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "drilled",
+   "line": 2,
+   "op": "hole",
+   "base": "block",
+   "diameter": 10,
+   "at": [
+    30,
+    20,
+    25
+   ]
+  },
+  {
+   "id": "tray",
+   "line": 3,
+   "op": "shell",
+   "base": "drilled",
+   "thickness": 2,
+   "open_faces": [
+    {
+     "near": [
+      15,
+      20,
+      25
+     ]
+    }
+   ]
+  }
+ ],
+ "result": "tray"
+}

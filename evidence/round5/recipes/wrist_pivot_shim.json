@@ -1,0 +1,48 @@
+{
+ "ops": [
+  {
+   "id": "blank",
+   "op": "cylinder",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "radius": 3.5,
+   "height": 0.8,
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "line": 1
+  },
+  {
+   "id": "bore",
+   "op": "cylinder",
+   "at": [
+    0,
+    0,
+    -1
+   ],
+   "radius": 2.1,
+   "height": 2.8,
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "line": 2
+  },
+  {
+   "id": "shim",
+   "op": "cut",
+   "base": "blank",
+   "tools": [
+    "bore"
+   ],
+   "line": 3
+  }
+ ],
+ "result": "shim"
+}

@@ -1,0 +1,52 @@
+{
+ "name": "m19_dome_cap",
+ "family": "dome_cap_band",
+ "recipe": {
+  "ops": [
+   {
+    "id": "s",
+    "op": "sphere",
+    "radius": 20,
+    "at": [0, 0, 0],
+    "line": 1
+   },
+   {
+    "id": "half",
+    "op": "box",
+    "size": [50, 50, 25],
+    "at": [-25, -25, 0],
+    "line": 2
+   },
+   {
+    "id": "part",
+    "op": "common",
+    "base": "s",
+    "tools": ["half"],
+    "line": 3
+   },
+   {
+    "id": "drill",
+    "op": "cylinder",
+    "radius": 3,
+    "height": 15,
+    "at": [0, 0, 10],
+    "dir": [0, 0, 1],
+    "line": 4
+   },
+   {
+    "id": "done",
+    "op": "cut",
+    "base": "part",
+    "tools": ["drill"],
+    "line": 5
+   }
+  ],
+  "result": "done"
+ },
+ "expected_volume": 16475.610372910658,
+ "class": "ROUNDTRIP",
+ "problems": [
+  "kern read exited 1: the file does not describe a valid solid: this solid type is not supported yet"
+ ],
+ "note": "The outer face of a dome with a hole in its top is the sphere between the equator and the hole rim: two whole latitude circles and nothing else. The rim is a B-spline circle, so the reader saw its unwrapped u span one sample short of 2 pi and refused the band; the whole solid then failed its own re-read. The band is now recognised from the gaps between neighbouring u values, which does not depend on how densely the loop is sampled."
+}

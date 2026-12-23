@@ -1,0 +1,111 @@
+{
+ "name": "p74_00209",
+ "case": 209,
+ "family": "h6_import_feature",
+ "recipe": {
+  "ops": [
+   {
+    "id": "raw",
+    "op": "import",
+    "path": "@SOURCE@",
+    "line": 1
+   },
+   {
+    "id": "tool1",
+    "op": "box",
+    "size": [
+     20.0,
+     16.5,
+     24.0
+    ],
+    "at": [
+     10.5,
+     10.5,
+     17.1
+    ],
+    "line": 2
+   },
+   {
+    "id": "cut1",
+    "op": "cut",
+    "base": "raw",
+    "tools": [
+     "tool1"
+    ],
+    "line": 3
+   },
+   {
+    "id": "part",
+    "op": "fillet",
+    "base": "cut1",
+    "edges": [
+     {
+      "near": [
+       22.180934999,
+       20.199161432,
+       17.1
+      ]
+     }
+    ],
+    "radius": 0.5,
+    "line": 4
+   }
+  ],
+  "result": "part",
+  "import_source": {
+   "ops": [
+    {
+     "id": "body",
+     "op": "cylinder",
+     "radius": 30.0,
+     "height": 31.5,
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "dir": [
+      0,
+      0,
+      1
+     ],
+     "line": 1
+    },
+    {
+     "id": "blended",
+     "op": "fillet",
+     "base": "body",
+     "edges": [
+      {
+       "near": [
+        0.0,
+        30.0,
+        31.5
+       ]
+      },
+      {
+       "near": [
+        0.0,
+        30.0,
+        0.0
+       ]
+      }
+     ],
+     "radius": 2.5,
+     "line": 2
+    }
+   ],
+   "result": "blended"
+  }
+ },
+ "expected_volume": null,
+ "occt": "ok",
+ "kern": "error",
+ "kern_seconds": 0.125,
+ "class": "REFUSED",
+ "problems": [
+  "NOT_IMPLEMENTED: 'cut1' (cut) cannot be built by this kernel yet: the boundary left on the torus face does not close into a loop, so the result cannot be sewn; a pair of surfaces that leaves an open trace on a face is not built yet."
+ ],
+ "seed": 74,
+ "note": "After import+cut the boundary left on a torus face does not close into a loop, so the result cannot be sewn. Direct build without import refuses identically. 1 REFUSED case in h6_import."
+}

@@ -1,0 +1,46 @@
+{
+ "ops": [
+  {
+   "id": "a",
+   "op": "cone",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "radius1": 15,
+   "radius2": 8,
+   "height": 20,
+   "dir": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "h",
+   "op": "cylinder",
+   "at": [
+    0,
+    0,
+    -1
+   ],
+   "radius": 4,
+   "height": 22,
+   "dir": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "body",
+   "op": "cut",
+   "base": "a",
+   "tools": [
+    "h"
+   ]
+  }
+ ],
+ "result": "body"
+}

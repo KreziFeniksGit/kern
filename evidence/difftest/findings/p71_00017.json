@@ -1,0 +1,88 @@
+{
+ "name": "p71_00017",
+ "case": 17,
+ "family": "h6_shell_box",
+ "recipe": {
+  "ops": [
+   {
+    "id": "body",
+    "op": "box",
+    "size": [
+     85,
+     80,
+     25
+    ],
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "line": 1
+   },
+   {
+    "id": "blended",
+    "op": "fillet",
+    "base": "body",
+    "edges": [
+     {
+      "near": [
+       42.5,
+       0.0,
+       25
+      ]
+     },
+     {
+      "near": [
+       85,
+       40.0,
+       25
+      ]
+     },
+     {
+      "near": [
+       42.5,
+       80,
+       25
+      ]
+     },
+     {
+      "near": [
+       0.0,
+       40.0,
+       25
+      ]
+     }
+    ],
+    "radius": 1.5,
+    "line": 2
+   },
+   {
+    "id": "part",
+    "op": "shell",
+    "base": "blended",
+    "thickness": 0.75,
+    "open_faces": [
+     {
+      "near": [
+       42.5,
+       40.0,
+       0.0
+      ]
+     }
+    ],
+    "line": 3
+   }
+  ],
+  "result": "part"
+ },
+ "expected_volume": null,
+ "occt": "ok",
+ "kern": "error",
+ "kern_seconds": 0.031,
+ "class": "REFUSED",
+ "problems": [
+  "NOT_IMPLEMENTED: 'part' (shell) cannot be built by this kernel yet: shelling this solid is only built when it is a prism: every side face must be a plane or a cylinder parallel to one axis, with two planar ends. A rounded rim (a fillet round an end) is not such a prism: its blend faces are not parallel to the ends, "
+ ],
+ "seed": 71,
+ "note": "The box's four top rim edges are filleted r1.5 and the shell opens the bottom face (thickness 0.75). OpenCASCADE `makeThickness` builds a hollow part; kern refuses with `NOT_IMPLEMENTED` because `prism_caps_with` only accepts side faces that are planes or cylinders parallel to the prism axis, and the rounded rim introduces a torus band. This is the `h6_shell_box` rounded-rim family (17 REFUSED + 21 BOTH_FAIL of 310 shell cases); not cheaply fixable with the prism-profile shell builder."
+}

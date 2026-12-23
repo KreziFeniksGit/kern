@@ -1,0 +1,45 @@
+{
+ "ops": [
+  {
+   "id": "block",
+   "op": "box",
+   "size": [
+    40,
+    30,
+    15
+   ],
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "rounded",
+   "op": "fillet",
+   "base": "block",
+   "radius": 3,
+   "edges": [
+    {
+     "all_edges": true
+    }
+   ]
+  },
+  {
+   "id": "part",
+   "op": "shell",
+   "base": "rounded",
+   "thickness": 2,
+   "open_faces": [
+    {
+     "near": [
+      20,
+      15,
+      15
+     ]
+    }
+   ]
+  }
+ ],
+ "result": "part"
+}

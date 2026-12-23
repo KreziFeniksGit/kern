@@ -1,0 +1,178 @@
+{
+ "ops": [
+  {
+   "id": "cap",
+   "op": "cylinder",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "radius": 12.5,
+   "height": 7.5,
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "line": 1
+  },
+  {
+   "id": "o2",
+   "op": "box",
+   "at": [
+    -21.5,
+    -5.5,
+    0.0
+   ],
+   "size": [
+    43.0,
+    11.0,
+    7.5
+   ],
+   "line": 2
+  },
+  {
+   "id": "diffuser_body",
+   "op": "fuse",
+   "base": "cap",
+   "tools": [
+    "o2"
+   ],
+   "line": 3
+  },
+  {
+   "id": "o4",
+   "op": "cylinder",
+   "at": [
+    0,
+    0,
+    1.2
+   ],
+   "radius": 8.5,
+   "height": 7.5,
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "line": 4
+  },
+  {
+   "id": "o5",
+   "op": "cylinder",
+   "at": [
+    0,
+    0,
+    5.9
+   ],
+   "radius": 10.2,
+   "height": 2.6,
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "line": 5
+  },
+  {
+   "id": "o6",
+   "op": "box",
+   "at": [
+    -3.0,
+    7.0,
+    4.9
+   ],
+   "size": [
+    6.0,
+    6.5,
+    3.6
+   ],
+   "line": 6
+  },
+  {
+   "id": "o7",
+   "op": "cylinder",
+   "at": [
+    -15.5,
+    0,
+    -1.0
+   ],
+   "radius": 1.575,
+   "height": 9.5,
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "line": 7
+  },
+  {
+   "id": "o8",
+   "op": "cylinder",
+   "at": [
+    -15.5,
+    0,
+    -0.01
+   ],
+   "radius": 3.25,
+   "height": 4.03,
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "line": 8
+  },
+  {
+   "id": "o9",
+   "op": "cylinder",
+   "at": [
+    15.5,
+    0,
+    -1.0
+   ],
+   "radius": 1.575,
+   "height": 9.5,
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "line": 9
+  },
+  {
+   "id": "o10",
+   "op": "cylinder",
+   "at": [
+    15.5,
+    0,
+    -0.01
+   ],
+   "radius": 3.25,
+   "height": 4.03,
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "line": 10
+  },
+  {
+   "id": "diffuser_cut",
+   "op": "cut",
+   "base": "diffuser_body",
+   "tools": [
+    "o4",
+    "o5",
+    "o6",
+    "o7",
+    "o8",
+    "o9",
+    "o10"
+   ],
+   "line": 11
+  }
+ ],
+ "result": "diffuser_cut"
+}

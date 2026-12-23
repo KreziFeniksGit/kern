@@ -1,0 +1,1502 @@
+{
+ "bb_001_cut_box_vertical_sphere": {
+  "ok": true,
+  "volume": 29638.32965953389,
+  "area": 5998.290142185637,
+  "center": [
+   20.17339653661285,
+   18.348962616549137,
+   10.075680645512266
+  ],
+  "faces": 13,
+  "edges": 33,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_002_cut_box_bottom_box": {
+  "ok": true,
+  "volume": 27452.535831185007,
+  "area": 5978.556478062101,
+  "center": [
+   25.270426693866373,
+   16.745194975893174,
+   8.380084153085393
+  ],
+  "faces": 15,
+  "edges": 35,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_003_cut_cyl_top_sphere": {
+  "ok": true,
+  "volume": 29479.162188114457,
+  "area": 5838.018388713532,
+  "center": [
+   0.19239006962598423,
+   0.044403773906710194,
+   8.531836371822049
+  ],
+  "faces": 6,
+  "edges": 14,
+  "solids": 1,
+  "valid": true,
+  "max_near": 2.3486798822197244e-07
+ },
+ "bb_004_cut_box_bottom_box": {
+  "ok": true,
+  "volume": 36349.57964059129,
+  "area": 7393.520215965526,
+  "center": [
+   24.469966610578272,
+   23.05302362003864,
+   8.213879712046445
+  ],
+  "faces": 13,
+  "edges": 30,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_005_cut_box_bottom_sphere": {
+  "ok": true,
+  "volume": 55485.73777547163,
+  "area": 9326.914745579183,
+  "center": [
+   25.355466935261326,
+   25.333201788260524,
+   10.93451407426618
+  ],
+  "faces": 11,
+  "edges": 27,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_006_cut_cyl_top_cone": {
+  "ok": true,
+  "volume": 7866.241277437109,
+  "area": 2430.170280276425,
+  "center": [
+   -0.05174536279697326,
+   0.029197197767822473,
+   5.678733282342297
+  ],
+  "faces": 7,
+  "edges": 14,
+  "solids": 1,
+  "valid": true,
+  "max_near": 1.5534295735171632e-08
+ },
+ "bb_007_cut_box_top_sphere": {
+  "ok": true,
+  "volume": 24463.83799632023,
+  "area": 5757.769007743956,
+  "center": [
+   25.02379062870912,
+   17.634378090728088,
+   6.928295656070837
+  ],
+  "faces": 11,
+  "edges": 23,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_008_cut_box_vertical_box": {
+  "ok": true,
+  "volume": 26539.487647592374,
+  "area": 6740.527663697025,
+  "center": [
+   32.1350502371262,
+   16.560182944818756,
+   6.363042
+  ],
+  "faces": 15,
+  "edges": 39,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_009_cut_cyl_top_cylinder": {
+  "ok": true,
+  "volume": 10410.750972178479,
+  "area": 2743.535719619836,
+  "center": [
+   -0.10724720215322874,
+   -0.07001799126488399,
+   7.808697388617415
+  ],
+  "faces": 7,
+  "edges": 14,
+  "solids": 1,
+  "valid": true,
+  "max_near": 5.156113475173393e-08
+ },
+ "bb_010_cut_box_vertical_sphere": {
+  "ok": true,
+  "volume": 20295.49181206924,
+  "area": 5243.788351249164,
+  "center": [
+   20.73602325163564,
+   19.286888141174444,
+   6.304158035608774
+  ],
+  "faces": 13,
+  "edges": 36,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_011_cut_box_top_box": {
+  "ok": true,
+  "volume": 28866.505802817126,
+  "area": 6301.839608208185,
+  "center": [
+   20.110330009700288,
+   23.52499361217843,
+   7.5958267632709235
+  ],
+  "faces": 13,
+  "edges": 30,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_012_cut_box_top_cylinder": {
+  "ok": true,
+  "volume": 35618.101635467705,
+  "area": 7775.762407159533,
+  "center": [
+   26.552037567171023,
+   24.52338492664771,
+   6.864091168302109
+  ],
+  "faces": 12,
+  "edges": 28,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_013_cut_cyl_bottom_box": {
+  "ok": true,
+  "volume": 33880.47910273388,
+  "area": 6477.96072551867,
+  "center": [
+   -0.011263530889366328,
+   -0.08135487951476106,
+   8.976473132434975
+  ],
+  "faces": 9,
+  "edges": 20,
+  "solids": 1,
+  "valid": true,
+  "max_near": 3.0888860518459286e-08
+ },
+ "bb_014_cut_box_bottom_cone": {
+  "ok": true,
+  "volume": 23469.930340207527,
+  "area": 6431.170331192362,
+  "center": [
+   26.974561702423657,
+   21.676802270398664,
+   5.139800262392938
+  ],
+  "faces": 12,
+  "edges": 26,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_015_cut_box_top_box": {
+  "ok": true,
+  "volume": 34403.457450843285,
+  "area": 7980.525547051667,
+  "center": [
+   32.13326698399848,
+   21.104062316778784,
+   6.343257365176364
+  ],
+  "faces": 15,
+  "edges": 35,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_016_cut_box_vertical_cylinder": {
+  "ok": true,
+  "volume": 55419.7620039429,
+  "area": 9875.80581983572,
+  "center": [
+   33.23485566430643,
+   21.38892755871105,
+   9.792074000000001
+  ],
+  "faces": 10,
+  "edges": 26,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_017_cut_box_bottom_cylinder": {
+  "ok": true,
+  "volume": 18011.213891508905,
+  "area": 4870.383066504118,
+  "center": [
+   21.107875956984078,
+   19.169187091185876,
+   5.738245839090807
+  ],
+  "faces": 12,
+  "edges": 26,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_018_cut_box_bottom_cylinder": {
+  "ok": true,
+  "volume": 58026.595189877175,
+  "area": 9874.284302240272,
+  "center": [
+   29.245605058412533,
+   23.58881291293887,
+   10.533761902071706
+  ],
+  "faces": 12,
+  "edges": 27,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_019_cut_box_vertical_sphere": {
+  "ok": true,
+  "volume": 20544.611292101847,
+  "area": 5567.400561723003,
+  "center": [
+   30.504825914184163,
+   14.22618229992074,
+   6.056451975631244
+  ],
+  "faces": 11,
+  "edges": 30,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_020_cut_box_vertical_cylinder": {
+  "ok": true,
+  "volume": 21400.810966780005,
+  "area": 5999.054916802274,
+  "center": [
+   21.760723499307204,
+   23.13777078159493,
+   5.166451000000001
+  ],
+  "faces": 10,
+  "edges": 24,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_021_cut_box_bottom_cylinder": {
+  "ok": true,
+  "volume": 24583.137591087216,
+  "area": 6062.420602777991,
+  "center": [
+   22.553101366937405,
+   22.51087472109405,
+   6.24272729442762
+  ],
+  "faces": 12,
+  "edges": 26,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_022_cut_cyl_top_sphere": {
+  "ok": true,
+  "volume": 25776.782377657044,
+  "area": 5187.332478011465,
+  "center": [
+   -0.1429043059907944,
+   -0.050892490556989044,
+   8.928968303199007
+  ],
+  "faces": 6,
+  "edges": 14,
+  "solids": 1,
+  "valid": true,
+  "max_near": 1.1671906069842096e-07
+ },
+ "bb_023_cut_cyl_bottom_box": {
+  "ok": true,
+  "volume": 19964.53790781218,
+  "area": 4728.565152611266,
+  "center": [
+   -0.05321613280655506,
+   -0.11892904130430161,
+   6.846264529504223
+  ],
+  "faces": 9,
+  "edges": 20,
+  "solids": 1,
+  "valid": true,
+  "max_near": 4.299556145245685e-07
+ },
+ "bb_024_cut_box_top_sphere": {
+  "ok": true,
+  "volume": 42068.363161500354,
+  "area": 9018.269305029706,
+  "center": [
+   34.21202754215029,
+   23.22508446161438,
+   6.783587125302636
+  ],
+  "faces": 11,
+  "edges": 27,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_025_cut_cyl_top_box": {
+  "ok": true,
+  "volume": 9249.096499476738,
+  "area": 2454.1205437009685,
+  "center": [
+   0.09896263818686533,
+   -0.0866885519048724,
+   8.548059775769145
+  ],
+  "faces": 9,
+  "edges": 20,
+  "solids": 1,
+  "valid": true,
+  "max_near": 1.1636163294024524e-07
+ },
+ "bb_026_cut_cyl_bottom_cylinder": {
+  "ok": true,
+  "volume": 25356.06957709646,
+  "area": 4996.157863072964,
+  "center": [
+   0.12670301190519895,
+   0.1777559629436414,
+   10.727758609256552
+  ],
+  "faces": 7,
+  "edges": 16,
+  "solids": 1,
+  "valid": true,
+  "max_near": 5.084349653592181e-07
+ },
+ "bb_027_cut_box_top_cylinder": {
+  "ok": true,
+  "volume": 48579.077378275026,
+  "area": 9014.905409983006,
+  "center": [
+   32.15826839629318,
+   20.27450491669438,
+   9.27438932672214
+  ],
+  "faces": 12,
+  "edges": 27,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_028_cut_box_vertical_sphere": {
+  "ok": true,
+  "volume": 22347.128905729405,
+  "area": 5579.202631367647,
+  "center": [
+   26.261525844988675,
+   15.26836516452134,
+   6.889416806646211
+  ],
+  "faces": 13,
+  "edges": 36,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_029_cut_box_vertical_cylinder": {
+  "ok": true,
+  "volume": 22261.102670102668,
+  "area": 4909.108909303321,
+  "center": [
+   19.082289816324508,
+   14.948624866300298,
+   9.507028000000002
+  ],
+  "faces": 10,
+  "edges": 24,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_030_cut_box_vertical_cylinder": {
+  "ok": true,
+  "volume": 22531.577426823667,
+  "area": 4904.833584004158,
+  "center": [
+   18.75991841724093,
+   14.434815048607774,
+   10.218584499999999
+  ],
+  "faces": 10,
+  "edges": 24,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_031_cut_cyl_top_sphere": {
+  "ok": true,
+  "volume": 15225.5889433716,
+  "area": 3971.4926023856983,
+  "center": [
+   0.09153593254996034,
+   0.019739085205494656,
+   6.073694262418362
+  ],
+  "faces": 7,
+  "edges": 14,
+  "solids": 1,
+  "valid": true,
+  "max_near": 3.291149663646165e-07
+ },
+ "bb_032_cut_box_top_box": {
+  "ok": true,
+  "volume": 35871.09548118977,
+  "area": 7131.315393984281,
+  "center": [
+   31.0615339065531,
+   14.445996945472888,
+   10.001477841399682
+  ],
+  "faces": 13,
+  "edges": 30,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_033_cut_cyl_top_sphere": {
+  "ok": true,
+  "volume": 25837.12341752331,
+  "area": 4958.987976655787,
+  "center": [
+   0.02952151894169308,
+   0.14357975660084846,
+   10.454565375078406
+  ],
+  "faces": 7,
+  "edges": 14,
+  "solids": 1,
+  "valid": true,
+  "max_near": 5.076494776505178e-07
+ },
+ "bb_034_cut_cyl_bottom_sphere": {
+  "ok": true,
+  "volume": 30461.617304664793,
+  "area": 6036.696656062784,
+  "center": [
+   0.034695555225630774,
+   -0.007343227147811845,
+   8.647349809467784
+  ],
+  "faces": 7,
+  "edges": 14,
+  "solids": 1,
+  "valid": true,
+  "max_near": 2.0109960205283212e-07
+ },
+ "bb_035_fuse_cyl_top_cylinder": {
+  "ok": true,
+  "volume": 10577.586047171739,
+  "area": 3322.0452096668273,
+  "center": [
+   -0.8693972312682389,
+   0.5226894472591527,
+   5.3383877820055305
+  ],
+  "faces": 8,
+  "edges": 17,
+  "solids": 1,
+  "valid": true,
+  "max_near": 1.2712289845573837e-07
+ },
+ "bb_036_fuse_cyl_bottom_cylinder": {
+  "ok": true,
+  "volume": 11800.24064264783,
+  "area": 3079.1785731944224,
+  "center": [
+   -0.255191408674874,
+   -0.5870716847700301,
+   9.266935706506628
+  ],
+  "faces": 8,
+  "edges": 17,
+  "solids": 1,
+  "valid": true,
+  "max_near": 6.433163939631839e-07
+ },
+ "bb_037_fuse_box_bottom_cylinder": {
+  "ok": true,
+  "volume": 27591.932457053397,
+  "area": 5816.179220216471,
+  "center": [
+   20.298382931206504,
+   16.37030679207608,
+   10.475417002879302
+  ],
+  "faces": 13,
+  "edges": 29,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_038_fuse_box_top_sphere": {
+  "ok": true,
+  "volume": 25074.048586625842,
+  "area": 6090.033065214187,
+  "center": [
+   30.92694063952692,
+   14.638646122391666,
+   6.918494414050744
+  ],
+  "faces": 11,
+  "edges": 27,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_039_fuse_box_bottom_box": {
+  "ok": true,
+  "volume": 23018.325517706984,
+  "area": 5543.894680169825,
+  "center": [
+   24.47276155692539,
+   16.280174932341904,
+   7.1440440901377436
+  ],
+  "faces": 17,
+  "edges": 41,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_040_fuse_cyl_bottom_box": {
+  "ok": true,
+  "volume": 8525.460217190286,
+  "area": 2601.3355522336624,
+  "center": [
+   0.14275682577080148,
+   -0.2712893550427932,
+   5.814186253973786
+  ],
+  "faces": 11,
+  "edges": 26,
+  "solids": 1,
+  "valid": true,
+  "max_near": 2.797778049452112e-08
+ },
+ "bb_041_fuse_cyl_bottom_cone": {
+  "ok": true,
+  "volume": 35797.516081363035,
+  "area": 6515.9118104507415,
+  "center": [
+   -0.039364953868420614,
+   -0.17845535760219203,
+   10.36668741097238
+  ],
+  "faces": 8,
+  "edges": 17,
+  "solids": 1,
+  "valid": true,
+  "max_near": 9.238481773931317e-08
+ },
+ "bb_042_fuse_box_bottom_cone": {
+  "ok": true,
+  "volume": 18858.522493808618,
+  "area": 4822.167120882332,
+  "center": [
+   21.644604679821157,
+   14.587478471063141,
+   6.991337358330818
+  ],
+  "faces": 13,
+  "edges": 29,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_043_fuse_cyl_top_box": {
+  "ok": true,
+  "volume": 10730.325273416887,
+  "area": 2844.8002817477764,
+  "center": [
+   0.04153613635546152,
+   -0.2924677920578599,
+   8.60165345692165
+  ],
+  "faces": 11,
+  "edges": 26,
+  "solids": 1,
+  "valid": true,
+  "max_near": 2.576243204387148e-07
+ },
+ "bb_044_fuse_box_top_cylinder": {
+  "ok": true,
+  "volume": 31812.938708480637,
+  "area": 7621.384942461167,
+  "center": [
+   30.863160160083975,
+   20.765536421229594,
+   6.313628122557492
+  ],
+  "faces": 13,
+  "edges": 30,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_045_fuse_cyl_top_box": {
+  "ok": true,
+  "volume": 5764.700078138362,
+  "area": 1920.0926523889943,
+  "center": [
+   -0.29182387845632984,
+   0.0801870854075329,
+   6.279934084329259
+  ],
+  "faces": 11,
+  "edges": 26,
+  "solids": 1,
+  "valid": true,
+  "max_near": 2.3471591119694704e-07
+ },
+ "bb_046_fuse_cyl_top_cone": {
+  "ok": true,
+  "volume": 11060.709029799202,
+  "area": 3363.3375467255737,
+  "center": [
+   -0.4981425045376926,
+   0.16019217644871755,
+   5.289781171529455
+  ],
+  "faces": 8,
+  "edges": 17,
+  "solids": 1,
+  "valid": true,
+  "max_near": 4.4868367477822434e-07
+ },
+ "bb_047_fuse_box_bottom_cylinder": {
+  "ok": true,
+  "volume": 26838.64080793564,
+  "area": 6777.206611358345,
+  "center": [
+   32.90220005812326,
+   16.40919461483486,
+   6.2298633607313265
+  ],
+  "faces": 13,
+  "edges": 29,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_048_fuse_box_bottom_cylinder": {
+  "ok": true,
+  "volume": 24375.198613436696,
+  "area": 5642.0453504259485,
+  "center": [
+   26.174128561571365,
+   14.710471604153833,
+   7.992179957967581
+  ],
+  "faces": 13,
+  "edges": 30,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_049_fuse_cyl_bottom_cone": {
+  "ok": true,
+  "volume": 21400.50779249747,
+  "area": 4537.433792679842,
+  "center": [
+   -0.09900021167071003,
+   0.10681155115087876,
+   9.677317747231976
+  ],
+  "faces": 8,
+  "edges": 17,
+  "solids": 1,
+  "valid": true,
+  "max_near": 3.071260527669075e-08
+ },
+ "bb_050_fuse_cyl_top_cone": {
+  "ok": true,
+  "volume": 24863.4944279113,
+  "area": 4882.86857150221,
+  "center": [
+   0.005698121145890867,
+   -0.07771393183847922,
+   11.16109590084946
+  ],
+  "faces": 8,
+  "edges": 17,
+  "solids": 1,
+  "valid": true,
+  "max_near": 2.8148139410829515e-07
+ },
+ "bb_051_fuse_box_bottom_cylinder": {
+  "ok": true,
+  "volume": 41673.28060916679,
+  "area": 9139.702804543038,
+  "center": [
+   31.64048321966067,
+   22.901077367795125,
+   6.855847053420522
+  ],
+  "faces": 13,
+  "edges": 29,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_052_fuse_box_top_sphere": {
+  "ok": true,
+  "volume": 29765.251866861276,
+  "area": 6844.009177371534,
+  "center": [
+   33.813007082802095,
+   15.050667529648551,
+   7.474065625365127
+  ],
+  "faces": 11,
+  "edges": 26,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_053_fuse_box_bottom_box": {
+  "ok": true,
+  "volume": 32805.43693518527,
+  "area": 6559.458696198626,
+  "center": [
+   19.71342049920808,
+   21.496723799606002,
+   9.72701115341867
+  ],
+  "faces": 17,
+  "edges": 41,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_054_fuse_box_vertical_cylinder": {
+  "ok": true,
+  "volume": 35162.43541918507,
+  "area": 8488.691752012055,
+  "center": [
+   30.78185577430346,
+   22.759129924999513,
+   6.1560364857784995
+  ],
+  "faces": 12,
+  "edges": 27,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_055_fuse_cyl_top_box": {
+  "ok": true,
+  "volume": 10959.72986567697,
+  "area": 2839.10548456743,
+  "center": [
+   -0.3536467933351572,
+   -0.17527782056072402,
+   10.483107667557377
+  ],
+  "faces": 11,
+  "edges": 26,
+  "solids": 1,
+  "valid": true,
+  "max_near": 2.4149333119784544e-07
+ },
+ "bb_056_fuse_cyl_bottom_box": {
+  "ok": true,
+  "volume": 18495.281326469598,
+  "area": 4025.862115569463,
+  "center": [
+   -0.13715996888608709,
+   0.3059288169756125,
+   10.980688753895716
+  ],
+  "faces": 11,
+  "edges": 26,
+  "solids": 1,
+  "valid": true,
+  "max_near": 1.219468664243922e-09
+ },
+ "bb_057_fuse_box_top_box": {
+  "ok": true,
+  "volume": 30551.411195349683,
+  "area": 6302.867180402473,
+  "center": [
+   19.964606610168364,
+   20.821660909084727,
+   9.162259116592857
+  ],
+  "faces": 17,
+  "edges": 41,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_058_fuse_box_bottom_sphere": {
+  "ok": true,
+  "volume": 18643.755178236082,
+  "area": 4783.313980232255,
+  "center": [
+   22.20831349951142,
+   15.331593087752548,
+   6.83609965838014
+  ],
+  "faces": 12,
+  "edges": 29,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_059_fuse_box_bottom_sphere": {
+  "ok": true,
+  "volume": 18825.702054658268,
+  "area": 5306.144577860598,
+  "center": [
+   19.110645126454074,
+   22.67386431376868,
+   5.361989354546344
+  ],
+  "faces": 12,
+  "edges": 29,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_060_fuse_box_top_cone": {
+  "ok": true,
+  "volume": 31970.892340153947,
+  "area": 6417.15211170417,
+  "center": [
+   25.269789367730972,
+   16.057424334811536,
+   10.13932520138718
+  ],
+  "faces": 13,
+  "edges": 30,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_061_fuse_box_bottom_cylinder": {
+  "ok": true,
+  "volume": 24235.827161597022,
+  "area": 6599.147281648195,
+  "center": [
+   24.392497594339574,
+   23.24280374859006,
+   5.24366427592157
+  ],
+  "faces": 13,
+  "edges": 30,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_062_fuse_box_vertical_sphere": {
+  "ok": true,
+  "volume": 45618.90355644503,
+  "area": 9578.729711999538,
+  "center": [
+   30.094264223777877,
+   25.963823328418126,
+   7.214608819729749
+  ],
+  "faces": 11,
+  "edges": 30,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_063_fuse_cyl_top_cylinder": {
+  "ok": true,
+  "volume": 9601.775566648006,
+  "area": 2740.651439301919,
+  "center": [
+   -0.856700512942218,
+   -0.4889731698822214,
+   7.150551149786837
+  ],
+  "faces": 8,
+  "edges": 17,
+  "solids": 1,
+  "valid": true,
+  "max_near": 2.4409868099845644e-07
+ },
+ "bb_064_fuse_box_vertical_box": {
+  "ok": true,
+  "volume": 48902.38449817008,
+  "area": 9453.426827110523,
+  "center": [
+   28.086245914339734,
+   25.544624375130198,
+   8.4791235
+  ],
+  "faces": 17,
+  "edges": 45,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_065_fuse_box_top_cylinder": {
+  "ok": true,
+  "volume": 28306.887803464546,
+  "area": 7056.583794285976,
+  "center": [
+   29.371124750043208,
+   19.811902788369295,
+   6.07912588089985
+  ],
+  "faces": 13,
+  "edges": 30,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_066_fuse_box_vertical_cylinder": {
+  "ok": true,
+  "volume": 26944.6133018275,
+  "area": 6451.445307401892,
+  "center": [
+   18.878891718427024,
+   24.37793837482805,
+   6.976921012102671
+  ],
+  "faces": 12,
+  "edges": 30,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_067_fuse_cyl_top_box": {
+  "ok": true,
+  "volume": 25568.629480294832,
+  "area": 4986.007476305095,
+  "center": [
+   0.21485215233137167,
+   0.25193761997438263,
+   11.437419377476775
+  ],
+  "faces": 11,
+  "edges": 26,
+  "solids": 1,
+  "valid": true,
+  "max_near": 2.17659422748758e-07
+ },
+ "bb_068_common_box_bottom_box": {
+  "ok": true,
+  "volume": 318.17418621390823,
+  "area": 274.81776850734974,
+  "center": [
+   58.47536254556148,
+   25.252062,
+   3.614513925757
+  ],
+  "faces": 7,
+  "edges": 15,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_069_common_box_top_cylinder": {
+  "ok": true,
+  "volume": 69.91598473330467,
+  "area": 134.13230014885548,
+  "center": [
+   39.69342161997278,
+   29.423160096306212,
+   8.576201241448585
+  ],
+  "faces": 4,
+  "edges": 6,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_070_common_box_vertical_box": {
+  "ok": true,
+  "volume": 857.2848414219586,
+  "area": 544.844965547499,
+  "center": [
+   59.195456933260104,
+   40.28040168739845,
+   10.722249
+  ],
+  "faces": 7,
+  "edges": 15,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_071_common_box_bottom_sphere": {
+  "ok": true,
+  "volume": 26.206505344942823,
+  "area": 60.6972286538001,
+  "center": [
+   14.064844003597965,
+   43.45018651995181,
+   1.654184366232091
+  ],
+  "faces": 4,
+  "edges": 6,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_072_common_box_top_box": {
+  "ok": true,
+  "volume": 373.6746823649814,
+  "area": 308.37205129435836,
+  "center": [
+   34.82181894081833,
+   14.3569785,
+   12.006523033232739
+  ],
+  "faces": 7,
+  "edges": 15,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_073_common_box_top_cone": {
+  "ok": true,
+  "volume": 187.39225061409755,
+  "area": 187.71632619559315,
+  "center": [
+   53.5970116079938,
+   2.682074392006207,
+   12.121979700978715
+  ],
+  "faces": 7,
+  "edges": 14,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_074_common_box_top_cone": {
+  "ok": true,
+  "volume": 19.832495689235124,
+  "area": 55.076809934321666,
+  "center": [
+   0.6130777301301262,
+   16.84378801801623,
+   18.46964520175297
+  ],
+  "faces": 5,
+  "edges": 9,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_075_common_box_vertical_cone": {
+  "ok": true,
+  "volume": 225.9819688211253,
+  "area": 218.96013827874768,
+  "center": [
+   3.346658333131308,
+   41.30451707110345,
+   5.470042999999999
+  ],
+  "faces": 7,
+  "edges": 15,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_076_common_cyl_bottom_box": {
+  "ok": true,
+  "volume": 895.9559145194438,
+  "area": 561.9337363257098,
+  "center": [
+   -2.7719690806539186,
+   -9.342718258436653,
+   5.2029925448671435
+  ],
+  "faces": 7,
+  "edges": 15,
+  "solids": 1,
+  "valid": true,
+  "max_near": 4.73883750533124e-08
+ },
+ "bb_077_common_cyl_bottom_box": {
+  "ok": true,
+  "volume": 7037.347676717422,
+  "area": 2326.809025605446,
+  "center": [
+   2.9150349984985544,
+   -11.59882300225724,
+   6.064599756937589
+  ],
+  "faces": 6,
+  "edges": 12,
+  "solids": 1,
+  "valid": true,
+  "max_near": 2.0663874672226127e-07
+ },
+ "bb_078_common_cyl_bottom_box": {
+  "ok": true,
+  "volume": 2451.2656101897173,
+  "area": 1135.9473009052017,
+  "center": [
+   -10.70904989656117,
+   3.601808603030469,
+   4.633275177468142
+  ],
+  "faces": 6,
+  "edges": 12,
+  "solids": 1,
+  "valid": true,
+  "max_near": 5.403632404373927e-08
+ },
+ "bb_079_common_box_bottom_cylinder": {
+  "ok": true,
+  "volume": 195.3234503085185,
+  "area": 247.66671303503972,
+  "center": [
+   19.408474008636613,
+   31.23788768005053,
+   5.263978611743957
+  ],
+  "faces": 4,
+  "edges": 6,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_080_common_cyl_bottom_box": {
+  "ok": true,
+  "volume": 2613.73202776505,
+  "area": 1150.4514050836046,
+  "center": [
+   -6.673602349860382,
+   8.604092452178556,
+   8.775258366392519
+  ],
+  "faces": 6,
+  "edges": 12,
+  "solids": 1,
+  "valid": true,
+  "max_near": 5.640028715844213e-07
+ },
+ "bb_081_common_cyl_top_box": {
+  "ok": true,
+  "volume": 1946.4325139927985,
+  "area": 943.962228825262,
+  "center": [
+   0.46154264607060236,
+   -9.429447832826758,
+   13.894372022631611
+  ],
+  "faces": 7,
+  "edges": 15,
+  "solids": 1,
+  "valid": true,
+  "max_near": 6.571704081675949e-08
+ },
+ "bb_082_common_box_bottom_box": {
+  "ok": true,
+  "volume": 129.8600560357142,
+  "area": 151.2707218005999,
+  "center": [
+   55.361176877885924,
+   14.092471999999997,
+   2.5038476271234615
+  ],
+  "faces": 7,
+  "edges": 15,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_083_common_box_vertical_box": {
+  "ok": true,
+  "volume": 359.25475403934325,
+  "area": 306.72220656932154,
+  "center": [
+   3.3974232093443693,
+   3.3386574955903683,
+   7.7529675000000005
+  ],
+  "faces": 7,
+  "edges": 15,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_084_common_box_top_cone": {
+  "ok": true,
+  "volume": 90.52365265111781,
+  "area": 145.6486183219257,
+  "center": [
+   1.1141463225278332,
+   10.970426005969601,
+   6.898399356650516
+  ],
+  "faces": 5,
+  "edges": 9,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_085_common_box_top_sphere": {
+  "ok": true,
+  "volume": 30.674931358214486,
+  "area": 70.18944558585126,
+  "center": [
+   16.727655494516014,
+   49.02143648400785,
+   19.38895582345241
+  ],
+  "faces": 3,
+  "edges": 3,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_086_common_box_vertical_sphere": {
+  "ok": true,
+  "volume": 295.0044104258823,
+  "area": 276.28764372704325,
+  "center": [
+   3.112504263700535,
+   32.252106125093796,
+   7.3439815
+  ],
+  "faces": 7,
+  "edges": 15,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_087_common_box_vertical_box": {
+  "ok": true,
+  "volume": 351.99040877168164,
+  "area": 306.518210065469,
+  "center": [
+   46.75619106020014,
+   2.9173575623679215,
+   7.021648999999999
+  ],
+  "faces": 7,
+  "edges": 15,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_088_common_box_vertical_cylinder": {
+  "ok": true,
+  "volume": 376.67114341295706,
+  "area": 325.3654452740759,
+  "center": [
+   37.3453610483311,
+   3.5248549863149723,
+   7.542001999999999
+  ],
+  "faces": 7,
+  "edges": 15,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_089_common_cyl_top_box": {
+  "ok": true,
+  "volume": 4122.048497942665,
+  "area": 1701.93212858912,
+  "center": [
+   13.535209149183183,
+   6.134774036132595,
+   11.27090977981073
+  ],
+  "faces": 7,
+  "edges": 16,
+  "solids": 1,
+  "valid": true,
+  "max_near": 4.2240635443764413e-07
+ },
+ "bb_090_common_box_bottom_box": {
+  "ok": true,
+  "volume": 200.46264291973282,
+  "area": 202.06865584218602,
+  "center": [
+   3.0802940046871563,
+   18.7462735,
+   3.2348881911808203
+  ],
+  "faces": 7,
+  "edges": 15,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_091_common_cyl_top_box": {
+  "ok": true,
+  "volume": 694.2489583203404,
+  "area": 475.70636582677366,
+  "center": [
+   -7.817544818246453,
+   4.053987116227648,
+   9.615868182414646
+  ],
+  "faces": 6,
+  "edges": 12,
+  "solids": 1,
+  "valid": true,
+  "max_near": 4.11050091085986e-08
+ },
+ "bb_092_common_cyl_bottom_box": {
+  "ok": true,
+  "volume": 2865.2446076177744,
+  "area": 1218.6002130851857,
+  "center": [
+   -4.640098378439216,
+   6.232390911310543,
+   4.99380107711721
+  ],
+  "faces": 6,
+  "edges": 12,
+  "solids": 1,
+  "valid": true,
+  "max_near": 2.4343808884907076e-07
+ },
+ "bb_093_common_box_bottom_sphere": {
+  "ok": true,
+  "volume": 301.67872530068865,
+  "area": 245.77701007021955,
+  "center": [
+   60.231052566046706,
+   24.864551566996123,
+   3.21202992841436
+  ],
+  "faces": 6,
+  "edges": 14,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_094_common_box_vertical_cone": {
+  "ok": true,
+  "volume": 913.6320879517168,
+  "area": 555.6371953851656,
+  "center": [
+   4.948139787041137,
+   4.981398231157122,
+   7.008131499999999
+  ],
+  "faces": 7,
+  "edges": 15,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_095_common_cyl_bottom_box": {
+  "ok": true,
+  "volume": 2416.161873392723,
+  "area": 1134.5224107669815,
+  "center": [
+   3.3820757047097993,
+   -11.370252779134349,
+   4.462784947092319
+  ],
+  "faces": 7,
+  "edges": 15,
+  "solids": 1,
+  "valid": true,
+  "max_near": 2.610476183672917e-07
+ },
+ "bb_096_common_box_top_cone": {
+  "ok": true,
+  "volume": 42.775690665412924,
+  "area": 89.1074257881831,
+  "center": [
+   16.37967700664863,
+   0.8637088048938383,
+   6.436030960048798
+  ],
+  "faces": 4,
+  "edges": 6,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_097_common_box_bottom_cone": {
+  "ok": true,
+  "volume": 5.081931870196905,
+  "area": 28.45264187045256,
+  "center": [
+   31.315562000067473,
+   33.807727077802916,
+   1.9387025406674958
+  ],
+  "faces": 3,
+  "edges": 3,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0
+ },
+ "bb_098_common_cyl_bottom_box": {
+  "ok": true,
+  "volume": 980.2381956391101,
+  "area": 592.5852799716118,
+  "center": [
+   0.8256271622215585,
+   9.99726919299653,
+   4.869439576553179
+  ],
+  "faces": 7,
+  "edges": 15,
+  "solids": 1,
+  "valid": true,
+  "max_near": 2.2929134650602426e-07
+ },
+ "bb_099_common_cyl_top_box": {
+  "ok": true,
+  "volume": 1565.7039209371762,
+  "area": 808.566958116801,
+  "center": [
+   0.16881252899787197,
+   -9.364525006817262,
+   14.895513121504665
+  ],
+  "faces": 7,
+  "edges": 15,
+  "solids": 1,
+  "valid": true,
+  "max_near": 4.4170750109945447e-07
+ },
+ "bb_100_common_cyl_top_box": {
+  "ok": true,
+  "volume": 1686.6330523505258,
+  "area": 843.6883475630825,
+  "center": [
+   -5.735462935284491,
+   -7.271081053178397,
+   13.336898009388452
+  ],
+  "faces": 6,
+  "edges": 12,
+  "solids": 1,
+  "valid": true,
+  "max_near": 1.0272396151734442e-07
+ }
+}

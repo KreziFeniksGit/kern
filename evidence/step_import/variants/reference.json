@@ -1,0 +1,6893 @@
+{
+ "asmunit_01_inch": {
+  "area": 1846582.2946294323,
+  "bbox": [
+   -575.8945598316486,
+   -1721.942736307017,
+   -1256.105916600316,
+   269.4294346212735,
+   977.2867199672136,
+   1785.8868793875788
+  ],
+  "category": "assembly_units",
+  "center": [
+   -203.03408112679807,
+   -647.8838467886036,
+   609.9271312007239
+  ],
+  "edges": 7,
+  "faces": 5,
+  "inertia": [
+   154747148997769.03,
+   85715643569156.81,
+   74991854672240.4,
+   -149132432543.1162,
+   -406021465653.82715,
+   75082183562610.31
+  ],
+  "solids": 3,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/asmunit_01_inch.step",
+  "structure": {
+   "bytes": 15198,
+   "cartesian_operators": 0,
+   "conversion_unit": "CONVERSION_BASED_UNIT('INCH'",
+   "item_transforms": 5,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 5,
+   "products": 6,
+   "solids": 3
+  },
+  "sub": "nested3_3solid",
+  "unit": "INCH",
+  "valid": true,
+  "vertices": 4,
+  "volume": 75993329.6157999
+ },
+ "asmunit_02_inch": {
+  "area": 1690126.0703837657,
+  "bbox": [
+   -614.0927587200555,
+   -481.816532544854,
+   -597.3090867508729,
+   1180.762672481495,
+   2120.9485795023484,
+   483.0124962383403
+  ],
+  "category": "assembly_units",
+  "center": [
+   -145.02156001476584,
+   750.6254581957331,
+   99.20442591808201
+  ],
+  "edges": 30,
+  "faces": 18,
+  "inertia": [
+   86398681788000.81,
+   17228664079892.418,
+   97598214895472.55,
+   9779338745353.557,
+   3310269183970.199,
+   -2145314752145.4817
+  ],
+  "solids": 4,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/asmunit_02_inch.step",
+  "structure": {
+   "bytes": 15555,
+   "cartesian_operators": 0,
+   "conversion_unit": "CONVERSION_BASED_UNIT('INCH'",
+   "item_transforms": 4,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 4,
+   "products": 4,
+   "solids": 2
+  },
+  "sub": "shared",
+  "unit": "INCH",
+  "valid": true,
+  "vertices": 20,
+  "volume": 81815526.82488054
+ },
+ "asmunit_03_inch": {
+  "area": 1766432.9621730782,
+  "bbox": [
+   -2857.5524358108855,
+   -1435.4481348245672,
+   -1403.5848124844686,
+   790.9711720108318,
+   891.493758611633,
+   973.5598643879867
+  ],
+  "category": "assembly_units",
+  "center": [
+   -734.171756620668,
+   -182.63033244569772,
+   -143.7046257575818
+  ],
+  "edges": 12,
+  "faces": 12,
+  "inertia": [
+   62657367594667.04,
+   138309986097140.88,
+   136562395862253.56,
+   -54562592371390.33,
+   -56456640953743.71,
+   -30371904311762.68
+  ],
+  "solids": 4,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/asmunit_03_inch.step",
+  "structure": {
+   "bytes": 19535,
+   "cartesian_operators": 0,
+   "conversion_unit": "CONVERSION_BASED_UNIT('INCH'",
+   "item_transforms": 7,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 7,
+   "products": 7,
+   "solids": 3
+  },
+  "sub": "nested_shared",
+  "unit": "INCH",
+  "valid": true,
+  "vertices": 8,
+  "volume": 92556207.77643779
+ },
+ "asmunit_04_inch": {
+  "area": 980974.9523316077,
+  "bbox": [
+   -302.1677008810421,
+   -129.57693684522155,
+   -311.8489181238337,
+   1332.2252306474156,
+   211.30024191045112,
+   292.65314167782054
+  ],
+  "category": "assembly_units",
+  "center": [
+   408.6467582884742,
+   0.10435857548406925,
+   29.24308988249665
+  ],
+  "edges": 5,
+  "faces": 4,
+  "inertia": [
+   981752399894.6093,
+   12573716982085.188,
+   11891765210140.582,
+   -793384540980.8503,
+   -1047073059057.0581,
+   -79661276770.77423
+  ],
+  "solids": 2,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/asmunit_04_inch.step",
+  "structure": {
+   "bytes": 8580,
+   "cartesian_operators": 0,
+   "conversion_unit": "CONVERSION_BASED_UNIT('INCH'",
+   "item_transforms": 2,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 2,
+   "products": 3,
+   "solids": 2
+  },
+  "sub": "plain_2solid",
+  "unit": "INCH",
+  "valid": true,
+  "vertices": 3,
+  "volume": 36840360.947719544
+ },
+ "asmunit_05_inch": {
+  "area": 1629869.6046135374,
+  "bbox": [
+   -1529.043719979281,
+   -1380.285906649673,
+   -544.5245817275758,
+   3601.344816289637,
+   318.1360928807182,
+   516.1918198270183
+  ],
+  "category": "assembly_units",
+  "center": [
+   1763.4686286475016,
+   -379.1181661397561,
+   -86.98550783459342
+  ],
+  "edges": 21,
+  "faces": 15,
+  "inertia": [
+   29236858773583.555,
+   199021443056124.4,
+   220476072943609.97,
+   11095290234251.863,
+   6250171350119.493,
+   -8542983322769.825
+  ],
+  "solids": 4,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/asmunit_05_inch.step",
+  "structure": {
+   "bytes": 24662,
+   "cartesian_operators": 0,
+   "conversion_unit": "CONVERSION_BASED_UNIT('INCH'",
+   "item_transforms": 6,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 6,
+   "products": 7,
+   "solids": 4
+  },
+  "sub": "nested3_4solid",
+  "unit": "INCH",
+  "valid": true,
+  "vertices": 14,
+  "volume": 80653958.23601228
+ },
+ "asmunit_06_inch": {
+  "area": 1501384.1418138265,
+  "bbox": [
+   -1236.9923037749352,
+   -800.0715474933577,
+   -410.8359404930255,
+   1414.0713057876142,
+   2353.74499673198,
+   303.9398500597869
+  ],
+  "category": "assembly_units",
+  "center": [
+   45.60547005901528,
+   862.8368472910535,
+   -104.98131217412116
+  ],
+  "edges": 30,
+  "faces": 18,
+  "inertia": [
+   104367994421516.22,
+   42544166478876.03,
+   144177318893463.8,
+   -46869653487841.55,
+   919458079647.0835,
+   6277878001854.005
+  ],
+  "solids": 4,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/asmunit_06_inch.step",
+  "structure": {
+   "bytes": 15530,
+   "cartesian_operators": 0,
+   "conversion_unit": "CONVERSION_BASED_UNIT('INCH'",
+   "item_transforms": 4,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 4,
+   "products": 4,
+   "solids": 2
+  },
+  "sub": "shared",
+  "unit": "INCH",
+  "valid": true,
+  "vertices": 20,
+  "volume": 64076591.94419804
+ },
+ "asmunit_07_m": {
+  "area": 2915138809.6044264,
+  "bbox": [
+   -74859.77746073669,
+   -9623.997649635105,
+   -845.1533060335494,
+   29353.891035266643,
+   29429.09545576477,
+   104912.97493936835
+  ],
+  "category": "assembly_units",
+  "center": [
+   -24192.55502386644,
+   6614.279269653398,
+   46075.12158661173
+  ],
+  "edges": 30,
+  "faces": 18,
+  "inertia": [
+   7.396878289489717e+21,
+   1.3675414540169213e+22,
+   7.127340123880336e+21,
+   -8.156351778689247e+20,
+   6.436114387766101e+21,
+   3.7593634166466904e+20
+  ],
+  "solids": 4,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/asmunit_07_m.step",
+  "structure": {
+   "bytes": 21897,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 7,
+   "length_unit": "SI_UNIT($,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 7,
+   "products": 7,
+   "solids": 3
+  },
+  "sub": "nested_shared",
+  "unit": "M",
+  "valid": true,
+  "vertices": 20,
+  "volume": 5353733995476.781
+ },
+ "asmunit_08_m": {
+  "area": 1220519962.1774879,
+  "bbox": [
+   -11105.586311907324,
+   -4896.850267701247,
+   -5365.178468267391,
+   47480.57990106531,
+   18310.53746752165,
+   10053.66008063485
+  ],
+  "category": "assembly_units",
+  "center": [
+   16431.203352467855,
+   6200.361771374645,
+   1970.457176176402
+  ],
+  "edges": 15,
+  "faces": 9,
+  "inertia": [
+   6.0334436580704944e+19,
+   9.760675919147867e+20,
+   1.0009036955378041e+21,
+   1.3693113333316669e+20,
+   5.202235368825787e+19,
+   -8.596306465598163e+18
+  ],
+  "solids": 2,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/asmunit_08_m.step",
+  "structure": {
+   "bytes": 12554,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 2,
+   "length_unit": "SI_UNIT($,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 2,
+   "products": 3,
+   "solids": 2
+  },
+  "sub": "plain_2solid",
+  "unit": "M",
+  "valid": true,
+  "vertices": 10,
+  "volume": 2031772056908.7178
+ },
+ "asmunit_09_m": {
+  "area": 1260090435.7215807,
+  "bbox": [
+   -8928.748921040558,
+   -8461.726036877131,
+   -46800.42425440998,
+   11434.974933565138,
+   11684.21783621929,
+   10759.96239473307
+  ],
+  "category": "assembly_units",
+  "center": [
+   1340.5741720535748,
+   1779.2543431371378,
+   -9239.801168970347
+  ],
+  "edges": 14,
+  "faces": 7,
+  "inertia": [
+   5.6962972851762004e+20,
+   5.7147386530918315e+20,
+   7.770350800237717e+19,
+   1.1854564342418276e+19,
+   8.17385842185776e+19,
+   6.537101655005164e+19
+  ],
+  "solids": 2,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/asmunit_09_m.step",
+  "structure": {
+   "bytes": 13206,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 3,
+   "length_unit": "SI_UNIT($,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 3,
+   "products": 4,
+   "solids": 2
+  },
+  "sub": "nested3_2solid",
+  "unit": "M",
+  "valid": true,
+  "vertices": 9,
+  "volume": 1665404738241.2021
+ },
+ "asmunit_10_ft": {
+  "area": 261491799.65309456,
+  "bbox": [
+   -3466.932671157959,
+   -4226.531195581684,
+   -1740.6737553267492,
+   15109.670948209148,
+   27800.095862393362,
+   6658.186837488435
+  ],
+  "category": "assembly_units",
+  "center": [
+   4340.302295484414,
+   13664.837778617302,
+   2453.8007403532883
+  ],
+  "edges": 30,
+  "faces": 18,
+  "inertia": [
+   1.719583413625361e+19,
+   3.7988246052244444e+18,
+   2.03034903817132e+19,
+   1.8299439482857114e+17,
+   -4.9585430873044966e+17,
+   -1.1763544064628529e+18
+  ],
+  "solids": 4,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/asmunit_10_ft.step",
+  "structure": {
+   "bytes": 15556,
+   "cartesian_operators": 0,
+   "conversion_unit": "CONVERSION_BASED_UNIT('FOOT'",
+   "item_transforms": 4,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 4,
+   "products": 4,
+   "solids": 2
+  },
+  "sub": "shared",
+  "unit": "FT",
+  "valid": true,
+  "vertices": 20,
+  "volume": 147394750362.2537
+ },
+ "asmunit_11_ft": {
+  "area": 305287093.10587317,
+  "bbox": [
+   -7734.972646202777,
+   -12832.792631820084,
+   -13380.423791752488,
+   38316.064907074426,
+   6088.1806148287615,
+   16663.05509363096
+  ],
+  "category": "assembly_units",
+  "center": [
+   15385.27786205598,
+   -5217.705489824485,
+   3153.30863481865
+  ],
+  "edges": 38,
+  "faces": 19,
+  "inertia": [
+   1.5145946710394558e+19,
+   4.832297741934416e+19,
+   4.183762103814804e+19,
+   7.047736126016975e+18,
+   -1.8181192907416566e+19,
+   1.6092019361030994e+18
+  ],
+  "solids": 4,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/asmunit_11_ft.step",
+  "structure": {
+   "bytes": 25818,
+   "cartesian_operators": 0,
+   "conversion_unit": "CONVERSION_BASED_UNIT('FOOT'",
+   "item_transforms": 7,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 7,
+   "products": 7,
+   "solids": 3
+  },
+  "sub": "nested_shared",
+  "unit": "FT",
+  "valid": true,
+  "vertices": 25,
+  "volume": 153629766436.5425
+ },
+ "asmunit_12_cm": {
+  "area": 154557.03709812614,
+  "bbox": [
+   -111.37622136306076,
+   -94.63146906120367,
+   -46.28159670137624,
+   561.9072482448147,
+   109.02817125632984,
+   149.87644434977932
+  ],
+  "category": "assembly_units",
+  "center": [
+   229.3513349265542,
+   10.778491381173668,
+   50.99690107753921
+  ],
+  "edges": 6,
+  "faces": 6,
+  "inertia": [
+   8255761096.781257,
+   213503985257.03717,
+   213950612109.9654,
+   12231225829.915028,
+   7179821640.552028,
+   -717600840.9488554
+  ],
+  "solids": 2,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/asmunit_12_cm.step",
+  "structure": {
+   "bytes": 8967,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 2,
+   "length_unit": "SI_UNIT(.CENTI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 2,
+   "products": 3,
+   "solids": 2
+  },
+  "sub": "plain_2solid",
+  "unit": "CM",
+  "valid": true,
+  "vertices": 4,
+  "volume": 3112075.9323327914
+ },
+ "asmunit_13_cm": {
+  "area": 168687.0443086348,
+  "bbox": [
+   -190.47234394283834,
+   -237.29325782881025,
+   -770.0393661794992,
+   51.125912109715905,
+   452.5975730652095,
+   125.22225187021358
+  ],
+  "category": "assembly_units",
+  "center": [
+   -76.77435988257056,
+   44.28170688239247,
+   -401.84332654761215
+  ],
+  "edges": 17,
+  "faces": 10,
+  "inertia": [
+   308919681243.8003,
+   189491428133.4439,
+   134016222899.6108,
+   -12845898040.785797,
+   -6925148231.400436,
+   88019955355.48463
+  ],
+  "solids": 3,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/asmunit_13_cm.step",
+  "structure": {
+   "bytes": 18717,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 5,
+   "length_unit": "SI_UNIT(.CENTI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 5,
+   "products": 6,
+   "solids": 3
+  },
+  "sub": "nested3_3solid",
+  "unit": "CM",
+  "valid": true,
+  "vertices": 11,
+  "volume": 2279765.470797302
+ },
+ "asmunit_14_um": {
+  "area": 0.004293142196613465,
+  "bbox": [
+   -0.027623800855684444,
+   -0.025935679221734672,
+   -0.03820402607206872,
+   0.017261068930400157,
+   0.12180404866411697,
+   0.01619001995188033
+  ],
+  "category": "assembly_units",
+  "center": [
+   -0.007102178059704775,
+   0.04375079689281344,
+   -0.009144015664471374
+  ],
+  "edges": 30,
+  "faces": 18,
+  "inertia": [
+   3.854204295579343e-08,
+   3.387653886809044e-09,
+   3.759068247716268e-08,
+   -1.436312999321262e-09,
+   -9.533011129852913e-10,
+   -7.514951654573374e-09
+  ],
+  "solids": 4,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/asmunit_14_um.step",
+  "structure": {
+   "bytes": 14851,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 4,
+   "length_unit": "SI_UNIT(.MICRO.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 4,
+   "products": 4,
+   "solids": 2
+  },
+  "sub": "shared",
+  "unit": "UM",
+  "valid": true,
+  "vertices": 20,
+  "volume": 1.0351368263798447e-05
+ },
+ "asmunit_15_mm": {
+  "area": 4246.419971606883,
+  "bbox": [
+   -25.010815366720212,
+   -12.063648740231638,
+   -83.16400573325296,
+   18.30418383972053,
+   115.88025156840763,
+   35.927827062557114
+  ],
+  "category": "assembly_units",
+  "center": [
+   -4.844414633138725,
+   35.08759518501931,
+   -22.086104767285587
+  ],
+  "edges": 9,
+  "faces": 6,
+  "inertia": [
+   17572938.29871267,
+   7462367.249848457,
+   11437943.985587653,
+   1783991.3252006941,
+   -1746045.0820535538,
+   7607307.308448018
+  ],
+  "solids": 4,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/asmunit_15_mm.step",
+  "structure": {
+   "bytes": 16469,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 7,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 7,
+   "products": 7,
+   "solids": 3
+  },
+  "sub": "nested_shared",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 5,
+  "volume": 6308.536392105132
+ },
+ "assembly_01": {
+  "area": 1355.7347752172327,
+  "bbox": [
+   -2.6457211287101283,
+   -18.512690820827945,
+   -8.13704570881512,
+   51.40216649612156,
+   14.879272178304303,
+   4.916750001610431
+  ],
+  "category": "assembly",
+  "center": [
+   32.58193904844824,
+   -3.800482463485704,
+   -1.52673070041923
+  ],
+  "edges": 15,
+  "faces": 9,
+  "inertia": [
+   199266.2867111408,
+   874369.7650780235,
+   1038264.8498542265,
+   313699.1750698992,
+   -2751.90557866097,
+   3719.3270259714654
+  ],
+  "solids": 2,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/assembly_01.step",
+  "structure": {
+   "bytes": 12517,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 2,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 2,
+   "products": 3,
+   "solids": 2
+  },
+  "sub": "2solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 10,
+  "volume": 2505.2360327910715
+ },
+ "assembly_02": {
+  "area": 2715.237768977367,
+  "bbox": [
+   -13.047905117775327,
+   -11.429530449138257,
+   -16.614545722295933,
+   98.34755233805204,
+   8.95941970133071,
+   12.768403126897377
+  ],
+  "category": "assembly",
+  "center": [
+   37.83323713666389,
+   -1.8928120135404582,
+   -2.058941241734027
+  ],
+  "edges": 8,
+  "faces": 7,
+  "inertia": [
+   261984.39124676905,
+   7677124.334807678,
+   7585722.743404049,
+   137746.9479190176,
+   512663.84693723527,
+   -67218.3721141456
+  ],
+  "solids": 3,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/assembly_02.step",
+  "structure": {
+   "bytes": 11717,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 3,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 3,
+   "products": 4,
+   "solids": 3
+  },
+  "sub": "3solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 5,
+  "volume": 4883.073829683228
+ },
+ "assembly_03": {
+  "area": 4151.785133691623,
+  "bbox": [
+   -7.389957600650978,
+   -16.629547969534443,
+   -16.916454190308492,
+   148.93371269355595,
+   14.990321704180442,
+   15.625512926952489
+  ],
+  "category": "assembly",
+  "center": [
+   45.52414686459524,
+   -0.8119431986241864,
+   1.0426150049964344
+  ],
+  "edges": 10,
+  "faces": 8,
+  "inertia": [
+   715415.8991461064,
+   19102351.586021446,
+   19028695.07890772,
+   28264.576298310218,
+   -550834.1706776354,
+   11190.030278721051
+  ],
+  "solids": 4,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/assembly_03.step",
+  "structure": {
+   "bytes": 14608,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 4,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 4,
+   "products": 5,
+   "solids": 4
+  },
+  "sub": "4solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 6,
+  "volume": 7371.32240156076
+ },
+ "assembly_04": {
+  "area": 3561.652832915555,
+  "bbox": [
+   -10.301207334685541,
+   -15.242671179870422,
+   -8.016730644249034,
+   195.26736724079473,
+   13.298966539700816,
+   11.604793217609824
+  ],
+  "category": "assembly",
+  "center": [
+   95.4906177136265,
+   -0.6475106922380898,
+   0.7342143636412125
+  ],
+  "edges": 23,
+  "faces": 16,
+  "inertia": [
+   262036.27947218914,
+   19722611.764209956,
+   19832497.624894634,
+   325225.3731999746,
+   -48962.88713471769,
+   8894.62578101693
+  ],
+  "solids": 5,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/assembly_04.step",
+  "structure": {
+   "bytes": 22903,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 5,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 5,
+   "products": 6,
+   "solids": 5
+  },
+  "sub": "5solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 15,
+  "volume": 6481.043798180478
+ },
+ "assembly_05": {
+  "area": 2901.1476886987825,
+  "bbox": [
+   -15.03353792198156,
+   -14.204365726274181,
+   -12.90555936954459,
+   55.45619799042995,
+   14.785495986096182,
+   10.985197301588078
+  ],
+  "category": "assembly",
+  "center": [
+   11.993206222086327,
+   0.048135717056419586,
+   -0.9431014815368635
+  ],
+  "edges": 4,
+  "faces": 2,
+  "inertia": [
+   455639.4949275335,
+   2594630.17554932,
+   2678932.6624215534,
+   74521.30306064896,
+   -61066.71741120804,
+   -96183.12258691038
+  ],
+  "solids": 2,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/assembly_05.step",
+  "structure": {
+   "bytes": 7029,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 2,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 2,
+   "products": 3,
+   "solids": 2
+  },
+  "sub": "2solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 2,
+  "volume": 5198.2611943225675
+ },
+ "assembly_06": {
+  "area": 1543.5498420074775,
+  "bbox": [
+   -7.967196434872191,
+   -7.6718308001413185,
+   -8.287885651710523,
+   100.74595835228126,
+   9.202534752505128,
+   11.25873464968299
+  ],
+  "category": "assembly",
+  "center": [
+   41.57857554169702,
+   2.2771543974074144,
+   1.6769390513831361
+  ],
+  "edges": 18,
+  "faces": 12,
+  "inertia": [
+   72556.94969550369,
+   3462342.9636712773,
+   3451096.951190894,
+   166819.38231344658,
+   -230366.50592716222,
+   3055.127096050181
+  ],
+  "solids": 3,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/assembly_06.step",
+  "structure": {
+   "bytes": 16328,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 3,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 3,
+   "products": 4,
+   "solids": 3
+  },
+  "sub": "3solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 12,
+  "volume": 2393.181932954809
+ },
+ "assembly_07": {
+  "area": 2169.8196977616344,
+  "bbox": [
+   -13.992711991506274,
+   -8.440002153623926,
+   -14.173187190584223,
+   144.24088832786063,
+   11.378215340358963,
+   13.15509233856293
+  ],
+  "category": "assembly",
+  "center": [
+   59.94997502973115,
+   1.537350211345188,
+   -1.9064404940529083
+  ],
+  "edges": 21,
+  "faces": 15,
+  "inertia": [
+   147839.69424972995,
+   11181397.772517972,
+   11125817.07834334,
+   -431193.3728990576,
+   -808690.1493853384,
+   -30685.90825347251
+  ],
+  "solids": 4,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/assembly_07.step",
+  "structure": {
+   "bytes": 20106,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 4,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 4,
+   "products": 5,
+   "solids": 4
+  },
+  "sub": "4solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 14,
+  "volume": 3623.8543318916118
+ },
+ "assembly_08": {
+  "area": 2898.5060197796197,
+  "bbox": [
+   -12.502128333654328,
+   -11.754789223305051,
+   -10.873390914340156,
+   186.05723491672592,
+   11.960003179731277,
+   13.81999256313616
+  ],
+  "category": "assembly",
+  "center": [
+   55.67825277183679,
+   0.5607518674030785,
+   1.7998003753862835
+  ],
+  "edges": 41,
+  "faces": 22,
+  "inertia": [
+   208691.41175496858,
+   16878393.727047235,
+   16830115.3195845,
+   -470096.8475624912,
+   -437428.1579097839,
+   -19604.114741432626
+  ],
+  "solids": 5,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/assembly_08.step",
+  "structure": {
+   "bytes": 30128,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 5,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 5,
+   "products": 6,
+   "solids": 5
+  },
+  "sub": "5solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 27,
+  "volume": 4351.122314290669
+ },
+ "assembly_09": {
+  "area": 772.0952068923291,
+  "bbox": [
+   -3.4385935033222674,
+   -9.200478295321268,
+   -3.902998020876904,
+   53.54202997321574,
+   3.28129030553037,
+   14.7808931772961
+  ],
+  "category": "assembly",
+  "center": [
+   29.026126701939653,
+   -2.9017047953719515,
+   5.339055751115187
+  ],
+  "edges": 15,
+  "faces": 9,
+  "inertia": [
+   21370.221062126297,
+   534198.9507214315,
+   525947.682335871,
+   -1385.002940165044,
+   -62649.235401959755,
+   1777.95858516813
+  ],
+  "solids": 2,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/assembly_09.step",
+  "structure": {
+   "bytes": 12506,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 2,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 2,
+   "products": 3,
+   "solids": 2
+  },
+  "sub": "2solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 10,
+  "volume": 1048.2335013062543
+ },
+ "assembly_10": {
+  "area": 2097.0329123775846,
+  "bbox": [
+   -5.575606905944793,
+   -5.856149559069817,
+   -10.628380086492184,
+   104.0056059621434,
+   9.529952230645486,
+   13.09931707793271
+  ],
+  "category": "assembly",
+  "center": [
+   54.293742211212695,
+   1.8065003280752008,
+   3.2546820517958217
+  ],
+  "edges": 17,
+  "faces": 10,
+  "inertia": [
+   131727.51861350064,
+   5623531.485226356,
+   5553090.105870812,
+   -94612.06572089497,
+   338569.194034222,
+   27861.916690795733
+  ],
+  "solids": 3,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/assembly_10.step",
+  "structure": {
+   "bytes": 15337,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 3,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 3,
+   "products": 4,
+   "solids": 3
+  },
+  "sub": "3solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 11,
+  "volume": 3294.380476938909
+ },
+ "assembly_11": {
+  "area": 3823.7855665143325,
+  "bbox": [
+   -7.413837065376739,
+   -15.707493297580132,
+   -8.585830660146472,
+   153.1715388765358,
+   14.24594673686699,
+   18.175307916989176
+  ],
+  "category": "assembly",
+  "center": [
+   80.9841760968784,
+   -0.005516061765173877,
+   3.711176794093195
+  ],
+  "edges": 20,
+  "faces": 13,
+  "inertia": [
+   438489.59446982946,
+   17954476.140113723,
+   18047542.132333692,
+   86011.52042015917,
+   414586.2004265137,
+   43525.5122985751
+  ],
+  "solids": 4,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/assembly_11.step",
+  "structure": {
+   "bytes": 19210,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 4,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 4,
+   "products": 5,
+   "solids": 4
+  },
+  "sub": "4solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 13,
+  "volume": 6643.985981841191
+ },
+ "assembly_12": {
+  "area": 4300.75722945566,
+  "bbox": [
+   -6.107582085249165,
+   -21.947360971776718,
+   -14.692582906435428,
+   196.2423591096678,
+   11.572438239372934,
+   17.859344897478667
+  ],
+  "category": "assembly",
+  "center": [
+   111.59727809322052,
+   -4.3406197419367984,
+   1.8851413179139327
+  ],
+  "edges": 14,
+  "faces": 13,
+  "inertia": [
+   770189.6822496448,
+   40879209.109890565,
+   40812754.07287113,
+   1891452.886722729,
+   2661133.2264146283,
+   -155405.22568890481
+  ],
+  "solids": 5,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/assembly_12.step",
+  "structure": {
+   "bytes": 19291,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 5,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 5,
+   "products": 6,
+   "solids": 5
+  },
+  "sub": "5solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 9,
+  "volume": 8569.735809492158
+ },
+ "assembly_13": {
+  "area": 1899.7232066385911,
+  "bbox": [
+   -12.88456051706114,
+   -12.553899864121387,
+   -10.503260756953358,
+   52.49244441334765,
+   8.998677494967389,
+   8.470701176997357
+  ],
+  "category": "assembly",
+  "center": [
+   13.834098411644904,
+   -2.8668588735218323,
+   -0.523032833869634
+  ],
+  "edges": 5,
+  "faces": 4,
+  "inertia": [
+   150371.16430696295,
+   1656459.9977068277,
+   1685158.2724984642,
+   116514.02103412543,
+   -51720.70913816995,
+   56041.85643178731
+  ],
+  "solids": 2,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/assembly_13.step",
+  "structure": {
+   "bytes": 8036,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 2,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 2,
+   "products": 3,
+   "solids": 2
+  },
+  "sub": "2solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 3,
+  "volume": 3416.217631469435
+ },
+ "assembly_14": {
+  "area": 1815.4819026239174,
+  "bbox": [
+   -8.934130512513864,
+   -5.284579244290061,
+   -4.508847280940602,
+   98.57868249324677,
+   18.06732644368739,
+   14.559481758743548
+  ],
+  "category": "assembly",
+  "center": [
+   44.21283961893905,
+   5.812313110596391,
+   5.567809843344717
+  ],
+  "edges": 18,
+  "faces": 12,
+  "inertia": [
+   94631.03645211854,
+   4469382.8271983545,
+   4490096.097431561,
+   357509.50915953994,
+   25943.43035092406,
+   -12419.828019400806
+  ],
+  "solids": 3,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/assembly_14.step",
+  "structure": {
+   "bytes": 16323,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 3,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 3,
+   "products": 4,
+   "solids": 3
+  },
+  "sub": "3solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 12,
+  "volume": 3100.185084149408
+ },
+ "assembly_15": {
+  "area": 3496.982416654685,
+  "bbox": [
+   -5.214453493849379,
+   -14.142460770927809,
+   -13.161446808314897,
+   145.31149935641508,
+   20.849881819723805,
+   13.688595437111529
+  ],
+  "category": "assembly",
+  "center": [
+   85.76016426649684,
+   2.1128324066111435,
+   0.9041143982360689
+  ],
+  "edges": 19,
+  "faces": 11,
+  "inertia": [
+   515205.56806869555,
+   20684056.223700114,
+   20823420.306794174,
+   1667050.3227480825,
+   777640.8720272908,
+   -65584.248948625
+  ],
+  "solids": 4,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/assembly_15.step",
+  "structure": {
+   "bytes": 18206,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 4,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 4,
+   "products": 5,
+   "solids": 4
+  },
+  "sub": "4solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 12,
+  "volume": 6210.513883807313
+ },
+ "assembly_16": {
+  "area": 3374.271411289228,
+  "bbox": [
+   -10.863132903880562,
+   -11.50184049540441,
+   -12.55456537697367,
+   188.68125324440803,
+   14.002915601044409,
+   14.17315062933071
+  ],
+  "category": "assembly",
+  "center": [
+   69.94817838182233,
+   -0.3686883996074458,
+   -1.1698443019329128
+  ],
+  "edges": 23,
+  "faces": 16,
+  "inertia": [
+   304032.3998919547,
+   15520649.344680201,
+   15487103.084891165,
+   -2392.352010194969,
+   -170127.16571933133,
+   -9247.357950818288
+  ],
+  "solids": 5,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/assembly_16.step",
+  "structure": {
+   "bytes": 22955,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 5,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 5,
+   "products": 6,
+   "solids": 5
+  },
+  "sub": "5solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 15,
+  "volume": 5434.258218349611
+ },
+ "assembly_17": {
+  "area": 3573.688341469859,
+  "bbox": [
+   -14.95435474654547,
+   -16.520748099208273,
+   -13.902299306457806,
+   61.878294234911095,
+   16.24121846286027,
+   13.723999334097407
+  ],
+  "category": "assembly",
+  "center": [
+   23.650274604734822,
+   -0.4895209845973091,
+   -0.9183953524862475
+  ],
+  "edges": 4,
+  "faces": 2,
+  "inertia": [
+   630837.0827550088,
+   4088648.525445372,
+   4272093.14317163,
+   3311.115086596801,
+   -14848.230951995218,
+   -59839.925525570674
+  ],
+  "solids": 2,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/assembly_17.step",
+  "structure": {
+   "bytes": 7032,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 2,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 2,
+   "products": 3,
+   "solids": 2
+  },
+  "sub": "2solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 2,
+  "volume": 6404.715290406621
+ },
+ "assembly_18": {
+  "area": 3797.356024499254,
+  "bbox": [
+   -11.732650203997805,
+   -17.296767403392806,
+   -6.935766760203779,
+   92.0,
+   16.37881039859681,
+   8.951703958495779
+  ],
+  "category": "assembly",
+  "center": [
+   33.345469651785834,
+   -0.6451118449473766,
+   0.5982020069813635
+  ],
+  "edges": 16,
+  "faces": 8,
+  "inertia": [
+   562918.5529304945,
+   5045247.6383321155,
+   5479920.105423581,
+   -73471.74688485394,
+   33850.973120272334,
+   -64011.175661222296
+  ],
+  "solids": 3,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/assembly_18.step",
+  "structure": {
+   "bytes": 14393,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 3,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 3,
+   "products": 4,
+   "solids": 3
+  },
+  "sub": "3solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 10,
+  "volume": 7589.001480535353
+ },
+ "assembly_19": {
+  "area": 2148.1554821967256,
+  "bbox": [
+   -10.365607317973115,
+   -3.0299666896712267,
+   -9.398231596554107,
+   155.27303846328158,
+   14.14336766736348,
+   9.188746306734105
+  ],
+  "category": "assembly",
+  "center": [
+   65.74946917225166,
+   4.585054054048121,
+   0.26208939815834076
+  ],
+  "edges": 30,
+  "faces": 18,
+  "inertia": [
+   82348.93347129332,
+   7980732.539370496,
+   7970261.138659287,
+   154774.9204462975,
+   29344.07991409616,
+   1005.4067648044045
+  ],
+  "solids": 4,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/assembly_19.step",
+  "structure": {
+   "bytes": 23657,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 4,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 4,
+   "products": 5,
+   "solids": 4
+  },
+  "sub": "4solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 20,
+  "volume": 3634.665361599882
+ },
+ "assembly_20": {
+  "area": 3685.55854270096,
+  "bbox": [
+   -6.879721208830399,
+   -11.54913052263,
+   -10.335634065880221,
+   196.01943550615584,
+   12.20278174111025,
+   16.253837951265737
+  ],
+  "category": "assembly",
+  "center": [
+   109.55307440750998,
+   0.40268998096663144,
+   2.200014469021165
+  ],
+  "edges": 31,
+  "faces": 17,
+  "inertia": [
+   301010.9033694236,
+   23105426.27137147,
+   23113615.48865975,
+   -699310.4128757094,
+   744791.5911274855,
+   -29712.205588403085
+  ],
+  "solids": 5,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/assembly_20.step",
+  "structure": {
+   "bytes": 25503,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 5,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 5,
+   "products": 6,
+   "solids": 5
+  },
+  "sub": "5solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 20,
+  "volume": 5849.62167483217
+ },
+ "assembly_21": {
+  "area": 1407.9460304561119,
+  "bbox": [
+   -16.10098511444042,
+   -14.33266811098284,
+   -7.963896488718748,
+   50.70147213062388,
+   4.93917175484975,
+   14.4593640354642
+  ],
+  "category": "assembly",
+  "center": [
+   11.150727452270838,
+   -3.957140833715756,
+   2.6918489099386873
+  ],
+  "edges": 6,
+  "faces": 6,
+  "inertia": [
+   107560.73551717347,
+   1779060.164399469,
+   1758021.5677436548,
+   121922.91203623443,
+   249491.38314117654,
+   -18218.0509668768
+  ],
+  "solids": 2,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/assembly_21.step",
+  "structure": {
+   "bytes": 8921,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 2,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 2,
+   "products": 3,
+   "solids": 2
+  },
+  "sub": "2solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 4,
+  "volume": 2887.1935601428245
+ },
+ "assembly_22": {
+  "area": 2147.1996077666604,
+  "bbox": [
+   -17.20733983083264,
+   -13.607466360004265,
+   -12.308091044234201,
+   99.80151361905976,
+   14.502816049321009,
+   9.536681523922203
+  ],
+  "category": "assembly",
+  "center": [
+   46.03123299724593,
+   -1.177423159294556,
+   -0.40851977981297644
+  ],
+  "edges": 8,
+  "faces": 7,
+  "inertia": [
+   156728.0427149589,
+   5582359.4649334755,
+   5617706.966651762,
+   244757.89960364305,
+   -138631.0334904448,
+   10165.848156520864
+  ],
+  "solids": 3,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/assembly_22.step",
+  "structure": {
+   "bytes": 11797,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 3,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 3,
+   "products": 4,
+   "solids": 3
+  },
+  "sub": "3solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 5,
+  "volume": 3133.808458799315
+ },
+ "assembly_23": {
+  "area": 6433.043136889853,
+  "bbox": [
+   -12.637747590453227,
+   -17.367125584045592,
+   -17.086909555487047,
+   147.86131482094248,
+   14.295497518125586,
+   20.146754614943212
+  ],
+  "category": "assembly",
+  "center": [
+   64.92887296495806,
+   -1.6285212768639987,
+   2.7491807141956492
+  ],
+  "edges": 9,
+  "faces": 6,
+  "inertia": [
+   1351096.2077699117,
+   36491712.11513997,
+   35857388.89686596,
+   -22139.962669193475,
+   -1971793.9545543173,
+   -65549.49527559163
+  ],
+  "solids": 4,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/assembly_23.step",
+  "structure": {
+   "bytes": 13625,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 4,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 4,
+   "products": 5,
+   "solids": 4
+  },
+  "sub": "4solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 5,
+  "volume": 13321.469530677716
+ },
+ "assembly_24": {
+  "area": 4936.09084322657,
+  "bbox": [
+   -12.31114416704563,
+   -15.492102559866625,
+   -12.776722513233434,
+   201.93223158208662,
+   16.140155773076717,
+   11.988621870570558
+  ],
+  "category": "assembly",
+  "center": [
+   95.14731887679206,
+   1.0957443683199581,
+   0.32291394482021357
+  ],
+  "edges": 31,
+  "faces": 17,
+  "inertia": [
+   658201.487750487,
+   33569534.50412786,
+   33813188.25827834,
+   -172762.25430743198,
+   -907648.224560879,
+   65173.823372273924
+  ],
+  "solids": 5,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/assembly_24.step",
+  "structure": {
+   "bytes": 25580,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 5,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 5,
+   "products": 6,
+   "solids": 5
+  },
+  "sub": "5solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 20,
+  "volume": 8516.935944168377
+ },
+ "assembly_25": {
+  "area": 600.1706044653473,
+  "bbox": [
+   -9.2968176773215,
+   -7.075033300623685,
+   -5.726311318880791,
+   56.86757275820099,
+   13.343416228445832,
+   7.1091623115644715
+  ],
+  "category": "assembly",
+  "center": [
+   25.19941063362966,
+   2.6044132813959977,
+   0.12291268183772001
+  ],
+  "edges": 15,
+  "faces": 9,
+  "inertia": [
+   23237.010900903442,
+   507070.07339628204,
+   522466.8334047947,
+   -92403.20217331112,
+   28534.59256476286,
+   5002.169360841397
+  ],
+  "solids": 2,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/assembly_25.step",
+  "structure": {
+   "bytes": 12517,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 2,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 2,
+   "products": 3,
+   "solids": 2
+  },
+  "sub": "2solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 10,
+  "volume": 704.4140230783158
+ },
+ "assembly_26": {
+  "area": 3199.2067445026814,
+  "bbox": [
+   -0.7669046992436189,
+   -16.320813800474195,
+   -9.495255540662596,
+   101.56469362221115,
+   12.408424927366193,
+   11.47196074717307
+  ],
+  "category": "assembly",
+  "center": [
+   55.05813484210898,
+   0.4293835772047758,
+   2.2479861654054716
+  ],
+  "edges": 17,
+  "faces": 10,
+  "inertia": [
+   345214.83460416755,
+   6069932.582782316,
+   6188826.562989274,
+   141734.58062454427,
+   -80392.80519226084,
+   -77959.543086491
+  ],
+  "solids": 3,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/assembly_26.step",
+  "structure": {
+   "bytes": 15404,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 3,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 3,
+   "products": 4,
+   "solids": 3
+  },
+  "sub": "3solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 11,
+  "volume": 5742.449847842982
+ },
+ "assembly_27": {
+  "area": 3140.51246114794,
+  "bbox": [
+   -18.214203002934077,
+   -9.948784715616025,
+   -14.820408183458257,
+   145.90829264049083,
+   16.544807412250233,
+   11.73893647939517
+  ],
+  "category": "assembly",
+  "center": [
+   38.99627733281678,
+   3.278661493782488,
+   -0.7422408876547146
+  ],
+  "edges": 38,
+  "faces": 19,
+  "inertia": [
+   350105.80955388874,
+   16262893.271516882,
+   16243648.64243924,
+   984444.6321361125,
+   -680807.3499216838,
+   79755.92192857934
+  ],
+  "solids": 4,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/assembly_27.step",
+  "structure": {
+   "bytes": 26352,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 4,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 4,
+   "products": 5,
+   "solids": 4
+  },
+  "sub": "4solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 25,
+  "volume": 5342.332009240302
+ },
+ "assembly_28": {
+  "area": 5281.597145209243,
+  "bbox": [
+   -9.220810037278493,
+   -11.367067723925587,
+   -13.367659416751446,
+   195.75161585367053,
+   13.407757560271586,
+   15.394920951162284
+  ],
+  "category": "assembly",
+  "center": [
+   94.37088571094911,
+   0.40991784504057815,
+   1.6510402971752007
+  ],
+  "edges": 12,
+  "faces": 9,
+  "inertia": [
+   612153.9170120844,
+   36730553.600584015,
+   36636517.41209294,
+   -151543.3180225094,
+   -442654.6868463964,
+   49635.526805782596
+  ],
+  "solids": 5,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/assembly_28.step",
+  "structure": {
+   "bytes": 17424,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 5,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 5,
+   "products": 6,
+   "solids": 5
+  },
+  "sub": "5solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 7,
+  "volume": 10017.1159585019
+ },
+ "assembly_29": {
+  "area": 1681.5647713475305,
+  "bbox": [
+   -7.07479965962695,
+   -5.729837273420282,
+   -15.602932158213287,
+   49.69148659942152,
+   14.930717070545363,
+   15.273133762088719
+  ],
+  "category": "assembly",
+  "center": [
+   26.802699057102103,
+   4.148706154086114,
+   -2.0162388515328935
+  ],
+  "edges": 6,
+  "faces": 6,
+  "inertia": [
+   214076.36972457508,
+   1338499.061672343,
+   1232988.3009445625,
+   -88557.97270060939,
+   326149.87960251723,
+   42733.957815917995
+  ],
+  "solids": 2,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/assembly_29.step",
+  "structure": {
+   "bytes": 8980,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 2,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 2,
+   "products": 3,
+   "solids": 2
+  },
+  "sub": "2solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 4,
+  "volume": 3678.1047284121414
+ },
+ "assembly_30": {
+  "area": 2440.0660115855167,
+  "bbox": [
+   -6.045664108763326,
+   -12.307207232827679,
+   -15.3220049046378,
+   96.92652072795156,
+   11.92214496455723,
+   14.485325135963532
+  ],
+  "category": "assembly",
+  "center": [
+   50.94298508644961,
+   0.11210567073617675,
+   -0.44168626113234793
+  ],
+  "edges": 17,
+  "faces": 10,
+  "inertia": [
+   339395.60702674906,
+   3341593.427182748,
+   3287740.1864418844,
+   -369506.3089948178,
+   -246176.05830653233,
+   -32657.3092661839
+  ],
+  "solids": 3,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/assembly_30.step",
+  "structure": {
+   "bytes": 15334,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 3,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 3,
+   "products": 4,
+   "solids": 3
+  },
+  "sub": "3solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 11,
+  "volume": 4161.621741049756
+ },
+ "assembly_31": {
+  "area": 2893.644166119277,
+  "bbox": [
+   -0.8266720487998136,
+   -8.745056958821959,
+   -11.793959278798338,
+   144.82263002736332,
+   12.607101692537388,
+   18.78454686230197
+  ],
+  "category": "assembly",
+  "center": [
+   65.65668770589559,
+   3.461796853411307,
+   3.547210064510724
+  ],
+  "edges": 30,
+  "faces": 18,
+  "inertia": [
+   258490.40526420993,
+   10090108.52355458,
+   10004925.28747772,
+   685287.6011864706,
+   131623.7821697017,
+   3615.204412727793
+  ],
+  "solids": 4,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/assembly_31.step",
+  "structure": {
+   "bytes": 23767,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 4,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 4,
+   "products": 5,
+   "solids": 4
+  },
+  "sub": "4solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 20,
+  "volume": 5174.157615494261
+ },
+ "assembly_32": {
+  "area": 5005.110302664588,
+  "bbox": [
+   -10.979363288581931,
+   -12.475642447152646,
+   -14.755072850104483,
+   196.3292365630745,
+   11.417059441478647,
+   18.23618006083342
+  ],
+  "category": "assembly",
+  "center": [
+   81.25483625005864,
+   0.5877234027383346,
+   3.0937996261161573
+  ],
+  "edges": 13,
+  "faces": 11,
+  "inertia": [
+   567010.4554046012,
+   44326664.43100302,
+   44173185.09519501,
+   -826585.0264932327,
+   -400139.4577365719,
+   -25713.890702055578
+  ],
+  "solids": 5,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/assembly_32.step",
+  "structure": {
+   "bytes": 18366,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 5,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 5,
+   "products": 6,
+   "solids": 5
+  },
+  "sub": "5solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 8,
+  "volume": 9597.892206276447
+ },
+ "assembly_33": {
+  "area": 1171.4762748418975,
+  "bbox": [
+   -9.548717615811686,
+   -8.065559325245268,
+   -4.353859909821936,
+   54.97319428181676,
+   9.574134114533685,
+   13.000125659393293
+  ],
+  "category": "assembly",
+  "center": [
+   38.50815099156419,
+   2.165760962075032,
+   4.0140638562771
+  ],
+  "edges": 6,
+  "faces": 6,
+  "inertia": [
+   53958.301799494075,
+   853628.6038013966,
+   853248.2856086425,
+   -4252.8054388949495,
+   -71418.52452031047,
+   3436.478985657388
+  ],
+  "solids": 2,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/assembly_33.step",
+  "structure": {
+   "bytes": 8955,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 2,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 2,
+   "products": 3,
+   "solids": 2
+  },
+  "sub": "2solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 4,
+  "volume": 2191.564891418191
+ },
+ "assembly_34": {
+  "area": 1665.2927197766874,
+  "bbox": [
+   -14.494316004897374,
+   -19.748320324505418,
+   -11.7351159858756,
+   104.15554696194283,
+   11.76751033196123,
+   10.203821635767644
+  ],
+  "category": "assembly",
+  "center": [
+   28.799149723837616,
+   -4.825085201502164,
+   0.054316255060629155
+  ],
+  "edges": 36,
+  "faces": 18,
+  "inertia": [
+   176432.25381580077,
+   4853679.834879376,
+   4947264.918686506,
+   -597466.0309080966,
+   -267526.3383561705,
+   -21682.83085860683
+  ],
+  "solids": 3,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/assembly_34.step",
+  "structure": {
+   "bytes": 23486,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 3,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 3,
+   "products": 4,
+   "solids": 3
+  },
+  "sub": "3solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 24,
+  "volume": 2618.1331122101274
+ },
+ "assembly_35": {
+  "area": 3480.380387710701,
+  "bbox": [
+   -9.993474054710815,
+   -11.084054862513195,
+   -14.012318989993759,
+   146.08890078180107,
+   11.795382494997195,
+   12.530978325401074
+  ],
+  "category": "assembly",
+  "center": [
+   58.43515255281219,
+   0.42161118623338056,
+   1.6548410726521479
+  ],
+  "edges": 11,
+  "faces": 10,
+  "inertia": [
+   401318.17801602045,
+   25677593.31168209,
+   25580114.28856396,
+   -136290.9853113501,
+   -1114905.3696323275,
+   -31063.77239840145
+  ],
+  "solids": 4,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/assembly_35.step",
+  "structure": {
+   "bytes": 15570,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 4,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 4,
+   "products": 5,
+   "solids": 4
+  },
+  "sub": "4solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 7,
+  "volume": 7075.637003220103
+ },
+ "assembly_36": {
+  "area": 4528.3232881546555,
+  "bbox": [
+   -14.899690178108342,
+   -16.587610294910892,
+   -13.787513027472482,
+   191.0761433621773,
+   16.438662151277452,
+   14.847809586105255
+  ],
+  "category": "assembly",
+  "center": [
+   62.693349205087536,
+   -1.4538165166297905,
+   1.3893671520418223
+  ],
+  "edges": 50,
+  "faces": 25,
+  "inertia": [
+   723101.3318126231,
+   43270413.97017771,
+   43495358.28553875,
+   498397.7886863919,
+   -116722.68327033147,
+   -81859.0755415975
+  ],
+  "solids": 5,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/assembly_36.step",
+  "structure": {
+   "bytes": 33695,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 5,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 5,
+   "products": 6,
+   "solids": 5
+  },
+  "sub": "5solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 33,
+  "volume": 8965.732499535196
+ },
+ "assembly_37": {
+  "area": 1020.0,
+  "bbox": [
+   -3.1281827105112088,
+   -0.6241727458442741,
+   -11.060020230255814,
+   55.55129321662075,
+   15.440947388899463,
+   10.310778019934894
+  ],
+  "category": "assembly",
+  "center": [
+   26.1985865423346,
+   7.259349710571016,
+   -0.1866162530706851
+  ],
+  "edges": 24,
+  "faces": 12,
+  "inertia": [
+   35967.8765223136,
+   756958.5848445476,
+   741640.8121145382,
+   -34897.1856710399,
+   102904.07024695817,
+   6463.527786314235
+  ],
+  "solids": 2,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/assembly_37.step",
+  "structure": {
+   "bytes": 9123,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 2,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 2,
+   "products": 2,
+   "solids": 1
+  },
+  "sub": "links2",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 16,
+  "volume": 1512.0000000000005
+ },
+ "assembly_38": {
+  "area": 1530.0,
+  "bbox": [
+   -9.741093878532311,
+   -2.950318323106,
+   -7.74243164338793,
+   106.75142889799832,
+   13.235813668650444,
+   11.813043114725925
+  ],
+  "category": "assembly",
+  "center": [
+   45.91263545533038,
+   4.732204591333568,
+   2.782554451193266
+  ],
+  "edges": 36,
+  "faces": 18,
+  "inertia": [
+   43537.10112481407,
+   3927205.6127045844,
+   3918963.50600673,
+   37741.249775381424,
+   -185751.4574788937,
+   621.0822974964951
+  ],
+  "solids": 3,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/assembly_38.step",
+  "structure": {
+   "bytes": 9797,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 3,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 3,
+   "products": 2,
+   "solids": 1
+  },
+  "sub": "links3",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 24,
+  "volume": 2268.0000000000005
+ },
+ "assembly_39": {
+  "area": 2387.6104167282438,
+  "bbox": [
+   -8.655182809857106,
+   -14.265283849137766,
+   -10.425701855321233,
+   147.7234377751397,
+   10.08544035232052,
+   15.132424536776643
+  ],
+  "category": "assembly",
+  "center": [
+   70.58716034261799,
+   -0.26178283309571126,
+   2.3318394795352186
+  ],
+  "edges": 12,
+  "faces": 12,
+  "inertia": [
+   197272.5772191202,
+   12640123.32556963,
+   12644074.802955661,
+   175901.76267663421,
+   -671431.8515580485,
+   44876.15590009097
+  ],
+  "solids": 4,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/assembly_39.step",
+  "structure": {
+   "bytes": 7096,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 4,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 4,
+   "products": 2,
+   "solids": 1
+  },
+  "sub": "links4",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 8,
+  "volume": 4398.229715025711
+ },
+ "assembly_40": {
+  "area": 3553.334044398028,
+  "bbox": [
+   -5.836131315563296,
+   -13.286947636196647,
+   -9.828583167366155,
+   192.60812553306963,
+   7.635505951829607,
+   12.381002845691631
+  ],
+  "category": "assembly",
+  "center": [
+   93.90340211706365,
+   -3.5083071236922283,
+   2.846230937039509
+  ],
+  "edges": 15,
+  "faces": 15,
+  "inertia": [
+   221220.87371763063,
+   27387003.21313715,
+   27336485.144127257,
+   -10458.666212793876,
+   -854938.8686721844,
+   22960.200979150995
+  ],
+  "solids": 5,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/assembly_40.step",
+  "structure": {
+   "bytes": 7827,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 5,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 5,
+   "products": 2,
+   "solids": 1
+  },
+  "sub": "links5",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 10,
+  "volume": 6602.5805602992605
+ },
+ "assembly_41": {
+  "area": 2325.789921986437,
+  "bbox": [
+   -5.316032313099633,
+   -12.121945244164893,
+   -8.368108884222357,
+   154.80168241828602,
+   14.02631260568506,
+   10.287668877122368
+  ],
+  "category": "assembly",
+  "center": [
+   92.30250070080085,
+   0.8718808705264116,
+   1.4826828597770687
+  ],
+  "edges": 39,
+  "faces": 21,
+  "inertia": [
+   142964.02424680337,
+   12059855.792589251,
+   12129119.743882235,
+   -6381.441092798428,
+   161063.9699719354,
+   9970.728938069431
+  ],
+  "solids": 4,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/assembly_41.step",
+  "structure": {
+   "bytes": 13540,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 4,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 4,
+   "products": 3,
+   "solids": 2
+  },
+  "sub": "links3_plus",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 26,
+  "volume": 3966.2975564871604
+ },
+ "assembly_42": {
+  "area": 2134.626537465752,
+  "bbox": [
+   2.101791155666,
+   -9.582127141484673,
+   -46.9140226526995,
+   34.26236442920345,
+   83.19039536557568,
+   15.604524846869506
+  ],
+  "category": "assembly",
+  "center": [
+   17.59939807377507,
+   42.81431914337448,
+   -8.09477028978828
+  ],
+  "edges": 30,
+  "faces": 18,
+  "inertia": [
+   4092204.282256982,
+   1563329.3496311014,
+   2955904.61177808,
+   -110177.38100600884,
+   318562.0355797032,
+   585807.09944076
+  ],
+  "solids": 4,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/assembly_42.step",
+  "structure": {
+   "bytes": 14841,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 4,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 4,
+   "products": 4,
+   "solids": 2
+  },
+  "sub": "sublinks2x2",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 20,
+  "volume": 3539.022438116347
+ },
+ "assembly_43": {
+  "area": 4077.0804796717334,
+  "bbox": [
+   -50.66854295997531,
+   -39.74872107894482,
+   -37.29995657581089,
+   101.63749931636865,
+   90.42823038349239,
+   36.85767825552408
+  ],
+  "category": "assembly",
+  "center": [
+   -4.882943639139665,
+   24.860755881393594,
+   -1.894793984507737
+  ],
+  "edges": 33,
+  "faces": 21,
+  "inertia": [
+   22761054.330173086,
+   20989471.147620134,
+   36218174.5492488,
+   5210505.673114142,
+   172041.25111636374,
+   7433990.395463352
+  ],
+  "solids": 5,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/assembly_43.step",
+  "structure": {
+   "bytes": 18581,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 5,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 5,
+   "products": 5,
+   "solids": 3
+  },
+  "sub": "sublinks2x2_plus",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 22,
+  "volume": 8386.49999656355
+ },
+ "assembly_44": {
+  "area": 4106.865244363013,
+  "bbox": [
+   -14.906190338542082,
+   -12.969580253229658,
+   -13.7526452764737,
+   13.964686717574084,
+   157.9167890017508,
+   18.742676214928085
+  ],
+  "category": "assembly",
+  "center": [
+   0.37894773886000027,
+   73.41325276838501,
+   1.6229140887709979
+  ],
+  "edges": 6,
+  "faces": 3,
+  "inertia": [
+   21775803.05941326,
+   624309.790343137,
+   21658646.452488244,
+   416680.7060833837,
+   43582.46735129526,
+   107053.88535089494
+  ],
+  "solids": 3,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/assembly_44.step",
+  "structure": {
+   "bytes": 7227,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 4,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 4,
+   "products": 3,
+   "solids": 1
+  },
+  "sub": "sublinks3x1",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 3,
+  "volume": 5938.9492538213035
+ },
+ "assembly_45": {
+  "area": 4203.814932475697,
+  "bbox": [
+   -23.4234862641044,
+   -6.306271971662111,
+   -10.540385331916024,
+   13.247365228688597,
+   235.6486828207082,
+   22.05993995448357
+  ],
+  "category": "assembly",
+  "center": [
+   -3.6735198275387657,
+   117.00255754216651,
+   5.953731697910713
+  ],
+  "edges": 48,
+  "faces": 24,
+  "inertia": [
+   63677388.766878076,
+   854028.5632233395,
+   63779985.59891255,
+   -2698529.974006028,
+   -307784.59647991275,
+   -1830187.9832343627
+  ],
+  "solids": 4,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/assembly_45.step",
+  "structure": {
+   "bytes": 12460,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 5,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 5,
+   "products": 3,
+   "solids": 1
+  },
+  "sub": "sublinks4x1",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 32,
+  "volume": 9042.589006692815
+ },
+ "negative_01_scalar_neg1_box": {
+  "area": 510.00000000000875,
+  "bbox": [
+   -16.856110562404517,
+   -17.520279274585842,
+   -13.387535899332352,
+   -1.0977918716699975,
+   -2.3419855454287317,
+   -3.1817977961292137
+  ],
+  "category": "negative",
+  "center": [
+   -8.976951217037303,
+   -9.931132410006432,
+   -8.284666847730552
+  ],
+  "edges": 12,
+  "faces": 6,
+  "inertia": [
+   10761.662457726343,
+   9799.829279244026,
+   13962.508263030351,
+   -1868.78651996615,
+   845.8289758209212,
+   561.5856218673725
+  ],
+  "solids": 1,
+  "spec": {
+   "copies": 1,
+   "kind": "box",
+   "scale": -1.0
+  },
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/negative_01_scalar_neg1_box.step",
+  "structure": {
+   "bytes": 11835,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 2,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 2,
+   "products": 3,
+   "solids": 1
+  },
+  "sub": "link_scalar_neg1_box",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 8,
+  "volume": 756.0000000000013
+ },
+ "negative_02_scalar_neg2_box": {
+  "area": 2039.9999999991835,
+  "bbox": [
+   -33.478974540621614,
+   -19.139708419609196,
+   -6.8145205460798906,
+   -2.6416453835039073,
+   11.715870331565847,
+   19.31831538261587
+  ],
+  "category": "negative",
+  "center": [
+   -18.06030996206144,
+   -3.7119190440183574,
+   6.2518974182658695
+  ],
+  "edges": 12,
+  "faces": 6,
+  "inertia": [
+   291053.2957444079,
+   387782.23673211504,
+   425932.4675223548,
+   -51475.62672986742,
+   -17540.119062132086,
+   -41279.62764435884
+  ],
+  "solids": 1,
+  "spec": {
+   "copies": 1,
+   "kind": "box",
+   "scale": -2.0
+  },
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/negative_02_scalar_neg2_box.step",
+  "structure": {
+   "bytes": 11921,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 2,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 2,
+   "products": 3,
+   "solids": 1
+  },
+  "sub": "link_scalar_neg2_box",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 8,
+  "volume": 6047.999999996251
+ },
+ "negative_03_scalar_neg1_cyl": {
+  "area": 565.4866776461087,
+  "bbox": [
+   -7.873096705128959,
+   2.0875801363153608,
+   -14.481832418678822,
+   4.412154872577892,
+   13.008858452566502,
+   0.2796257454200284
+  ],
+  "category": "negative",
+  "center": [
+   -1.7304709162754657,
+   7.548219294440611,
+   -7.1011033366294205
+  ],
+  "edges": 3,
+  "faces": 3,
+  "inertia": [
+   20472.675398827647,
+   20718.169296058375,
+   13093.258365252928,
+   -110.66645237243938,
+   -1486.0497364877701,
+   -570.9954369168663
+  ],
+  "solids": 1,
+  "spec": {
+   "copies": 1,
+   "kind": "cylinder",
+   "scale": -1.0
+  },
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/negative_03_scalar_neg1_cyl.step",
+  "structure": {
+   "bytes": 7366,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 2,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 2,
+   "products": 3,
+   "solids": 1
+  },
+  "sub": "link_scalar_neg1_cyl",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 2,
+  "volume": 1021.0176124165473
+ },
+ "negative_04_vec_negx_box": {
+  "area": 509.99999999964905,
+  "bbox": [
+   -15.695874581729434,
+   -13.843527683452674,
+   -21.113449503875074,
+   -0.775571937604358,
+   0.9848490981053002,
+   -9.45018459858286
+  ],
+  "category": "negative",
+  "center": [
+   -8.2357232596662,
+   -6.429339292675467,
+   -15.281817051230615
+  ],
+  "edges": 12,
+  "faces": 6,
+  "inertia": [
+   12029.106379959703,
+   10161.45522928088,
+   12333.438390707059,
+   -2724.000090250831,
+   -303.51319482023973,
+   614.4661431264358
+  ],
+  "solids": 1,
+  "spec": {
+   "copies": 1,
+   "kind": "box",
+   "vector": [
+    -1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/negative_04_vec_negx_box.step",
+  "structure": {
+   "bytes": 11915,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 2,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 2,
+   "products": 3,
+   "solids": 1
+  },
+  "sub": "link_vec_negx_box",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 8,
+  "volume": 755.9999999992724
+ },
+ "negative_05_vec_negy_box": {
+  "area": 509.99999999999534,
+  "bbox": [
+   -8.496712779506266,
+   6.292252690025542,
+   -8.919856499390367,
+   7.105973156756037,
+   22.745706043262736,
+   4.041314530026689
+  ],
+  "category": "negative",
+  "center": [
+   -0.6953698113752536,
+   14.51897936664351,
+   -2.4392709846815293
+  ],
+  "edges": 12,
+  "faces": 6,
+  "inertia": [
+   11498.959108904775,
+   10351.571438415958,
+   12673.469452677891,
+   1134.0122972219979,
+   -1627.5518490058766,
+   1997.5320242990965
+  ],
+  "solids": 1,
+  "spec": {
+   "copies": 1,
+   "kind": "box",
+   "vector": [
+    1.0,
+    -1.0,
+    1.0
+   ]
+  },
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/negative_05_vec_negy_box.step",
+  "structure": {
+   "bytes": 11872,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 2,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 2,
+   "products": 3,
+   "solids": 1
+  },
+  "sub": "link_vec_negy_box",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 8,
+  "volume": 755.9999999999933
+ },
+ "negative_06_vec_negz_box": {
+  "area": 509.9999999999708,
+  "bbox": [
+   3.729933158494545,
+   -3.7974210595312075,
+   2.004505357448515,
+   18.28233004871732,
+   10.380484122192083,
+   12.467143384313683
+  ],
+  "category": "negative",
+  "center": [
+   11.006131603606349,
+   3.291531531329384,
+   7.235824370879303
+  ],
+  "edges": 12,
+  "faces": 6,
+  "inertia": [
+   8625.737276152371,
+   11976.963824912353,
+   13921.298898931236,
+   -1230.793741223467,
+   208.1897836326525,
+   734.1813492501884
+  ],
+  "solids": 1,
+  "spec": {
+   "copies": 1,
+   "kind": "box",
+   "vector": [
+    1.0,
+    1.0,
+    -1.0
+   ]
+  },
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/negative_06_vec_negz_box.step",
+  "structure": {
+   "bytes": 12058,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 2,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 2,
+   "products": 3,
+   "solids": 1
+  },
+  "sub": "link_vec_negz_box",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 8,
+  "volume": 755.9999999999304
+ },
+ "negative_07_vec_negall_box": {
+  "area": 509.99999999979906,
+  "bbox": [
+   -11.601466359175182,
+   -12.702258540587863,
+   10.836234948322511,
+   4.42765188768823,
+   -1.8348324210153766,
+   24.023696947060667
+  ],
+  "category": "negative",
+  "center": [
+   -3.586907235742277,
+   -7.268545480803391,
+   17.42996594769018
+  ],
+  "edges": 12,
+  "faces": 6,
+  "inertia": [
+   9292.8932155355,
+   13753.70930946173,
+   11477.397474968224,
+   1434.1014660490255,
+   1438.4170524325527,
+   -414.4803088798981
+  ],
+  "solids": 1,
+  "spec": {
+   "copies": 1,
+   "kind": "box",
+   "vector": [
+    -1.0,
+    -1.0,
+    -1.0
+   ]
+  },
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/negative_07_vec_negall_box.step",
+  "structure": {
+   "bytes": 11882,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 2,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 2,
+   "products": 3,
+   "solids": 1
+  },
+  "sub": "link_vec_negall_box",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 8,
+  "volume": 755.9999999996147
+ },
+ "negative_08_vec_neg_scale_box": {
+  "area": 1041.7500000000068,
+  "bbox": [
+   -2.7159692023612245,
+   -26.767642046889364,
+   -15.056156822189038,
+   22.55414345038587,
+   -8.959744285635358,
+   0.04072721287254083
+  ],
+  "category": "negative",
+  "center": [
+   9.919087124012037,
+   -17.863693166262394,
+   -7.507714804658496
+  ],
+  "edges": 12,
+  "faces": 6,
+  "inertia": [
+   33148.23671303317,
+   90205.69705412281,
+   99423.9099828499,
+   -10876.466305233043,
+   11458.469642268174,
+   -8257.400559247719
+  ],
+  "solids": 1,
+  "spec": {
+   "copies": 1,
+   "kind": "box",
+   "vector": [
+    -2.0,
+    1.5,
+    0.75
+   ]
+  },
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/negative_08_vec_neg_scale_box.step",
+  "structure": {
+   "bytes": 13957,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 2,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 2,
+   "products": 3,
+   "solids": 1
+  },
+  "sub": "link_vec_neg_scale_box",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 8,
+  "volume": 1701.000000000034
+ },
+ "negative_09_vec_half_negx_box": {
+  "area": 317.99999999999164,
+  "bbox": [
+   -7.493243619833842,
+   -3.578572890192495,
+   6.253196313608992,
+   3.2249492799902346,
+   7.883419453678292,
+   12.753806851541126
+  ],
+  "category": "negative",
+  "center": [
+   -2.1341471699217447,
+   2.1524232817429603,
+   9.503501582575101
+  ],
+  "edges": 12,
+  "faces": 6,
+  "inertia": [
+   3458.049016361929,
+   2906.5711154392557,
+   4093.3798681980843,
+   422.6721599696166,
+   -14.65738076310754,
+   -24.402035871073167
+  ],
+  "solids": 1,
+  "spec": {
+   "copies": 1,
+   "kind": "box",
+   "vector": [
+    -0.5,
+    1.0,
+    1.0
+   ]
+  },
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/negative_09_vec_half_negx_box.step",
+  "structure": {
+   "bytes": 13883,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 2,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 2,
+   "products": 3,
+   "solids": 1
+  },
+  "sub": "link_vec_half_negx_box",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 8,
+  "volume": 377.99999999998704
+ },
+ "negative_10_three_links_box": {
+  "area": 1529.9999999998506,
+  "bbox": [
+   -7.2762239688014105,
+   -107.00856811664192,
+   0.0851586505120121,
+   66.74239350919352,
+   17.49918065157273,
+   16.624296135933534
+  ],
+  "category": "negative",
+  "center": [
+   32.71993150921156,
+   -51.141898098959665,
+   7.375067639932593
+  ],
+  "edges": 36,
+  "faces": 18,
+  "inertia": [
+   4851830.133993168,
+   1430873.7149393754,
+   6241110.807560839,
+   2590190.471676657,
+   -37835.97246619171,
+   68781.44570878777
+  ],
+  "solids": 3,
+  "spec": {
+   "copies": 3,
+   "kind": "box",
+   "vector": [
+    -1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/negative_10_three_links_box.step",
+  "structure": {
+   "bytes": 29662,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 4,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 4,
+   "products": 5,
+   "solids": 3
+  },
+  "sub": "link_three_links_box",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 24,
+  "volume": 2268.0000000009854
+ },
+ "negative_11_nested1_levels2": {
+  "area": 509.99999999987676,
+  "bbox": [
+   -19.618505916484303,
+   -1.7720433595656155,
+   -7.520391378047411,
+   -7.758322970026043,
+   14.350234017122904,
+   8.677234197197535
+  ],
+  "category": "negative",
+  "center": [
+   -13.688414443251064,
+   6.289095328780542,
+   0.5784214095759992
+  ],
+  "edges": 12,
+  "faces": 6,
+  "inertia": [
+   13003.822795564693,
+   10699.197735265407,
+   10820.979469147955,
+   -1651.0205132128394,
+   1704.163622574235,
+   1400.3722854763973
+  ],
+  "solids": 1,
+  "spec": {
+   "copies": 1,
+   "kind": "box",
+   "levels": 2,
+   "vector": [
+    -1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/negative_11_nested1_levels2.step",
+  "structure": {
+   "bytes": 13536,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 3,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 3,
+   "products": 4,
+   "solids": 1
+  },
+  "sub": "link_nested1_levels2",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 8,
+  "volume": 755.999999999737
+ },
+ "negative_12_nested2_levels3": {
+  "area": 565.4866776457899,
+  "bbox": [
+   -7.239626409552153,
+   -8.73298430643051,
+   -20.384489369862564,
+   6.748927768802491,
+   7.668151569675225,
+   -5.2926945747654734
+  ],
+  "category": "negative",
+  "center": [
+   -0.2453493203750532,
+   -0.5324163683752721,
+   -12.838591972313203
+  ],
+  "edges": 3,
+  "faces": 3,
+  "inertia": [
+   19737.30139403655,
+   15711.284084639396,
+   18835.51758139846,
+   -2273.2165099320846,
+   1403.6394837404405,
+   3117.8497604465556
+  ],
+  "solids": 1,
+  "spec": {
+   "copies": 1,
+   "kind": "cylinder",
+   "levels": 3,
+   "scale": -1.0
+  },
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/negative_12_nested2_levels3.step",
+  "structure": {
+   "bytes": 10627,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 4,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 4,
+   "products": 5,
+   "solids": 1
+  },
+  "sub": "link_nested2_levels3",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 2,
+  "volume": 1021.0176124158792
+ },
+ "negative_13_nested3_levels2_two": {
+  "area": 1357.1680263506382,
+  "bbox": [
+   -1.931412091214093,
+   -4.266057446806585,
+   2.3201549862657447,
+   70.99608153539288,
+   16.47258700846792,
+   22.713593013353265
+  ],
+  "category": "negative",
+  "center": [
+   34.81112230086983,
+   6.2160933800491005,
+   10.673649124941551
+  ],
+  "edges": 6,
+  "faces": 6,
+  "inertia": [
+   77865.94590196881,
+   2037914.2550869975,
+   2025050.300991448,
+   125398.7772112563,
+   -204709.54126087014,
+   12978.331270835955
+  ],
+  "solids": 2,
+  "spec": {
+   "copies": 2,
+   "kind": "cone",
+   "levels": 2,
+   "scale": -1.0
+  },
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/negative_13_nested3_levels2_two.step",
+  "structure": {
+   "bytes": 13204,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 4,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 4,
+   "products": 5,
+   "solids": 2
+  },
+  "sub": "link_nested3_levels2_two",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 4,
+  "volume": 2437.8758991838004
+ },
+ "negative_14_nested4_levels2_torus": {
+  "area": 1184.3525281307232,
+  "bbox": [
+   -25.567330482875253,
+   1.0575434098668144,
+   -13.130265878785346,
+   0.11477349257125508,
+   22.6653580494579,
+   5.870154291040509
+  ],
+  "category": "negative",
+  "center": [
+   -12.726278495151998,
+   11.861450729662357,
+   -3.6300557938724185
+  ],
+  "edges": 2,
+  "faces": 1,
+  "inertia": [
+   101683.76112917096,
+   134331.12346467946,
+   151268.392104896,
+   10085.527280605984,
+   -12256.919523973365,
+   -43157.30374320386
+  ],
+  "solids": 1,
+  "spec": {
+   "copies": 1,
+   "kind": "torus",
+   "levels": 2,
+   "vector": [
+    1.0,
+    1.0,
+    -1.0
+   ]
+  },
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/negative_14_nested4_levels2_torus.step",
+  "structure": {
+   "bytes": 7734,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 3,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 3,
+   "products": 4,
+   "solids": 1
+  },
+  "sub": "link_nested4_levels2_torus",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 1,
+  "volume": 1776.5287921960842
+ },
+ "negative_15_nested5_levels3_multi": {
+  "area": 3448.3865359469164,
+  "bbox": [
+   -30.208050453706356,
+   -77.57221645562709,
+   -5.193578076098202,
+   18.194895116758072,
+   13.31122451697624,
+   32.927911988167715
+  ],
+  "category": "negative",
+  "center": [
+   -3.775272415511731,
+   -40.89576609913165,
+   15.288234918373153
+  ],
+  "edges": 15,
+  "faces": 9,
+  "inertia": [
+   10869031.731105335,
+   1859550.2025604385,
+   11689706.094065616,
+   3240669.903483649,
+   -426022.7303604224,
+   1422157.1240316867
+  ],
+  "solids": 2,
+  "spec": {
+   "copies": 1,
+   "levels": 3,
+   "multi": true,
+   "scale": -1.5
+  },
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/negative_15_nested5_levels3_multi.step",
+  "structure": {
+   "bytes": 20909,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 6,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 6,
+   "products": 7,
+   "solids": 2
+  },
+  "sub": "link_nested5_levels3_multi",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 10,
+  "volume": 10078.29157180542
+ },
+ "negative_16_nested6_levels2_multi": {
+  "area": 1712.3447319034815,
+  "bbox": [
+   -25.66503417588022,
+   -69.28290897149104,
+   -14.067123302575089,
+   15.758487884688996,
+   42.03450374844525,
+   34.76129817757734
+  ],
+  "category": "negative",
+  "center": [
+   -5.277649900121231,
+   -10.177568895295783,
+   7.059103542089962
+  ],
+  "edges": 30,
+  "faces": 18,
+  "inertia": [
+   3513184.846590366,
+   849954.4202311058,
+   3253315.472571306,
+   15461.358351335803,
+   277821.749157274,
+   -877074.6234899582
+  ],
+  "solids": 4,
+  "spec": {
+   "copies": 2,
+   "levels": 2,
+   "multi": true,
+   "scale": -1.0
+  },
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/negative_16_nested6_levels2_multi.step",
+  "structure": {
+   "bytes": 33781,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 8,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 8,
+   "products": 9,
+   "solids": 4
+  },
+  "sub": "link_nested6_levels2_multi",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 20,
+  "volume": 2413.9381570216215
+ },
+ "negative_17_nested7_levels3_vec_two": {
+  "area": 1365.1199999999126,
+  "bbox": [
+   -49.926780111124906,
+   -14.415251448842872,
+   0.533939346457918,
+   5.231411321096723,
+   46.55671695170532,
+   36.239167228412136
+  ],
+  "category": "negative",
+  "center": [
+   -22.055109424340582,
+   18.045146119364013,
+   19.50926474781694
+  ],
+  "edges": 24,
+  "faces": 12,
+  "inertia": [
+   1302301.9686291642,
+   955804.6438067292,
+   1881470.911118925,
+   889474.923118138,
+   -342653.5735949932,
+   416522.7767560547
+  ],
+  "solids": 2,
+  "spec": {
+   "copies": 2,
+   "kind": "box",
+   "levels": 3,
+   "vector": [
+    -1.5,
+    0.8,
+    1.2
+   ]
+  },
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/negative_17_nested7_levels3_vec_two.step",
+  "structure": {
+   "bytes": 28172,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 5,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 5,
+   "products": 6,
+   "solids": 2
+  },
+  "sub": "link_nested7_levels3_vec_two",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 16,
+  "volume": 2177.2799999998056
+ },
+ "negative_18_nested8_levels1_two_vec": {
+  "area": 635.9999999999848,
+  "bbox": [
+   -9.454367671119638,
+   -9.791409915442456,
+   -3.23812363036572,
+   8.76389171276337,
+   7.739645456914608,
+   71.32493138967395
+  ],
+  "category": "negative",
+  "center": [
+   -0.3180434467510342,
+   -0.6869963630824614,
+   33.815622493624495
+  ],
+  "edges": 24,
+  "faces": 12,
+  "inertia": [
+   771510.6127029906,
+   771036.013898646,
+   26419.811210448213,
+   9377.128553947578,
+   77777.66464337528,
+   -89422.84370081444
+  ],
+  "solids": 2,
+  "spec": {
+   "copies": 2,
+   "kind": "box",
+   "vector": [
+    -0.5,
+    1.0,
+    1.0
+   ]
+  },
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/negative_18_nested8_levels1_two_vec.step",
+  "structure": {
+   "bytes": 24835,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 3,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 3,
+   "products": 4,
+   "solids": 2
+  },
+  "sub": "link_nested8_levels1_two_vec",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 16,
+  "volume": 755.9999999999766
+ },
+ "negative_19_mirror_shape": {
+  "area": 573.999999999907,
+  "bbox": [
+   -6.204035270952607,
+   -10.940682142876224,
+   -9.072674829761525,
+   7.433544524026546,
+   5.667392354030263,
+   7.449460467356
+  ],
+  "category": "negative",
+  "center": [
+   0.6147546265365827,
+   -2.6366448944236853,
+   -0.8116071812028075
+  ],
+  "edges": 12,
+  "faces": 6,
+  "inertia": [
+   18325.355121749337,
+   12574.432239058891,
+   17022.2126391813,
+   1892.386377525021,
+   -58.71526592641612,
+   -4428.174822916787
+  ],
+  "solids": 1,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/negative_19_mirror_shape.step",
+  "structure": {
+   "bytes": 8708,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 0,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 0,
+   "products": 1,
+   "solids": 1
+  },
+  "sub": "shape_mirror",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 8,
+  "volume": 881.9999999998572
+ },
+ "negative_20_mirror_shape": {
+  "area": 573.9999999998779,
+  "bbox": [
+   -9.253026725346727,
+   -13.272278613870368,
+   0.500745437443,
+   1.133909409709,
+   1.581015735355,
+   7.548379300515993
+  ],
+  "category": "negative",
+  "center": [
+   -4.0595586578174085,
+   -5.845631439257909,
+   4.02456236897927
+  ],
+  "edges": 12,
+  "faces": 6,
+  "inertia": [
+   17920.776939285075,
+   9641.782083387985,
+   20359.44097730729,
+   -851.807441429668,
+   6.909778412560627,
+   22.687166335312213
+  ],
+  "solids": 1,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/negative_20_mirror_shape.step",
+  "structure": {
+   "bytes": 8912,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 0,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 0,
+   "products": 1,
+   "solids": 1
+  },
+  "sub": "shape_mirror",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 8,
+  "volume": 881.9999999998289
+ },
+ "negative_21_mirror_shape": {
+  "area": 573.9999999999363,
+  "bbox": [
+   -11.631728270105798,
+   0.897711672453,
+   -6.230898852729,
+   4.606772995201972,
+   11.126644897782413,
+   7.326596047093066
+  ],
+  "category": "negative",
+  "center": [
+   -3.5124776374509508,
+   6.012178285117533,
+   0.547848597183457
+  ],
+  "edges": 12,
+  "faces": 6,
+  "inertia": [
+   12642.527380062176,
+   17956.432807654994,
+   17323.03981227568,
+   533.0356488767757,
+   -4839.349342331716,
+   397.3520544818484
+  ],
+  "solids": 1,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/negative_21_mirror_shape.step",
+  "structure": {
+   "bytes": 8847,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 0,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 0,
+   "products": 1,
+   "solids": 1
+  },
+  "sub": "shape_mirror",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 8,
+  "volume": 881.99999999991
+ },
+ "negative_22_mirror_2solid": {
+  "area": 1679.3273519984539,
+  "bbox": [
+   -1.288130462850271,
+   -8.14892366020461,
+   -10.88021842106492,
+   59.74441418625373,
+   15.66267927837798,
+   6.736615354792439
+  ],
+  "category": "negative",
+  "center": [
+   33.60802501567236,
+   3.900772882168758,
+   -2.5279587648984454
+  ],
+  "edges": 27,
+  "faces": 13,
+  "inertia": [
+   82716.65821022977,
+   1176760.187897794,
+   1214732.22217015,
+   152940.5978593256,
+   17832.912527367105,
+   -5491.597541202234
+  ],
+  "solids": 2,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/negative_22_mirror_2solid.step",
+  "structure": {
+   "bytes": 21623,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 2,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 2,
+   "products": 3,
+   "solids": 2
+  },
+  "sub": "shape_mirror",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 18,
+  "volume": 2341.752039526083
+ },
+ "negative_23_mirror_2solid": {
+  "area": 1679.327351998473,
+  "bbox": [
+   -14.377413129904376,
+   -14.015314300024821,
+   -12.13924956680018,
+   73.99273100299527,
+   10.893655461537277,
+   7.306105873921886
+  ],
+  "category": "negative",
+  "center": [
+   38.97357739032806,
+   -2.1135076424657537,
+   -2.5159090361827667
+  ],
+  "edges": 27,
+  "faces": 13,
+  "inertia": [
+   116667.59494455652,
+   2861741.365405723,
+   2897902.950528818,
+   -321147.0652184306,
+   -7850.177021366566,
+   939.336802643225
+  ],
+  "solids": 2,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/negative_23_mirror_2solid.step",
+  "structure": {
+   "bytes": 21437,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 2,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 2,
+   "products": 3,
+   "solids": 2
+  },
+  "sub": "shape_mirror",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 18,
+  "volume": 2341.752039526524
+ },
+ "negative_24_mirror_2solid": {
+  "area": 1679.3273519984755,
+  "bbox": [
+   -0.79002995961273,
+   -7.56752557737695,
+   -8.949180841281537,
+   60.29239099546017,
+   10.983584778449986,
+   11.431079423437149
+  ],
+  "category": "negative",
+  "center": [
+   36.45173216795953,
+   2.2180378385232644,
+   0.1612917949665833
+  ],
+  "edges": 27,
+  "faces": 13,
+  "inertia": [
+   92814.3843568743,
+   1246660.608638956,
+   1243211.4684041492,
+   34066.011870744136,
+   -91118.55545643049,
+   6407.698708279029
+  ],
+  "solids": 2,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/negative_24_mirror_2solid.step",
+  "structure": {
+   "bytes": 21452,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 2,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 2,
+   "products": 3,
+   "solids": 2
+  },
+  "sub": "shape_mirror",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 18,
+  "volume": 2341.7520395259717
+ },
+ "negative_25_mirror_2solid": {
+  "area": 1679.3273519983468,
+  "bbox": [
+   -0.2785238258489938,
+   -12.031746387477597,
+   -16.116341317050953,
+   56.80430114288255,
+   10.145169463635774,
+   9.444459344855824
+  ],
+  "category": "negative",
+  "center": [
+   31.197113565200674,
+   -0.4003672258709234,
+   -2.8950894790839907
+  ],
+  "edges": 27,
+  "faces": 13,
+  "inertia": [
+   156096.42250629998,
+   1101085.4606257153,
+   1078196.19415533,
+   197397.37405461742,
+   -200359.63622524758,
+   44847.27613124555
+  ],
+  "solids": 2,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/negative_25_mirror_2solid.step",
+  "structure": {
+   "bytes": 21517,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 2,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 2,
+   "products": 3,
+   "solids": 2
+  },
+  "sub": "shape_mirror",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 18,
+  "volume": 2341.752039525516
+ },
+ "nested_01": {
+  "area": 1641.8913079386386,
+  "bbox": [
+   -18.37061785917958,
+   -13.337818175565676,
+   -4.666839646601123,
+   16.254831077165637,
+   11.38706947383131,
+   59.16397087473634
+  ],
+  "category": "nested",
+  "center": [
+   -1.6290948182743592,
+   -0.5913858372090124,
+   29.620799820800325
+  ],
+  "edges": 15,
+  "faces": 9,
+  "inertia": [
+   1993284.5793084064,
+   2207796.131083385,
+   368533.619112738,
+   -96263.85898161575,
+   677911.6101684263,
+   277658.6782630777
+  ],
+  "solids": 2,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/nested_01.step",
+  "structure": {
+   "bytes": 14259,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 3,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 3,
+   "products": 4,
+   "solids": 2
+  },
+  "sub": "levels3_2solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 10,
+  "volume": 3347.8142327620767
+ },
+ "nested_02": {
+  "area": 2014.8692284828012,
+  "bbox": [
+   0.0,
+   -7.950875548607366,
+   -91.55732416610363,
+   44.536971560663886,
+   72.96929829816719,
+   15.60538580925228
+  ],
+  "category": "nested",
+  "center": [
+   19.851637151674804,
+   25.76307754107479,
+   -18.58191447815003
+  ],
+  "edges": 27,
+  "faces": 15,
+  "inertia": [
+   7797447.922916649,
+   5442277.537661024,
+   3267465.4339613765,
+   -854815.9262627386,
+   444634.60719077534,
+   3035860.6572796293
+  ],
+  "solids": 3,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/nested_02.step",
+  "structure": {
+   "bytes": 23279,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 5,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 5,
+   "products": 6,
+   "solids": 3
+  },
+  "sub": "levels3_3solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 18,
+  "volume": 3451.9710155688863
+ },
+ "nested_03": {
+  "area": 2017.858624856157,
+  "bbox": [
+   -2.2983138264610683,
+   -20.783050366604673,
+   -20.187858984534422,
+   145.06615879909577,
+   13.760348003939287,
+   18.957715219318988
+  ],
+  "category": "nested",
+  "center": [
+   84.41212480892945,
+   1.3364887798361722,
+   4.953898783168607
+  ],
+  "edges": 21,
+  "faces": 15,
+  "inertia": [
+   388325.1830999576,
+   6570172.390043281,
+   6560474.602211228,
+   -325398.859808987,
+   -344613.79826070816,
+   -166686.81581536354
+  ],
+  "solids": 4,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/nested_03.step",
+  "structure": {
+   "bytes": 23471,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 6,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 6,
+   "products": 7,
+   "solids": 4
+  },
+  "sub": "levels3_4solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 14,
+  "volume": 3180.131590627134
+ },
+ "nested_04": {
+  "area": 3645.8657864676134,
+  "bbox": [
+   -71.80735211065691,
+   -34.184591786728824,
+   -6.215553552775093,
+   146.11018051979127,
+   177.75347108602148,
+   82.99160515082978
+  ],
+  "category": "nested",
+  "center": [
+   4.8084874809654945,
+   18.163526001996804,
+   33.24870789329805
+  ],
+  "edges": 33,
+  "faces": 21,
+  "inertia": [
+   23244039.78730368,
+   34803078.25648359,
+   44822627.67923722,
+   -8735837.472453795,
+   10200626.220386539,
+   4248627.337817313
+  ],
+  "solids": 5,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/nested_04.step",
+  "structure": {
+   "bytes": 30800,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 7,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 7,
+   "products": 8,
+   "solids": 5
+  },
+  "sub": "levels3_5solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 22,
+  "volume": 7491.1391798745
+ },
+ "nested_05": {
+  "area": 2799.8492605005217,
+  "bbox": [
+   -10.964513221027556,
+   -15.292551120916983,
+   -29.95986999168432,
+   29.647014078858952,
+   35.41603228472418,
+   10.817818091062655
+  ],
+  "category": "nested",
+  "center": [
+   7.394456880406385,
+   10.095523616422767,
+   -8.726790378818096
+  ],
+  "edges": 14,
+  "faces": 7,
+  "inertia": [
+   1966976.7537605609,
+   1271939.97927331,
+   2004651.5899201222,
+   -714852.0267670788,
+   360310.7543916349,
+   651829.2275067114
+  ],
+  "solids": 2,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/nested_05.step",
+  "structure": {
+   "bytes": 13259,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 3,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 3,
+   "products": 4,
+   "solids": 2
+  },
+  "sub": "levels3_2solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 9,
+  "volume": 5905.721567439116
+ },
+ "nested_06": {
+  "area": 2222.37777165023,
+  "bbox": [
+   -10.014668899725756,
+   -47.60835948726753,
+   -7.183114717205621,
+   33.25250514243753,
+   11.095128851729168,
+   103.20694179666886
+  ],
+  "category": "nested",
+  "center": [
+   13.68597720403964,
+   -21.594416961006,
+   38.30354994865736
+  ],
+  "edges": 26,
+  "faces": 13,
+  "inertia": [
+   5913755.851742219,
+   5493476.570318716,
+   1330413.2460995256,
+   129631.80964798223,
+   -1393823.2706806215,
+   116772.67293190211
+  ],
+  "solids": 3,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/nested_06.step",
+  "structure": {
+   "bytes": 22266,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 5,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 5,
+   "products": 6,
+   "solids": 3
+  },
+  "sub": "levels3_3solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 17,
+  "volume": 3334.2912397967984
+ },
+ "nested_07": {
+  "area": 3628.574743297782,
+  "bbox": [
+   -4.693641908483035,
+   -9.556844994683221,
+   -8.928566143289679,
+   151.2534756379075,
+   74.06017745501285,
+   95.54901407009753
+  ],
+  "category": "nested",
+  "center": [
+   58.75518016585092,
+   12.714430947078014,
+   30.13768945467882
+  ],
+  "edges": 20,
+  "faces": 13,
+  "inertia": [
+   10274604.655616645,
+   29065066.18258602,
+   26635277.192093454,
+   3552264.8990531396,
+   7272297.778062775,
+   -4220587.543843936
+  ],
+  "solids": 4,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/nested_07.step",
+  "structure": {
+   "bytes": 22462,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 6,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 6,
+   "products": 7,
+   "solids": 4
+  },
+  "sub": "levels3_4solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 13,
+  "volume": 6517.580895944248
+ },
+ "nested_08": {
+  "area": 4558.803845126355,
+  "bbox": [
+   -3.058635522779594,
+   -73.6347759880298,
+   -92.45086527092026,
+   173.98645401542956,
+   35.83299979849249,
+   5.008282862332764
+  ],
+  "category": "nested",
+  "center": [
+   90.71067501789898,
+   6.7292859233047,
+   -39.69532370086689
+  ],
+  "edges": 31,
+  "faces": 17,
+  "inertia": [
+   16219476.203087838,
+   39581243.46512446,
+   38740095.63235524,
+   -8214669.143608067,
+   14187896.385171818,
+   3887207.0651249858
+  ],
+  "solids": 5,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/nested_08.step",
+  "structure": {
+   "bytes": 28837,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 7,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 7,
+   "products": 8,
+   "solids": 5
+  },
+  "sub": "levels3_5solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 20,
+  "volume": 8068.5016205693355
+ },
+ "nested_09": {
+  "area": 1207.7582081835737,
+  "bbox": [
+   -10.307780195018097,
+   -27.656954579501306,
+   -27.37929607289322,
+   51.51581712474398,
+   4.920302673340605,
+   5.492784770505833
+  ],
+  "category": "nested",
+  "center": [
+   18.514921536444145,
+   -10.673842623349145,
+   -11.001141746960705
+  ],
+  "edges": 6,
+  "faces": 6,
+  "inertia": [
+   354478.0616534808,
+   1331857.9565330443,
+   1319807.2791407066,
+   419211.5656336695,
+   426547.8528529748,
+   -161638.31363654666
+  ],
+  "solids": 2,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/nested_09.step",
+  "structure": {
+   "bytes": 10643,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 3,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 3,
+   "products": 4,
+   "solids": 2
+  },
+  "sub": "levels3_2solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 4,
+  "volume": 2168.806196531891
+ },
+ "nested_10": {
+  "area": 3528.690733511482,
+  "bbox": [
+   -1.5783748119802314,
+   -3.7637919057541547,
+   -5.244647448967755,
+   99.9037756217283,
+   32.440979364947246,
+   21.914429774857975
+  ],
+  "category": "nested",
+  "center": [
+   60.402734219320884,
+   16.10245287964038,
+   10.183104859975131
+  ],
+  "edges": 7,
+  "faces": 5,
+  "inertia": [
+   713705.7709971364,
+   6571896.47242203,
+   6858414.835862512,
+   -811168.595664803,
+   -26886.558828020497,
+   -128506.83539741741
+  ],
+  "solids": 3,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/nested_10.step",
+  "structure": {
+   "bytes": 14124,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 5,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 5,
+   "products": 6,
+   "solids": 3
+  },
+  "sub": "levels3_3solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 4,
+  "volume": 6720.418077841589
+ },
+ "nested_11": {
+  "area": 3750.223349967905,
+  "bbox": [
+   -5.970763682700519,
+   -102.11060830169221,
+   -43.7338679143094,
+   145.1528610851863,
+   62.3014753797975,
+   19.60195840829413
+  ],
+  "category": "nested",
+  "center": [
+   46.48317464436032,
+   -17.110065671001575,
+   -8.399839163114935
+  ],
+  "edges": 12,
+  "faces": 12,
+  "inertia": [
+   26884650.813836757,
+   27063801.733833984,
+   48206863.67619167,
+   -3145998.4034468844,
+   -883455.2988856735,
+   -7086652.721967379
+  ],
+  "solids": 4,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/nested_11.step",
+  "structure": {
+   "bytes": 19873,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 6,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 6,
+   "products": 7,
+   "solids": 4
+  },
+  "sub": "levels3_4solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 8,
+  "volume": 8411.701409001906
+ },
+ "nested_12": {
+  "area": 3957.384127667443,
+  "bbox": [
+   -8.083677016991686,
+   -77.8494398941435,
+   -0.9244867886609961,
+   186.62275225274732,
+   7.745131174817392,
+   71.65811374307117
+  ],
+  "category": "nested",
+  "center": [
+   79.64689679498235,
+   -28.410831619093337,
+   27.52323655444575
+  ],
+  "edges": 23,
+  "faces": 16,
+  "inertia": [
+   8258601.607965775,
+   22701102.262381036,
+   26371633.58884979,
+   1466155.7860798838,
+   -3950596.004771638,
+   1315846.6046802907
+  ],
+  "solids": 5,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/nested_12.step",
+  "structure": {
+   "bytes": 26313,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 7,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 7,
+   "products": 8,
+   "solids": 5
+  },
+  "sub": "levels3_5solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 15,
+  "volume": 7440.212793548925
+ },
+ "nested_13": {
+  "area": 1925.0113107666002,
+  "bbox": [
+   -7.329856642024995,
+   -13.016486356397193,
+   -31.405375848978238,
+   60.47754155847727,
+   16.509527200627627,
+   12.38618115337571
+  ],
+  "category": "nested",
+  "center": [
+   13.57111140135132,
+   2.4066151030484533,
+   -6.203026881045047
+  ],
+  "edges": 14,
+  "faces": 7,
+  "inertia": [
+   638283.4910940423,
+   2231216.6206451803,
+   1945533.0672591839,
+   -271359.07025444345,
+   734727.0809252711,
+   119227.57610542138
+  ],
+  "solids": 2,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/nested_13.step",
+  "structure": {
+   "bytes": 13248,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 3,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 3,
+   "products": 4,
+   "solids": 2
+  },
+  "sub": "levels4_2solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 9,
+  "volume": 3292.687912997202
+ },
+ "nested_14": {
+  "area": 1711.0386333458969,
+  "bbox": [
+   -6.5358468658038795,
+   -56.69341785828472,
+   -3.1453275522782143,
+   60.05332171923014,
+   15.320389291514571,
+   55.780572314470355
+  ],
+  "category": "nested",
+  "center": [
+   33.29866297766356,
+   -8.775465863514544,
+   19.268603344683374
+  ],
+  "edges": 8,
+  "faces": 7,
+  "inertia": [
+   1944098.9362821907,
+   2115410.3981635924,
+   2588789.2466693404,
+   554628.098107461,
+   -685504.3983762416,
+   838139.3821563123
+  ],
+  "solids": 3,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/nested_14.step",
+  "structure": {
+   "bytes": 15109,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 5,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 5,
+   "products": 6,
+   "solids": 3
+  },
+  "sub": "levels4_3solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 5,
+  "volume": 2232.6708098442355
+ },
+ "nested_15": {
+  "area": 2633.0880803771024,
+  "bbox": [
+   -24.793773727843426,
+   -59.13866255186861,
+   -121.91340556013876,
+   39.52680122421705,
+   7.943819678640933,
+   16.41904980175897
+  ],
+  "category": "nested",
+  "center": [
+   -2.769702225846686,
+   -32.97841684068483,
+   -37.83553928489043
+  ],
+  "edges": 39,
+  "faces": 21,
+  "inertia": [
+   9292446.514531996,
+   8223559.121555957,
+   4138887.77242134,
+   -1417947.7833575115,
+   -1871158.4675411507,
+   -3519351.808126542
+  ],
+  "solids": 4,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/nested_15.step",
+  "structure": {
+   "bytes": 32276,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 7,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 7,
+   "products": 8,
+   "solids": 4
+  },
+  "sub": "levels4_4solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 26,
+  "volume": 4954.520315764668
+ },
+ "nested_16": {
+  "area": 3617.895077746526,
+  "bbox": [
+   -22.574776630415794,
+   -77.06502999228351,
+   -9.788074767257847,
+   185.85826795154125,
+   115.76592737802733,
+   71.14627543353774
+  ],
+  "category": "nested",
+  "center": [
+   26.700463453164982,
+   23.893112951035835,
+   32.25767047917831
+  ],
+  "edges": 23,
+  "faces": 16,
+  "inertia": [
+   27051787.288445495,
+   22015043.315800305,
+   39503562.617807396,
+   -581615.5374785908,
+   2933023.946691558,
+   -4914466.933174109
+  ],
+  "solids": 5,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/nested_16.step",
+  "structure": {
+   "bytes": 27946,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 8,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 8,
+   "products": 9,
+   "solids": 5
+  },
+  "sub": "levels4_5solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 15,
+  "volume": 6074.125476849638
+ },
+ "nested_17": {
+  "area": 2450.4134262942507,
+  "bbox": [
+   -26.760720654611067,
+   -8.547652165301859,
+   -36.03532397721778,
+   17.584192152020016,
+   43.48215375666373,
+   16.955418130726656
+  ],
+  "category": "nested",
+  "center": [
+   -4.299871349358941,
+   15.29006669816663,
+   -8.500746923398543
+  ],
+  "edges": 5,
+  "faces": 4,
+  "inertia": [
+   2958607.0696439883,
+   2241786.840388741,
+   2373726.4774531256,
+   966690.823905174,
+   -926439.6568656762,
+   1322136.3206997088
+  ],
+  "solids": 2,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/nested_17.step",
+  "structure": {
+   "bytes": 9641,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 3,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 3,
+   "products": 4,
+   "solids": 2
+  },
+  "sub": "levels4_2solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 3,
+  "volume": 5432.230930252848
+ },
+ "nested_18": {
+  "area": 2207.6059937388545,
+  "bbox": [
+   -75.09822799511369,
+   -58.228443408452954,
+   -61.5622050248927,
+   2.0246288912886805,
+   8.41003829954648,
+   12.678729646316317
+  ],
+  "category": "nested",
+  "center": [
+   -47.27184529814872,
+   -31.385488193218343,
+   -26.038071627338816
+  ],
+  "edges": 17,
+  "faces": 10,
+  "inertia": [
+   3304450.9965609736,
+   3848282.83040293,
+   2988046.751976066,
+   -1439405.371102416,
+   -1548472.4319035006,
+   -1283687.8825570121
+  ],
+  "solids": 3,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/nested_18.step",
+  "structure": {
+   "bytes": 18687,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 5,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 5,
+   "products": 6,
+   "solids": 3
+  },
+  "sub": "levels4_3solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 11,
+  "volume": 3186.4734062754965
+ },
+ "nested_19": {
+  "area": 2989.105784846188,
+  "bbox": [
+   -21.76399429456097,
+   -22.1589797430877,
+   -110.20774778154924,
+   86.44320721431343,
+   33.42545304527302,
+   14.270265614770558
+  ],
+  "category": "nested",
+  "center": [
+   35.347708858458795,
+   -0.9734981645281077,
+   -42.08755075194721
+  ],
+  "edges": 11,
+  "faces": 10,
+  "inertia": [
+   10184045.373180754,
+   17421865.956693433,
+   9238382.184011042,
+   2012823.996645103,
+   6962738.054604126,
+   -1358562.5092368275
+  ],
+  "solids": 4,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/nested_19.step",
+  "structure": {
+   "bytes": 20502,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 7,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 7,
+   "products": 8,
+   "solids": 4
+  },
+  "sub": "levels4_4solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 7,
+  "volume": 5220.230151307248
+ },
+ "nested_20": {
+  "area": 4703.143683709046,
+  "bbox": [
+   -19.671797514823034,
+   -36.04670927325014,
+   -94.07733713953795,
+   188.83835483252253,
+   46.303740371240416,
+   79.48280825755853
+  ],
+  "category": "nested",
+  "center": [
+   61.89732247806772,
+   -3.1294144596029736,
+   4.9654138557523435
+  ],
+  "edges": 12,
+  "faces": 9,
+  "inertia": [
+   21001557.33898562,
+   60538694.42360402,
+   45618162.16375824,
+   -2249198.001997086,
+   12881355.514283381,
+   -2899703.650503587
+  ],
+  "solids": 5,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/nested_20.step",
+  "structure": {
+   "bytes": 22441,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 8,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 8,
+   "products": 9,
+   "solids": 5
+  },
+  "sub": "levels4_5solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 7,
+  "volume": 7674.290895865719
+ },
+ "nested_21": {
+  "area": 1918.9521594192665,
+  "bbox": [
+   -13.457476313944017,
+   -21.53138583217597,
+   -13.757498383054136,
+   13.457476313944017,
+   9.356854759488193,
+   59.72381223645124
+  ],
+  "category": "nested",
+  "center": [
+   -1.6827835257362815,
+   -4.622897873771874,
+   16.803120728945483
+  ],
+  "edges": 5,
+  "faces": 4,
+  "inertia": [
+   2427411.1903571826,
+   2393513.7546177804,
+   329010.5636418714,
+   -73607.49658281154,
+   178839.89154003456,
+   566176.1210722281
+  ],
+  "solids": 2,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/nested_21.step",
+  "structure": {
+   "bytes": 9696,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 3,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 3,
+   "products": 4,
+   "solids": 2
+  },
+  "sub": "levels4_2solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 3,
+  "volume": 3154.261090278992
+ },
+ "nested_22": {
+  "area": 2546.8272651743177,
+  "bbox": [
+   -72.97243519009712,
+   -17.328687509985464,
+   -56.26006498551501,
+   55.639796237386896,
+   9.244740796934483,
+   14.479421215120329
+  ],
+  "category": "nested",
+  "center": [
+   -10.053958924779877,
+   -2.96722349155561,
+   -13.498839632799937
+  ],
+  "edges": 8,
+  "faces": 7,
+  "inertia": [
+   2763650.8925088686,
+   10338816.698491517,
+   7827256.973993501,
+   452657.47546264867,
+   -3730749.793131373,
+   286302.0147875909
+  ],
+  "solids": 3,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/nested_22.step",
+  "structure": {
+   "bytes": 15179,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 5,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 5,
+   "products": 6,
+   "solids": 3
+  },
+  "sub": "levels4_3solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 5,
+  "volume": 4318.184398847697
+ },
+ "nested_23": {
+  "area": 4364.350232166235,
+  "bbox": [
+   -10.119201020474732,
+   -9.147131088310427,
+   -18.934486930942736,
+   68.84599714301251,
+   134.8367025024082,
+   18.032700117811594
+  ],
+  "category": "nested",
+  "center": [
+   32.37463079356708,
+   74.94946767977466,
+   0.9177321025590264
+  ],
+  "edges": 9,
+  "faces": 6,
+  "inertia": [
+   11488957.48549582,
+   3713869.6396905445,
+   14204006.118317898,
+   -5676007.942265259,
+   620079.9808119641,
+   833719.5051111294
+  ],
+  "solids": 4,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/nested_23.step",
+  "structure": {
+   "bytes": 18652,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 7,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 7,
+   "products": 8,
+   "solids": 4
+  },
+  "sub": "levels4_4solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 5,
+  "volume": 6972.348911309873
+ },
+ "nested_24": {
+  "area": 5278.3009417129215,
+  "bbox": [
+   -10.52086149416312,
+   -14.403999505762794,
+   -57.87087271042407,
+   194.79317965956028,
+   152.1143709205756,
+   67.94402488283342
+  ],
+  "category": "nested",
+  "center": [
+   72.1229140202575,
+   27.68432410531244,
+   2.904756820042101
+  ],
+  "edges": 13,
+  "faces": 11,
+  "inertia": [
+   36626912.72513001,
+   68453130.24181959,
+   80440367.2321204,
+   8529339.46767371,
+   -2007192.0163523224,
+   -8901939.359679606
+  ],
+  "solids": 5,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/nested_24.step",
+  "structure": {
+   "bytes": 23343,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 8,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 8,
+   "products": 9,
+   "solids": 5
+  },
+  "sub": "levels4_5solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 8,
+  "volume": 9795.794332835896
+ },
+ "nested_25": {
+  "area": 1530.735477922719,
+  "bbox": [
+   0.0,
+   -17.46615150855858,
+   -0.8538363110155478,
+   68.10356701011047,
+   11.259257306010676,
+   20.10770331975489
+  ],
+  "category": "nested",
+  "center": [
+   33.42920099340899,
+   -0.23652521138172164,
+   9.320537035087439
+  ],
+  "edges": 14,
+  "faces": 7,
+  "inertia": [
+   165355.5942986546,
+   1158406.2610210227,
+   1220978.929956594,
+   191519.39232099807,
+   -173066.70837786375,
+   63555.57999637463
+  ],
+  "solids": 2,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/nested_25.step",
+  "structure": {
+   "bytes": 13243,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 3,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 3,
+   "products": 4,
+   "solids": 2
+  },
+  "sub": "levels4_2solid",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 9,
+  "volume": 1827.057793776997
+ },
+ "nested_26": {
+  "area": 1838.0036268121096,
+  "bbox": [
+   -15.636385512950778,
+   -109.33947198799937,
+   -11.750617409305129,
+   79.92093858437083,
+   11.295110123415371,
+   39.26162094066512
+  ],
+  "category": "nested",
+  "center": [
+   38.03462339630202,
+   -50.057195241501795,
+   17.89106378502491
+  ],
+  "edges": 18,
+  "faces": 12,
+  "inertia": [
+   6627141.250216356,
+   4124523.7979304036,
+   9141357.769721799,
+   4309324.726599547,
+   -1594050.02727422,
+   2064388.1132102024
+  ],
+  "solids": 3,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/nested_26.step",
+  "structure": {
+   "bytes": 18194,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 6,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 6,
+   "products": 6,
+   "solids": 2
+  },
+  "sub": "levels3_shared",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 12,
+  "volume": 3102.590690499864
+ },
+ "nested_27": {
+  "area": 2465.402198039053,
+  "bbox": [
+   -23.058152057109826,
+   -23.533759595032762,
+   -123.990107464479,
+   21.4546944672668,
+   12.030961015389831,
+   16.713152263832455
+  ],
+  "category": "nested",
+  "center": [
+   -2.3328389989076266,
+   -4.0630136561549595,
+   -40.7549546561122
+  ],
+  "edges": 38,
+  "faces": 19,
+  "inertia": [
+   7116280.342065252,
+   7259486.140154878,
+   810325.5105579358,
+   -255561.6045321331,
+   -927014.0745737278,
+   -1192727.6588654178
+  ],
+  "solids": 4,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/nested_27.step",
+  "structure": {
+   "bytes": 26242,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 8,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 8,
+   "products": 8,
+   "solids": 3
+  },
+  "sub": "levels4_shared",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 25,
+  "volume": 3381.197437818809
+ },
+ "nested_28": {
+  "area": 3036.8999384696167,
+  "bbox": [
+   -9.48043508374523,
+   -73.24747654957889,
+   -22.946538504797097,
+   127.52157584994664,
+   12.669506699247776,
+   13.709287870689527
+  ],
+  "category": "nested",
+  "center": [
+   55.84874351866497,
+   -29.295065621290956,
+   -3.7765838861339898
+  ],
+  "edges": 7,
+  "faces": 5,
+  "inertia": [
+   4793970.504229058,
+   12716337.74025039,
+   16709630.411568148,
+   7220219.565978164,
+   1743084.5748001963,
+   -1042528.4543946439
+  ],
+  "solids": 3,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/nested_28.step",
+  "structure": {
+   "bytes": 13626,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 6,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 6,
+   "products": 6,
+   "solids": 2
+  },
+  "sub": "levels3_shared",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 4,
+  "volume": 5047.944267302317
+ },
+ "nested_29": {
+  "area": 2621.4756567083646,
+  "bbox": [
+   -90.5312979532545,
+   -55.25970200066793,
+   -70.75319168133029,
+   63.00272924787268,
+   19.609342149546993,
+   14.661387078797846
+  ],
+  "category": "nested",
+  "center": [
+   7.266211953552945,
+   -7.3221171771141815,
+   -12.091334879756102
+  ],
+  "edges": 10,
+  "faces": 8,
+  "inertia": [
+   4318275.627077714,
+   12088059.77631192,
+   11878750.23807874,
+   -4252618.36636799,
+   -4240413.816512527,
+   -1967214.8227788876
+  ],
+  "solids": 4,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/nested_29.step",
+  "structure": {
+   "bytes": 18085,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 8,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 8,
+   "products": 8,
+   "solids": 3
+  },
+  "sub": "levels4_shared",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 6,
+  "volume": 3707.9363262926545
+ },
+ "nested_30": {
+  "area": 1454.176450450225,
+  "bbox": [
+   -13.210593554117402,
+   -5.910016385302112,
+   -119.70415726734339,
+   43.72183240454257,
+   102.15414715771406,
+   7.86915685068766
+  ],
+  "category": "nested",
+  "center": [
+   9.114672328289265,
+   31.89595417422025,
+   -35.013351194049285
+  ],
+  "edges": 9,
+  "faces": 9,
+  "inertia": [
+   8533475.313135067,
+   5823224.204911235,
+   4304144.006520074,
+   -1639548.8594315806,
+   1957624.1015466643,
+   4175059.5227988344
+  ],
+  "solids": 3,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/nested_30.step",
+  "structure": {
+   "bytes": 14606,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 6,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 6,
+   "products": 6,
+   "solids": 2
+  },
+  "sub": "levels3_shared",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 6,
+  "volume": 2442.0522578552273
+ },
+ "nested_31": {
+  "area": 3459.222524300493,
+  "bbox": [
+   -5.522494559503576,
+   -110.39110491016524,
+   -93.69951942915041,
+   67.7134905908407,
+   18.574483216889746,
+   30.94703973179668
+  ],
+  "category": "nested",
+  "center": [
+   33.692640052405736,
+   -44.58025068209299,
+   -34.1111048399692
+  ],
+  "edges": 12,
+  "faces": 12,
+  "inertia": [
+   26475306.681361526,
+   16976582.833897047,
+   16259515.484166961,
+   6275852.816296261,
+   5476358.569562415,
+   -11898972.960187048
+  ],
+  "solids": 4,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/nested_31.step",
+  "structure": {
+   "bytes": 20015,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 8,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 8,
+   "products": 8,
+   "solids": 3
+  },
+  "sub": "levels4_shared",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 8,
+  "volume": 7627.382887334425
+ },
+ "nested_32": {
+  "area": 2250.781912013555,
+  "bbox": [
+   -0.6685155188737004,
+   -4.030578625160572,
+   -8.37719877751755,
+   66.82764044365639,
+   104.33739731038867,
+   95.02494899841257
+  ],
+  "category": "nested",
+  "center": [
+   46.35726186310602,
+   71.02388277874968,
+   64.87431938559608
+  ],
+  "edges": 18,
+  "faces": 12,
+  "inertia": [
+   6227917.660777977,
+   3801262.425948851,
+   4235450.549555157,
+   -1609913.78252118,
+   -1514786.2360122574,
+   -3030106.5892632334
+  ],
+  "solids": 3,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/nested_32.step",
+  "structure": {
+   "bytes": 18117,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 6,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 6,
+   "products": 6,
+   "solids": 2
+  },
+  "sub": "levels3_shared",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 12,
+  "volume": 5055.161171029767
+ },
+ "nested_33": {
+  "area": 3768.4364855296444,
+  "bbox": [
+   -12.141091562860996,
+   -16.80593796892187,
+   -11.600688953985816,
+   60.16830465368327,
+   67.03132730399201,
+   115.88246161727011
+  ],
+  "category": "nested",
+  "center": [
+   28.27800920843887,
+   11.775884000535102,
+   36.681013930214306
+  ],
+  "edges": 29,
+  "faces": 16,
+  "inertia": [
+   10766973.117666822,
+   11577690.558355559,
+   6244674.426793156,
+   196540.12696582032,
+   -1050391.7283113434,
+   -4211103.835802732
+  ],
+  "solids": 4,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/nested_33.step",
+  "structure": {
+   "bytes": 22641,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 8,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 8,
+   "products": 8,
+   "solids": 3
+  },
+  "sub": "levels4_shared",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 19,
+  "volume": 6998.881764672196
+ },
+ "nested_34": {
+  "area": 1603.9562061413442,
+  "bbox": [
+   -77.44948201927208,
+   -2.5418776134628227,
+   -130.3583019499851,
+   7.021222250835705,
+   40.68039921085495,
+   14.54716292065717
+  ],
+  "category": "nested",
+  "center": [
+   -40.56721167395558,
+   22.888881680596413,
+   -79.55034670004744
+  ],
+  "edges": 18,
+  "faces": 12,
+  "inertia": [
+   5858062.704198094,
+   7308036.97955952,
+   2171373.316023464,
+   776866.0999894222,
+   -3017284.253652759,
+   1346440.5960681238
+  ],
+  "solids": 3,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/nested_34.step",
+  "structure": {
+   "bytes": 18173,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 6,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 6,
+   "products": 6,
+   "solids": 2
+  },
+  "sub": "levels3_shared",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 12,
+  "volume": 2675.137059728526
+ },
+ "nested_35": {
+  "area": 2805.9806010629995,
+  "bbox": [
+   -10.830197494863695,
+   -7.620460394155456,
+   -38.697158848870856,
+   86.5591809454986,
+   60.24459001391871,
+   99.39781309272023
+  ],
+  "category": "nested",
+  "center": [
+   28.60141932128648,
+   9.94582248468628,
+   2.68943804713745
+  ],
+  "edges": 30,
+  "faces": 18,
+  "inertia": [
+   10316314.929836975,
+   12615346.956418805,
+   5475028.467961132,
+   -2084816.865655696,
+   -4202412.703130654,
+   -3209271.534253698
+  ],
+  "solids": 4,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/nested_35.step",
+  "structure": {
+   "bytes": 23619,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 8,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 8,
+   "products": 8,
+   "solids": 3
+  },
+  "sub": "levels4_shared",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 20,
+  "volume": 5391.185534704234
+ },
+ "units_cm_box": {
+  "area": 220000.0,
+  "bbox": [
+   0.0,
+   0.0,
+   0.0,
+   100.0,
+   200.0,
+   300.0
+  ],
+  "category": "units",
+  "center": [
+   50.0,
+   100.0,
+   150.0
+  ],
+  "edges": 12,
+  "faces": 6,
+  "inertia": [
+   65000000000.0,
+   50000000000.0,
+   25000000000.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "solids": 1,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/units_cm_box.step",
+  "structure": {
+   "bytes": 6870,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 0,
+   "length_unit": "SI_UNIT(.CENTI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 0,
+   "products": 1,
+   "solids": 1
+  },
+  "sub": "CM_box",
+  "unit": "CM",
+  "valid": true,
+  "vertices": 8,
+  "volume": 6000000.0
+ },
+ "units_cm_cone": {
+  "area": 95450.9185223739,
+  "bbox": [
+   -100.0,
+   -100.0,
+   0.0,
+   100.0,
+   100.0,
+   120.00000000000003
+  ],
+  "category": "units",
+  "center": [
+   1.215251617650587e-12,
+   -5.761566048097716e-15,
+   43.84615384614639
+  ],
+  "edges": 3,
+  "faces": 3,
+  "inertia": [
+   5058872817.537261,
+   5058872817.537227,
+   6218845489.631479,
+   -4.78385233546021e-08,
+   -0.00013712191810976484,
+   6.039167366513882e-08
+  ],
+  "solids": 1,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/units_cm_cone.step",
+  "structure": {
+   "bytes": 3583,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 0,
+   "length_unit": "SI_UNIT(.CENTI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 0,
+   "products": 1,
+   "solids": 1
+  },
+  "sub": "CM_cone",
+  "unit": "CM",
+  "valid": true,
+  "vertices": 2,
+  "volume": 1960353.8158394513
+ },
+ "units_cm_ring": {
+  "area": 158336.2697409256,
+  "bbox": [
+   -120.0,
+   -120.0,
+   0.0,
+   120.0,
+   120.0,
+   80.0
+  ],
+  "category": "units",
+  "center": [
+   -2.5390323520535124e-14,
+   2.128758321927394e-15,
+   40.0
+  ],
+  "edges": 6,
+  "faces": 4,
+  "inertia": [
+   13662158131.931488,
+   13662158131.931221,
+   24429024474.314354,
+   9.309516350152034e-07,
+   -1.4901161193847233e-08,
+   -1.1429047494274854e-08
+  ],
+  "solids": 1,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/units_cm_ring.step",
+  "structure": {
+   "bytes": 4953,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 0,
+   "length_unit": "SI_UNIT(.CENTI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 0,
+   "products": 1,
+   "solids": 1
+  },
+  "sub": "CM_ring",
+  "unit": "CM",
+  "valid": true,
+  "vertices": 4,
+  "volume": 2714336.052701581
+ },
+ "units_ft_box": {
+  "area": 204386688.0,
+  "bbox": [
+   0.0,
+   0.0,
+   0.0,
+   3048.0,
+   6096.0,
+   9144.0
+  ],
+  "category": "units",
+  "center": [
+   1524.0,
+   3048.0,
+   4572.0
+  ],
+  "edges": 12,
+  "faces": 6,
+  "inertia": [
+   1.7099687355467858e+18,
+   1.3153605658052198e+18,
+   6.576802829026099e+17,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "solids": 1,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/units_ft_box.step",
+  "structure": {
+   "bytes": 7048,
+   "cartesian_operators": 0,
+   "conversion_unit": "CONVERSION_BASED_UNIT('FOOT'",
+   "item_transforms": 0,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 0,
+   "products": 1,
+   "solids": 1
+  },
+  "sub": "FT_box",
+  "unit": "FT",
+  "valid": true,
+  "vertices": 8,
+  "volume": 169901079552.0
+ },
+ "units_ft_cone": {
+  "area": 88676805.01520842,
+  "bbox": [
+   -3048.0,
+   -3048.0,
+   0.0,
+   3048.0,
+   3048.0,
+   3657.6000000000004
+  ],
+  "category": "units",
+  "center": [
+   3.7014034758943303e-11,
+   -1.1422242664009774e-13,
+   1336.430769230542
+  ],
+  "edges": 3,
+  "faces": 3,
+  "inertia": [
+   1.3308483623224912e+17,
+   1.3308483623224826e+17,
+   1.6360048243793802e+17,
+   -3.064504423143953,
+   -3614.052403846621,
+   1.4143541351471907
+  ],
+  "solids": 1,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/units_ft_cone.step",
+  "structure": {
+   "bytes": 3755,
+   "cartesian_operators": 0,
+   "conversion_unit": "CONVERSION_BASED_UNIT('FOOT'",
+   "item_transforms": 0,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 0,
+   "products": 1,
+   "solids": 1
+  },
+  "sub": "FT_cone",
+  "unit": "FT",
+  "valid": true,
+  "vertices": 2,
+  "volume": 55511038269.16756
+ },
+ "units_ft_ring": {
+  "area": 147099208.01192,
+  "bbox": [
+   -3657.6000000000004,
+   -3657.6000000000004,
+   0.0,
+   3657.6000000000004,
+   3657.6000000000004,
+   2438.4
+  ],
+  "category": "units",
+  "center": [
+   -3.8116480661131224e-13,
+   -2.2921935185334566e-13,
+   1219.2
+  ],
+  "edges": 6,
+  "faces": 4,
+  "inertia": [
+   3.594132810107559e+17,
+   3.5941328101074906e+17,
+   6.426595090920745e+17,
+   26.315410590438372,
+   -22.71875,
+   3.472357260977624
+  ],
+  "solids": 1,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/units_ft_ring.step",
+  "structure": {
+   "bytes": 5131,
+   "cartesian_operators": 0,
+   "conversion_unit": "CONVERSION_BASED_UNIT('FOOT'",
+   "item_transforms": 0,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 0,
+   "products": 1,
+   "solids": 1
+  },
+  "sub": "FT_ring",
+  "unit": "FT",
+  "valid": true,
+  "vertices": 4,
+  "volume": 76861437603.48552
+ },
+ "units_inch_box": {
+  "area": 1419352.0,
+  "bbox": [
+   0.0,
+   0.0,
+   0.0,
+   254.0,
+   508.0,
+   762.0
+  ],
+  "category": "units",
+  "center": [
+   127.0,
+   254.0,
+   381.0
+  ],
+  "edges": 12,
+  "faces": 6,
+  "inertia": [
+   6871980836656.004,
+   5286139105120.002,
+   2643069552560.001,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "solids": 1,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/units_inch_box.step",
+  "structure": {
+   "bytes": 7045,
+   "cartesian_operators": 0,
+   "conversion_unit": "CONVERSION_BASED_UNIT('INCH'",
+   "item_transforms": 0,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 0,
+   "products": 1,
+   "solids": 1
+  },
+  "sub": "INCH_box",
+  "unit": "INCH",
+  "valid": true,
+  "vertices": 8,
+  "volume": 98322384.00000001
+ },
+ "units_inch_cone": {
+  "area": 615811.1459389473,
+  "bbox": [
+   -254.0,
+   -254.0,
+   0.0,
+   254.0,
+   254.0,
+   304.79999999999995
+  ],
+  "category": "units",
+  "center": [
+   3.031772044125515e-12,
+   4.371263402808349e-15,
+   111.3692307692118
+  ],
+  "edges": 3,
+  "faces": 3,
+  "inertia": [
+   534838108572.246,
+   534838108572.2418,
+   657473646628.8013,
+   -1.983634667221876e-06,
+   -0.014418046291059727,
+   7.715088456841154e-06
+  ],
+  "solids": 1,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/units_inch_cone.step",
+  "structure": {
+   "bytes": 3752,
+   "cartesian_operators": 0,
+   "conversion_unit": "CONVERSION_BASED_UNIT('INCH'",
+   "item_transforms": 0,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 0,
+   "products": 1,
+   "solids": 1
+  },
+  "sub": "INCH_cone",
+  "unit": "INCH",
+  "valid": true,
+  "vertices": 2,
+  "volume": 32124443.44280529
+ },
+ "units_inch_ring": {
+  "area": 1021522.2778605551,
+  "bbox": [
+   -304.79999999999995,
+   -304.79999999999995,
+   0.0,
+   304.79999999999995,
+   304.79999999999995,
+   203.2
+  ],
+  "category": "units",
+  "center": [
+   -1.608039027891474e-14,
+   2.8181774037272404e-15,
+   101.59999999999997
+  ],
+  "edges": 6,
+  "faces": 4,
+  "inertia": [
+   1444401367230.7239,
+   1444401367230.6968,
+   2582704431472.132,
+   7.875706889090008e-05,
+   7.610321044921877e-05,
+   -2.386531408612527e-06
+  ],
+  "solids": 1,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/units_inch_ring.step",
+  "structure": {
+   "bytes": 5128,
+   "cartesian_operators": 0,
+   "conversion_unit": "CONVERSION_BASED_UNIT('INCH'",
+   "item_transforms": 0,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 0,
+   "products": 1,
+   "solids": 1
+  },
+  "sub": "INCH_ring",
+  "unit": "INCH",
+  "valid": true,
+  "vertices": 4,
+  "volume": 44479998.61312818
+ },
+ "units_km_box": {
+  "area": 2200000000000000.0,
+  "bbox": [
+   0.0,
+   0.0,
+   0.0,
+   10000000.0,
+   20000000.0,
+   30000000.0
+  ],
+  "category": "units",
+  "center": [
+   4999999.999999999,
+   9999999.999999998,
+   15000000.000000002
+  ],
+  "edges": 12,
+  "faces": 6,
+  "inertia": [
+   6.4999999999999974e+35,
+   4.999999999999998e+35,
+   2.5000000000000005e+35,
+   -3.6893488147419103e+19,
+   -7.378697629483821e+19,
+   -1.4757395258967641e+20
+  ],
+  "solids": 1,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/units_km_box.step",
+  "structure": {
+   "bytes": 6869,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 0,
+   "length_unit": "SI_UNIT(.KILO.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 0,
+   "products": 1,
+   "solids": 1
+  },
+  "sub": "KM_box",
+  "unit": "KM",
+  "valid": true,
+  "vertices": 8,
+  "volume": 6e+21
+ },
+ "units_km_cone": {
+  "area": 954509185223738.8,
+  "bbox": [
+   -10000000.0,
+   -10000000.0,
+   0.0,
+   10000000.0,
+   10000000.0,
+   12000000.0
+  ],
+  "category": "units",
+  "center": [
+   1.2199011071829156e-07,
+   -2.810915925182814e-10,
+   4384615.384614637
+  ],
+  "edges": 3,
+  "faces": 3,
+  "inertia": [
+   5.058872817537262e+34,
+   5.058872817537227e+34,
+   6.218845489631481e+34,
+   1.4124731063263905e+18,
+   -1.3760404314689194e+21,
+   8.781007637125151e+17
+  ],
+  "solids": 1,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/units_km_cone.step",
+  "structure": {
+   "bytes": 3582,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 0,
+   "length_unit": "SI_UNIT(.KILO.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 0,
+   "products": 1,
+   "solids": 1
+  },
+  "sub": "KM_cone",
+  "unit": "KM",
+  "valid": true,
+  "vertices": 2,
+  "volume": 1.9603538158394514e+21
+ },
+ "units_km_ring": {
+  "area": 1583362697409255.8,
+  "bbox": [
+   -12000000.0,
+   -12000000.0,
+   0.0,
+   12000000.0,
+   12000000.0,
+   8000000.0
+  ],
+  "category": "units",
+  "center": [
+   -2.4810887780181597e-09,
+   -2.993830757988344e-10,
+   4000000.0
+  ],
+  "edges": 6,
+  "faces": 4,
+  "inertia": [
+   1.3662158131931488e+35,
+   1.3662158131931218e+35,
+   2.4429024474314354e+35,
+   1.4007240475447011e+19,
+   -9.97301026857943e+17,
+   -3.752751111570227e+16
+  ],
+  "solids": 1,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/units_km_ring.step",
+  "structure": {
+   "bytes": 4952,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 0,
+   "length_unit": "SI_UNIT(.KILO.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 0,
+   "products": 1,
+   "solids": 1
+  },
+  "sub": "KM_ring",
+  "unit": "KM",
+  "valid": true,
+  "vertices": 4,
+  "volume": 2.714336052701581e+21
+ },
+ "units_m_box": {
+  "area": 2200000000.0,
+  "bbox": [
+   0.0,
+   0.0,
+   0.0,
+   10000.0,
+   20000.0,
+   30000.0
+  ],
+  "category": "units",
+  "center": [
+   5000.0,
+   10000.0,
+   15000.0
+  ],
+  "edges": 12,
+  "faces": 6,
+  "inertia": [
+   6.5e+20,
+   4.9999999999999974e+20,
+   2.5e+20,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "solids": 1,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/units_m_box.step",
+  "structure": {
+   "bytes": 6862,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 0,
+   "length_unit": "SI_UNIT($,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 0,
+   "products": 1,
+   "solids": 1
+  },
+  "sub": "M_box",
+  "unit": "M",
+  "valid": true,
+  "vertices": 8,
+  "volume": 6000000000000.0
+ },
+ "units_m_cone": {
+  "area": 954509185.2237388,
+  "bbox": [
+   -10000.0,
+   -10000.0,
+   0.0,
+   10000.0,
+   10000.0,
+   12000.0
+  ],
+  "category": "units",
+  "center": [
+   1.2045019531277216e-10,
+   -7.325220421392836e-14,
+   4384.615384614638
+  ],
+  "edges": 3,
+  "faces": 3,
+  "inertia": [
+   5.0588728175372616e+19,
+   5.058872817537224e+19,
+   6.2188454896314786e+19,
+   -3439.236565664858,
+   -1361866.6923078685,
+   -1720.4761051901373
+  ],
+  "solids": 1,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/units_m_cone.step",
+  "structure": {
+   "bytes": 3575,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 0,
+   "length_unit": "SI_UNIT($,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 0,
+   "products": 1,
+   "solids": 1
+  },
+  "sub": "M_cone",
+  "unit": "M",
+  "valid": true,
+  "vertices": 2,
+  "volume": 1960353815839.4507
+ },
+ "units_m_ring": {
+  "area": 1583362697.4092557,
+  "bbox": [
+   -12000.0,
+   -12000.0,
+   0.0,
+   12000.0,
+   12000.0,
+   8000.0
+  ],
+  "category": "units",
+  "center": [
+   -9.670873278153362e-13,
+   -4.13368287413436e-13,
+   4000.0
+  ],
+  "edges": 6,
+  "faces": 4,
+  "inertia": [
+   1.366215813193149e+20,
+   1.3662158131931221e+20,
+   2.442902447431436e+20,
+   17463.072467719678,
+   3323.999999999998,
+   -348.2136388500394
+  ],
+  "solids": 1,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/units_m_ring.step",
+  "structure": {
+   "bytes": 4945,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 0,
+   "length_unit": "SI_UNIT($,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 0,
+   "products": 1,
+   "solids": 1
+  },
+  "sub": "M_ring",
+  "unit": "M",
+  "valid": true,
+  "vertices": 4,
+  "volume": 2714336052701.5815
+ },
+ "units_mi_box": {
+  "area": 5697973842739200.0,
+  "bbox": [
+   0.0,
+   0.0,
+   0.0,
+   16093440.0,
+   32186880.0,
+   48280320.0
+  ],
+  "category": "units",
+  "center": [
+   8046720.000000001,
+   16093440.000000002,
+   24140160.0
+  ],
+  "edges": 12,
+  "faces": 6,
+  "inertia": [
+   7.01710189024631e+36,
+   5.397770684804856e+36,
+   2.698885342402423e+36,
+   1.1805916207174113e+21,
+   1.770887431076117e+21,
+   3.541774862152234e+21
+  ],
+  "solids": 1,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/units_mi_box.step",
+  "structure": {
+   "bytes": 7055,
+   "cartesian_operators": 0,
+   "conversion_unit": "CONVERSION_BASED_UNIT('MILE'",
+   "item_transforms": 0,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 0,
+   "products": 1,
+   "solids": 1
+  },
+  "sub": "MI_box",
+  "unit": "MI",
+  "valid": true,
+  "vertices": 8,
+  "volume": 2.5009090952643478e+22
+ },
+ "units_mi_cone": {
+  "area": 2472167440935986.5,
+  "bbox": [
+   -16093440.0,
+   -16093440.0,
+   0.0,
+   16093440.0,
+   16093440.0,
+   19312128.0
+  ],
+  "category": "units",
+  "center": [
+   1.937676180862289e-07,
+   -5.13276695422289e-10,
+   7056354.461537259
+  ],
+  "edges": 3,
+  "faces": 3,
+  "inertia": [
+   5.461327078531752e+35,
+   5.461327078531712e+35,
+   6.713580375452732e+35,
+   -4.817908130789108e+19,
+   -1.4791489240302443e+22,
+   -2.6719123854067204e+19
+  ],
+  "solids": 1,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/units_mi_cone.step",
+  "structure": {
+   "bytes": 3762,
+   "cartesian_operators": 0,
+   "conversion_unit": "CONVERSION_BASED_UNIT('MILE'",
+   "item_transforms": 0,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 0,
+   "products": 1,
+   "solids": 1
+  },
+  "sub": "MI_cone",
+  "unit": "MI",
+  "valid": true,
+  "vertices": 2,
+  "volume": 8.171111146615087e+21
+ },
+ "units_mi_ring": {
+  "area": 4100890560639510.0,
+  "bbox": [
+   -19312128.0,
+   -19312128.0,
+   0.0,
+   19312128.0,
+   19312128.0,
+   12874752.0
+  ],
+  "category": "units",
+  "center": [
+   -4.66477599096339e-09,
+   -2.501765420986914e-10,
+   6437376.0
+  ],
+  "edges": 6,
+  "faces": 4,
+  "inertia": [
+   1.4749039331141595e+36,
+   1.474903933114133e+36,
+   2.637245443316687e+36,
+   5.8938122471493214e+19,
+   -2.153621341808571e+19,
+   1.628620445365969e+18
+  ],
+  "solids": 1,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/units_mi_ring.step",
+  "structure": {
+   "bytes": 5138,
+   "cartesian_operators": 0,
+   "conversion_unit": "CONVERSION_BASED_UNIT('MILE'",
+   "item_transforms": 0,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 0,
+   "products": 1,
+   "solids": 1
+  },
+  "sub": "MI_ring",
+  "unit": "MI",
+  "valid": true,
+  "vertices": 4,
+  "volume": 1.1313846203008852e+22
+ },
+ "units_mil_box": {
+  "area": 1.4193520000000002,
+  "bbox": [
+   0.0,
+   0.0,
+   0.0,
+   0.254,
+   0.508,
+   0.7620000000000001
+  ],
+  "category": "units",
+  "center": [
+   0.127,
+   0.254,
+   0.38100000000000006
+  ],
+  "edges": 12,
+  "faces": 6,
+  "inertia": [
+   0.006871980836656005,
+   0.005286139105120009,
+   0.002643069552560001,
+   4.336808689942018e-19,
+   -8.673617379884035e-19,
+   -1.734723475976807e-18
+  ],
+  "solids": 1,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/units_mil_box.step",
+  "structure": {
+   "bytes": 7050,
+   "cartesian_operators": 0,
+   "conversion_unit": "CONVERSION_BASED_UNIT('MIL'",
+   "item_transforms": 0,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 0,
+   "products": 1,
+   "solids": 1
+  },
+  "sub": "MIL_box",
+  "unit": "MIL",
+  "valid": true,
+  "vertices": 8,
+  "volume": 0.098322384
+ },
+ "units_mil_cone": {
+  "area": 0.6158111459389475,
+  "bbox": [
+   -0.254,
+   -0.254,
+   0.0,
+   0.254,
+   0.254,
+   0.30480000000000007
+  ],
+  "category": "units",
+  "center": [
+   3.113443835684197e-15,
+   6.709689695021534e-19,
+   0.11136923076921185
+  ],
+  "edges": 3,
+  "faces": 3,
+  "inertia": [
+   0.0005348381085722461,
+   0.0005348381085722427,
+   0.0006574736466288023,
+   -2.581303261028771e-20,
+   -1.4455058744531192e-17,
+   8.865378254975326e-21
+  ],
+  "solids": 1,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/units_mil_cone.step",
+  "structure": {
+   "bytes": 3757,
+   "cartesian_operators": 0,
+   "conversion_unit": "CONVERSION_BASED_UNIT('MIL'",
+   "item_transforms": 0,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 0,
+   "products": 1,
+   "solids": 1
+  },
+  "sub": "MIL_cone",
+  "unit": "MIL",
+  "valid": true,
+  "vertices": 2,
+  "volume": 0.0321244434428053
+ },
+ "units_mil_ring": {
+  "area": 1.0215222778605557,
+  "bbox": [
+   -0.3048,
+   -0.3048,
+   0.0,
+   0.3048,
+   0.3048,
+   0.20320000000000002
+  ],
+  "category": "units",
+  "center": [
+   -2.0718792161577956e-17,
+   -1.1388571676178869e-17,
+   0.10160000000000002
+  ],
+  "edges": 6,
+  "faces": 4,
+  "inertia": [
+   0.0014444013672307247,
+   0.0014444013672306965,
+   0.002582704431472134,
+   2.174174815652816e-19,
+   4.8669835522874266e-20,
+   2.0753159505825626e-20
+  ],
+  "solids": 1,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/units_mil_ring.step",
+  "structure": {
+   "bytes": 5133,
+   "cartesian_operators": 0,
+   "conversion_unit": "CONVERSION_BASED_UNIT('MIL'",
+   "item_transforms": 0,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 0,
+   "products": 1,
+   "solids": 1
+  },
+  "sub": "MIL_ring",
+  "unit": "MIL",
+  "valid": true,
+  "vertices": 4,
+  "volume": 0.044479998613128194
+ },
+ "units_mm_box": {
+  "area": 2200.0,
+  "bbox": [
+   0.0,
+   0.0,
+   0.0,
+   10.0,
+   20.0,
+   30.0
+  ],
+  "category": "units",
+  "center": [
+   5.0,
+   10.0,
+   15.0
+  ],
+  "edges": 12,
+  "faces": 6,
+  "inertia": [
+   650000.0,
+   500000.0,
+   250000.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "solids": 1,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/units_mm_box.step",
+  "structure": {
+   "bytes": 6868,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 0,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 0,
+   "products": 1,
+   "solids": 1
+  },
+  "sub": "MM_box",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 8,
+  "volume": 6000.0
+ },
+ "units_mm_cone": {
+  "area": 954.509185223739,
+  "bbox": [
+   -10.0,
+   -10.0,
+   0.0,
+   10.0,
+   10.0,
+   12.000000000000004
+  ],
+  "category": "units",
+  "center": [
+   1.219013276889033e-13,
+   -2.1434114090484098e-16,
+   4.384615384614639
+  ],
+  "edges": 3,
+  "faces": 3,
+  "inertia": [
+   50588.72817537259,
+   50588.72817537226,
+   62188.454896314805,
+   -9.260930647279386e-13,
+   -1.3600968556534132e-09,
+   9.382252460937702e-13
+  ],
+  "solids": 1,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/units_mm_cone.step",
+  "structure": {
+   "bytes": 3581,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 0,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 0,
+   "products": 1,
+   "solids": 1
+  },
+  "sub": "MM_cone",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 2,
+  "volume": 1960.3538158394508
+ },
+ "units_mm_ring": {
+  "area": 1583.3626974092563,
+  "bbox": [
+   -12.0,
+   -12.0,
+   0.0,
+   12.0,
+   12.0,
+   8.0
+  ],
+  "category": "units",
+  "center": [
+   -3.266940117256353e-15,
+   -3.23153002295095e-16,
+   4.0
+  ],
+  "edges": 6,
+  "faces": 4,
+  "inertia": [
+   136621.5813193149,
+   136621.5813193122,
+   244290.24474314362,
+   1.992270486062509e-12,
+   -2.7284841053187847e-12,
+   -1.471880506159652e-13
+  ],
+  "solids": 1,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/units_mm_ring.step",
+  "structure": {
+   "bytes": 4951,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 0,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 0,
+   "products": 1,
+   "solids": 1
+  },
+  "sub": "MM_ring",
+  "unit": "MM",
+  "valid": true,
+  "vertices": 4,
+  "volume": 2714.336052701581
+ },
+ "units_uin_box": {
+  "area": 1.4193519999999996e-06,
+  "bbox": [
+   0.0,
+   0.0,
+   0.0,
+   0.000254,
+   0.000508,
+   0.000762
+  ],
+  "category": "units",
+  "center": [
+   0.00012700000000000002,
+   0.00025400000000000005,
+   0.00038100000000000005
+  ],
+  "edges": 12,
+  "faces": 6,
+  "inertia": [
+   6.871980836655999e-18,
+   5.286139105119998e-18,
+   2.6430695525599976e-18,
+   0.0,
+   7.703719777548943e-34,
+   1.5407439555097887e-33
+  ],
+  "solids": 1,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/units_uin_box.step",
+  "structure": {
+   "bytes": 7054,
+   "cartesian_operators": 0,
+   "conversion_unit": "CONVERSION_BASED_UNIT('MICROINCH'",
+   "item_transforms": 0,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 0,
+   "products": 1,
+   "solids": 1
+  },
+  "sub": "UIN_box",
+  "unit": "UIN",
+  "valid": true,
+  "vertices": 8,
+  "volume": 9.832238399999998e-11
+ },
+ "units_uin_cone": {
+  "area": 6.158111459389474e-07,
+  "bbox": [
+   -0.000254,
+   -0.000254,
+   0.0,
+   0.000254,
+   0.000254,
+   0.00030480000000000004
+  ],
+  "category": "units",
+  "center": [
+   3.1186636786856562e-18,
+   -3.610847760904296e-21,
+   0.00011136923076921182
+  ],
+  "edges": 3,
+  "faces": 3,
+  "inertia": [
+   5.348381085722462e-19,
+   5.348381085722425e-19,
+   6.574736466288022e-19,
+   -3.700456682682626e-36,
+   -1.4457304571157477e-32,
+   -1.039781065499754e-35
+  ],
+  "solids": 1,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/units_uin_cone.step",
+  "structure": {
+   "bytes": 3763,
+   "cartesian_operators": 0,
+   "conversion_unit": "CONVERSION_BASED_UNIT('MICROINCH'",
+   "item_transforms": 0,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 0,
+   "products": 1,
+   "solids": 1
+  },
+  "sub": "UIN_cone",
+  "unit": "UIN",
+  "valid": true,
+  "vertices": 2,
+  "volume": 3.2124443442805305e-11
+ },
+ "units_uin_ring": {
+  "area": 1.0215222778605557e-06,
+  "bbox": [
+   -0.00030480000000000004,
+   -0.00030480000000000004,
+   0.0,
+   0.00030480000000000004,
+   0.00030480000000000004,
+   0.0002032
+  ],
+  "category": "units",
+  "center": [
+   1.2192938157587404e-20,
+   -1.1825903135734293e-20,
+   0.0001016
+  ],
+  "edges": 6,
+  "faces": 4,
+  "inertia": [
+   1.4444013672307255e-18,
+   1.4444013672306985e-18,
+   2.5827044314721345e-18,
+   1.702095063649195e-34,
+   -2.915750083725389e-35,
+   -8.641824599818868e-36
+  ],
+  "solids": 1,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/units_uin_ring.step",
+  "structure": {
+   "bytes": 5137,
+   "cartesian_operators": 0,
+   "conversion_unit": "CONVERSION_BASED_UNIT('MICROINCH'",
+   "item_transforms": 0,
+   "length_unit": "SI_UNIT(.MILLI.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 0,
+   "products": 1,
+   "solids": 1
+  },
+  "sub": "UIN_ring",
+  "unit": "UIN",
+  "valid": true,
+  "vertices": 4,
+  "volume": 4.44799986131282e-11
+ },
+ "units_um_box": {
+  "area": 0.0021999999999999997,
+  "bbox": [
+   0.0,
+   0.0,
+   0.0,
+   0.01,
+   0.02,
+   0.03
+  ],
+  "category": "units",
+  "center": [
+   0.005,
+   0.01,
+   0.015
+  ],
+  "edges": 12,
+  "faces": 6,
+  "inertia": [
+   6.5e-10,
+   4.999999999999999e-10,
+   2.5000000000000017e-10,
+   0.0,
+   -5.169878828456423e-26,
+   -1.0339757656912846e-25
+  ],
+  "solids": 1,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/units_um_box.step",
+  "structure": {
+   "bytes": 6870,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 0,
+   "length_unit": "SI_UNIT(.MICRO.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 0,
+   "products": 1,
+   "solids": 1
+  },
+  "sub": "UM_box",
+  "unit": "UM",
+  "valid": true,
+  "vertices": 8,
+  "volume": 5.999999999999999e-06
+ },
+ "units_um_cone": {
+  "area": 0.0009545091852237389,
+  "bbox": [
+   -0.01,
+   -0.01,
+   0.0,
+   0.01,
+   0.01,
+   0.012
+  ],
+  "category": "units",
+  "center": [
+   1.2394920905306196e-16,
+   -3.0922896814158835e-19,
+   0.0043846153846146384
+  ],
+  "edges": 3,
+  "faces": 3,
+  "inertia": [
+   5.058872817537262e-11,
+   5.0588728175372325e-11,
+   6.218845489631485e-11,
+   -7.916205494189346e-28,
+   -1.3789906119309063e-24,
+   -2.8337017413539425e-28
+  ],
+  "solids": 1,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/units_um_cone.step",
+  "structure": {
+   "bytes": 3583,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 0,
+   "length_unit": "SI_UNIT(.MICRO.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 0,
+   "products": 1,
+   "solids": 1
+  },
+  "sub": "UM_cone",
+  "unit": "UM",
+  "valid": true,
+  "vertices": 2,
+  "volume": 1.9603538158394513e-06
+ },
+ "units_um_ring": {
+  "area": 0.0015833626974092554,
+  "bbox": [
+   -0.012,
+   -0.012,
+   0.0,
+   0.012,
+   0.012,
+   0.008
+  ],
+  "category": "units",
+  "center": [
+   -8.761421632826139e-19,
+   -4.2985493963127564e-19,
+   0.003999999999999999
+  ],
+  "edges": 6,
+  "faces": 4,
+  "inertia": [
+   1.366215813193149e-10,
+   1.366215813193124e-10,
+   2.4429024474314367e-10,
+   1.298791090829193e-26,
+   1.1086158912771245e-26,
+   3.2951205887966907e-29
+  ],
+  "solids": 1,
+  "step": "C:/Users/user/Desktop/opencode-test/kern-workers/w5/code/evidence/step_import/variants/units_um_ring.step",
+  "structure": {
+   "bytes": 4953,
+   "cartesian_operators": 0,
+   "conversion_unit": "",
+   "item_transforms": 0,
+   "length_unit": "SI_UNIT(.MICRO.,.METRE.)",
+   "mapped_items": 0,
+   "nauo": 0,
+   "products": 1,
+   "solids": 1
+  },
+  "sub": "UM_ring",
+  "unit": "UM",
+  "valid": true,
+  "vertices": 4,
+  "volume": 2.714336052701581e-06
+ }
+}

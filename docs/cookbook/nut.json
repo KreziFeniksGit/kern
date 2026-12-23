@@ -1,0 +1,52 @@
+{
+  "ops": [
+    {
+      "id": "blank",
+      "op": "revolve",
+      "angle_deg": 360,
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "dir": [
+        0,
+        0,
+        1
+      ],
+      "polygon": [
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          6
+        ],
+        [
+          3,
+          0,
+          6
+        ]
+      ]
+    },
+    {
+      "id": "nut",
+      "op": "thread",
+      "base": "blank",
+      "pitch": 1,
+      "depth": 0.5412658773652741,
+      "internal": true,
+      "hand": "right",
+      "profile": "iso"
+    }
+  ],
+  "result": "nut"
+}

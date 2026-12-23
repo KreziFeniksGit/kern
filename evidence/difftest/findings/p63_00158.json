@@ -1,0 +1,93 @@
+{
+ "name": "p63_00158",
+ "case": 158,
+ "family": "cone_wall_breakout",
+ "recipe": {
+  "ops": [
+   {
+    "id": "plate",
+    "line": 1,
+    "op": "prism",
+    "polygon": [
+     [
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      -6.429395695523604e-15,
+      -35.0,
+      0.0
+     ],
+     [
+      24.999999999999993,
+      -35.00000000000001,
+      0.0
+     ],
+     [
+      25.0,
+      -4.592425496802574e-15,
+      0.0
+     ]
+    ],
+    "vector": [
+     0.0,
+     0.0,
+     6.5
+    ]
+   },
+   {
+    "id": "hole",
+    "op": "cone",
+    "radius1": 1.5,
+    "radius2": 5.0,
+    "height": 27.0,
+    "at": [
+     -1.000000000000006,
+     -33.0,
+     3.5
+    ],
+    "dir": [
+     1.0,
+     -1.8369701987210297e-16,
+     0.0
+    ]
+   },
+   {
+    "id": "part",
+    "op": "cut",
+    "base": "plate",
+    "tools": [
+     "hole"
+    ],
+    "line": 3
+   }
+  ],
+  "result": "part"
+ },
+ "expected_volume": null,
+ "occt": "ok",
+ "kern": "step",
+ "kern_seconds": 4.344,
+ "kern_volume": 5014.430382113812,
+ "occt_volume": 5013.873567709685,
+ "occt_bbox": [
+  -6.429395695524e-15,
+  -35.00000000000001,
+  0.0,
+  25.000000000001663,
+  0.0,
+  6.5
+ ],
+ "occt_solids": 1,
+ "class": "WRONG",
+ "problems": [
+  "volume 5014.43038, expected 5013.87357 (off by 1.1e-04, allowed 1e-06)",
+  "area 2529.6878, expected 2530.59466 (off by 3.6e-04, allowed 1e-06)",
+  "centre of mass is off by 0.00243",
+  "moments of inertia differ by 3.6e-04 (relative): material is in the wrong place",
+  "STEP round trip: kern read exited 1: {\"ok\":false,\"error\":{\"op\":\"\",\"line\":0,\"code\":\"BAD_INPUT\",\"message\":\"the STEP file 'C:\\\\Users\\\\user\\\\AppData\\\\Local\\\\Temp\\\\tmphu96asvb\\\\b63_150\\\\p63_00158\\\\out.step' could not be read: the file does not describe a valid solid: this solid type is not supported yet\"}}"
+ ],
+ "seed": 63,
+ "note": "kern wrote a shape that disagrees with OpenCASCADE. A STEP file was written, so a user would print the wrong part; the volume and point checks above say where the material went."
+}

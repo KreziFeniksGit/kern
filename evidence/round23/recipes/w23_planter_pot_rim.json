@@ -1,0 +1,74 @@
+{
+ "ops": [
+  {
+   "id": "body",
+   "op": "cylinder",
+   "radius": 26,
+   "height": 50,
+   "line": 1
+  },
+  {
+   "id": "rim",
+   "op": "cylinder",
+   "radius": 29,
+   "height": 6,
+   "at": [
+    0,
+    0,
+    44
+   ],
+   "line": 2
+  },
+  {
+   "id": "blank",
+   "op": "fuse",
+   "base": "body",
+   "tools": [
+    "rim"
+   ],
+   "line": 3
+  },
+  {
+   "id": "inner",
+   "op": "cylinder",
+   "radius": 22,
+   "height": 48,
+   "at": [
+    0,
+    0,
+    4
+   ],
+   "line": 4
+  },
+  {
+   "id": "hollow",
+   "op": "cut",
+   "base": "blank",
+   "tools": [
+    "inner"
+   ],
+   "line": 5
+  },
+  {
+   "id": "drain",
+   "op": "hole",
+   "base": "hollow",
+   "diameter": 5,
+   "depth": 4,
+   "positions": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "line": 6
+  }
+ ],
+ "result": "drain"
+}

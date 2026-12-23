@@ -1,0 +1,107 @@
+{
+ "ops": [
+  {
+   "id": "block",
+   "op": "box",
+   "size": [
+    80,
+    60,
+    20
+   ]
+  },
+  {
+   "id": "h0",
+   "op": "cylinder",
+   "radius": 3,
+   "height": 22,
+   "at": [
+    10,
+    10,
+    -1
+   ]
+  },
+  {
+   "id": "h1",
+   "op": "cylinder",
+   "radius": 3,
+   "height": 22,
+   "at": [
+    25,
+    10,
+    -1
+   ]
+  },
+  {
+   "id": "h2",
+   "op": "cylinder",
+   "radius": 3,
+   "height": 22,
+   "at": [
+    40,
+    10,
+    -1
+   ]
+  },
+  {
+   "id": "cut1",
+   "op": "cut",
+   "base": "block",
+   "tools": [
+    "h0",
+    "h1",
+    "h2"
+   ]
+  },
+  {
+   "id": "h3",
+   "op": "cylinder",
+   "radius": 3,
+   "height": 22,
+   "at": [
+    55,
+    10,
+    -1
+   ]
+  },
+  {
+   "id": "h4",
+   "op": "cylinder",
+   "radius": 3,
+   "height": 22,
+   "at": [
+    70,
+    10,
+    -1
+   ]
+  },
+  {
+   "id": "cut2",
+   "op": "cut",
+   "base": "cut1",
+   "tools": [
+    "h3",
+    "h4"
+   ]
+  },
+  {
+   "id": "h5",
+   "op": "cylinder",
+   "radius": 3,
+   "height": 22,
+   "at": [
+    40,
+    45,
+    -1
+   ]
+  },
+  {
+   "id": "cut3",
+   "op": "cut",
+   "base": "cut2",
+   "tools": [
+    "h5"
+   ]
+  }
+ ],
+ "result": "cut3"
+}

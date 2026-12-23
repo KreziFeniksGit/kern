@@ -1,0 +1,64 @@
+{
+ "ops": [
+  {
+   "id": "plate",
+   "op": "box",
+   "size": [
+    60,
+    40,
+    4
+   ],
+   "line": 1
+  },
+  {
+   "id": "win",
+   "op": "box",
+   "size": [
+    30,
+    14,
+    4
+   ],
+   "at": [
+    15,
+    13,
+    0
+   ],
+   "line": 2
+  },
+  {
+   "id": "cutout",
+   "op": "cut",
+   "base": "plate",
+   "tools": [
+    "win"
+   ],
+   "line": 3
+  },
+  {
+   "id": "holes",
+   "op": "hole",
+   "base": "cutout",
+   "diameter": 4,
+   "depth": 4,
+   "positions": [
+    [
+     8,
+     8,
+     4
+    ],
+    [
+     52,
+     8,
+     4
+    ],
+    [
+     30,
+     34,
+     4
+    ]
+   ],
+   "line": 4
+  }
+ ],
+ "result": "holes"
+}

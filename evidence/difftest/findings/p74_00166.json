@@ -1,0 +1,112 @@
+{
+ "name": "p74_00166",
+ "case": 166,
+ "family": "h6_import_feature",
+ "recipe": {
+  "ops": [
+   {
+    "id": "raw",
+    "op": "import",
+    "path": "@SOURCE@",
+    "line": 1
+   },
+   {
+    "id": "part",
+    "op": "fillet",
+    "base": "raw",
+    "edges": [
+     {
+      "near": [
+       0.0,
+       17.5,
+       13.5
+      ]
+     }
+    ],
+    "radius": 1.5,
+    "line": 2
+   }
+  ],
+  "result": "part",
+  "import_source": {
+   "ops": [
+    {
+     "id": "body",
+     "op": "prism",
+     "polygon": [
+      [
+       0,
+       0,
+       0.0
+      ],
+      [
+       65,
+       0,
+       0.0
+      ],
+      [
+       65,
+       11.5,
+       0.0
+      ],
+      [
+       7.0,
+       11.5,
+       0.0
+      ],
+      [
+       7.0,
+       35,
+       0.0
+      ],
+      [
+       0,
+       35,
+       0.0
+      ]
+     ],
+     "vector": [
+      0.0,
+      0.0,
+      13.5
+     ],
+     "line": 1
+    },
+    {
+     "id": "blended",
+     "op": "chamfer",
+     "base": "body",
+     "edges": [
+      {
+       "near": [
+        0,
+        0,
+        6.75
+       ]
+      },
+      {
+       "near": [
+        0,
+        35,
+        6.75
+       ]
+      }
+     ],
+     "distance": 1.0,
+     "line": 2
+    }
+   ],
+   "result": "blended"
+  }
+ },
+ "expected_volume": null,
+ "occt": "ok",
+ "kern": "error",
+ "kern_seconds": 0.031,
+ "class": "REFUSED",
+ "problems": [
+  "FILLET_TOO_LARGE: 'part' (fillet) has radius = 1.5: the radius is too large for the faces beside the edge."
+ ],
+ "seed": 74,
+ "note": "A fillet radius 1.5 on an edge beside a filleted/chamfered face is refused as too large for the faces beside the edge, while OpenCASCADE builds it. Direct build without import refuses identically. 3 REFUSED cases in h6_import."
+}

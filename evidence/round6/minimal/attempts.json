@@ -1,0 +1,91 @@
+{
+ "gear_m1_25_t12": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "gear_m1_5_t18": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "gear_m1_5_t9": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "gear_m1_t10": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "gear_m1_t14": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "gear_m2_t10": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "gear_m2_t16": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "hex_tangent_cyl_fuse": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "REFUSED",
+    "errors": [
+     "NOT_IMPLEMENTED",
+     "NOT_IMPLEMENTED",
+     "NOT_IMPLEMENTED"
+    ]
+   }
+  ]
+ },
+ "sweep_oblique": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "REFUSED",
+    "errors": [
+     "BAD_INPUT",
+     "BAD_INPUT",
+     "BAD_INPUT"
+    ]
+   }
+  ]
+ }
+}

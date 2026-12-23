@@ -1,0 +1,1 @@
+{"ops":[{"id":"b","op":"box","size":[60,40,10],"line":1},{"id":"t0","op":"box","size":[12,34,20],"at":[24,3,-5],"line":2},{"id":"t","op":"rotate","base":"t0","angle_deg":30,"at":[30,20,0],"dir":[0,0,1],"line":3},{"id":"u","op":"cut","base":"b","tools":["t"],"line":4}],"result":"u"}

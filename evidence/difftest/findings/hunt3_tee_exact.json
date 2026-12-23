@@ -1,0 +1,14 @@
+{
+ "expected_volume": 70849.78491771682,
+ "family": "cylinder_tee",
+ "note": "The uncut fuse of the p62_00199 elbow. The exact union (see hunt3_seed62_print.md) is 70849.7849177; kern measures 70849.7849120 and OpenCASCADE 70849.4724. The replay classes it MINOR, because OCCT's 4.4e-6 miss is under the harness's 1e-5 closed-form bar; the exact integral says kern is the correct side.",
+ "recipe": {
+  "ops": [
+   {"id": "foot", "op": "cylinder", "radius": 29, "height": 7.5, "at": [0, 0, 0], "line": 1},
+   {"id": "riser", "op": "cylinder", "radius": 17.5, "height": 37, "at": [0, 0, 7.5], "line": 2},
+   {"id": "arm", "op": "cylinder", "radius": 15.5, "height": 37, "at": [-1, 0, 28.5], "dir": [1, 0, 0], "line": 3},
+   {"id": "body", "op": "fuse", "base": "foot", "tools": ["riser", "arm"], "line": 4}
+  ],
+  "result": "body"
+ }
+}

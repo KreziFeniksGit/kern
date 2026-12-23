@@ -1,0 +1,75 @@
+{
+ "ops": [
+  {
+   "id": "box",
+   "op": "box",
+   "size": [
+    60,
+    40,
+    25
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "h1",
+   "op": "cylinder",
+   "radius": 3,
+   "height": 29,
+   "at": [
+    15,
+    12,
+    -2
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "h2",
+   "op": "cylinder",
+   "radius": 3,
+   "height": 29,
+   "at": [
+    45,
+    28,
+    -2
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "holed",
+   "op": "cut",
+   "base": "box",
+   "tools": [
+    "h1",
+    "h2"
+   ]
+  },
+  {
+   "id": "body",
+   "op": "shell",
+   "base": "holed",
+   "thickness": 2.5,
+   "open_faces": [
+    {
+     "near": [
+      30,
+      20,
+      25
+     ]
+    }
+   ]
+  }
+ ],
+ "result": "body"
+}

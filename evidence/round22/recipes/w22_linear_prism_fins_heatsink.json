@@ -1,0 +1,61 @@
+{
+ "ops": [
+  {
+   "id": "base",
+   "line": 1,
+   "op": "box",
+   "size": [
+    90,
+    40,
+    5
+   ]
+  },
+  {
+   "id": "fin",
+   "line": 2,
+   "op": "prism",
+   "vector": [
+    2,
+    0,
+    0
+   ],
+   "polygon": [
+    [
+     8,
+     2,
+     5
+    ],
+    [
+     8,
+     38,
+     5
+    ],
+    [
+     8,
+     35,
+     20
+    ],
+    [
+     8,
+     5,
+     20
+    ]
+   ]
+  },
+  {
+   "id": "heatsink",
+   "line": 3,
+   "op": "linear",
+   "base": "base",
+   "tool": "fin",
+   "count": 6,
+   "step": [
+    12,
+    0,
+    0
+   ],
+   "mode": "fuse"
+  }
+ ],
+ "result": "heatsink"
+}

@@ -1,0 +1,126 @@
+{
+ "name": "s1_0141",
+ "recipe": {
+  "ops": [
+   {
+    "id": "a",
+    "op": "revolve",
+    "polygon": [
+     [
+      1.082,
+      0,
+      -21.0
+     ],
+     [
+      16.582,
+      0,
+      -21.0
+     ],
+     [
+      8.832,
+      0,
+      9.788
+     ],
+     [
+      1.082,
+      0,
+      9.788
+     ]
+    ],
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "angle_deg": 360,
+    "line": 1
+   },
+   {
+    "id": "b",
+    "op": "cylinder",
+    "radius": 5.0,
+    "height": 25.354,
+    "at": [
+     13.0,
+     -27.613,
+     -7.5
+    ],
+    "dir": [
+     0.5373,
+     0.6005,
+     0.5922
+    ],
+    "line": 2
+   },
+   {
+    "id": "u",
+    "op": "fuse",
+    "base": "a",
+    "tools": [
+     "b"
+    ],
+    "line": 3
+   },
+   {
+    "id": "c",
+    "op": "cone",
+    "radius1": 11.5,
+    "radius2": 0,
+    "height": 17.0,
+    "at": [
+     2.0,
+     14.0,
+     -26.5
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 4
+   },
+   {
+    "id": "f",
+    "op": "chamfer",
+    "base": "u",
+    "distance": 2.75,
+    "edges": [
+     {
+      "near": [
+       26.622756103,
+       -8.877019879,
+       3.954644519
+      ]
+     }
+    ],
+    "line": 5
+   },
+   {
+    "id": "v",
+    "op": "cut",
+    "base": "f",
+    "tools": [
+     "c"
+    ],
+    "line": 6
+   }
+  ],
+  "result": "v"
+ },
+ "occt": "ok",
+ "kern": "step",
+ "class": "WRONG",
+ "problems": [
+  "volume 17415.4714, expected 17417.8585 (off by 1.4e-04, allowed 1e-06)",
+  "area 4701.35879, expected 4701.82946 (off by 1.0e-04, allowed 1e-06)",
+  "centre of mass is off by 0.000686",
+  "moments of inertia differ by 1.0e-04 (relative): material is in the wrong place"
+ ],
+ "kern_volume": 17415.471446027757,
+ "occt_volume": 17417.85853059211
+}

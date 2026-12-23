@@ -1,0 +1,16 @@
+{
+ "ops": [
+  {"id": "base", "op": "box", "size": [60, 40, 6], "at": [0, 0, 0], "line": 1},
+  {"id": "wall", "op": "box", "size": [60, 6, 34], "at": [0, 34, 6], "line": 2},
+  {"id": "corner", "op": "fuse", "base": "base", "tools": ["wall"], "line": 3},
+  {"id": "b1", "op": "cylinder", "radius": 2.5, "height": 10,
+   "at": [15, 15, -2], "dir": [0, 0, 1], "line": 4},
+  {"id": "b2", "op": "cylinder", "radius": 2.5, "height": 10,
+   "at": [45, 15, -2], "dir": [0, 0, 1], "line": 5},
+  {"id": "w1", "op": "cylinder", "radius": 3, "height": 10,
+   "at": [30, 33, 25], "dir": [0, 1, 0], "line": 6},
+  {"id": "finished", "op": "cut", "base": "corner",
+   "tools": ["b1", "b2", "w1"], "line": 7}
+ ],
+ "result": "finished"
+}

@@ -1,0 +1,1 @@
+{"ops":[{"id":"g","op":"gear","module":2.5,"teeth":20,"thickness":8,"bore":6,"line":1},{"id":"key","op":"box","size":[3,2.5,10],"at":[-1.5,1.8,-1],"line":2},{"id":"u","op":"cut","base":"g","tools":["key"],"line":3}],"result":"u"}

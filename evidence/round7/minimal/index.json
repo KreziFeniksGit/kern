@@ -1,0 +1,135 @@
+{
+ "common_cyl_oblique45": {
+  "family": "minimal",
+  "description": "common of r4 X and r4 45-degree XZ cylinders crossing at the origin (NOT_IMPLEMENTED: cylinders tangent inside each other)",
+  "maps_to": "common_cyl_oblique45",
+  "expect_two_solids": false,
+  "recipe": "evidence/round7/minimal/common_cyl_oblique45.json"
+ },
+ "common_cyl_offset_cross": {
+  "family": "minimal",
+  "description": "common of r5 X and r4 Y cylinders offset 2 mm in z: volume rel 2.0e-6, area rel 1.8e-5, centre rel 3.1e-6 (WRONG)",
+  "maps_to": "common_cyl_offset_cross",
+  "expect_two_solids": false,
+  "recipe": "evidence/round7/minimal/common_cyl_offset_cross.json"
+ },
+ "common_cyl_unequal_cross": {
+  "family": "minimal",
+  "description": "common of r6 X and r3 Y cylinders crossing at the origin: volume rel 9.8e-6, area rel 6.3e-6, centre rel 1.2e-5 (WRONG)",
+  "maps_to": "common_cyl_unequal_cross",
+  "expect_two_solids": false,
+  "recipe": "evidence/round7/minimal/common_cyl_unequal_cross.json"
+ },
+ "cut_cyl_cross_notch": {
+  "family": "minimal",
+  "description": "vertical r5 cylinder minus r3 X through cylinder: volume rel 1.9e-6, area rel 1.2e-6 (WRONG)",
+  "maps_to": "cut_cyl_cross_notch",
+  "expect_two_solids": false,
+  "recipe": "evidence/round7/minimal/cut_cyl_cross_notch.json"
+ },
+ "cut_cyl_from_side_blind": {
+  "family": "minimal",
+  "description": "vertical r6 cylinder minus blind r3 X cylinder past its axis: volume rel 2.7e-6, area rel 4.6e-6 (WRONG)",
+  "maps_to": "cut_cyl_from_side_blind",
+  "expect_two_solids": false,
+  "recipe": "evidence/round7/minimal/cut_cyl_from_side_blind.json"
+ },
+ "fuse_bar_two_branches": {
+  "family": "minimal",
+  "description": "straight r4 X cylinder fused with two r4 Y branches at x=15 and x=20: minimal multi-branch cylinder fuse (NOT_IMPLEMENTED solid type)",
+  "maps_to": "fuse_T_three_cyl",
+  "expect_two_solids": false,
+  "recipe": "evidence/round7/minimal/fuse_bar_two_branches.json"
+ },
+ "slot_blind_equal_width": {
+  "family": "minimal",
+  "description": "20x20x8 plate, dia4 through hole, then 4-wide x 2-deep blind slot: slot walls are tangent to the hole circle on the slot floor (INVALID_RESULT wires touch)",
+  "maps_to": "slot_blind_cross_hole",
+  "expect_two_solids": false,
+  "recipe": "evidence/round7/minimal/slot_blind_equal_width.json"
+ },
+ "xholes_30deg_min": {
+  "family": "minimal",
+  "description": "20x20x16 box, r2 X and r2 30-degree XY through holes crossing at the centre (NOT_IMPLEMENTED: cylinders tangent inside each other)",
+  "maps_to": "xholes_2axis_30deg_thru",
+  "expect_two_solids": false,
+  "recipe": "evidence/round7/minimal/xholes_30deg_min.json"
+ },
+ "xholes_45deg_min": {
+  "family": "minimal",
+  "description": "20 cube, r2 X and r2 45-degree XZ through holes crossing at the centre (NOT_IMPLEMENTED: cylinders tangent inside each other)",
+  "maps_to": "xholes_2axis_45deg_thru",
+  "expect_two_solids": false,
+  "recipe": "evidence/round7/minimal/xholes_45deg_min.json"
+ },
+ "xholes_60deg_min": {
+  "family": "minimal",
+  "description": "20x20x18 box, r2 Y and r2 60-degree YZ through holes crossing at the centre (NOT_IMPLEMENTED: cylinders tangent inside each other)",
+  "maps_to": "xholes_2axis_60deg_thru",
+  "expect_two_solids": false,
+  "recipe": "evidence/round7/minimal/xholes_60deg_min.json"
+ },
+ "xholes_blind_two_ends_min": {
+  "family": "minimal",
+  "description": "20 cube, blind r2 X hole from the left and blind r2 Y hole from the front overlapping inside (NOT_IMPLEMENTED solid type not supported)",
+  "maps_to": "xholes_blind_two_ends",
+  "expect_two_solids": false,
+  "recipe": "evidence/round7/minimal/xholes_blind_two_ends_min.json"
+ },
+ "xholes_blind_xz_min": {
+  "family": "minimal",
+  "description": "20x20x16 box, blind r2 X hole from the left and blind r2 Z hole from the top overlapping inside (NOT_IMPLEMENTED solid type not supported)",
+  "maps_to": "xholes_blind_x_z",
+  "expect_two_solids": false,
+  "recipe": "evidence/round7/minimal/xholes_blind_xz_min.json"
+ },
+ "xholes_center_xy_cross_holes": {
+  "family": "minimal",
+  "description": "20 cube, r3 X and Y through holes crossing at the centre: the workspace cross_holes.json case (INVALID_RESULT edge 15 used 1 time)",
+  "maps_to": "xholes_2axis_center_xy_thru",
+  "expect_two_solids": false,
+  "recipe": "evidence/round7/minimal/xholes_center_xy_cross_holes.json"
+ },
+ "xholes_center_xz_min": {
+  "family": "minimal",
+  "description": "20 cube, r2 X and r2 Z through holes crossing at the centre (NOT_IMPLEMENTED solid type not supported)",
+  "maps_to": "xholes_2axis_center_xz_thru",
+  "expect_two_solids": false,
+  "recipe": "evidence/round7/minimal/xholes_center_xz_min.json"
+ },
+ "xholes_center_yz_min": {
+  "family": "minimal",
+  "description": "20 cube, r2 Y and r2 Z through holes crossing at the centre (NOT_IMPLEMENTED solid type not supported)",
+  "maps_to": "xholes_2axis_center_yz_thru",
+  "expect_two_solids": false,
+  "recipe": "evidence/round7/minimal/xholes_center_yz_min.json"
+ },
+ "xholes_offcenter_xy_min": {
+  "family": "minimal",
+  "description": "20x20x16 box, r2 X and Y through holes crossing off-centre at (14,8,6) (INVALID_RESULT edge 15 used 1 time)",
+  "maps_to": "xholes_2axis_offcenter_xy_thru",
+  "expect_two_solids": false,
+  "recipe": "evidence/round7/minimal/xholes_offcenter_xy_min.json"
+ },
+ "xholes_offcenter_xz_min": {
+  "family": "minimal",
+  "description": "20x20x12 box, r2 X and r3 Z through holes crossing off-centre at (5,12,4); area is just over the 1e-6 gate (rel 1.36e-6) while volume matches",
+  "maps_to": "xholes_2axis_offcenter_xz_thru",
+  "expect_two_solids": false,
+  "recipe": "evidence/round7/minimal/xholes_offcenter_xz_min.json"
+ },
+ "xholes_three_axis_min": {
+  "family": "minimal",
+  "description": "20 cube, r2 X, Y and Z through holes crossing at the centre (NOT_IMPLEMENTED solid type not supported)",
+  "maps_to": "xholes_3axis_center_thru",
+  "expect_two_solids": false,
+  "recipe": "evidence/round7/minimal/xholes_three_axis_min.json"
+ },
+ "xholes_unequal_oblique30_min": {
+  "family": "minimal",
+  "description": "24x22x16 box, r4 X through hole and r2 30-degree XY through hole crossing at (12,11,8): volume rel 5.8e-5, area rel 7.3e-5 (WRONG)",
+  "maps_to": "xholes_unequal_oblique_30",
+  "expect_two_solids": false,
+  "recipe": "evidence/round7/minimal/xholes_unequal_oblique30_min.json"
+ }
+}

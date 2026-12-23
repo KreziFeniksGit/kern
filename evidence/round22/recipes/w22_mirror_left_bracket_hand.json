@@ -1,0 +1,55 @@
+{
+ "ops": [
+  {
+   "id": "upright",
+   "line": 1,
+   "op": "box",
+   "size": [
+    5,
+    20,
+    30
+   ]
+  },
+  {
+   "id": "foot",
+   "line": 2,
+   "op": "box",
+   "size": [
+    20,
+    20,
+    5
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "right",
+   "line": 3,
+   "op": "fuse",
+   "base": "upright",
+   "tools": [
+    "foot"
+   ]
+  },
+  {
+   "id": "left",
+   "line": 4,
+   "op": "mirror",
+   "base": "right",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    1,
+    0,
+    0
+   ]
+  }
+ ],
+ "result": "left"
+}

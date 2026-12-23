@@ -1,0 +1,97 @@
+{
+ "ops": [
+  {
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "height": 3,
+   "id": "body",
+   "op": "cone",
+   "radius1": 3,
+   "radius2": 1
+  },
+  {
+   "at": [
+    0,
+    0,
+    3
+   ],
+   "height": 2,
+   "id": "neck",
+   "op": "cylinder",
+   "radius": 1
+  },
+  {
+   "base": "body",
+   "id": "fused1",
+   "op": "fuse",
+   "tools": [
+    "neck"
+   ]
+  },
+  {
+   "at": [
+    0,
+    0,
+    5
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "height": 1,
+   "id": "spout",
+   "op": "cone",
+   "radius1": 1,
+   "radius2": 0.3
+  },
+  {
+   "base": "fused1",
+   "id": "fused2",
+   "op": "fuse",
+   "tools": [
+    "spout"
+   ]
+  },
+  {
+   "at": [
+    0,
+    0,
+    6
+   ],
+   "base": "fused2",
+   "diameter": 0.05,
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "id": "bore",
+   "op": "hole"
+  },
+  {
+   "base": "bore",
+   "distance": 0.1,
+   "edges": [
+    {
+     "near": [
+      0,
+      3,
+      0
+     ]
+    }
+   ],
+   "id": "foot",
+   "op": "chamfer"
+  }
+ ],
+ "result": "foot"
+}

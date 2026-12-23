@@ -1,0 +1,1 @@
+{"ops":[{"id":"b","op":"revolve","angle_deg":360,"polygon":[[0,0,0],[20,0,0],[20,0,4],{"arc_through":[18.828427,0,6.828427]},[16,0,8],[0,0,8]],"line":1},{"id":"h","op":"cylinder","radius":3,"height":12,"at":[0,0,-2],"line":2},{"id":"u","op":"cut","base":"b","tools":["h"],"line":3}],"result":"u"}

@@ -1,0 +1,12 @@
+mistake 'a hole moved 0.5 mm': caught: centre of mass is off by 0.0039
+mistake 'cylinder stored as a spline': caught: self-check failed: BOP check found the following errors:
+Error in Edge: BOPAlgo GeomAbs_C0
+Error in Edge: BOPAlgo GeomAbs_C0
+Error in Face: BOPAlgo GeomAbs_C0
+Error in Edge: BOPAlgo_InvalidCurveOnSurface
+Error in Face: BOPAlgo_InvalidCurveOnSurface
+Error in Edge: BOPAlgo_InvalidCurveOnSurface
+Error in Face: BOPAlgo_In
+mistake 'fillet radius off by 0.01': caught: volume 3598.53206, expected 3598.55144 (off by 5.4e-06, allowed 1e-06)
+mistake 'one face missing': caught: not a closed solid (there is a gap, or no solid at all)
+selftest PASS: 27 correct shapes accepted, 4 deliberate mistakes caught

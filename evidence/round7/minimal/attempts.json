@@ -1,0 +1,199 @@
+{
+ "common_cyl_oblique45": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "REFUSED",
+    "errors": [
+     "NOT_IMPLEMENTED"
+    ]
+   }
+  ]
+ },
+ "common_cyl_offset_cross": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "common_cyl_unequal_cross": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "cut_cyl_cross_notch": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "cut_cyl_from_side_blind": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "fuse_bar_two_branches": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "REFUSED",
+    "errors": [
+     "NOT_IMPLEMENTED"
+    ]
+   }
+  ]
+ },
+ "slot_blind_equal_width": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "REFUSED",
+    "errors": [
+     "INVALID_RESULT"
+    ]
+   }
+  ]
+ },
+ "xholes_30deg_min": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "REFUSED",
+    "errors": [
+     "NOT_IMPLEMENTED"
+    ]
+   }
+  ]
+ },
+ "xholes_45deg_min": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "REFUSED",
+    "errors": [
+     "NOT_IMPLEMENTED"
+    ]
+   }
+  ]
+ },
+ "xholes_60deg_min": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "REFUSED",
+    "errors": [
+     "NOT_IMPLEMENTED"
+    ]
+   }
+  ]
+ },
+ "xholes_blind_two_ends_min": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "REFUSED",
+    "errors": [
+     "NOT_IMPLEMENTED"
+    ]
+   }
+  ]
+ },
+ "xholes_blind_xz_min": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "REFUSED",
+    "errors": [
+     "NOT_IMPLEMENTED"
+    ]
+   }
+  ]
+ },
+ "xholes_center_xy_cross_holes": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "REFUSED",
+    "errors": [
+     "INVALID_RESULT"
+    ]
+   }
+  ]
+ },
+ "xholes_center_xz_min": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "REFUSED",
+    "errors": [
+     "NOT_IMPLEMENTED"
+    ]
+   }
+  ]
+ },
+ "xholes_center_yz_min": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "REFUSED",
+    "errors": [
+     "NOT_IMPLEMENTED"
+    ]
+   }
+  ]
+ },
+ "xholes_offcenter_xy_min": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "REFUSED",
+    "errors": [
+     "INVALID_RESULT"
+    ]
+   }
+  ]
+ },
+ "xholes_offcenter_xz_min": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "xholes_three_axis_min": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "REFUSED",
+    "errors": [
+     "NOT_IMPLEMENTED"
+    ]
+   }
+  ]
+ },
+ "xholes_unequal_oblique30_min": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ }
+}

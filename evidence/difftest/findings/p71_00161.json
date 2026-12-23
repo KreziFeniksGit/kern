@@ -1,0 +1,88 @@
+{
+ "name": "p71_00161",
+ "case": 161,
+ "family": "h6_shell_box",
+ "recipe": {
+  "ops": [
+   {
+    "id": "body",
+    "op": "box",
+    "size": [
+     70,
+     45,
+     55
+    ],
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "line": 1
+   },
+   {
+    "id": "blended",
+    "op": "chamfer",
+    "base": "body",
+    "edges": [
+     {
+      "near": [
+       0.0,
+       0.0,
+       27.5
+      ]
+     },
+     {
+      "near": [
+       70,
+       0.0,
+       27.5
+      ]
+     },
+     {
+      "near": [
+       70,
+       45,
+       27.5
+      ]
+     },
+     {
+      "near": [
+       0.0,
+       45,
+       27.5
+      ]
+     }
+    ],
+    "distance": 3.0,
+    "line": 2
+   },
+   {
+    "id": "part",
+    "op": "shell",
+    "base": "blended",
+    "thickness": 2.0,
+    "open_faces": [
+     {
+      "near": [
+       35.0,
+       0,
+       27.5
+      ]
+     }
+    ],
+    "line": 3
+   }
+  ],
+  "result": "part"
+ },
+ "expected_volume": null,
+ "occt": "ok",
+ "kern": "error",
+ "kern_seconds": 0.031,
+ "class": "REFUSED",
+ "problems": [
+  "NOT_IMPLEMENTED: 'part' (shell) cannot be built by this kernel yet: only an end face of a prism can be opened: a side opening would cut the wall along a profile."
+ ],
+ "seed": 71,
+ "note": "A chamfered box shelled with thickness 2 and the side face y = 0 open. OpenCASCADE builds the part; kern refuses with `NOT_IMPLEMENTED` (\"only an end face of a prism can be opened: a side opening would cut the wall along a profile\"). The prism shell builder only opens the two end caps, not a lateral face."
+}

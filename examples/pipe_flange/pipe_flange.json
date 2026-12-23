@@ -1,0 +1,22 @@
+{
+ "ops": [
+  {"id": "disc", "op": "cylinder", "radius": 50, "height": 10,
+   "at": [0, 0, 0], "dir": [0, 0, 1], "line": 1},
+  {"id": "hub", "op": "cylinder", "radius": 25, "height": 22,
+   "at": [0, 0, 10], "dir": [0, 0, 1], "line": 2},
+  {"id": "body", "op": "fuse", "base": "disc", "tools": ["hub"], "line": 3},
+  {"id": "bore", "op": "cylinder", "radius": 15, "height": 40,
+   "at": [0, 0, -4], "dir": [0, 0, 1], "line": 4},
+  {"id": "bolt1", "op": "cylinder", "radius": 5, "height": 20,
+   "at": [35, 0, -4], "dir": [0, 0, 1], "line": 5},
+  {"id": "bolt2", "op": "cylinder", "radius": 5, "height": 20,
+   "at": [0, 35, -4], "dir": [0, 0, 1], "line": 6},
+  {"id": "bolt3", "op": "cylinder", "radius": 5, "height": 20,
+   "at": [-35, 0, -4], "dir": [0, 0, 1], "line": 7},
+  {"id": "bolt4", "op": "cylinder", "radius": 5, "height": 20,
+   "at": [0, -35, -4], "dir": [0, 0, 1], "line": 8},
+  {"id": "finished", "op": "cut", "base": "body",
+   "tools": ["bore", "bolt1", "bolt2", "bolt3", "bolt4"], "line": 9}
+ ],
+ "result": "finished"
+}

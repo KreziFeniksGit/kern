@@ -1,0 +1,39 @@
+{
+ "ops": [
+  {
+   "id": "body",
+   "op": "box",
+   "size": [
+    60,
+    40,
+    20
+   ],
+   "line": 1
+  },
+  {
+   "id": "cavity",
+   "op": "box",
+   "size": [
+    54,
+    34,
+    18
+   ],
+   "at": [
+    3,
+    3,
+    2
+   ],
+   "line": 2
+  },
+  {
+   "id": "bin",
+   "op": "cut",
+   "base": "body",
+   "tools": [
+    "cavity"
+   ],
+   "line": 3
+  }
+ ],
+ "result": "bin"
+}

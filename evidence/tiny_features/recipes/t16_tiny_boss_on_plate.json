@@ -1,0 +1,64 @@
+{
+ "ops": [
+  {
+   "id": "plate",
+   "op": "box",
+   "size": [
+    10,
+    8,
+    1.5
+   ]
+  },
+  {
+   "at": [
+    5,
+    4,
+    1.5
+   ],
+   "height": 2,
+   "id": "boss",
+   "op": "cylinder",
+   "radius": 1.5
+  },
+  {
+   "base": "plate",
+   "id": "fused",
+   "op": "fuse",
+   "tools": [
+    "boss"
+   ]
+  },
+  {
+   "at": [
+    5,
+    4,
+    3.5
+   ],
+   "base": "fused",
+   "diameter": 0.05,
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "id": "bore",
+   "op": "hole"
+  },
+  {
+   "base": "bore",
+   "distance": 0.1,
+   "edges": [
+    {
+     "near": [
+      5,
+      5.5,
+      3.5
+     ]
+    }
+   ],
+   "id": "top",
+   "op": "chamfer"
+  }
+ ],
+ "result": "top"
+}

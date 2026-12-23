@@ -1,0 +1,31 @@
+{
+ "ops": [
+  {
+   "id": "plate",
+   "op": "box",
+   "size": [
+    100,
+    50,
+    0.01
+   ]
+  },
+  {
+   "id": "slotted",
+   "op": "slot",
+   "base": "plate",
+   "from": [
+    20,
+    25,
+    0.01
+   ],
+   "to": [
+    80,
+    25,
+    0.01
+   ],
+   "width": 6,
+   "depth": 0.01
+  }
+ ],
+ "result": "slotted"
+}

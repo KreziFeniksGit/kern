@@ -1,0 +1,49 @@
+{
+ "ops": [
+  {
+   "id": "collar",
+   "op": "cylinder",
+   "radius": 12,
+   "height": 10,
+   "line": 1
+  },
+  {
+   "id": "bore",
+   "op": "cylinder",
+   "radius": 6,
+   "height": 14,
+   "at": [
+    0,
+    0,
+    -2
+   ],
+   "line": 2
+  },
+  {
+   "id": "slot",
+   "op": "box",
+   "size": [
+    4,
+    20,
+    12
+   ],
+   "at": [
+    -2,
+    0,
+    -1
+   ],
+   "line": 3
+  },
+  {
+   "id": "clamped",
+   "op": "cut",
+   "base": "collar",
+   "tools": [
+    "bore",
+    "slot"
+   ],
+   "line": 4
+  }
+ ],
+ "result": "clamped"
+}

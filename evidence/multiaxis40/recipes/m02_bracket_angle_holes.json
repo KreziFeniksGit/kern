@@ -1,0 +1,92 @@
+{
+ "ops": [
+  {
+   "id": "plate",
+   "op": "box",
+   "size": [
+    70,
+    40,
+    12
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "wall",
+   "op": "box",
+   "size": [
+    12,
+    40,
+    30
+   ],
+   "at": [
+    0,
+    0,
+    12
+   ]
+  },
+  {
+   "id": "fused",
+   "op": "fuse",
+   "base": "plate",
+   "tools": [
+    "wall"
+   ]
+  },
+  {
+   "id": "hy",
+   "op": "cylinder",
+   "radius": 3.0,
+   "height": 80.0,
+   "at": [
+    6.0,
+    -20.0,
+    27.0
+   ],
+   "dir": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "id": "drilled",
+   "op": "hole",
+   "base": "fused",
+   "diameter": 5.0,
+   "face": [
+    25,
+    15,
+    12
+   ],
+   "positions": [
+    [
+     25,
+     15,
+     12
+    ],
+    [
+     50,
+     25,
+     12
+    ]
+   ],
+   "countersink": {
+    "diameter": 9,
+    "angle_deg": 90
+   }
+  },
+  {
+   "id": "body",
+   "op": "cut",
+   "base": "drilled",
+   "tools": [
+    "hy"
+   ]
+  }
+ ],
+ "result": "body"
+}

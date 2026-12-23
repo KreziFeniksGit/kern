@@ -1,0 +1,58 @@
+{
+ "ops": [
+  {
+   "id": "plate",
+   "op": "box",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    20.0,
+    20.0,
+    10.0
+   ]
+  },
+  {
+   "id": "drill",
+   "op": "cylinder",
+   "at": [
+    10.0,
+    10.0,
+    -1.0
+   ],
+   "radius": 3.0,
+   "height": 12.0,
+   "dir": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "id": "cut",
+   "op": "cut",
+   "base": "plate",
+   "tools": [
+    "drill"
+   ]
+  },
+  {
+   "id": "body",
+   "op": "chamfer",
+   "base": "cut",
+   "distance": 0.8,
+   "edges": [
+    {
+     "near": [
+      12.12132,
+      12.12132,
+      0.0
+     ]
+    }
+   ]
+  }
+ ],
+ "result": "body"
+}

@@ -1,0 +1,118 @@
+{
+ "ops": [
+  {
+   "id": "body",
+   "op": "box",
+   "size": [
+    80,
+    50,
+    16
+   ],
+   "line": 1
+  },
+  {
+   "id": "cavity",
+   "op": "box",
+   "size": [
+    74,
+    44,
+    14
+   ],
+   "at": [
+    3,
+    5,
+    2
+   ],
+   "line": 2
+  },
+  {
+   "id": "hollow",
+   "op": "cut",
+   "base": "body",
+   "tools": [
+    "cavity"
+   ],
+   "line": 3
+  },
+  {
+   "id": "drains",
+   "op": "hole",
+   "base": "hollow",
+   "diameter": 4,
+   "depth": 2,
+   "positions": [
+    [
+     20,
+     15,
+     2
+    ],
+    [
+     35,
+     15,
+     2
+    ],
+    [
+     50,
+     15,
+     2
+    ],
+    [
+     65,
+     15,
+     2
+    ],
+    [
+     20,
+     35,
+     2
+    ],
+    [
+     35,
+     35,
+     2
+    ],
+    [
+     50,
+     35,
+     2
+    ],
+    [
+     65,
+     35,
+     2
+    ]
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "line": 4
+  },
+  {
+   "id": "front_cut",
+   "op": "box",
+   "size": [
+    50,
+    8,
+    10
+   ],
+   "at": [
+    15,
+    0,
+    8
+   ],
+   "line": 5
+  },
+  {
+   "id": "holder",
+   "op": "cut",
+   "base": "drains",
+   "tools": [
+    "front_cut"
+   ],
+   "line": 6
+  }
+ ],
+ "result": "holder"
+}

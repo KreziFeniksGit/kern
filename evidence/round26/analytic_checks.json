@@ -1,0 +1,84 @@
+{
+ "cylinder_probes": [
+  {
+   "d": 5,
+   "kern_returncode": 0,
+   "exact_volume": 790.6341511534313,
+   "exact_area": 460.23539023375275,
+   "kern_ok": true,
+   "kern_volume": 790.6341511534313,
+   "kern_area": 460.2353902337529,
+   "volume_rel_vs_exact": 0.0,
+   "area_rel_vs_exact": 3.7052834310680027e-16
+  },
+  {
+   "d": 7,
+   "kern_returncode": 0,
+   "exact_volume": 565.4866776461628,
+   "exact_area": 386.1384568321663,
+   "kern_ok": true,
+   "kern_volume": 654.4984694978735,
+   "kern_area": 418.51127675117164,
+   "volume_rel_vs_exact": 0.15740740740740733,
+   "area_rel_vs_exact": 0.08383733696091314
+  },
+  {
+   "d": 8,
+   "kern_returncode": 0,
+   "exact_volume": 452.3893421169302,
+   "exact_area": 348.4393449890888,
+   "kern_ok": true,
+   "kern_volume": 661.8288523562501,
+   "kern_area": 425.85600122305027,
+   "volume_rel_vs_exact": 0.4629629629629637,
+   "area_rel_vs_exact": 0.22218115533533028
+  },
+  {
+   "d": 9,
+   "kern_returncode": 0,
+   "exact_volume": 339.29200658769764,
+   "exact_area": 310.7402331460113,
+   "kern_ok": true,
+   "kern_volume": 706.8583470577034,
+   "kern_area": 447.30466443111294,
+   "volume_rel_vs_exact": 1.0833333333333335,
+   "area_rel_vs_exact": 0.4394810092741755
+  }
+ ],
+ "shaft": {
+  "1": {
+   "exact_volume": 9693.073693620541,
+   "fillet_volume": 34.77067893432042,
+   "kern_volume": 9693.073693688966,
+   "kern_area": 2961.9621399354214,
+   "fc_volume": 9693.073693688964,
+   "fc_valid": true,
+   "volume_rel_vs_exact": 7.059156523097321e-12
+  },
+  "5": {
+   "exact_volume": 9370.536847851989,
+   "fillet_volume": 34.77067893432042,
+   "kern_volume": 9370.536847920415,
+   "kern_area": 2842.396659392757,
+   "fc_volume": 9370.536847920415,
+   "fc_valid": true,
+   "volume_rel_vs_exact": 7.302329044068965e-12
+  },
+  "8": {
+   "exact_volume": 9032.292038815489,
+   "fillet_volume": 34.77067893432042,
+   "kern_volume": 9241.731549123233,
+   "kern_area": 2808.0172703820544,
+   "fc_volume": 9702.498499726127,
+   "fc_valid": false,
+   "volume_rel_vs_exact": 0.023187858564326307
+  }
+ },
+ "collar": {
+  "exact_volume_numeric": 6035.315906644927,
+  "kern_volume": 6035.428944108182,
+  "fc_volume": 7501.521866929584,
+  "fc_valid": false,
+  "kern_rel_vs_exact": 1.8729336625177467e-05
+ }
+}

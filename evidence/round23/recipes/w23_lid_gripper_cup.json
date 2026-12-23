@@ -1,0 +1,33 @@
+{
+ "ops": [
+  {
+   "id": "outer",
+   "op": "cylinder",
+   "radius": 34,
+   "height": 16,
+   "line": 1
+  },
+  {
+   "id": "inner",
+   "op": "cylinder",
+   "radius": 30,
+   "height": 20,
+   "at": [
+    0,
+    0,
+    4
+   ],
+   "line": 2
+  },
+  {
+   "id": "cup",
+   "op": "cut",
+   "base": "outer",
+   "tools": [
+    "inner"
+   ],
+   "line": 3
+  }
+ ],
+ "result": "cup"
+}

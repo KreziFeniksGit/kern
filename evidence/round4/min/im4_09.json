@@ -1,0 +1,1 @@
+{"ops":[{"id":"p","op":"import","path":"evidence/round4/parts/y_carriage.step","line":1},{"id":"c","op":"box","size":[35,80,20],"at":[10,-40,-2],"line":2},{"id":"u","op":"cut","base":"p","tools":["c"],"line":3}],"result":"u"}

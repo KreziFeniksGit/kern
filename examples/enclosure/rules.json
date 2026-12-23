@@ -1,0 +1,12 @@
+{
+ "rules": [
+  {"type": "valid"},
+  {"type": "volume", "min": 47600, "max": 48000},
+  {"type": "size", "axis": "x", "min": 99.9, "max": 100.1},
+  {"type": "size", "axis": "z", "min": 39.9, "max": 40.1},
+  {"type": "solids", "count": 1},
+  {"type": "hole", "diameter": 16, "at": [50, 0, 20], "count": 1},
+  {"type": "hole", "diameter": 10, "at": [100, 35, 25], "count": 1},
+  {"type": "distance", "from": "body.ymax", "to": "cup.plane#4", "min": 2.4}
+ ]
+}

@@ -1,0 +1,23 @@
+[package]
+name = "kern-cli"
+description = "Command-line front end of the kern kernel: kern run RECIPE.json --out FILE.step."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "kern"
+path = "src/main.rs"
+
+[dependencies]
+kern-script = { path = "../kern-script" }
+kern-step.workspace = true
+kern-mesh.workspace = true
+kern-render.workspace = true
+mimalloc.workspace = true
+kern-topo.workspace = true
+serde_json.workspace = true
+
+[lints]
+workspace = true

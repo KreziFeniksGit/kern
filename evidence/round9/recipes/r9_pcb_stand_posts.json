@@ -1,0 +1,105 @@
+{
+ "ops": [
+  {
+   "id": "base",
+   "op": "box",
+   "size": [
+    92,
+    62,
+    5
+   ],
+   "line": 1
+  },
+  {
+   "id": "post_a",
+   "op": "cylinder",
+   "radius": 4.5,
+   "height": 13,
+   "at": [
+    7,
+    7,
+    4
+   ],
+   "line": 2
+  },
+  {
+   "id": "post_b",
+   "op": "cylinder",
+   "radius": 4.5,
+   "height": 13,
+   "at": [
+    85,
+    7,
+    4
+   ],
+   "line": 3
+  },
+  {
+   "id": "post_c",
+   "op": "cylinder",
+   "radius": 4.5,
+   "height": 13,
+   "at": [
+    7,
+    55,
+    4
+   ],
+   "line": 4
+  },
+  {
+   "id": "post_d",
+   "op": "cylinder",
+   "radius": 4.5,
+   "height": 13,
+   "at": [
+    85,
+    55,
+    4
+   ],
+   "line": 5
+  },
+  {
+   "id": "stand",
+   "op": "fuse",
+   "base": "base",
+   "tools": [
+    "post_a",
+    "post_b",
+    "post_c",
+    "post_d"
+   ],
+   "line": 6
+  },
+  {
+   "id": "board_holes",
+   "op": "hole",
+   "base": "stand",
+   "diameter": 2.8,
+   "depth": 8,
+   "positions": [
+    [
+     7,
+     7,
+     17
+    ],
+    [
+     85,
+     7,
+     17
+    ],
+    [
+     7,
+     55,
+     17
+    ],
+    [
+     85,
+     55,
+     17
+    ]
+   ],
+   "line": 7
+  }
+ ],
+ "result": "board_holes"
+}

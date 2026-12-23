@@ -1,0 +1,224 @@
+{
+ "name": "b3_0017",
+ "seed": 3,
+ "case": 17,
+ "family": "blend_then_boolean",
+ "recipe": {
+  "ops": [
+   {
+    "id": "u",
+    "op": "prism",
+    "polygon": [
+     [
+      6,
+      0,
+      0
+     ],
+     [
+      3.0,
+      5.196,
+      0
+     ],
+     [
+      -3.0,
+      5.196,
+      0
+     ],
+     [
+      -6,
+      0,
+      0
+     ],
+     [
+      -3.0,
+      -5.196,
+      0
+     ],
+     [
+      3.0,
+      -5.196,
+      0
+     ]
+    ],
+    "vector": [
+     0,
+     0,
+     8
+    ],
+    "line": 1
+   },
+   {
+    "id": "f",
+    "op": "fillet",
+    "radius": 1.0,
+    "base": "u",
+    "edges": [
+     {
+      "near": [
+       3.0,
+       -5.196,
+       4.0
+      ]
+     },
+     {
+      "near": [
+       0.0,
+       5.196,
+       0.0
+      ]
+     },
+     {
+      "near": [
+       -6.0,
+       0.0,
+       4.0
+      ]
+     },
+     {
+      "near": [
+       -4.5,
+       -2.598,
+       0.0
+      ]
+     },
+     {
+      "near": [
+       6.0,
+       0.0,
+       4.0
+      ]
+     },
+     {
+      "near": [
+       4.5,
+       2.598,
+       8.0
+      ]
+     },
+     {
+      "near": [
+       0.0,
+       5.196,
+       8.0
+      ]
+     },
+     {
+      "near": [
+       0.0,
+       -5.196,
+       8.0
+      ]
+     },
+     {
+      "near": [
+       4.5,
+       -2.598,
+       0.0
+      ]
+     },
+     {
+      "near": [
+       -4.5,
+       -2.598,
+       8.0
+      ]
+     },
+     {
+      "near": [
+       -3.0,
+       5.196,
+       4.0
+      ]
+     },
+     {
+      "near": [
+       -4.5,
+       2.598,
+       8.0
+      ]
+     },
+     {
+      "near": [
+       3.0,
+       5.196,
+       4.0
+      ]
+     },
+     {
+      "near": [
+       4.5,
+       2.598,
+       0.0
+      ]
+     },
+     {
+      "near": [
+       4.5,
+       -2.598,
+       8.0
+      ]
+     },
+     {
+      "near": [
+       0.0,
+       -5.196,
+       0.0
+      ]
+     },
+     {
+      "near": [
+       -3.0,
+       -5.196,
+       4.0
+      ]
+     },
+     {
+      "near": [
+       -4.5,
+       2.598,
+       0.0
+      ]
+     }
+    ],
+    "line": 2
+   },
+   {
+    "id": "y",
+    "op": "box",
+    "at": [
+     -0.8999999999999999,
+     -0.8999999999999999,
+     -0.8999999999999999
+    ],
+    "size": [
+     2.7,
+     2.7,
+     2.7
+    ],
+    "line": 3
+   },
+   {
+    "id": "k",
+    "op": "fuse",
+    "base": "f",
+    "tools": [
+     "y"
+    ],
+    "line": 4
+   }
+  ],
+  "result": "k"
+ },
+ "expected_volume": null,
+ "occt": "step",
+ "kern": "error",
+ "kern_volume": null,
+ "class": "KERN_ONLY",
+ "problems": [
+  "kern: {'op': 'k', 'message': \"'k' (fuse) cannot be built by this kernel yet: the cylinder and sphere pair has a tangency or an open intersection this build cannot follow.\"}"
+ ],
+ "note": "OpenCASCADE builds the whole part; the kernel builds the fillet and refuses the fuse, so a user gets no shape where OCCT gives one.",
+ "status": "handed to worker 3 (csg)",
+ "owner_file": "crates/kern-topo/src/csg.rs",
+ "diagnosis": "The fillet itself is exact: 18 edges of a hexagon prism, r1, and the kernel matches OCCT 7.8.1 to 6e-11 relative. The next fuse with a small box that only crosses the bottom face at the origin refuses in csg.rs: 'the cylinder and sphere pair has a tangency or an open intersection this build cannot follow'. The box is far from every blend; the pair it complains about is the sphere cap and a rounding cylinder of the base operand, which the fuse has to carry through its face-pair stage. The minimised recipe b3_0017_min.json (three fillets at one corner, the same box) refuses the same way, so the gap is the boolean's handling of a tangent sphere/cylinder pair inside one operand, not the fillet."
+}

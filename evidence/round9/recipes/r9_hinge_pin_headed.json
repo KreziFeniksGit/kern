@@ -1,0 +1,80 @@
+{
+ "ops": [
+  {
+   "id": "shaft",
+   "op": "cylinder",
+   "radius": 2.3,
+   "height": 35,
+   "line": 1
+  },
+  {
+   "id": "head",
+   "op": "cylinder",
+   "radius": 5,
+   "height": 4,
+   "at": [
+    0,
+    0,
+    32
+   ],
+   "line": 2
+  },
+  {
+   "id": "pin",
+   "op": "fuse",
+   "base": "shaft",
+   "tools": [
+    "head"
+   ],
+   "line": 3
+  },
+  {
+   "id": "grip_tool",
+   "op": "cylinder",
+   "radius": 0.7,
+   "height": 2,
+   "at": [
+    5,
+    0,
+    32.5
+   ],
+   "line": 4
+  },
+  {
+   "id": "grip",
+   "op": "polar",
+   "base": "pin",
+   "tool": "grip_tool",
+   "count": 18,
+   "mode": "cut",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "line": 5
+  },
+  {
+   "id": "crown",
+   "op": "chamfer",
+   "base": "grip",
+   "distance": 1,
+   "edges": [
+    {
+     "near": [
+      0,
+      5,
+      36
+     ]
+    }
+   ],
+   "line": 6
+  }
+ ],
+ "result": "crown"
+}

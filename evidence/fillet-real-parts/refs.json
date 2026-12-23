@@ -1,0 +1,2212 @@
+{
+ "baselines": {
+  "e01_mount_plate_4holes": {
+   "ok": true,
+   "volume": 19681.91374382403,
+   "area": 9455.508836352692,
+   "faces": 10,
+   "edges": 24,
+   "solids": 1,
+   "valid": true
+  },
+  "e02_spacer_tube": {
+   "ok": true,
+   "volume": 971.1291210776768,
+   "area": 855.5185114255726,
+   "faces": 4,
+   "edges": 6,
+   "solids": 1,
+   "valid": true
+  },
+  "e04_l_bracket": {
+   "ok": true,
+   "volume": 6398.93807017025,
+   "area": 4128.530964914873,
+   "faces": 12,
+   "edges": 30,
+   "solids": 1,
+   "valid": true
+  },
+  "e05_u_channel": {
+   "ok": true,
+   "volume": 9482.190275490384,
+   "area": 7099.707963267949,
+   "faces": 12,
+   "edges": 30,
+   "solids": 1,
+   "valid": true
+  },
+  "e06_slotted_plate": {
+   "ok": true,
+   "volume": 6606.9026644707665,
+   "area": 4258.849555921539,
+   "faces": 10,
+   "edges": 26,
+   "solids": 1,
+   "valid": true
+  },
+  "e08_stepped_shaft": {
+   "ok": true,
+   "volume": 5576.326960121883,
+   "area": 2331.0617489636265,
+   "faces": 7,
+   "edges": 9,
+   "solids": 1,
+   "valid": true
+  },
+  "e09_rounded_plate": {
+   "ok": true,
+   "volume": 5914.15926535898,
+   "area": 3562.743338823082,
+   "faces": 10,
+   "edges": 24,
+   "solids": 1,
+   "valid": true
+  },
+  "e10_chamfered_bar": {
+   "ok": true,
+   "volume": 19599.999999999996,
+   "area": 6157.685424949237,
+   "faces": 8,
+   "edges": 18,
+   "solids": 1,
+   "valid": true
+  },
+  "e13_cable_clip_ring": {
+   "ok": true,
+   "volume": 409.5833603262179,
+   "area": 593.8926074648982,
+   "faces": 6,
+   "edges": 12,
+   "solids": 1,
+   "valid": true
+  },
+  "e14_pocket_plate": {
+   "ok": true,
+   "volume": 12999.999999999998,
+   "area": 5940.0,
+   "faces": 11,
+   "edges": 24,
+   "solids": 1,
+   "valid": true
+  },
+  "e15_vpulley_keyway": {
+   "ok": true,
+   "volume": 3656.872178246394,
+   "area": 2096.0989581483836,
+   "faces": 11,
+   "edges": 23,
+   "solids": 1,
+   "valid": true
+  },
+  "h03_lid_rim_top_rounded": {
+   "ok": true,
+   "volume": 13819.787002740593,
+   "area": 10543.040674118312,
+   "faces": 20,
+   "edges": 44,
+   "solids": 1,
+   "valid": true
+  },
+  "h07_gusset_fillet": {
+   "ok": true,
+   "volume": 6796.289106091559,
+   "area": 4329.591781476325,
+   "faces": 19,
+   "edges": 49,
+   "solids": 1,
+   "valid": true
+  },
+  "h10_heatsink_rounded": {
+   "ok": true,
+   "volume": 13849.097335529234,
+   "area": 13731.94689145077,
+   "faces": 50,
+   "edges": 120,
+   "solids": 1,
+   "valid": true
+  },
+  "m06_countersunk_plate": {
+   "ok": true,
+   "volume": 10644.227269864405,
+   "area": 4757.767229238149,
+   "faces": 10,
+   "edges": 22,
+   "solids": 1,
+   "valid": true
+  },
+  "flat_plate_001_slot": {
+   "ok": true,
+   "volume": 46.11725666117692,
+   "area": 9227.8398277946,
+   "faces": 10,
+   "edges": 24,
+   "solids": 1,
+   "valid": true
+  },
+  "cone_through_hole": {
+   "ok": true,
+   "volume": 49930.379241053786,
+   "area": 10043.21424108701,
+   "faces": 4,
+   "edges": 7,
+   "solids": 1,
+   "valid": true
+  },
+  "stacked_ring_shaft_revolve": {
+   "ok": true,
+   "volume": 9380.18408645198,
+   "area": 3318.744996525103,
+   "faces": 21,
+   "edges": 39,
+   "solids": 1,
+   "valid": true
+  },
+  "nested_8_box_pockets_boss": {
+   "ok": true,
+   "volume": 118517.16814692832,
+   "area": 20390.83185307179,
+   "faces": 37,
+   "edges": 99,
+   "solids": 1,
+   "valid": true
+  },
+  "dshape_01": {
+   "ok": true,
+   "volume": 8601.23871717235,
+   "area": 3318.097245096173,
+   "faces": 7,
+   "edges": 15,
+   "solids": 1,
+   "valid": true
+  },
+  "enc_01": {
+   "ok": true,
+   "volume": 8748.8328916751,
+   "area": 11952.234412037325,
+   "faces": 26,
+   "edges": 56,
+   "solids": 1,
+   "valid": true
+  },
+  "fil_01": {
+   "ok": true,
+   "volume": 18498.254425251565,
+   "area": 6455.721254555711,
+   "faces": 26,
+   "edges": 60,
+   "solids": 1,
+   "valid": true
+  },
+  "ch_01": {
+   "ok": true,
+   "volume": 18766.067514722912,
+   "area": 6481.375239626897,
+   "faces": 8,
+   "edges": 17,
+   "solids": 1,
+   "valid": true
+  },
+  "camera_mount": {
+   "ok": true,
+   "volume": 55513.10706933707,
+   "area": 17900.830781140234,
+   "faces": 28,
+   "edges": 77,
+   "solids": 1,
+   "valid": true
+  },
+  "camera_stand_base": {
+   "ok": true,
+   "volume": 52759.44950645205,
+   "area": 22839.97262947577,
+   "faces": 26,
+   "edges": 60,
+   "solids": 1,
+   "valid": true
+  },
+  "led_holder_mx": {
+   "ok": true,
+   "volume": 19865.698648294994,
+   "area": 6523.493672062989,
+   "faces": 17,
+   "edges": 33,
+   "solids": 1,
+   "valid": true
+  },
+  "encl_shell_lid_side_port": {
+   "ok": true,
+   "volume": 25626.659995559476,
+   "area": 21708.608654883687,
+   "faces": 29,
+   "edges": 72,
+   "solids": 1,
+   "valid": true
+  },
+  "common_cyl_oblique45": {
+   "ok": true,
+   "volume": 482.71803794162724,
+   "area": 362.03854776406695,
+   "faces": 4,
+   "edges": 7,
+   "solids": 1,
+   "valid": true
+  },
+  "r9_bearing_pillow_block": {
+   "ok": true,
+   "volume": 57910.821027695136,
+   "area": 16296.688414818147,
+   "faces": 21,
+   "edges": 65,
+   "solids": 1,
+   "valid": true
+  },
+  "r12_slot_block": {
+   "ok": true,
+   "volume": 10879.127002921545,
+   "area": 4074.4695661518926,
+   "faces": 15,
+   "edges": 39,
+   "solids": 1,
+   "valid": true
+  }
+ },
+ "refs": {
+  "e01_mount_plate_4holes__straight__fillet": {
+   "ok": true,
+   "volume": 19678.43719407107,
+   "area": 9439.970590373487,
+   "faces": 11,
+   "edges": 27,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "e01_mount_plate_4holes__straight__chamfer": {
+   "ok": true,
+   "volume": 19673.81374382403,
+   "area": 9434.218024598127,
+   "faces": 11,
+   "edges": 27,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "e01_mount_plate_4holes__straight__fillet_variable": {
+   "ok": true,
+   "volume": 19679.752470161853,
+   "area": 9443.477464777989,
+   "faces": 11,
+   "edges": 27,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "e01_mount_plate_4holes__circle__fillet": {
+   "ok": true,
+   "volume": 19681.27194123733,
+   "area": 9452.868437915924,
+   "faces": 11,
+   "edges": 26,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "e01_mount_plate_4holes__circle__chamfer": {
+   "ok": true,
+   "volume": 19680.386929794382,
+   "area": 9452.045735338052,
+   "faces": 11,
+   "edges": 26,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "e01_mount_plate_4holes__vertex_meeting__fillet": {
+   "ok": true,
+   "volume": 19676.062320831414,
+   "area": 9429.275670077397,
+   "faces": 14,
+   "edges": 34,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "e01_mount_plate_4holes__vertex_meeting__chamfer": {
+   "ok": true,
+   "volume": 19668.30574382403,
+   "area": 9419.542295671985,
+   "faces": 14,
+   "edges": 33,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "e02_spacer_tube__circle__fillet": {
+   "ok": true,
+   "volume": 966.5131095810068,
+   "area": 847.3336859834291,
+   "faces": 5,
+   "edges": 8,
+   "solids": 1,
+   "valid": true,
+   "max_near": 3.9188697572715305e-16
+  },
+  "e02_spacer_tube__circle__chamfer": {
+   "ok": true,
+   "volume": 960.0288270349929,
+   "area": 845.0418665484053,
+   "faces": 5,
+   "edges": 8,
+   "solids": 1,
+   "valid": true,
+   "max_near": 3.9188697572715305e-16
+  },
+  "e04_l_bracket__straight__fillet": {
+   "ok": true,
+   "volume": 6390.35399670615,
+   "area": 4110.933614313463,
+   "faces": 13,
+   "edges": 33,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "e04_l_bracket__straight__chamfer": {
+   "ok": true,
+   "volume": 6378.938070170252,
+   "area": 4104.099507409796,
+   "faces": 13,
+   "edges": 33,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "e04_l_bracket__straight__fillet_variable": {
+   "ok": true,
+   "volume": 6393.601591911557,
+   "area": 4114.946428051889,
+   "faces": 13,
+   "edges": 33,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "e04_l_bracket__circle__fillet": {
+   "ok": true,
+   "volume": 6397.754520743054,
+   "area": 4125.261305071843,
+   "faces": 13,
+   "edges": 32,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "e04_l_bracket__circle__chamfer": {
+   "ok": true,
+   "volume": 6396.089960913576,
+   "area": 4124.352799350738,
+   "faces": 13,
+   "edges": 32,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "e04_l_bracket__vertex_meeting__fillet": {
+   "ok": true,
+   "volume": 6378.718299978417,
+   "area": 4086.971217796991,
+   "faces": 16,
+   "edges": 40,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "e04_l_bracket__vertex_meeting__chamfer": {
+   "ok": true,
+   "volume": 6352.104736836918,
+   "area": 4071.004638056982,
+   "faces": 16,
+   "edges": 39,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "e05_u_channel__straight__fillet": {
+   "ok": true,
+   "volume": 9471.460183660256,
+   "area": 7077.818575934489,
+   "faces": 13,
+   "edges": 33,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "e05_u_channel__straight__chamfer": {
+   "ok": true,
+   "volume": 9457.190275490384,
+   "area": 7069.418641386605,
+   "faces": 13,
+   "edges": 33,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "e05_u_channel__straight__fillet_variable": {
+   "ok": true,
+   "volume": 9475.519678166731,
+   "area": 7082.797038816017,
+   "faces": 13,
+   "edges": 33,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "e05_u_channel__circle__fillet": {
+   "ok": true,
+   "volume": 9479.878655515378,
+   "area": 7094.599119763214,
+   "faces": 13,
+   "edges": 32,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "e05_u_channel__circle__chamfer": {
+   "ok": true,
+   "volume": 9476.62756209842,
+   "area": 7093.179579573987,
+   "faces": 13,
+   "edges": 32,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "e05_u_channel__vertex_meeting__fillet": {
+   "ok": true,
+   "volume": 9460.897496115533,
+   "area": 7056.002197784041,
+   "faces": 16,
+   "edges": 40,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "e05_u_channel__vertex_meeting__chamfer": {
+   "ok": true,
+   "volume": 9432.856942157054,
+   "area": 7039.2527042219235,
+   "faces": 16,
+   "edges": 39,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "e06_slotted_plate__straight__fillet": {
+   "ok": true,
+   "volume": 6605.233920589346,
+   "area": 4249.523131784261,
+   "faces": 11,
+   "edges": 29,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "e06_slotted_plate__straight__chamfer": {
+   "ok": true,
+   "volume": 6603.014664470767,
+   "area": 4246.066968868798,
+   "faces": 11,
+   "edges": 29,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "e06_slotted_plate__straight__fillet_variable": {
+   "ok": true,
+   "volume": 6605.865249857399,
+   "area": 4251.628469656601,
+   "faces": 11,
+   "edges": 29,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "e06_slotted_plate__circle__fillet": {
+   "ok": true,
+   "volume": 6606.1710576492915,
+   "area": 4252.813150988177,
+   "faces": 15,
+   "edges": 36,
+   "solids": 1,
+   "valid": true,
+   "max_near": 4.858667065536322e-07
+  },
+  "e06_slotted_plate__circle__chamfer": {
+   "ok": true,
+   "volume": 6605.19332080128,
+   "area": 4250.65092502932,
+   "faces": 15,
+   "edges": 36,
+   "solids": 1,
+   "valid": true,
+   "max_near": 4.858667065536322e-07
+  },
+  "e06_slotted_plate__vertex_meeting__fillet": {
+   "ok": true,
+   "volume": 6604.296109470882,
+   "area": 4244.223516018302,
+   "faces": 14,
+   "edges": 36,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "e06_slotted_plate__vertex_meeting__chamfer": {
+   "ok": true,
+   "volume": 6600.842568470767,
+   "area": 4238.783333531524,
+   "faces": 14,
+   "edges": 35,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "e06_slotted_plate__tangent_chain__fillet": {
+   "ok": true,
+   "volume": 6606.1710576492915,
+   "area": 4252.813150988177,
+   "faces": 15,
+   "edges": 36,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "e06_slotted_plate__tangent_chain__chamfer": {
+   "ok": true,
+   "volume": 6605.193320801281,
+   "area": 4250.650925029321,
+   "faces": 15,
+   "edges": 36,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "e08_stepped_shaft__circle__fillet": {
+   "ok": true,
+   "volume": 5582.021678103861,
+   "area": 2320.719510550867,
+   "faces": 8,
+   "edges": 11,
+   "solids": 1,
+   "valid": true,
+   "max_near": 4.898587196589413e-16
+  },
+  "e08_stepped_shaft__circle__chamfer": {
+   "ok": true,
+   "volume": 5589.940528287439,
+   "area": 2317.640620296025,
+   "faces": 8,
+   "edges": 11,
+   "solids": 1,
+   "valid": true,
+   "max_near": 4.898587196589413e-16
+  },
+  "e09_rounded_plate__straight__fillet": {
+   "ok": true,
+   "volume": 5909.962077456311,
+   "area": 3539.2899114500697,
+   "faces": 18,
+   "edges": 40,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "e09_rounded_plate__straight__chamfer": {
+   "ok": true,
+   "volume": 5904.396371368401,
+   "area": 3530.6436289682415,
+   "faces": 18,
+   "edges": 40,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "e09_rounded_plate__straight__fillet_variable": {
+   "ok": true,
+   "volume": 5911.485402342119,
+   "area": 3544.5823157461127,
+   "faces": 18,
+   "edges": 40,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "e09_rounded_plate__circle__fillet": {
+   "ok": true,
+   "volume": 5909.962077456312,
+   "area": 3539.2899114500697,
+   "faces": 18,
+   "edges": 40,
+   "solids": 1,
+   "valid": true,
+   "max_near": 1.3303119578302832e-07
+  },
+  "e09_rounded_plate__circle__chamfer": {
+   "ok": true,
+   "volume": 5904.3963713684025,
+   "area": 3530.6436289682424,
+   "faces": 18,
+   "edges": 40,
+   "solids": 1,
+   "valid": true,
+   "max_near": 1.3303119578302832e-07
+  },
+  "e09_rounded_plate__tangent_chain__fillet": {
+   "ok": true,
+   "volume": 5909.962077456311,
+   "area": 3539.2899114500697,
+   "faces": 18,
+   "edges": 40,
+   "solids": 1,
+   "valid": true,
+   "max_near": 1.3303119594003755e-07
+  },
+  "e09_rounded_plate__tangent_chain__chamfer": {
+   "ok": true,
+   "volume": 5904.3963713684,
+   "area": 3530.6436289682415,
+   "faces": 18,
+   "edges": 40,
+   "solids": 1,
+   "valid": true,
+   "max_near": 1.3303119594003755e-07
+  },
+  "e10_chamfered_bar__straight__fillet": {
+   "ok": true,
+   "volume": 19582.617251235195,
+   "area": 6118.709439385482,
+   "faces": 9,
+   "edges": 21,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "e10_chamfered_bar__straight__chamfer": {
+   "ok": true,
+   "volume": 19559.499999999996,
+   "area": 6104.154645562816,
+   "faces": 9,
+   "edges": 21,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "e10_chamfered_bar__straight__fillet_variable": {
+   "ok": true,
+   "volume": 19589.1936312752,
+   "area": 6127.522144706359,
+   "faces": 9,
+   "edges": 21,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "e10_chamfered_bar__vertex_meeting__fillet": {
+   "ok": true,
+   "volume": 19577.837159400842,
+   "area": 6107.59032948656,
+   "faces": 12,
+   "edges": 28,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "e10_chamfered_bar__vertex_meeting__chamfer": {
+   "ok": true,
+   "volume": 19548.524500000003,
+   "area": 6088.682768955116,
+   "faces": 12,
+   "edges": 27,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "e13_cable_clip_ring__straight__fillet": {
+   "ok": true,
+   "volume": 409.494018944887,
+   "area": 593.4084962022949,
+   "faces": 7,
+   "edges": 15,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "e13_cable_clip_ring__straight__chamfer": {
+   "ok": true,
+   "volume": 409.37482220367224,
+   "area": 593.1469190878814,
+   "faces": 7,
+   "edges": 15,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "e13_cable_clip_ring__straight__fillet_variable": {
+   "ok": true,
+   "volume": 409.52870013159406,
+   "area": 593.5271768684933,
+   "faces": 7,
+   "edges": 15,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "e13_cable_clip_ring__circle__fillet": {
+   "ok": true,
+   "volume": 408.04935151060124,
+   "area": 587.1975371426523,
+   "faces": 7,
+   "edges": 15,
+   "solids": 1,
+   "valid": true,
+   "max_near": 7.347880794884119e-16
+  },
+  "e13_cable_clip_ring__circle__chamfer": {
+   "ok": true,
+   "volume": 405.9777474808932,
+   "area": 584.809393211141,
+   "faces": 7,
+   "edges": 15,
+   "solids": 1,
+   "valid": true,
+   "max_near": 7.347880794884119e-16
+  },
+  "e13_cable_clip_ring__vertex_meeting__fillet": {
+   "ok": true,
+   "volume": 407.8660516330648,
+   "area": 586.269288318435,
+   "faces": 10,
+   "edges": 22,
+   "solids": 1,
+   "valid": true,
+   "max_near": 1.931112603159591e-08
+  },
+  "e13_cable_clip_ring__vertex_meeting__chamfer": {
+   "ok": true,
+   "volume": 405.35078017029053,
+   "area": 583.1870870997778,
+   "faces": 10,
+   "edges": 21,
+   "solids": 1,
+   "valid": true,
+   "max_near": 1.931112603159591e-08
+  },
+  "e13_cable_clip_ring__tangent_chain__fillet": {
+   "ok": true,
+   "volume": 407.55759580703216,
+   "area": 584.5884561753114,
+   "faces": 7,
+   "edges": 15,
+   "solids": 1,
+   "valid": true,
+   "max_near": 9.797174393178826e-16
+  },
+  "e13_cable_clip_ring__tangent_chain__chamfer": {
+   "ok": true,
+   "volume": 404.89503668734176,
+   "area": 580.9679338507146,
+   "faces": 7,
+   "edges": 15,
+   "solids": 1,
+   "valid": true,
+   "max_near": 9.797174393178826e-16
+  },
+  "e14_pocket_plate__straight__fillet": {
+   "ok": true,
+   "volume": 12994.43752039526,
+   "area": 5924.326168580426,
+   "faces": 12,
+   "edges": 27,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "e14_pocket_plate__straight__chamfer": {
+   "ok": true,
+   "volume": 12987.039999999997,
+   "area": 5918.39328824543,
+   "faces": 12,
+   "edges": 27,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "e14_pocket_plate__straight__fillet_variable": {
+   "ok": true,
+   "volume": 12996.541962131667,
+   "area": 5927.880403282479,
+   "faces": 12,
+   "edges": 27,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "e14_pocket_plate__vertex_meeting__fillet": {
+   "ok": true,
+   "volume": 12989.160023289433,
+   "area": 5909.308238410742,
+   "faces": 15,
+   "edges": 34,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "e14_pocket_plate__vertex_meeting__chamfer": {
+   "ok": true,
+   "volume": 12974.847232,
+   "area": 5897.694071598164,
+   "faces": 15,
+   "edges": 33,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "e15_vpulley_keyway__straight__fillet": {
+   "ok": true,
+   "volume": 3659.447400285624,
+   "area": 2091.3777177431284,
+   "faces": 12,
+   "edges": 26,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "e15_vpulley_keyway__straight__chamfer": {
+   "ok": true,
+   "volume": 3662.8721782463936,
+   "area": 2090.069520896862,
+   "faces": 12,
+   "edges": 26,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "e15_vpulley_keyway__straight__fillet_variable": {
+   "ok": true,
+   "volume": 3658.473121758279,
+   "area": 2092.3878691943873,
+   "faces": 12,
+   "edges": 26,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "e15_vpulley_keyway__circle__fillet": {
+   "ok": true,
+   "volume": 3655.354475040453,
+   "area": 2092.0182876480108,
+   "faces": 12,
+   "edges": 26,
+   "solids": 1,
+   "valid": true,
+   "max_near": 3.061616997868383e-16
+  },
+  "e15_vpulley_keyway__circle__chamfer": {
+   "ok": true,
+   "volume": 3653.2193316783746,
+   "area": 2090.652831837158,
+   "faces": 12,
+   "edges": 26,
+   "solids": 1,
+   "valid": true,
+   "max_near": 3.061616997868383e-16
+  },
+  "e15_vpulley_keyway__vertex_meeting__fillet": {
+   "ok": true,
+   "volume": 3657.278762429971,
+   "area": 2093.0410889219283,
+   "faces": 15,
+   "edges": 34,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "e15_vpulley_keyway__vertex_meeting__chamfer": {
+   "ok": true,
+   "volume": 3657.848463856637,
+   "area": 2092.1309957711883,
+   "faces": 15,
+   "edges": 34,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "e15_vpulley_keyway__tangent_chain__fillet": {
+   "ok": true,
+   "volume": 3656.1684095408173,
+   "area": 2093.2920186846613,
+   "faces": 12,
+   "edges": 26,
+   "solids": 1,
+   "valid": true,
+   "max_near": 3.061616997868383e-16
+  },
+  "e15_vpulley_keyway__tangent_chain__chamfer": {
+   "ok": true,
+   "volume": 3655.194394537736,
+   "area": 2092.325924385256,
+   "faces": 12,
+   "edges": 26,
+   "solids": 1,
+   "valid": true,
+   "max_near": 3.061616997868383e-16
+  },
+  "h03_lid_rim_top_rounded__straight__fillet": {
+   "ok": true,
+   "volume": 13812.972965231575,
+   "area": 10521.23845805088,
+   "faces": 21,
+   "edges": 47,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "h03_lid_rim_top_rounded__straight__chamfer": {
+   "ok": true,
+   "volume": 13803.91100274738,
+   "area": 10513.120137661917,
+   "faces": 21,
+   "edges": 47,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "h03_lid_rim_top_rounded__straight__fillet_variable": {
+   "ok": true,
+   "volume": 13815.550905860388,
+   "area": 10526.165074553945,
+   "faces": 21,
+   "edges": 47,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "h03_lid_rim_top_rounded__ellipse__fillet": {
+   "ok": true,
+   "volume": 13819.781653951073,
+   "area": 10542.92731870429,
+   "faces": 22,
+   "edges": 49,
+   "solids": 1,
+   "valid": true,
+   "max_near": 3.573208759539278e-07
+  },
+  "h03_lid_rim_top_rounded__ellipse__chamfer": {
+   "ok": true,
+   "volume": 13817.08514307548,
+   "area": 10540.120767753102,
+   "faces": 23,
+   "edges": 52,
+   "solids": 1,
+   "valid": true,
+   "max_near": 3.573208759539278e-07
+  },
+  "h03_lid_rim_top_rounded__vertex_meeting__fillet": {
+   "ok": true,
+   "volume": 13809.164892916859,
+   "area": 10509.045431597433,
+   "faces": 24,
+   "edges": 54,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "h03_lid_rim_top_rounded__vertex_meeting__chamfer": {
+   "ok": true,
+   "volume": 13795.107760692494,
+   "area": 10496.488254458101,
+   "faces": 24,
+   "edges": 53,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "h07_gusset_fillet__straight__fillet": {
+   "ok": true,
+   "volume": 6787.705032626413,
+   "area": 4311.994430874915,
+   "faces": 20,
+   "edges": 52,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "h07_gusset_fillet__straight__chamfer": {
+   "ok": true,
+   "volume": 6776.289106090516,
+   "area": 4305.1603239712485,
+   "faces": 20,
+   "edges": 52,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "h07_gusset_fillet__straight__fillet_variable": {
+   "ok": true,
+   "volume": 6790.9526278599205,
+   "area": 4316.007244617532,
+   "faces": 20,
+   "edges": 52,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "h07_gusset_fillet__circle__fillet": {
+   "ok": true,
+   "volume": 6795.105556653191,
+   "area": 4326.322121633295,
+   "faces": 20,
+   "edges": 51,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "h07_gusset_fillet__circle__chamfer": {
+   "ok": true,
+   "volume": 6793.44099682371,
+   "area": 4325.41361591219,
+   "faces": 20,
+   "edges": 51,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "h07_gusset_fillet__ellipse__fillet": {
+   "ok": false,
+   "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+  },
+  "h07_gusset_fillet__ellipse__chamfer": {
+   "ok": true,
+   "volume": 6796.18102403619,
+   "area": 4328.361144585935,
+   "faces": 22,
+   "edges": 56,
+   "solids": 1,
+   "valid": true,
+   "max_near": 3.57320878129511e-07
+  },
+  "h07_gusset_fillet__vertex_meeting__fillet": {
+   "ok": true,
+   "volume": 6776.0693359307625,
+   "area": 4288.032034358443,
+   "faces": 23,
+   "edges": 59,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "h07_gusset_fillet__vertex_meeting__chamfer": {
+   "ok": true,
+   "volume": 6749.4557727867,
+   "area": 4272.065454618434,
+   "faces": 23,
+   "edges": 58,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "h07_gusset_fillet__tangent_chain__fillet": {
+   "ok": false,
+   "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+  },
+  "h07_gusset_fillet__tangent_chain__chamfer": {
+   "ok": true,
+   "volume": 6796.18102403619,
+   "area": 4328.361144585935,
+   "faces": 22,
+   "edges": 56,
+   "solids": 1,
+   "valid": true,
+   "max_near": 3.57320878129511e-07
+  },
+  "h10_heatsink_rounded__straight__fillet": {
+   "ok": true,
+   "volume": 13814.450707293996,
+   "area": 13661.606437429107,
+   "faces": 58,
+   "edges": 136,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "h10_heatsink_rounded__straight__chamfer": {
+   "ok": true,
+   "volume": 13768.719755119655,
+   "area": 13635.2505399338,
+   "faces": 58,
+   "edges": 136,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "h10_heatsink_rounded__straight__fillet_variable": {
+   "ok": true,
+   "volume": 13826.827710007488,
+   "area": 13677.523762443816,
+   "faces": 58,
+   "edges": 136,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "h10_heatsink_rounded__circle__fillet": {
+   "ok": true,
+   "volume": 13847.088505044008,
+   "area": 13715.146318828285,
+   "faces": 58,
+   "edges": 136,
+   "solids": 1,
+   "valid": true,
+   "max_near": 4.85866706396623e-07
+  },
+  "h10_heatsink_rounded__circle__chamfer": {
+   "ok": true,
+   "volume": 13844.421744777643,
+   "area": 13708.977122434604,
+   "faces": 58,
+   "edges": 136,
+   "solids": 1,
+   "valid": true,
+   "max_near": 4.85866706396623e-07
+  },
+  "h10_heatsink_rounded__vertex_meeting__fillet": {
+   "ok": true,
+   "volume": 13849.56928704796,
+   "area": 13722.971305581965,
+   "faces": 54,
+   "edges": 132,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "h10_heatsink_rounded__vertex_meeting__chamfer": {
+   "ok": true,
+   "volume": 13850.175139529232,
+   "area": 13719.84965993518,
+   "faces": 54,
+   "edges": 132,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "h10_heatsink_rounded__tangent_chain__fillet": {
+   "ok": true,
+   "volume": 13847.08850504401,
+   "area": 13715.146318828285,
+   "faces": 58,
+   "edges": 136,
+   "solids": 1,
+   "valid": true,
+   "max_near": 4.858667140900761e-07
+  },
+  "h10_heatsink_rounded__tangent_chain__chamfer": {
+   "ok": true,
+   "volume": 13844.421744777643,
+   "area": 13708.977122434604,
+   "faces": 58,
+   "edges": 136,
+   "solids": 1,
+   "valid": true,
+   "max_near": 4.858667140900761e-07
+  },
+  "m06_countersunk_plate__straight__fillet": {
+   "ok": true,
+   "volume": 10640.472596131203,
+   "area": 4743.735874435198,
+   "faces": 11,
+   "edges": 25,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "m06_countersunk_plate__straight__chamfer": {
+   "ok": true,
+   "volume": 10635.479269864403,
+   "area": 4738.496148659039,
+   "faces": 11,
+   "edges": 25,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "m06_countersunk_plate__straight__fillet_variable": {
+   "ok": true,
+   "volume": 10641.893094305064,
+   "area": 4746.908448359246,
+   "faces": 11,
+   "edges": 25,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "m06_countersunk_plate__circle__fillet": {
+   "ok": true,
+   "volume": 10644.15897932217,
+   "area": 4757.55134133098,
+   "faces": 11,
+   "edges": 24,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "m06_countersunk_plate__circle__chamfer": {
+   "ok": true,
+   "volume": 10643.043614348884,
+   "area": 4757.438257352596,
+   "faces": 11,
+   "edges": 24,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "m06_countersunk_plate__vertex_meeting__fillet": {
+   "ok": true,
+   "volume": 10638.246152039683,
+   "area": 4735.288288714751,
+   "faces": 14,
+   "edges": 32,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "m06_countersunk_plate__vertex_meeting__chamfer": {
+   "ok": true,
+   "volume": 10630.335445864404,
+   "area": 4726.852839294951,
+   "faces": 14,
+   "edges": 31,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "flat_plate_001_slot__straight__fillet": {
+   "ok": false,
+   "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+  },
+  "flat_plate_001_slot__straight__chamfer": {
+   "ok": false,
+   "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+  },
+  "flat_plate_001_slot__straight__fillet_variable": {
+   "ok": false,
+   "error": "FreeCADError: cannot determine type of null shape"
+  },
+  "flat_plate_001_slot__circle__fillet": {
+   "ok": false,
+   "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+  },
+  "flat_plate_001_slot__circle__chamfer": {
+   "ok": false,
+   "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+  },
+  "flat_plate_001_slot__vertex_meeting__fillet": {
+   "ok": false,
+   "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+  },
+  "flat_plate_001_slot__vertex_meeting__chamfer": {
+   "ok": false,
+   "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+  },
+  "flat_plate_001_slot__tangent_chain__fillet": {
+   "ok": false,
+   "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+  },
+  "flat_plate_001_slot__tangent_chain__chamfer": {
+   "ok": false,
+   "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+  },
+  "cone_through_hole__circle__fillet": {
+   "ok": true,
+   "volume": 49921.987756858536,
+   "area": 10027.478470247712,
+   "faces": 5,
+   "edges": 9,
+   "solids": 1,
+   "valid": true,
+   "max_near": 7.347880794884119e-16
+  },
+  "cone_through_hole__circle__chamfer": {
+   "ok": true,
+   "volume": 49910.482487581045,
+   "area": 10022.431902943325,
+   "faces": 5,
+   "edges": 9,
+   "solids": 1,
+   "valid": true,
+   "max_near": 7.347880794884119e-16
+  },
+  "stacked_ring_shaft_revolve__circle__fillet": {
+   "ok": true,
+   "volume": 9369.698207154344,
+   "area": 3296.7260403786245,
+   "faces": 22,
+   "edges": 41,
+   "solids": 1,
+   "valid": true,
+   "max_near": 9.797174393178826e-16
+  },
+  "stacked_ring_shaft_revolve__circle__chamfer": {
+   "ok": true,
+   "volume": 9356.098542774464,
+   "area": 3287.998868336195,
+   "faces": 22,
+   "edges": 41,
+   "solids": 1,
+   "valid": true,
+   "max_near": 9.797174393178826e-16
+  },
+  "nested_8_box_pockets_boss__straight__fillet": {
+   "ok": true,
+   "volume": 118495.70796326808,
+   "area": 20347.48228207808,
+   "faces": 38,
+   "edges": 102,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "nested_8_box_pockets_boss__straight__chamfer": {
+   "ok": true,
+   "volume": 118467.16814692832,
+   "area": 20331.253209309107,
+   "faces": 38,
+   "edges": 102,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "nested_8_box_pockets_boss__straight__fillet_variable": {
+   "ok": true,
+   "volume": 118503.82695120311,
+   "area": 20357.289167857223,
+   "faces": 38,
+   "edges": 102,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "nested_8_box_pockets_boss__circle__fillet": {
+   "ok": true,
+   "volume": 118515.98459750094,
+   "area": 20387.562193228765,
+   "faces": 38,
+   "edges": 101,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "nested_8_box_pockets_boss__circle__chamfer": {
+   "ok": true,
+   "volume": 118514.32003767145,
+   "area": 20386.65368750766,
+   "faces": 38,
+   "edges": 101,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "nested_8_box_pockets_boss__vertex_meeting__fillet": {
+   "ok": true,
+   "volume": 118478.7072206251,
+   "area": 20312.789793731477,
+   "faces": 41,
+   "edges": 109,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "nested_8_box_pockets_boss__vertex_meeting__chamfer": {
+   "ok": true,
+   "volume": 118427.83481359492,
+   "area": 20283.51367901562,
+   "faces": 41,
+   "edges": 108,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "dshape_01__straight__fillet": {
+   "ok": true,
+   "volume": 8597.901229409506,
+   "area": 3308.6039465707527,
+   "faces": 8,
+   "edges": 18,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "dshape_01__straight__chamfer": {
+   "ok": true,
+   "volume": 8593.46271717235,
+   "area": 3304.9258580434316,
+   "faces": 8,
+   "edges": 18,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "dshape_01__straight__fillet_variable": {
+   "ok": true,
+   "volume": 8599.163894416995,
+   "area": 3310.767620268641,
+   "faces": 8,
+   "edges": 18,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "dshape_01__circle__fillet": {
+   "ok": true,
+   "volume": 8599.029294858714,
+   "area": 3312.5028281021714,
+   "faces": 8,
+   "edges": 17,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "dshape_01__circle__chamfer": {
+   "ok": true,
+   "volume": 8595.962047885896,
+   "area": 3310.8217277455215,
+   "faces": 8,
+   "edges": 17,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "dshape_01__vertex_meeting__fillet": {
+   "ok": true,
+   "volume": 8586.360714726748,
+   "area": 3275.967010940235,
+   "faces": 13,
+   "edges": 28,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "dshape_01__vertex_meeting__chamfer": {
+   "ok": true,
+   "volume": 8566.783285130987,
+   "area": 3260.100090707328,
+   "faces": 13,
+   "edges": 27,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "dshape_01__tangent_chain__fillet": {
+   "ok": true,
+   "volume": 8590.489932502114,
+   "area": 3287.745577111611,
+   "faces": 10,
+   "edges": 22,
+   "solids": 1,
+   "valid": true,
+   "max_near": 3.552713678800501e-15
+  },
+  "dshape_01__tangent_chain__chamfer": {
+   "ok": true,
+   "volume": 8576.259637130988,
+   "area": 3276.2779733144152,
+   "faces": 10,
+   "edges": 22,
+   "solids": 1,
+   "valid": true,
+   "max_near": 3.552713678800501e-15
+  },
+  "enc_01__straight__fillet": {
+   "ok": true,
+   "volume": 8708.055867840969,
+   "area": 11869.633166817843,
+   "faces": 34,
+   "edges": 72,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "enc_01__straight__chamfer": {
+   "ok": true,
+   "volume": 8654.172125958361,
+   "area": 11838.804268042242,
+   "faces": 34,
+   "edges": 72,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "enc_01__straight__fillet_variable": {
+   "ok": true,
+   "volume": 8722.831644114856,
+   "area": 11888.308567266638,
+   "faces": 41,
+   "edges": 93,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "enc_01__circle__fillet": {
+   "ok": true,
+   "volume": 8751.888241812598,
+   "area": 11930.328382195814,
+   "faces": 34,
+   "edges": 72,
+   "solids": 1,
+   "valid": true,
+   "max_near": 3.7596455188601084e-07
+  },
+  "enc_01__circle__chamfer": {
+   "ok": true,
+   "volume": 8755.943956618612,
+   "area": 11922.282165830049,
+   "faces": 34,
+   "edges": 72,
+   "solids": 1,
+   "valid": true,
+   "max_near": 3.7596455188601084e-07
+  },
+  "enc_01__tangent_chain__fillet": {
+   "ok": true,
+   "volume": 8745.618971684258,
+   "area": 11929.195740386238,
+   "faces": 34,
+   "edges": 72,
+   "solids": 1,
+   "valid": true,
+   "max_near": 1.3303119923723172e-07
+  },
+  "enc_01__tangent_chain__chamfer": {
+   "ok": true,
+   "volume": 8741.352375435543,
+   "area": 11920.736311840072,
+   "faces": 34,
+   "edges": 72,
+   "solids": 1,
+   "valid": true,
+   "max_near": 1.3303119923723172e-07
+  },
+  "fil_01__straight__fillet": {
+   "ok": true,
+   "volume": 18477.262893344483,
+   "area": 6396.868576492159,
+   "faces": 34,
+   "edges": 76,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "fil_01__straight__chamfer": {
+   "ok": true,
+   "volume": 18449.475279853435,
+   "area": 6375.037985469961,
+   "faces": 34,
+   "edges": 76,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "fil_01__straight__fillet_variable": {
+   "ok": true,
+   "volume": 18484.842359886454,
+   "area": 6410.159930686775,
+   "faces": 34,
+   "edges": 76,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "fil_01__circle__fillet": {
+   "ok": true,
+   "volume": 18488.908201158618,
+   "area": 6416.537379852602,
+   "faces": 34,
+   "edges": 76,
+   "solids": 1,
+   "valid": true,
+   "max_near": 4.4248015024855276e-07
+  },
+  "fil_01__circle__chamfer": {
+   "ok": true,
+   "volume": 18476.516899238828,
+   "area": 6402.082317139326,
+   "faces": 34,
+   "edges": 76,
+   "solids": 1,
+   "valid": true,
+   "max_near": 4.4248015024855276e-07
+  },
+  "fil_01__tangent_chain__fillet": {
+   "ok": false,
+   "error": "OCCError: class Standard_Failure There are no suitable edges for chamfer or fillet"
+  },
+  "fil_01__tangent_chain__chamfer": {
+   "ok": false,
+   "error": "OCCError: class Standard_Failure There are no suitable edges for chamfer or fillet"
+  },
+  "ch_01__straight__fillet": {
+   "ok": true,
+   "volume": 18759.392539197223,
+   "area": 6462.611141760249,
+   "faces": 9,
+   "edges": 20,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "ch_01__straight__chamfer": {
+   "ok": true,
+   "volume": 18750.51551472291,
+   "area": 6455.550865521415,
+   "faces": 9,
+   "edges": 20,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "ch_01__straight__fillet_variable": {
+   "ok": true,
+   "volume": 18761.917868072243,
+   "area": 6466.860671560132,
+   "faces": 9,
+   "edges": 20,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "ch_01__circle__fillet": {
+   "ok": true,
+   "volume": 18765.784180457125,
+   "area": 6480.65402845688,
+   "faces": 9,
+   "edges": 19,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "ch_01__circle__chamfer": {
+   "ok": true,
+   "volume": 18761.265727540398,
+   "area": 6479.596613928601,
+   "faces": 9,
+   "edges": 19,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "ch_01__vertex_meeting__fillet": {
+   "ok": true,
+   "volume": 18754.11504209139,
+   "area": 6447.593211590563,
+   "faces": 12,
+   "edges": 27,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "ch_01__vertex_meeting__chamfer": {
+   "ok": true,
+   "volume": 18738.32274672291,
+   "area": 6434.851648874148,
+   "faces": 12,
+   "edges": 26,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "camera_mount__straight__fillet": {
+   "ok": true,
+   "volume": 55497.226533428424,
+   "area": 17868.640505649862,
+   "faces": 30,
+   "edges": 82,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "camera_mount__straight__chamfer": {
+   "ok": true,
+   "volume": 55476.10706933702,
+   "area": 17856.482584755853,
+   "faces": 30,
+   "edges": 82,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "camera_mount__straight__fillet_variable": {
+   "ok": true,
+   "volume": 55504.06781118731,
+   "area": 17877.094547878358,
+   "faces": 30,
+   "edges": 82,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "camera_mount__circle__fillet": {
+   "ok": true,
+   "volume": 55512.52905569717,
+   "area": 17898.803081153215,
+   "faces": 29,
+   "edges": 79,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "camera_mount__circle__chamfer": {
+   "ok": true,
+   "volume": 55511.716129541535,
+   "area": 17898.23966565211,
+   "faces": 29,
+   "edges": 79,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "camera_mount__vertex_meeting__fillet": {
+   "ok": true,
+   "volume": 55490.09747526938,
+   "area": 17853.691386270697,
+   "faces": 33,
+   "edges": 89,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "camera_mount__vertex_meeting__chamfer": {
+   "ok": true,
+   "volume": 55459.77373600372,
+   "area": 17835.689230593205,
+   "faces": 33,
+   "edges": 88,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "camera_stand_base__straight__fillet": {
+   "ok": true,
+   "volume": 52678.26656524961,
+   "area": 22676.55954951969,
+   "faces": 34,
+   "edges": 76,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "camera_stand_base__straight__chamfer": {
+   "ok": true,
+   "volume": 52570.6471480817,
+   "area": 22616.24874909455,
+   "faces": 34,
+   "edges": 76,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "camera_stand_base__straight__fillet_variable": {
+   "ok": true,
+   "volume": 52707.84082841823,
+   "area": 22713.479630498463,
+   "faces": 34,
+   "edges": 76,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "camera_stand_base__circle__fillet": {
+   "ok": true,
+   "volume": 52740.70887235998,
+   "area": 22761.64537977636,
+   "faces": 34,
+   "edges": 76,
+   "solids": 1,
+   "valid": true,
+   "max_near": 4.4248015134761745e-07
+  },
+  "camera_stand_base__circle__chamfer": {
+   "ok": true,
+   "volume": 52715.823980439316,
+   "area": 22732.90996894782,
+   "faces": 34,
+   "edges": 76,
+   "solids": 1,
+   "valid": true,
+   "max_near": 4.4248015134761745e-07
+  },
+  "camera_stand_base__vertex_meeting__fillet": {
+   "ok": true,
+   "volume": 52767.63048510257,
+   "area": 22811.425565039564,
+   "faces": 30,
+   "edges": 72,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "camera_stand_base__vertex_meeting__chamfer": {
+   "ok": true,
+   "volume": 52778.216173118715,
+   "area": 22801.877429953853,
+   "faces": 30,
+   "edges": 72,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "camera_stand_base__tangent_chain__fillet": {
+   "ok": true,
+   "volume": 52740.708872359966,
+   "area": 22761.64537977636,
+   "faces": 34,
+   "edges": 76,
+   "solids": 1,
+   "valid": true,
+   "max_near": 4.4248015071958047e-07
+  },
+  "camera_stand_base__tangent_chain__chamfer": {
+   "ok": true,
+   "volume": 52715.823980439316,
+   "area": 22732.90996894782,
+   "faces": 34,
+   "edges": 76,
+   "solids": 1,
+   "valid": true,
+   "max_near": 4.4248015071958047e-07
+  },
+  "led_holder_mx__straight__fillet": {
+   "ok": true,
+   "volume": 19856.041565540923,
+   "area": 6504.179506517943,
+   "faces": 18,
+   "edges": 37,
+   "solids": 1,
+   "valid": true,
+   "max_near": 5.684341886080802e-14
+  },
+  "led_holder_mx__straight__chamfer": {
+   "ok": true,
+   "volume": 19843.19864800878,
+   "area": 6497.133282020712,
+   "faces": 18,
+   "edges": 37,
+   "solids": 1,
+   "valid": true,
+   "max_near": 5.684341886080802e-14
+  },
+  "led_holder_mx__straight__fillet_variable": {
+   "ok": true,
+   "volume": 19859.695191461,
+   "area": 6508.375775587859,
+   "faces": 18,
+   "edges": 37,
+   "solids": 1,
+   "valid": true,
+   "max_near": 5.684341886080802e-14
+  },
+  "led_holder_mx__circle__fillet": {
+   "ok": true,
+   "volume": 19865.354501239908,
+   "area": 6522.05859792251,
+   "faces": 18,
+   "edges": 35,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "led_holder_mx__circle__chamfer": {
+   "ok": true,
+   "volume": 19864.870488205273,
+   "area": 6521.659849083356,
+   "faces": 18,
+   "edges": 35,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "led_holder_mx__vertex_meeting__fillet": {
+   "ok": true,
+   "volume": 19847.676876039266,
+   "area": 6486.84850109062,
+   "faces": 21,
+   "edges": 43,
+   "solids": 1,
+   "valid": true,
+   "max_near": 3.757753888325857e-07
+  },
+  "led_holder_mx__vertex_meeting__chamfer": {
+   "ok": true,
+   "volume": 19815.69249462595,
+   "area": 6469.388757930994,
+   "faces": 21,
+   "edges": 43,
+   "solids": 1,
+   "valid": true,
+   "max_near": 3.757753888325857e-07
+  },
+  "encl_shell_lid_side_port__straight__fillet": {
+   "ok": true,
+   "volume": 25612.496274343706,
+   "area": 21679.852008778947,
+   "faces": 30,
+   "edges": 75,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "encl_shell_lid_side_port__straight__chamfer": {
+   "ok": true,
+   "volume": 25593.659995559472,
+   "area": 21668.946750000316,
+   "faces": 30,
+   "edges": 75,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "encl_shell_lid_side_port__straight__fillet_variable": {
+   "ok": true,
+   "volume": 25617.854806498137,
+   "area": 21686.37554744288,
+   "faces": 30,
+   "edges": 75,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "encl_shell_lid_side_port__circle__fillet": {
+   "ok": true,
+   "volume": 25626.334963298057,
+   "area": 21707.227223600014,
+   "faces": 30,
+   "edges": 74,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "encl_shell_lid_side_port__circle__chamfer": {
+   "ok": true,
+   "volume": 25625.877833554874,
+   "area": 21706.843379932845,
+   "faces": 30,
+   "edges": 74,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "encl_shell_lid_side_port__vertex_meeting__fillet": {
+   "ok": true,
+   "volume": 25600.324073024476,
+   "area": 21655.245806752668,
+   "faces": 33,
+   "edges": 82,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "encl_shell_lid_side_port__vertex_meeting__chamfer": {
+   "ok": true,
+   "volume": 25565.57666222615,
+   "area": 21635.387414553436,
+   "faces": 33,
+   "edges": 81,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "encl_shell_lid_side_port__tangent_chain__fillet": {
+   "ok": true,
+   "volume": 25624.11246802233,
+   "area": 21698.235231128,
+   "faces": 33,
+   "edges": 80,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "encl_shell_lid_side_port__tangent_chain__chamfer": {
+   "ok": true,
+   "volume": 25620.68631504575,
+   "area": 21694.610721660527,
+   "faces": 33,
+   "edges": 80,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "common_cyl_oblique45__ellipse__fillet": {
+   "ok": false,
+   "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+  },
+  "common_cyl_oblique45__ellipse__chamfer": {
+   "ok": false,
+   "error": "ValueError: FreeCAD result is not valid"
+  },
+  "r9_bearing_pillow_block__straight__fillet": {
+   "ok": true,
+   "volume": 57891.50686239491,
+   "area": 16257.630880556482,
+   "faces": 22,
+   "edges": 68,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "r9_bearing_pillow_block__straight__chamfer": {
+   "ok": true,
+   "volume": 57865.82102768914,
+   "area": 16242.967635431725,
+   "faces": 22,
+   "edges": 68,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "r9_bearing_pillow_block__straight__fillet_variable": {
+   "ok": true,
+   "volume": 57898.81395119768,
+   "area": 16266.472071199698,
+   "faces": 22,
+   "edges": 68,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "r9_bearing_pillow_block__circle__fillet": {
+   "ok": false,
+   "error": "OCCError: class Standard_ProgramError TopOpeBRepDS_DataStructure::Point"
+  },
+  "r9_bearing_pillow_block__circle__chamfer": {
+   "ok": false,
+   "error": "OCCError: class Standard_ProgramError TopOpeBRepDS_DataStructure::Point"
+  },
+  "r9_bearing_pillow_block__vertex_meeting__fillet": {
+   "ok": true,
+   "volume": 57919.388289581606,
+   "area": 16249.342229495549,
+   "faces": 25,
+   "edges": 77,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "r9_bearing_pillow_block__vertex_meeting__chamfer": {
+   "ok": true,
+   "volume": 57930.48769429186,
+   "area": 16232.935769328164,
+   "faces": 25,
+   "edges": 77,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "r9_bearing_pillow_block__tangent_chain__fillet": {
+   "ok": false,
+   "error": "OCCError: class Standard_ProgramError TopOpeBRepDS_DataStructure::Point"
+  },
+  "r9_bearing_pillow_block__tangent_chain__chamfer": {
+   "ok": false,
+   "error": "OCCError: class Standard_ProgramError TopOpeBRepDS_DataStructure::Point"
+  },
+  "r12_slot_block__straight__fillet": {
+   "ok": true,
+   "volume": 10872.17390341562,
+   "area": 4058.670578941213,
+   "faces": 16,
+   "edges": 42,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "r12_slot_block__straight__chamfer": {
+   "ok": true,
+   "volume": 10862.927002921544,
+   "area": 4052.571254397324,
+   "faces": 16,
+   "edges": 42,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "r12_slot_block__straight__fillet_variable": {
+   "ok": true,
+   "volume": 10874.804455580603,
+   "area": 4062.2685890828643,
+   "faces": 16,
+   "edges": 42,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "r12_slot_block__circle__fillet": {
+   "ok": true,
+   "volume": 10879.089965034138,
+   "area": 4074.0309315839495,
+   "faces": 17,
+   "edges": 46,
+   "solids": 1,
+   "valid": true,
+   "max_near": 4.1136231729758754e-07
+  },
+  "r12_slot_block__circle__chamfer": {
+   "ok": true,
+   "volume": 10879.040757565543,
+   "area": 4073.8840972088383,
+   "faces": 17,
+   "edges": 46,
+   "solids": 1,
+   "valid": true,
+   "max_near": 4.1136231729758754e-07
+  },
+  "r12_slot_block__vertex_meeting__fillet": {
+   "ok": true,
+   "volume": 10865.34284163376,
+   "area": 4042.9307291687733,
+   "faces": 19,
+   "edges": 49,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "r12_slot_block__vertex_meeting__chamfer": {
+   "ok": true,
+   "volume": 10847.213002921544,
+   "area": 4030.7728842632546,
+   "faces": 19,
+   "edges": 48,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "r12_slot_block__tangent_chain__fillet": {
+   "ok": true,
+   "volume": 10878.979018483595,
+   "area": 4073.620014264677,
+   "faces": 16,
+   "edges": 44,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  },
+  "r12_slot_block__tangent_chain__chamfer": {
+   "ok": true,
+   "volume": 10878.782590334431,
+   "area": 4073.362530444269,
+   "faces": 16,
+   "edges": 44,
+   "solids": 1,
+   "valid": true,
+   "max_near": 0.0
+  }
+ }
+}

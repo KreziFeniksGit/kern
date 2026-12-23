@@ -1,0 +1,54 @@
+{
+ "ops": [
+  {
+   "id": "cap",
+   "op": "cylinder",
+   "radius": 12,
+   "height": 8,
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "line": 1
+  },
+  {
+   "id": "soft",
+   "op": "fillet",
+   "base": "cap",
+   "radius": 3,
+   "edges": [
+    {
+     "near": [
+      -12,
+      0,
+      8
+     ]
+    }
+   ],
+   "line": 2
+  },
+  {
+   "id": "stem",
+   "op": "cylinder",
+   "radius": 5,
+   "height": 8,
+   "at": [
+    0,
+    0,
+    -6
+   ],
+   "line": 3
+  },
+  {
+   "id": "knob",
+   "op": "fuse",
+   "base": "soft",
+   "tools": [
+    "stem"
+   ],
+   "line": 4
+  }
+ ],
+ "result": "knob"
+}

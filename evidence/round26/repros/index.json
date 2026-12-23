@@ -1,0 +1,857 @@
+{
+ "count": 30,
+ "repros": [
+  {
+   "repro": "min_bad_input_op_hole_is_placed_at_n_n_n_which_is_not_on_a_f.json",
+   "group": [
+    "REFUSED",
+    "BAD_INPUT",
+    "<op> (hole) is placed at [<n>, <n>, <n>], which is not on a face of the base. Give a point on a face: inspect reports a \"near\" point for every face."
+   ],
+   "count": 6,
+   "example": {
+    "name": "w23_planter_pot_drain",
+    "param": "drain_ring",
+    "value": 28
+   },
+   "variants": [
+    "w23_planter_pot_drain/drain_ring=28",
+    "w21_wall_hook_plate/plate_h=8",
+    "w21_l_bracket_slots/base_t=30",
+    "w25_bike_handlebar_mount/ring_h=65",
+    "w25_bike_handlebar_mount/ring_r=26",
+    "w25_bike_handlebar_mount/ring_r=40"
+   ],
+   "kern_status": "refused",
+   "kern_error_code": "BAD_INPUT",
+   "kern_error_message": "'drains' (hole) is placed at [28, 0, 0], which is not on a face of the base. Give a point on a face: inspect reports a \"near\" point for every face.",
+   "fc_ok": true,
+   "fc_valid": true,
+   "fc_error": null,
+   "status": "REFUSED_FC_VALID",
+   "kern_volume": null,
+   "fc_volume": 45432.95234862897,
+   "recipe_sha256": "f325160d8d146b66a5a3224fa951990720ab01daa8b211ab46ac701ad17cfe01"
+  },
+  {
+   "repro": "min_bad_input_the_counterbore_depth_is_not_less_than_the_hol.json",
+   "group": [
+    "REFUSED",
+    "BAD_INPUT",
+    "the counterbore depth is not less than the hole depth, so the wider step would pass through the whole hole. Raise 'depth' or lower the counterbore depth."
+   ],
+   "count": 4,
+   "example": {
+    "name": "w24_angled_wedge_cbore_normal",
+    "param": "cbore_depth",
+    "value": 12
+   },
+   "variants": [
+    "w24_angled_wedge_cbore_normal/cbore_depth=12",
+    "w24_angled_wedge_cbore_normal/cbore_depth=16",
+    "w21_l_bracket_slots/bracket_depth=10",
+    "w21_l_bracket_slots/bracket_depth=18"
+   ],
+   "kern_status": "refused",
+   "kern_error_code": "BAD_INPUT",
+   "kern_error_message": "the counterbore depth is not less than the hole depth, so the wider step would pass through the whole hole. Raise 'depth' or lower the counterbore depth.",
+   "fc_ok": true,
+   "fc_valid": true,
+   "fc_error": null,
+   "status": "REFUSED_FC_VALID",
+   "kern_volume": null,
+   "fc_volume": 47057.52220392306,
+   "recipe_sha256": "44e598115a46b5f12ecfacb6e73ee473d249ba5ca64ebb1db4d877fd26925002"
+  },
+  {
+   "repro": "min_bad_input_the_counterbore_diameter_must_be_a_finite_numb.json",
+   "group": [
+    "REFUSED",
+    "BAD_INPUT",
+    "the counterbore 'diameter' must be a finite number greater than the hole diameter."
+   ],
+   "count": 15,
+   "example": {
+    "name": "w24_angled_wedge_cbore_normal",
+    "param": "cbore_d",
+    "value": 0.2
+   },
+   "variants": [
+    "w24_angled_wedge_cbore_normal/cbore_d=0.2",
+    "w24_angled_wedge_cbore_normal/cbore_d=1",
+    "w24_angled_wedge_cbore_normal/cbore_d=4",
+    "w24_angled_wedge_cbore_normal/cbore_d=6",
+    "w24_angled_wedge_cbore_normal/hole_d=10",
+    "w24_angled_wedge_cbore_normal/hole_d=14",
+    "w24_angled_wedge_cbore_normal/hole_d=20",
+    "w25_drawer_knob_round/bore_d=8",
+    "w25_drawer_knob_round/bore_d=12",
+    "w21_l_bracket_slots/cbore_d=0.2",
+    "w21_l_bracket_slots/cbore_d=2",
+    "w21_l_bracket_slots/cbore_d=4"
+   ],
+   "kern_status": "refused",
+   "kern_error_code": "BAD_INPUT",
+   "kern_error_message": "the counterbore 'diameter' must be a finite number greater than the hole diameter.",
+   "fc_ok": true,
+   "fc_valid": true,
+   "fc_error": null,
+   "status": "REFUSED_FC_VALID",
+   "kern_volume": null,
+   "fc_volume": 47660.7079934123,
+   "recipe_sha256": "0ed1688f659b2471831ccb76be95553d29358777f3496fad12b3f4b1474d78fa"
+  },
+  {
+   "repro": "min_not_implemented_op_cut_cannot_be_built_by_this_kernel_ye.json",
+   "group": [
+    "REFUSED",
+    "NOT_IMPLEMENTED",
+    "<op> (cut) cannot be built by this kernel yet: the boundary left on the plane face at [<n>, <n>, <n>] does not close into a loop (open chain of <n> arcs from [<n>, <n>, <n>] to [<n>, <n>, <n>]), so the result cannot be sewn; a pair of surfaces that leaves an open trace on a face is not built yet."
+   ],
+   "count": 1,
+   "example": {
+    "name": "w21_bearing_608_pillow",
+    "param": "housing_r",
+    "value": 17
+   },
+   "variants": [
+    "w21_bearing_608_pillow/housing_r=17"
+   ],
+   "kern_status": "refused",
+   "kern_error_code": "NOT_IMPLEMENTED",
+   "kern_error_message": "'seated' (cut) cannot be built by this kernel yet: the boundary left on the plane face at [0.000000, 0.000000, 10.000000] does not close into a loop (open chain of 1 arcs from [0.000000, 26.000000, 10.000000] to [0.000000, 0.000000, 10.000000]), so the result cannot be sewn; a pair of surfaces that leaves an open trace on a face is not built yet.",
+   "fc_ok": true,
+   "fc_valid": true,
+   "fc_error": null,
+   "status": "REFUSED_FC_VALID",
+   "kern_volume": null,
+   "fc_volume": 29812.56516484022,
+   "recipe_sha256": "83e15bdd2b4ba1c91a7fd2622a84a51c0e6457b65fb7eb6f78ea25e1ab0758e7"
+  },
+  {
+   "repro": "min_selector_no_match_op_chamfer_has_a_near_selector_point_n.json",
+   "group": [
+    "REFUSED",
+    "SELECTOR_NO_MATCH",
+    "<op> (chamfer) has a near selector point: no edge passes through the selector point. Run inspect on the base shape and copy the \"near\" point of the edge or face you meant: a point on a corner, or on the surface at large, belongs to more than one entity and selects none of them."
+   ],
+   "count": 2,
+   "example": {
+    "name": "w21_hex_bolt_flange",
+    "param": "chamfer_d",
+    "value": 5
+   },
+   "variants": [
+    "w21_hex_bolt_flange/chamfer_d=5",
+    "w21_hex_bolt_flange/head_af=2"
+   ],
+   "kern_status": "refused",
+   "kern_error_code": "SELECTOR_NO_MATCH",
+   "kern_error_message": "'head' (chamfer) has a near selector point: no edge passes through the selector point. Run inspect on the base shape and copy the \"near\" point of the edge or face you meant: a point on a corner, or on the surface at large, belongs to more than one entity and selects none of them.",
+   "fc_ok": true,
+   "fc_valid": true,
+   "fc_error": null,
+   "status": "REFUSED_FC_VALID",
+   "kern_volume": null,
+   "fc_volume": 3724.572690735099,
+   "recipe_sha256": "dc83f594b4ef019facd5125402744dc6cb6a91f328bfc734ae76ba836a7fe9cb"
+  },
+  {
+   "repro": "min_invalid_result_the_shape_built_by_mounts_is_not_a_valid.json",
+   "group": [
+    "REFUSED",
+    "INVALID_RESULT",
+    "the shape built by 'mounts' is not a valid closed solid: edge <n> is used <n> times; a closed solid needs exactly <n>"
+   ],
+   "count": 2,
+   "example": {
+    "name": "w21_cable_block_closed",
+    "param": "block_len",
+    "value": 30
+   },
+   "variants": [
+    "w21_cable_block_closed/block_len=30",
+    "w21_cable_block_closed/channel_spacing=36"
+   ],
+   "kern_status": "refused",
+   "kern_error_code": "INVALID_RESULT",
+   "kern_error_message": "the shape built by 'mounts' is not a valid closed solid: edge 32 is used 1 times; a closed solid needs exactly 2",
+   "fc_ok": true,
+   "fc_valid": true,
+   "fc_error": null,
+   "status": "REFUSED_FC_VALID",
+   "kern_volume": null,
+   "fc_volume": 7956.566168533198,
+   "recipe_sha256": "9818f26b45171adc47fca7cda48087a8a182f8dba38650875e4aead954a54d99"
+  },
+  {
+   "repro": "min_not_implemented_op_cut_cannot_be_built_by_this_kernel_ye_2.json",
+   "group": [
+    "REFUSED",
+    "NOT_IMPLEMENTED",
+    "<op> (cut) cannot be built by this kernel yet: this solid type is not supported yet."
+   ],
+   "count": 1,
+   "example": {
+    "name": "w21_cable_block_closed",
+    "param": "channel_r",
+    "value": 7
+   },
+   "variants": [
+    "w21_cable_block_closed/channel_r=7"
+   ],
+   "kern_status": "refused",
+   "kern_error_code": "NOT_IMPLEMENTED",
+   "kern_error_message": "'channeled' (cut) cannot be built by this kernel yet: this solid type is not supported yet.",
+   "fc_ok": true,
+   "fc_valid": true,
+   "fc_error": null,
+   "status": "REFUSED_FC_VALID",
+   "kern_volume": null,
+   "fc_volume": 21912.55658746828,
+   "recipe_sha256": "2e525b014222a4c6eeab3a86131668ae22c93242f090b04591098736b221fc80"
+  },
+  {
+   "repro": "min_bad_input_the_linear_pattern_has_count_n_a_pattern_needs.json",
+   "group": [
+    "REFUSED",
+    "BAD_INPUT",
+    "the 'linear' pattern has count <n>; a pattern needs at least <n> copies. Use the tool 'hole' once, or raise 'count'."
+   ],
+   "count": 1,
+   "example": {
+    "name": "w22_vent_grille_linear_holes",
+    "param": "hole_count",
+    "value": 1
+   },
+   "variants": [
+    "w22_vent_grille_linear_holes/hole_count=1"
+   ],
+   "kern_status": "refused",
+   "kern_error_code": "BAD_INPUT",
+   "kern_error_message": "the 'linear' pattern has count 1; a pattern needs at least 2 copies. Use the tool 'hole' once, or raise 'count'.",
+   "fc_ok": true,
+   "fc_valid": true,
+   "fc_error": null,
+   "status": "REFUSED_FC_VALID",
+   "kern_volume": null,
+   "fc_volume": 21482.190275490382,
+   "recipe_sha256": "9b42fe1597ab17deed76f8a8eaf5ae2cb565fa689f6168c7708a4bf407010714"
+  },
+  {
+   "repro": "min_not_implemented_op_linear_cannot_be_built_by_this_kernel.json",
+   "group": [
+    "REFUSED",
+    "NOT_IMPLEMENTED",
+    "<op> (linear) cannot be built by this kernel yet: the plane and cone pair has a tangency or an open intersection this build cannot follow."
+   ],
+   "count": 1,
+   "example": {
+    "name": "w22_linear_countersunk_strip",
+    "param": "rail_t",
+    "value": 4
+   },
+   "variants": [
+    "w22_linear_countersunk_strip/rail_t=4"
+   ],
+   "kern_status": "refused",
+   "kern_error_code": "NOT_IMPLEMENTED",
+   "kern_error_message": "'strip' (linear) cannot be built by this kernel yet: the plane and cone pair has a tangency or an open intersection this build cannot follow.",
+   "fc_ok": true,
+   "fc_valid": true,
+   "fc_error": null,
+   "status": "REFUSED_FC_VALID",
+   "kern_volume": null,
+   "fc_volume": 11497.345175425624,
+   "recipe_sha256": "cacada532f857d3027102b56be4b32f33caac2ae4e1b45d2c2ba89e1fd32e3a9"
+  },
+  {
+   "repro": "min_not_implemented_op_linear_cannot_be_built_by_this_kernel_2.json",
+   "group": [
+    "REFUSED",
+    "NOT_IMPLEMENTED",
+    "<op> (linear) cannot be built by this kernel yet: the cylinder and cone pair has a tangency or an open intersection this build cannot follow."
+   ],
+   "count": 1,
+   "example": {
+    "name": "w22_linear_countersunk_strip",
+    "param": "csk_r",
+    "value": 14
+   },
+   "variants": [
+    "w22_linear_countersunk_strip/csk_r=14"
+   ],
+   "kern_status": "refused",
+   "kern_error_code": "NOT_IMPLEMENTED",
+   "kern_error_message": "'strip' (linear) cannot be built by this kernel yet: the cylinder and cone pair has a tangency or an open intersection this build cannot follow.",
+   "fc_ok": true,
+   "fc_valid": true,
+   "fc_error": null,
+   "status": "REFUSED_FC_VALID",
+   "kern_volume": null,
+   "fc_volume": 19651.731074312396,
+   "recipe_sha256": "0017c160839dcbbbf0a10b7fa96932f5ccdb1632b6ec8114421516abeb56fa47"
+  },
+  {
+   "repro": "min_bad_input_the_linear_pattern_has_count_n_a_pattern_needs_2.json",
+   "group": [
+    "REFUSED",
+    "BAD_INPUT",
+    "the 'linear' pattern has count <n>; a pattern needs at least <n> copies. Use the tool 'pilot' once, or raise 'count'."
+   ],
+   "count": 1,
+   "example": {
+    "name": "w22_linear_countersunk_strip",
+    "param": "count",
+    "value": 1
+   },
+   "variants": [
+    "w22_linear_countersunk_strip/count=1"
+   ],
+   "kern_status": "refused",
+   "kern_error_code": "BAD_INPUT",
+   "kern_error_message": "the 'linear' pattern has count 1; a pattern needs at least 2 copies. Use the tool 'pilot' once, or raise 'count'.",
+   "fc_ok": true,
+   "fc_valid": true,
+   "fc_error": null,
+   "status": "REFUSED_FC_VALID",
+   "kern_volume": null,
+   "fc_volume": 23865.958713446835,
+   "recipe_sha256": "1fcd7403db6c685402610c0c768f459f7457e90ed93286d8488591314f069020"
+  },
+  {
+   "repro": "min_not_implemented_op_chamfer_cannot_be_built_by_this_kerne.json",
+   "group": [
+    "REFUSED",
+    "NOT_IMPLEMENTED",
+    "<op> (chamfer) cannot be built by this kernel yet: the blend of the edge through (<n>, <n>, <n>) is not built: the chamfer flat has zero width or reaches the edge's axis at this distance."
+   ],
+   "count": 1,
+   "example": {
+    "name": "w22_blend_stepped_shaft_fillet_chamfer",
+    "param": "upper_r",
+    "value": 1
+   },
+   "variants": [
+    "w22_blend_stepped_shaft_fillet_chamfer/upper_r=1"
+   ],
+   "kern_status": "refused",
+   "kern_error_code": "NOT_IMPLEMENTED",
+   "kern_error_message": "'shaft' (chamfer) cannot be built by this kernel yet: the blend of the edge through (-1.000, 0.000, 50.000) is not built: the chamfer flat has zero width or reaches the edge's axis at this distance.",
+   "fc_ok": true,
+   "fc_valid": true,
+   "fc_error": null,
+   "status": "REFUSED_FC_VALID",
+   "kern_volume": null,
+   "fc_volume": 6383.141708554933,
+   "recipe_sha256": "3a24ba2df02ba32e205b17b9fe99adcc0aaf721ce4d4a248a69971021150711c"
+  },
+  {
+   "repro": "min_wrong_analytic_w22_blend_stepped_shaft_fillet_chamfer.json",
+   "group": [
+    "WRONG_ANALYTIC",
+    "w22_blend_stepped_shaft_fillet_chamfer"
+   ],
+   "count": 1,
+   "example": {
+    "name": "w22_blend_stepped_shaft_fillet_chamfer",
+    "param": "chamfer_d",
+    "value": 8
+   },
+   "variants": [
+    "w22_blend_stepped_shaft_fillet_chamfer/chamfer_d=8"
+   ],
+   "kern_status": "ok",
+   "kern_error_code": null,
+   "kern_error_message": null,
+   "fc_ok": true,
+   "fc_valid": false,
+   "fc_error": null,
+   "status": "WRONG_ANALYTIC",
+   "kern_volume": 9241.731549123233,
+   "fc_volume": 9702.498499726127,
+   "recipe_sha256": "3f275990d5de16be29825de36d16a5c3dfb35703d2baaeca191fccfaeb868bb1"
+  },
+  {
+   "repro": "min_bad_input_the_polar_pattern_has_count_n_a_pattern_needs.json",
+   "group": [
+    "REFUSED",
+    "BAD_INPUT",
+    "the 'polar' pattern has count <n>; a pattern needs at least <n> copies. Use the tool 'rib' once, or raise 'count'."
+   ],
+   "count": 1,
+   "example": {
+    "name": "w22_polar_radial_ribs_vase",
+    "param": "rib_count",
+    "value": 1
+   },
+   "variants": [
+    "w22_polar_radial_ribs_vase/rib_count=1"
+   ],
+   "kern_status": "refused",
+   "kern_error_code": "BAD_INPUT",
+   "kern_error_message": "the 'polar' pattern has count 1; a pattern needs at least 2 copies. Use the tool 'rib' once, or raise 'count'.",
+   "fc_ok": true,
+   "fc_valid": true,
+   "fc_error": null,
+   "status": "REFUSED_FC_VALID",
+   "kern_volume": null,
+   "fc_volume": 98881.9534519931,
+   "recipe_sha256": "9ae6e59f9a15fc6fb8799d4dc63345ca8414ad134a0e75a1033a25b93aabc5be"
+  },
+  {
+   "repro": "min_not_implemented_op_cut_cannot_be_built_by_this_kernel_ye_3.json",
+   "group": [
+    "REFUSED",
+    "NOT_IMPLEMENTED",
+    "<op> (cut) cannot be built by this kernel yet: the kept region of the cone face is bounded by a number of latitude circles this build does not chain."
+   ],
+   "count": 12,
+   "example": {
+    "name": "w23_planter_pot_drain",
+    "param": "outer_r1",
+    "value": 1
+   },
+   "variants": [
+    "w23_planter_pot_drain/outer_r1=1",
+    "w23_planter_pot_drain/outer_r1=8",
+    "w23_planter_pot_drain/outer_r1=15",
+    "w25_planter_pot_round/bottom_r=0.5",
+    "w25_planter_pot_round/bottom_r=3",
+    "w25_planter_pot_round/bottom_r=10",
+    "w25_planter_pot_round/bottom_r=20",
+    "w25_planter_pot_round/top_r=1",
+    "w25_planter_pot_round/top_r=5",
+    "w25_planter_pot_round/top_r=15",
+    "w25_planter_pot_round/top_r=25",
+    "w25_planter_pot_round/top_r=31.5"
+   ],
+   "kern_status": "refused",
+   "kern_error_code": "NOT_IMPLEMENTED",
+   "kern_error_message": "'hollow' (cut) cannot be built by this kernel yet: the kept region of the cone face is bounded by a number of latitude circles this build does not chain.",
+   "fc_ok": true,
+   "fc_valid": true,
+   "fc_error": null,
+   "status": "REFUSED_FC_VALID",
+   "kern_volume": null,
+   "fc_volume": 5315.847879873857,
+   "recipe_sha256": "69e8c8ed9c653e84d12740fc12f3e2203d22b719a0ffecdfc435b00fc029c8a4"
+  },
+  {
+   "repro": "min_selector_ambiguous_op_hole_is_placed_at_n_n_n_which_lies.json",
+   "group": [
+    "REFUSED",
+    "SELECTOR_AMBIGUOUS",
+    "<op> (hole) is placed at [<n>, <n>, <n>], which lies on the boundary of more than one face. Move the point into the middle of one face, or name the face with 'face'."
+   ],
+   "count": 1,
+   "example": {
+    "name": "w23_planter_pot_drain",
+    "param": "drain_ring",
+    "value": 22
+   },
+   "variants": [
+    "w23_planter_pot_drain/drain_ring=22"
+   ],
+   "kern_status": "refused",
+   "kern_error_code": "SELECTOR_AMBIGUOUS",
+   "kern_error_message": "'drains' (hole) is placed at [22, 0, 0], which lies on the boundary of more than one face. Move the point into the middle of one face, or name the face with 'face'.",
+   "fc_ok": true,
+   "fc_valid": true,
+   "fc_error": null,
+   "status": "REFUSED_FC_VALID",
+   "kern_volume": null,
+   "fc_volume": 45317.32261589186,
+   "recipe_sha256": "c1bca7cb542f081450f87e8747d9b1268405e82238c124a1c003ae11546d3a12"
+  },
+  {
+   "repro": "min_bad_input_the_polar_pattern_has_count_n_a_pattern_needs_2.json",
+   "group": [
+    "REFUSED",
+    "BAD_INPUT",
+    "the 'polar' pattern has count <n>; a pattern needs at least <n> copies. Use the tool 'grip' once, or raise 'count'."
+   ],
+   "count": 1,
+   "example": {
+    "name": "w23_knob_star_five",
+    "param": "lobe_count",
+    "value": 1
+   },
+   "variants": [
+    "w23_knob_star_five/lobe_count=1"
+   ],
+   "kern_status": "refused",
+   "kern_error_code": "BAD_INPUT",
+   "kern_error_message": "the 'polar' pattern has count 1; a pattern needs at least 2 copies. Use the tool 'grip' once, or raise 'count'.",
+   "fc_ok": true,
+   "fc_valid": true,
+   "fc_error": null,
+   "status": "REFUSED_FC_VALID",
+   "kern_volume": null,
+   "fc_volume": 7268.586677426207,
+   "recipe_sha256": "93183d5721d3ab33d40945a52b5cab75d281b36c60a7801213e3c49a9b302253"
+  },
+  {
+   "repro": "min_not_implemented_op_cut_cannot_be_built_by_this_kernel_ye_4.json",
+   "group": [
+    "REFUSED",
+    "NOT_IMPLEMENTED",
+    "<op> (cut) cannot be built by this kernel yet: the kept region of the torus face is bounded by a number of latitude circles this build does not chain."
+   ],
+   "count": 2,
+   "example": {
+    "name": "w23_pulley_flanged",
+    "param": "drum_h",
+    "value": 1
+   },
+   "variants": [
+    "w23_pulley_flanged/drum_h=1",
+    "w23_pulley_flanged/drum_h=2"
+   ],
+   "kern_status": "refused",
+   "kern_error_code": "NOT_IMPLEMENTED",
+   "kern_error_message": "'pulley' (cut) cannot be built by this kernel yet: the kept region of the torus face is bounded by a number of latitude circles this build does not chain.",
+   "fc_ok": true,
+   "fc_valid": true,
+   "fc_error": null,
+   "status": "REFUSED_FC_VALID",
+   "kern_volume": null,
+   "fc_volume": 2914.7878620617494,
+   "recipe_sha256": "bbaea217cb38f0ba8ffcd2687ae08165dff8b6cabf427e96d0c26deb6cd8e9b4"
+  },
+  {
+   "repro": "min_not_implemented_op_cut_cannot_be_built_by_this_kernel_ye_5.json",
+   "group": [
+    "REFUSED",
+    "NOT_IMPLEMENTED",
+    "<op> (cut) cannot be built by this kernel yet: the kept region of the torus face is boundary in one place and not in another, with no edge between."
+   ],
+   "count": 3,
+   "example": {
+    "name": "w25_drawer_knob_round",
+    "param": "groove_major_r",
+    "value": 15
+   },
+   "variants": [
+    "w25_drawer_knob_round/groove_major_r=15",
+    "w23_pulley_flanged/flange_t=7",
+    "w23_pulley_flanged/groove_major_r=15.5"
+   ],
+   "kern_status": "refused",
+   "kern_error_code": "NOT_IMPLEMENTED",
+   "kern_error_message": "'grooved' (cut) cannot be built by this kernel yet: the kept region of the torus face is boundary in one place and not in another, with no edge between.",
+   "fc_ok": true,
+   "fc_valid": true,
+   "fc_error": null,
+   "status": "REFUSED_FC_VALID",
+   "kern_volume": null,
+   "fc_volume": 9496.50749661899,
+   "recipe_sha256": "a45e936d2ebcaa3dc6c61a2ee60c763ede994507c751e34c1c5fa5e4913cf447"
+  },
+  {
+   "repro": "min_not_implemented_op_torus_cannot_be_built_by_this_kernel.json",
+   "group": [
+    "REFUSED",
+    "NOT_IMPLEMENTED",
+    "<op> (torus) cannot be built by this kernel yet: a torus whose tube reaches its own axis (radius<n> >= radius<n>) is a horn or spindle torus; this build cannot write one as a STEP it can read back."
+   ],
+   "count": 2,
+   "example": {
+    "name": "w25_drawer_knob_round",
+    "param": "groove_major_r",
+    "value": 1
+   },
+   "variants": [
+    "w25_drawer_knob_round/groove_major_r=1",
+    "w23_pulley_flanged/groove_major_r=0.5"
+   ],
+   "kern_status": "refused",
+   "kern_error_code": "NOT_IMPLEMENTED",
+   "kern_error_message": "'groove' (torus) cannot be built by this kernel yet: a torus whose tube reaches its own axis (radius2 >= radius1) is a horn or spindle torus; this build cannot write one as a STEP it can read back.",
+   "fc_ok": true,
+   "fc_valid": true,
+   "fc_error": null,
+   "status": "REFUSED_FC_VALID",
+   "kern_volume": null,
+   "fc_volume": 9772.856419849491,
+   "recipe_sha256": "fc23bfcdd91bb0109d763a96d3eadce268b9ec642a0ed0bc290efb1b79056b83"
+  },
+  {
+   "repro": "min_fc_ref_invalid_w24_curved_collar_cross_holes.json",
+   "group": [
+    "FC_REF_INVALID",
+    "w24_curved_collar_cross_holes"
+   ],
+   "count": 2,
+   "example": {
+    "name": "w24_curved_collar_cross_holes",
+    "param": "hole_d",
+    "value": 20
+   },
+   "variants": [
+    "w24_curved_collar_cross_holes/hole_d=20",
+    "w24_curved_collar_cross_holes/hole_z=18"
+   ],
+   "kern_status": "ok",
+   "kern_error_code": null,
+   "kern_error_message": null,
+   "fc_ok": true,
+   "fc_valid": false,
+   "fc_error": null,
+   "status": "FC_REF_INVALID",
+   "kern_volume": 6035.428944108182,
+   "fc_volume": 7501.521866929584,
+   "recipe_sha256": "f2fe660b6f4417691dc4979a4af1227770f0ea4ed0439c27efc8796dc882373d"
+  },
+  {
+   "repro": "min_not_implemented_op_slot_cannot_be_built_by_this_kernel_y.json",
+   "group": [
+    "REFUSED",
+    "NOT_IMPLEMENTED",
+    "<op> (slot) cannot be built by this kernel yet: the boundary left on the plane face at [<n>, <n>, <n>] does not close into a loop (open chain of <n> arcs from [<n>, <n>, <n>] to [<n>, <n>, <n>]), so the result cannot be sewn; a pair of surfaces that leaves an open trace on a face is not built yet."
+   ],
+   "count": 1,
+   "example": {
+    "name": "w24_slot_fillet_top_channel",
+    "param": "fillet_r",
+    "value": 0.2
+   },
+   "variants": [
+    "w24_slot_fillet_top_channel/fillet_r=0.2"
+   ],
+   "kern_status": "refused",
+   "kern_error_code": "NOT_IMPLEMENTED",
+   "kern_error_message": "'part' (slot) cannot be built by this kernel yet: the boundary left on the plane face at [0.000000, 0.000000, 8.000000] does not close into a loop (open chain of 6 arcs from [0.000000, 39.800000, 8.000000] to [14.000000, 0.200000, 8.000000]), so the result cannot be sewn; a pair of surfaces that leaves an open trace on a face is not built yet.",
+   "fc_ok": true,
+   "fc_valid": true,
+   "fc_error": null,
+   "status": "REFUSED_FC_VALID",
+   "kern_volume": null,
+   "fc_volume": 18317.872575655074,
+   "recipe_sha256": "cafc625f2248252e9c584b62a6346decce5e3d0c38bc82984b0fbca1238da9b4"
+  },
+  {
+   "repro": "min_not_implemented_op_slot_cannot_be_built_by_this_kernel_y_2.json",
+   "group": [
+    "REFUSED",
+    "NOT_IMPLEMENTED",
+    "<op> (slot) cannot be built by this kernel yet: two cylinders tangent inside each other intersect in a curve that crosses itself at the tangent point, which this build cannot split."
+   ],
+   "count": 1,
+   "example": {
+    "name": "w24_slot_fillet_top_channel",
+    "param": "slot_w",
+    "value": 6.4
+   },
+   "variants": [
+    "w24_slot_fillet_top_channel/slot_w=6.4"
+   ],
+   "kern_status": "refused",
+   "kern_error_code": "NOT_IMPLEMENTED",
+   "kern_error_message": "'part' (slot) cannot be built by this kernel yet: two cylinders tangent inside each other intersect in a curve that crosses itself at the tangent point, which this build cannot split.",
+   "fc_ok": true,
+   "fc_valid": true,
+   "fc_error": null,
+   "status": "REFUSED_FC_VALID",
+   "kern_volume": null,
+   "fc_volume": 18088.817369484477,
+   "recipe_sha256": "490091b58b1d21ab6eb76cca13fd91f18581c8cb320493df7c907e2587cd4552"
+  },
+  {
+   "repro": "min_not_implemented_op_shell_cannot_be_built_by_this_kernel.json",
+   "group": [
+    "REFUSED",
+    "NOT_IMPLEMENTED",
+    "<op> (shell) cannot be built by this kernel yet: two moved profile edges of this prism miss each other and one of them is curved, so the sharp inner corner between them is not derived yet."
+   ],
+   "count": 1,
+   "example": {
+    "name": "w24_chain_tab_tray",
+    "param": "body_l",
+    "value": 10
+   },
+   "variants": [
+    "w24_chain_tab_tray/body_l=10"
+   ],
+   "kern_status": "refused",
+   "kern_error_code": "NOT_IMPLEMENTED",
+   "kern_error_message": "'hollowed' (shell) cannot be built by this kernel yet: two moved profile edges of this prism miss each other and one of them is curved, so the sharp inner corner between them is not derived yet.",
+   "fc_ok": true,
+   "fc_valid": true,
+   "fc_error": null,
+   "status": "REFUSED_FC_VALID",
+   "kern_volume": null,
+   "fc_volume": 4348.989319208627,
+   "recipe_sha256": "2df70fef32bfce933e8507f1f4e31de7ccf162348ac86eecd5cb7020666cdc4c"
+  },
+  {
+   "repro": "min_kern_ok_fc_fail_w24_chain_tab_tray.json",
+   "group": [
+    "KERN_OK_FC_FAIL",
+    "w24_chain_tab_tray"
+   ],
+   "count": 6,
+   "example": {
+    "name": "w24_chain_tab_tray",
+    "param": "body_l",
+    "value": 45
+   },
+   "variants": [
+    "w24_chain_tab_tray/body_l=45",
+    "w24_chain_tab_tray/fillet_r=0.05",
+    "w24_chain_tab_tray/fillet_r=0.2",
+    "w24_chain_tab_tray/fillet_r=0.5",
+    "w24_chain_tab_tray/fillet_r=1",
+    "w24_chain_tab_tray/fillet_r=2"
+   ],
+   "kern_status": "ok",
+   "kern_error_code": null,
+   "kern_error_message": null,
+   "fc_ok": false,
+   "fc_valid": null,
+   "fc_error": "RuntimeError: face point [19.5, 22, 16] on 0 faces",
+   "status": "KERN_OK_FC_FAIL",
+   "kern_volume": 10790.26352166015,
+   "fc_volume": null,
+   "recipe_sha256": "2acb7138238ff4e4cf55d048e719b0b55553824b1ce94e51b2e13fb7174aa344"
+  },
+  {
+   "repro": "min_bad_input_op_shell_has_thickness_n_the_walls_do_not_fit.json",
+   "group": [
+    "REFUSED",
+    "BAD_INPUT",
+    "<op> (shell) has thickness = <n>: the walls do not fit between the two ends of the prism."
+   ],
+   "count": 1,
+   "example": {
+    "name": "w24_chain_tab_tray",
+    "param": "body_h",
+    "value": 1
+   },
+   "variants": [
+    "w24_chain_tab_tray/body_h=1"
+   ],
+   "kern_status": "refused",
+   "kern_error_code": "BAD_INPUT",
+   "kern_error_message": "'hollowed' (shell) has thickness = 2: the walls do not fit between the two ends of the prism.",
+   "fc_ok": true,
+   "fc_valid": true,
+   "fc_error": null,
+   "status": "REFUSED_FC_VALID",
+   "kern_volume": null,
+   "fc_volume": 144.00000000000003,
+   "recipe_sha256": "bccbd4852758c4defb6da7266a0b77a196eb9cbaa34e97d2aef12fd8c700d557"
+  },
+  {
+   "repro": "min_bad_input_op_shell_has_thickness_n_the_walls_fill_the_bo.json",
+   "group": [
+    "REFUSED",
+    "BAD_INPUT",
+    "<op> (shell) has thickness = <n>: the walls fill the box along the open face: the thickness must be less than the depth from the open face to the opposite side."
+   ],
+   "count": 2,
+   "example": {
+    "name": "w25_rpi_case_base",
+    "param": "body_h",
+    "value": 1
+   },
+   "variants": [
+    "w25_rpi_case_base/body_h=1",
+    "w25_rpi_case_base/body_h=2"
+   ],
+   "kern_status": "refused",
+   "kern_error_code": "BAD_INPUT",
+   "kern_error_message": "'tray' (shell) has thickness = 2.5: the walls fill the box along the open face: the thickness must be less than the depth from the open face to the opposite side.",
+   "fc_ok": true,
+   "fc_valid": true,
+   "fc_error": null,
+   "status": "REFUSED_FC_VALID",
+   "kern_volume": null,
+   "fc_volume": 6581.506578279944,
+   "recipe_sha256": "093c46af385cc7e4e6c2a7ea0ae35622c77b86eecc13577937a374361532ef47"
+  },
+  {
+   "repro": "min_not_implemented_op_hole_cannot_cut_this_solid_this_build.json",
+   "group": [
+    "REFUSED",
+    "NOT_IMPLEMENTED",
+    "<op> (hole) cannot cut this solid: this build trims a cone or torus only along circles about its own axis, and the hole meets the base in a different curve (for example, a vertical hole through the tube of a torus). Holes in boxes, cylinders, prisms and spheres build; put the hole in one of those bodies, or drill the stock before adding the cone or torus."
+   ],
+   "count": 3,
+   "example": {
+    "name": "w25_drawer_knob_round",
+    "param": "head_r",
+    "value": 4
+   },
+   "variants": [
+    "w25_drawer_knob_round/head_r=4",
+    "w25_drawer_knob_round/stem_r=4",
+    "w25_bike_handlebar_mount/bolt_d=8"
+   ],
+   "kern_status": "refused",
+   "kern_error_code": "NOT_IMPLEMENTED",
+   "kern_error_message": "'part' (hole) cannot cut this solid: this build trims a cone or torus only along circles about its own axis, and the hole meets the base in a different curve (for example, a vertical hole through the tube of a torus). Holes in boxes, cylinders, prisms and spheres build; put the hole in one of those bodies, or drill the stock before adding the cone or torus.",
+   "fc_ok": true,
+   "fc_valid": true,
+   "fc_error": null,
+   "status": "REFUSED_FC_VALID",
+   "kern_volume": null,
+   "fc_volume": 2937.946240203693,
+   "recipe_sha256": "1ecafc18ac34f04a519192ad2ebdb870bebdb259fc2439df58b45c12319de4e9"
+  },
+  {
+   "repro": "min_kern_ok_fc_fail_w25_drawer_knob_round.json",
+   "group": [
+    "KERN_OK_FC_FAIL",
+    "w25_drawer_knob_round"
+   ],
+   "count": 1,
+   "example": {
+    "name": "w25_drawer_knob_round",
+    "param": "base_r",
+    "value": 6
+   },
+   "variants": [
+    "w25_drawer_knob_round/base_r=6"
+   ],
+   "kern_status": "ok",
+   "kern_error_code": null,
+   "kern_error_message": null,
+   "fc_ok": false,
+   "fc_valid": null,
+   "fc_error": "OCCError: Both points are equal",
+   "status": "KERN_OK_FC_FAIL",
+   "kern_volume": 8130.9062747159305,
+   "fc_volume": null,
+   "recipe_sha256": "d1ef483782c696b8d21d21d4cbeafbf99163cebfbcfcc3e68d007c94ec6dbe2b"
+  },
+  {
+   "repro": "min_bad_input_the_gear_has_n_teeth_at_least_n_are_needed_for.json",
+   "group": [
+    "REFUSED",
+    "BAD_INPUT",
+    "the gear has <n> teeth; at least <n> are needed for a usable involute profile"
+   ],
+   "count": 2,
+   "example": {
+    "name": "w25_spur_gear_20t",
+    "param": "teeth",
+    "value": 2
+   },
+   "variants": [
+    "w25_spur_gear_20t/teeth=2",
+    "w25_spur_gear_20t/teeth=3"
+   ],
+   "kern_status": "refused",
+   "kern_error_code": "BAD_INPUT",
+   "kern_error_message": "the gear has 2 teeth; at least 4 are needed for a usable involute profile",
+   "fc_ok": true,
+   "fc_valid": true,
+   "fc_error": null,
+   "status": "REFUSED_FC_VALID",
+   "kern_volume": null,
+   "fc_volume": 6239.505824130052,
+   "recipe_sha256": "e22e8cd5df8a63feb757aec935973711e8fd065227d99a998f150eeb14ff0e1a"
+  }
+ ]
+}

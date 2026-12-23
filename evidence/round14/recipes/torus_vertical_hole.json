@@ -1,0 +1,23 @@
+{
+ "ops": [
+  {
+   "id": "ring",
+   "op": "torus",
+   "radius1": 30,
+   "radius2": 10
+  },
+  {
+   "id": "drilled",
+   "op": "hole",
+   "base": "ring",
+   "diameter": 4,
+   "at": [
+    30,
+    0,
+    10
+   ],
+   "depth": 20
+  }
+ ],
+ "result": "drilled"
+}

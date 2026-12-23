@@ -1,0 +1,1 @@
+{"ops":[{"id":"p","op":"box","size":[80,40,8],"line":1},{"id":"u","op":"slot","base":"p","from":[30,20,8],"to":[70,20,8],"width":10,"line":2}],"result":"u"}

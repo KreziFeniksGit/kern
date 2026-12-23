@@ -1,0 +1,86 @@
+{
+ "ops": [
+  {
+   "id": "leaf",
+   "op": "box",
+   "size": [
+    34,
+    30,
+    3
+   ],
+   "at": [
+    -36,
+    0,
+    0
+   ],
+   "line": 1
+  },
+  {
+   "id": "barrel",
+   "op": "cylinder",
+   "radius": 5,
+   "height": 12,
+   "at": [
+    0,
+    9,
+    3
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "line": 2
+  },
+  {
+   "id": "half",
+   "op": "fuse",
+   "base": "leaf",
+   "tools": [
+    "barrel"
+   ],
+   "line": 3
+  },
+  {
+   "id": "pin_bore",
+   "op": "hole",
+   "base": "half",
+   "diameter": 4.8,
+   "at": [
+    0,
+    9,
+    3
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "line": 4
+  },
+  {
+   "id": "screws",
+   "op": "hole",
+   "base": "pin_bore",
+   "diameter": 4.2,
+   "positions": [
+    [
+     -26,
+     8,
+     3
+    ],
+    [
+     -26,
+     22,
+     3
+    ]
+   ],
+   "countersink": {
+    "diameter": 8,
+    "angle_deg": 90
+   },
+   "line": 5
+  }
+ ],
+ "result": "screws"
+}

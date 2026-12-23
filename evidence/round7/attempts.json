@@ -1,0 +1,542 @@
+{
+ "box_minus_sphere_cavity": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "box_minus_sphere_corner": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "box_minus_sphere_side": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "box_minus_sphere_top": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "cbore_edge_breakout_x": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "cbore_side_edge_breakout": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "chamfer_cylthru_outer_vert": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "chamfer_cylthru_rim_bottom": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "chamfer_cylthru_rim_top": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "chamfer_sidehole_outer_edge": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "common_cyl_equal_cross": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "common_cyl_oblique45": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "common_cyl_offset_cross": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "common_cyl_unequal_cross": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "csink_corner_breakout": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "csink_edge_breakout_x": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "csink_edge_breakout_x2": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "csink_side_edge_breakout": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "cut_box_split_two": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "cut_cyl_cross_notch": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "cut_cyl_from_side_blind": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "cut_cyl_split_two": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "fillet_cylthru_outer_vert": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "fillet_cylthru_rim_both": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "fillet_cylthru_rim_top": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "fillet_sidehole_outer_edge": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "fuse_L_box_box": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "fuse_L_cyl_box": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "fuse_L_cyl_cyl": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "fuse_T_box_box": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "fuse_T_cyl_box": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "fuse_T_cyl_cyl": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "fuse_T_three_cyl": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "fuse_cross_cyl_box_protrude": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "hole_side_meets_blind_floor_rim": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "hole_side_tangent_top": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "hole_tangent_side_x": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "hole_tangent_side_y": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "hole_tangent_two_sides": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "holes_rims_cross": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "holes_rims_tangent": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "slot_blind_cross_hole": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "slot_diagonal_cross_hole": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "slot_thru_cross_hole": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "slot_thru_ends_holes": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "slot_top_cross_side_hole": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "sphere_common_cyl_through": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "sphere_minus_cyl_through": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "xholes_2axis_30deg_thru": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "xholes_2axis_45deg_thru": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "xholes_2axis_60deg_thru": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "xholes_2axis_center_xy_thru": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "xholes_2axis_center_xz_thru": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "xholes_2axis_center_yz_thru": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "xholes_2axis_offcenter_xy_thru": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "xholes_2axis_offcenter_xz_thru": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "xholes_3axis_center_thru": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "xholes_blind_two_ends": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "xholes_blind_x_z": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "xholes_unequal_oblique_30": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "name": "s1_0114",
+ "recipe": {
+  "ops": [
+   {
+    "id": "a",
+    "op": "box",
+    "size": [
+     11.5,
+     20.5,
+     22.5
+    ],
+    "at": [
+     -5.75,
+     -10.25,
+     -11.25
+    ],
+    "line": 1
+   },
+   {
+    "id": "b",
+    "op": "torus",
+    "radius1": 2.215,
+    "radius2": 1.768,
+    "at": [
+     0.0,
+     -1.0,
+     1.0
+    ],
+    "dir": [
+     0.684,
+     -0.572,
+     0.4527
+    ],
+    "line": 2
+   },
+   {
+    "id": "u",
+    "op": "cut",
+    "base": "a",
+    "tools": [
+     "b"
+    ],
+    "line": 3
+   }
+  ],
+  "result": "u"
+ },
+ "occt": "ok",
+ "kern": "step",
+ "class": "WRONG",
+ "problems": [
+  "volume 5304.375, expected 5167.70664 (off by 2.6e-02, allowed 1e-06)",
+  "area 1911.5, expected 2066.10222 (off by 7.5e-02, allowed 1e-06)",
+  "centre of mass is off by 0.0374",
+  "moments of inertia differ by 2.6e-03 (relative): material is in the wrong place",
+  "5 of 187 test points are on the wrong side of the surface"
+ ],
+ "kern_volume": 5304.375,
+ "occt_volume": 5167.706636858082
+}

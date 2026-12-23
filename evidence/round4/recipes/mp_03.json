@@ -1,0 +1,1 @@
+{"ops":[{"id":"p","op":"prism","polygon":[[10,0,0],[20,0,0],{"arc_through":[25,5,0]},[20,10,0],[10,10,0]],"vector":[0,0,4],"line":1},{"id":"m","op":"mirror","base":"p","at":[0,0,0],"normal":[1,0,0],"line":2}],"result":"m"}

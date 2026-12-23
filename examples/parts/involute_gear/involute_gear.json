@@ -1,0 +1,15 @@
+{
+ "ops": [
+  {
+   "id": "gear",
+   "op": "gear",
+   "module": 2,
+   "teeth": 20,
+   "thickness": 10,
+   "pressure_angle_deg": 20,
+   "bore": 8,
+   "line": 1
+  }
+ ],
+ "result": "gear"
+}

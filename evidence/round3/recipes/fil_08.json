@@ -1,0 +1,1 @@
+{"ops":[{"id":"p","op":"box","size":[70,40,10],"line":1},{"id":"h","op":"hole","base":"p","diameter":5,"positions":[[15,20,10],[55,20,10]],"line":2},{"id":"u","op":"fillet","base":"h","radius":1,"edges":[{"near":[17.5,20,10]},{"near":[57.5,20,10]}],"line":3}],"result":"u"}

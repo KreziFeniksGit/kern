@@ -1,0 +1,41 @@
+{
+ "ops": [
+  {
+   "id": "disc",
+   "op": "cylinder",
+   "radius": 50,
+   "height": 5
+  },
+  {
+   "id": "tool",
+   "op": "cylinder",
+   "radius": 0.4,
+   "height": 6,
+   "at": [
+    40,
+    0,
+    -0.5
+   ]
+  },
+  {
+   "id": "drilled",
+   "op": "polar",
+   "base": "disc",
+   "tool": "tool",
+   "count": 240,
+   "angle_deg": 360,
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "mode": "cut"
+  }
+ ],
+ "result": "drilled"
+}

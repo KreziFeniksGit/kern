@@ -1,0 +1,78 @@
+{
+ "ops": [
+  {
+   "id": "base",
+   "op": "box",
+   "size": [
+    110,
+    80,
+    6
+   ],
+   "line": 1
+  },
+  {
+   "id": "back",
+   "op": "box",
+   "size": [
+    110,
+    6,
+    50
+   ],
+   "at": [
+    0,
+    74,
+    6
+   ],
+   "line": 2
+  },
+  {
+   "id": "lip",
+   "op": "box",
+   "size": [
+    110,
+    8,
+    10
+   ],
+   "at": [
+    0,
+    0,
+    6
+   ],
+   "line": 3
+  },
+  {
+   "id": "stand",
+   "op": "fuse",
+   "base": "base",
+   "tools": [
+    "back",
+    "lip"
+   ],
+   "line": 4
+  },
+  {
+   "id": "slot",
+   "op": "slot",
+   "base": "stand",
+   "from": [
+    25,
+    20,
+    6
+   ],
+   "to": [
+    85,
+    20,
+    6
+   ],
+   "width": 8,
+   "depth": 6,
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "line": 5
+  }
+ ],
+ "result": "slot"
+}

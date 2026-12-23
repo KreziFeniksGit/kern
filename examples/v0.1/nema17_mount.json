@@ -1,0 +1,25 @@
+{
+ "ops": [
+  {"id": "plate", "op": "box", "size": [60, 60, 6], "at": [0, 0, 0], "line": 1},
+  {"id": "round", "op": "fillet", "base": "plate", "radius": 5,
+   "edges": [{"near": [0, 0, 3]}, {"near": [60, 0, 3]},
+             {"near": [60, 60, 3]}, {"near": [0, 60, 3]}], "line": 2},
+  {"id": "m3a", "op": "cylinder", "radius": 1.6, "height": 10,
+   "at": [14.5, 14.5, -2], "dir": [0, 0, 1], "line": 3},
+  {"id": "m3b", "op": "cylinder", "radius": 1.6, "height": 10,
+   "at": [45.5, 14.5, -2], "dir": [0, 0, 1], "line": 4},
+  {"id": "m3c", "op": "cylinder", "radius": 1.6, "height": 10,
+   "at": [45.5, 45.5, -2], "dir": [0, 0, 1], "line": 5},
+  {"id": "m3d", "op": "cylinder", "radius": 1.6, "height": 10,
+   "at": [14.5, 45.5, -2], "dir": [0, 0, 1], "line": 6},
+  {"id": "boss", "op": "cylinder", "radius": 12, "height": 10,
+   "at": [30, 30, -2], "dir": [0, 0, 1], "line": 7},
+  {"id": "mount1", "op": "cylinder", "radius": 2, "height": 10,
+   "at": [30, 8, -2], "dir": [0, 0, 1], "line": 8},
+  {"id": "mount2", "op": "cylinder", "radius": 2, "height": 10,
+   "at": [30, 52, -2], "dir": [0, 0, 1], "line": 9},
+  {"id": "finished", "op": "cut", "base": "round",
+   "tools": ["m3a", "m3b", "m3c", "m3d", "boss", "mount1", "mount2"], "line": 10}
+ ],
+ "result": "finished"
+}

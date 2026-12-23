@@ -1,0 +1,112 @@
+{
+ "name": "p74_00052",
+ "case": 52,
+ "family": "h6_import_feature",
+ "recipe": {
+  "ops": [
+   {
+    "id": "raw",
+    "op": "import",
+    "path": "@SOURCE@",
+    "line": 1
+   },
+   {
+    "id": "part",
+    "op": "fillet",
+    "base": "raw",
+    "edges": [
+     {
+      "near": [
+       50.0,
+       5.5,
+       17.0
+      ]
+     }
+    ],
+    "radius": 1.0,
+    "line": 2
+   }
+  ],
+  "result": "part",
+  "import_source": {
+   "ops": [
+    {
+     "id": "body",
+     "op": "prism",
+     "polygon": [
+      [
+       0,
+       0,
+       0.0
+      ],
+      [
+       50,
+       0,
+       0.0
+      ],
+      [
+       50,
+       9.0,
+       0.0
+      ],
+      [
+       10.0,
+       9.0,
+       0.0
+      ],
+      [
+       10.0,
+       30,
+       0.0
+      ],
+      [
+       0,
+       30,
+       0.0
+      ]
+     ],
+     "vector": [
+      0.0,
+      0.0,
+      17.0
+     ],
+     "line": 1
+    },
+    {
+     "id": "blended",
+     "op": "fillet",
+     "base": "body",
+     "edges": [
+      {
+       "near": [
+        50,
+        0,
+        8.5
+       ]
+      },
+      {
+       "near": [
+        0,
+        30,
+        8.5
+       ]
+      }
+     ],
+     "radius": 2.0,
+     "line": 2
+    }
+   ],
+   "result": "blended"
+  }
+ },
+ "expected_volume": null,
+ "occt": "ok",
+ "kern": "error",
+ "kern_seconds": 0.031,
+ "class": "REFUSED",
+ "problems": [
+  "NOT_IMPLEMENTED: 'part' (fillet) cannot be built by this kernel yet: the blend of the edge from (50.000, 2.000, 17.000) to (50.000, 9.000, 17.000) is not built: the face at one end (50.000, 2.000, 17.000) is the rounding cylinder of a fillet made by an earlier call, and blending this edge on its own would run the ro"
+ ],
+ "seed": 74,
+ "note": "Importing kern's own filleted chamfered box STEP, cutting, then selecting an edge beside the earlier fillet's rounding cylinder: kern refuses because blending a tangent continuation of an earlier rounding is not built. A direct build of the same ops without STEP round-trip refuses identically, so this is not an import-reader defect. 37 REFUSED cases in h6_import belong to this family."
+}

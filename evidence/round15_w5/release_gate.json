@@ -1,0 +1,2394 @@
+{
+ "tolerance": 0.0001,
+ "timeout_s": 20.0,
+ "wall_s": 20.704,
+ "pass": true,
+ "rows": [
+  {
+   "suite": "round6",
+   "count": 60,
+   "counts": {
+    "OK": 60,
+    "REFUSED-expected": 0,
+    "WRONG": 0,
+    "HANG": 0
+   },
+   "seconds": 2.8440000000118744,
+   "worst_vol": {
+    "rel": 6.646119662462077e-05,
+    "name": "gear_m1_5_t9_t8_b5"
+   },
+   "worst_area": {
+    "rel": 2.950034277652883e-05,
+    "name": "gear_m1_t10_t4_b3"
+   }
+  },
+  {
+   "suite": "round7",
+   "count": 60,
+   "counts": {
+    "OK": 60,
+    "REFUSED-expected": 0,
+    "WRONG": 0,
+    "HANG": 0
+   },
+   "seconds": 1.5159999999741558,
+   "worst_vol": {
+    "rel": 4.191374287609699e-08,
+    "name": "hole_side_meets_blind_floor_rim"
+   },
+   "worst_area": {
+    "rel": 8.043654233746416e-08,
+    "name": "hole_side_meets_blind_floor_rim"
+   }
+  },
+  {
+   "suite": "tangent_family",
+   "count": 12,
+   "counts": {
+    "OK": 12,
+    "REFUSED-expected": 0,
+    "WRONG": 0,
+    "HANG": 0
+   },
+   "seconds": 0.21900000001187436,
+   "worst_vol": {
+    "rel": 8.416244599340709e-11,
+    "name": "box_cut_cone_tangent_side"
+   },
+   "worst_area": {
+    "rel": 1.121623986856208e-10,
+    "name": "box_cut_cone_tangent_side"
+   }
+  },
+  {
+   "suite": "random20",
+   "count": 20,
+   "counts": {
+    "OK": 20,
+    "REFUSED-expected": 0,
+    "WRONG": 0,
+    "HANG": 0
+   },
+   "seconds": 0.26500000001396984,
+   "worst_vol": {
+    "rel": 5.171891008638326e-08,
+    "name": "r08_side_drilled_cyl"
+   },
+   "worst_area": {
+    "rel": 1.3017212776233295e-07,
+    "name": "r08_side_drilled_cyl"
+   }
+  },
+  {
+   "suite": "round8",
+   "count": 86,
+   "counts": {
+    "OK": 84,
+    "REFUSED-expected": 2,
+    "WRONG": 0,
+    "HANG": 0
+   },
+   "seconds": 8.796999999991385,
+   "worst_vol": {
+    "rel": 2.320011322159275e-05,
+    "name": "new_gear_plain"
+   },
+   "worst_area": {
+    "rel": 1.6036767333729875e-05,
+    "name": "new_gear_plain"
+   }
+  },
+  {
+   "suite": "round9",
+   "count": 40,
+   "counts": {
+    "OK": 39,
+    "REFUSED-expected": 1,
+    "WRONG": 0,
+    "HANG": 0
+   },
+   "seconds": 7.062999999994645,
+   "worst_vol": {
+    "rel": 3.090093640328796e-05,
+    "name": "r9_gear_on_shaft"
+   },
+   "worst_area": {
+    "rel": 1.6680614470603034e-05,
+    "name": "r9_gear_on_shaft"
+   }
+  }
+ ],
+ "totals": {
+  "OK": 275,
+  "REFUSED-expected": 3,
+  "WRONG": 0,
+  "HANG": 0
+ },
+ "failures": [],
+ "expected_refusals": [
+  {
+   "suite": "round8",
+   "name": "new_brk_fillet_exact_max",
+   "code": "FILLET_TOO_LARGE",
+   "message": "'f' (fillet) has radius = 10: the radius is too large for the faces beside the edge. Try a smaller value: it must fit between the faces beside the selected edges (under about half their narrowest width). Run inspect on the base shape to check which edges the selector chose and how wide those faces are."
+  },
+  {
+   "suite": "round8",
+   "name": "new_brk_fillet_too_big",
+   "code": "FILLET_TOO_LARGE",
+   "message": "'f' (fillet) has radius = 12: the radius is too large for the faces beside the edge. Try a smaller value: it must fit between the faces beside the selected edges (under about half their narrowest width). Run inspect on the base shape to check which edges the selector chose and how wide those faces are."
+  },
+  {
+   "suite": "round9",
+   "name": "r9_thread_insert_boss",
+   "code": "BAD_INPUT",
+   "message": "an ISO V thread with depth 9 and pitch 1.5 has a groove mouth 10.392304845413266 wide, which is not smaller than the pitch; the crest would vanish. Keep 2 * depth * tan(30 deg) < pitch (depth under 1.2990381056766578 for pitch 1.5)."
+  }
+ ],
+ "stale_allowlist": [],
+ "unused_allowlist": [],
+ "results": {
+  "round6": [
+   {
+    "name": "brk_corner_gusset_2ribs",
+    "suite": "round6",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 7.838606641404584e-16,
+    "area_rel": 1.295421216378076e-16
+   },
+   {
+    "name": "brk_gusset_slot_adjust",
+    "suite": "round6",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 0.0,
+    "area_rel": 1.254045301561823e-16
+   },
+   {
+    "name": "brk_l_bracket_2gussets",
+    "suite": "round6",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.2094832582981324e-16,
+    "area_rel": 3.008839255668396e-16
+   },
+   {
+    "name": "brk_ribbed_linear_pattern",
+    "suite": "round6",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 3.597776743338382e-16,
+    "area_rel": 0.0
+   },
+   {
+    "name": "brk_shelf_bracket_rib",
+    "suite": "round6",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 2.1094098232132325e-16,
+    "area_rel": 1.759995802867605e-16
+   },
+   {
+    "name": "brk_t_bracket_rib",
+    "suite": "round6",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 7.177809720326181e-16,
+    "area_rel": 4.288227569318157e-16
+   },
+   {
+    "name": "brk_wall_mount_gusset",
+    "suite": "round6",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.630749980734027e-16,
+    "area_rel": 2.517676306939334e-16
+   },
+   {
+    "name": "encl_base_4boss",
+    "suite": "round6",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 2.334084216217062e-16,
+    "area_rel": 3.400692000354239e-16
+   },
+   {
+    "name": "encl_base_4boss_cbore",
+    "suite": "round6",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 3.139279912004874e-16,
+    "area_rel": 3.7323925150701533e-16
+   },
+   {
+    "name": "encl_base_4boss_lid",
+    "suite": "round6",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 7.521870460284959e-16,
+    "area_rel": 1.495420843216525e-16
+   },
+   {
+    "name": "encl_base_4boss_lid_recess",
+    "suite": "round6",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 0.0,
+    "area_rel": 2.348543602195342e-16
+   },
+   {
+    "name": "encl_base_6boss",
+    "suite": "round6",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 8.396399349397821e-16,
+    "area_rel": 3.192058939502341e-16
+   },
+   {
+    "name": "encl_round_4boss_lid",
+    "suite": "round6",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 7.380545393515382e-16,
+    "area_rel": 1.7449604598124332e-16
+   },
+   {
+    "name": "encl_shell_lid_side_port",
+    "suite": "round6",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.4196070840765408e-16,
+    "area_rel": 1.6758231100514554e-16
+   },
+   {
+    "name": "encl_shell_lid_vents",
+    "suite": "round6",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 2.1568909784335286e-15,
+    "area_rel": 0.0
+   },
+   {
+    "name": "gear_m1_25_t12_t6_b4",
+    "suite": "round6",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 4.37824591782903e-05,
+    "area_rel": 1.9918246340378026e-05
+   },
+   {
+    "name": "gear_m1_5_t18_t6",
+    "suite": "round6",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 2.771555326626086e-05,
+    "area_rel": 1.8019371868948877e-05
+   },
+   {
+    "name": "gear_m1_5_t9_t8_b5",
+    "suite": "round6",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 6.646119662462077e-05,
+    "area_rel": 2.2567644526138182e-05
+   },
+   {
+    "name": "gear_m1_t10_t4_b3",
+    "suite": "round6",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 6.387058850385265e-05,
+    "area_rel": 2.950034277652883e-05
+   },
+   {
+    "name": "gear_m1_t14_t5",
+    "suite": "round6",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 3.459987863391494e-05,
+    "area_rel": 1.89846494480055e-05
+   },
+   {
+    "name": "gear_m2_t10_t7_b6",
+    "suite": "round6",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 5.51147776313336e-05,
+    "area_rel": 2.5204902729742146e-05
+   },
+   {
+    "name": "gear_m2_t16_hub_keyway",
+    "suite": "round6",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 2.727996056851058e-05,
+    "area_rel": 1.4796675231426728e-05
+   },
+   {
+    "name": "holes_flange_60_polar",
+    "suite": "round6",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 0.0,
+    "area_rel": 3.9703015543693846e-16
+   },
+   {
+    "name": "holes_grid_56_through",
+    "suite": "round6",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 2.409378347287064e-16,
+    "area_rel": 1.3552055299557094e-15
+   },
+   {
+    "name": "holes_grid_60_countersink",
+    "suite": "round6",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.5613797039057263e-15,
+    "area_rel": 1.5033268288265054e-15
+   },
+   {
+    "name": "holes_grid_64_blind",
+    "suite": "round6",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.5100956545623769e-15,
+    "area_rel": 1.5068501002900208e-16
+   },
+   {
+    "name": "holes_hex_packed_61",
+    "suite": "round6",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 7.603821939645719e-16,
+    "area_rel": 0.0
+   },
+   {
+    "name": "holes_plate_76_grid_corner",
+    "suite": "round6",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 6.848578028497906e-16,
+    "area_rel": 1.0930695285058128e-15
+   },
+   {
+    "name": "holes_staggered_55_cbore",
+    "suite": "round6",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 5.7168848731895475e-15,
+    "area_rel": 4.4298179595915613e-16
+   },
+   {
+    "name": "holes_two_faces_52",
+    "suite": "round6",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 8.375850542804954e-16,
+    "area_rel": 3.032228234767466e-16
+   },
+   {
+    "name": "pipe_loft_hex_taper_tube",
+    "suite": "round6",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 0.0,
+    "area_rel": 2.0318353693278964e-16
+   },
+   {
+    "name": "pipe_loft_round_taper_tube",
+    "suite": "round6",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 7.237528875152537e-16,
+    "area_rel": 1.6374684031100358e-16
+   },
+   {
+    "name": "pipe_loft_square_taper_tube",
+    "suite": "round6",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 7.773458941802766e-16,
+    "area_rel": 3.540669358616532e-16
+   },
+   {
+    "name": "pipe_sweep_diagonal_round",
+    "suite": "round6",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 7.288639930620496e-08,
+    "area_rel": 1.2940258626416304e-08
+   },
+   {
+    "name": "pipe_sweep_hex_tube",
+    "suite": "round6",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 2.9172054323362234e-16,
+    "area_rel": 3.5440240283487147e-16
+   },
+   {
+    "name": "pipe_sweep_l_junction",
+    "suite": "round6",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 3.948016564427217e-16,
+    "area_rel": 3.6207125812210755e-16
+   },
+   {
+    "name": "pipe_sweep_round_flange",
+    "suite": "round6",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 4.920476494086978e-16,
+    "area_rel": 4.1872539486746653e-16
+   },
+   {
+    "name": "pipe_sweep_round_straight",
+    "suite": "round6",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 3.6187644375762673e-16,
+    "area_rel": 0.0
+   },
+   {
+    "name": "pipe_sweep_square_straight",
+    "suite": "round6",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 2.9150471210670777e-16,
+    "area_rel": 1.3664283380001927e-16
+   },
+   {
+    "name": "pipe_sweep_t_branch",
+    "suite": "round6",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 3.508853016099261e-16,
+    "area_rel": 0.0
+   },
+   {
+    "name": "taper_funnel_cone",
+    "suite": "round6",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.36772199215481e-16,
+    "area_rel": 0.0
+   },
+   {
+    "name": "taper_hex_cap",
+    "suite": "round6",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 0.0,
+    "area_rel": 1.677313332987403e-15
+   },
+   {
+    "name": "taper_oct_cap",
+    "suite": "round6",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.9015887832346966e-15,
+    "area_rel": 1.1928376143055098e-15
+   },
+   {
+    "name": "taper_pyramid_square",
+    "suite": "round6",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 9.77951292228955e-16,
+    "area_rel": 6.202606177509624e-16
+   },
+   {
+    "name": "taper_rect_hopper",
+    "suite": "round6",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 0.0,
+    "area_rel": 8.879965479997031e-16
+   },
+   {
+    "name": "taper_rect_hopper_tube",
+    "suite": "round6",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 2.6248042978567857e-16,
+    "area_rel": 2.264371005364253e-16
+   },
+   {
+    "name": "taper_round_nozzle",
+    "suite": "round6",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 6.031274062627113e-16,
+    "area_rel": 4.184254136672912e-16
+   },
+   {
+    "name": "taper_round_post",
+    "suite": "round6",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 0.0,
+    "area_rel": 1.5524001972853569e-16
+   },
+   {
+    "name": "taper_tube_round_flange",
+    "suite": "round6",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 0.0,
+    "area_rel": 3.2578944333854028e-16
+   },
+   {
+    "name": "taper_two_stage_rect",
+    "suite": "round6",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 4.567808089791833e-16,
+    "area_rel": 2.123352476813128e-16
+   },
+   {
+    "name": "thread_button_screw_m5",
+    "suite": "round6",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 6.080133048399729e-16,
+    "area_rel": 1.2653202924958639e-16
+   },
+   {
+    "name": "thread_hex_bolt_flange_m10",
+    "suite": "round6",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 0.0,
+    "area_rel": 0.0
+   },
+   {
+    "name": "thread_hex_bolt_m8",
+    "suite": "round6",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 8.881241554794273e-16,
+    "area_rel": 3.432262420710215e-16
+   },
+   {
+    "name": "thread_hex_nut_m10_lock",
+    "suite": "round6",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 7.123779537027989e-13,
+    "area_rel": 3.477877260535957e-12
+   },
+   {
+    "name": "thread_hex_nut_m6",
+    "suite": "round6",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 6.02007225122668e-16,
+    "area_rel": 0.0
+   },
+   {
+    "name": "thread_hex_nut_m8_flanged",
+    "suite": "round6",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 2.581117550299073e-16,
+    "area_rel": 1.242602209265065e-16
+   },
+   {
+    "name": "thread_socket_cap_m6",
+    "suite": "round6",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 5.638159648652853e-16,
+    "area_rel": 2.929882312551918e-16
+   },
+   {
+    "name": "thread_square_nut_m8",
+    "suite": "round6",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 6.922326413614189e-16,
+    "area_rel": 1.7403748315116679e-16
+   },
+   {
+    "name": "thread_stud_double_nut_m8",
+    "suite": "round6",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 2.5014616247737693e-16,
+    "area_rel": 4.767874012586441e-16
+   },
+   {
+    "name": "thread_wing_nut_m8",
+    "suite": "round6",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 2.3064505673304085e-09,
+    "area_rel": 8.34581097336845e-10
+   }
+  ],
+  "round7": [
+   {
+    "name": "box_minus_sphere_cavity",
+    "suite": "round7",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 8.972888411900158e-16,
+    "area_rel": 1.5942681602819649e-16
+   },
+   {
+    "name": "box_minus_sphere_corner",
+    "suite": "round7",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 5.765854737057021e-16,
+    "area_rel": 3.834738202507594e-16
+   },
+   {
+    "name": "box_minus_sphere_side",
+    "suite": "round7",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 7.051985964325541e-16,
+    "area_rel": 1.8347389373717038e-16
+   },
+   {
+    "name": "box_minus_sphere_top",
+    "suite": "round7",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 0.0,
+    "area_rel": 3.641674211964895e-16
+   },
+   {
+    "name": "cbore_edge_breakout_x",
+    "suite": "round7",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 4.681984936784027e-16,
+    "area_rel": 1.481607413679251e-16
+   },
+   {
+    "name": "cbore_side_edge_breakout",
+    "suite": "round7",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 4.097662395257252e-16,
+    "area_rel": 3.2993491940195816e-16
+   },
+   {
+    "name": "chamfer_cylthru_outer_vert",
+    "suite": "round7",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 7.362329198977476e-16,
+    "area_rel": 3.963722616054135e-16
+   },
+   {
+    "name": "chamfer_cylthru_rim_bottom",
+    "suite": "round7",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 6.127533124349143e-16,
+    "area_rel": 1.3189139356939025e-16
+   },
+   {
+    "name": "chamfer_cylthru_rim_top",
+    "suite": "round7",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 4.902026499479314e-16,
+    "area_rel": 1.3189139356939025e-16
+   },
+   {
+    "name": "chamfer_sidehole_outer_edge",
+    "suite": "round7",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 4.3057963479976487e-16,
+    "area_rel": 0.0
+   },
+   {
+    "name": "common_cyl_equal_cross",
+    "suite": "round7",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.801192528428671e-11,
+    "area_rel": 1.514255387723813e-11
+   },
+   {
+    "name": "common_cyl_oblique45",
+    "suite": "round7",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.723902641137866e-11,
+    "area_rel": 1.526176972591098e-11
+   },
+   {
+    "name": "common_cyl_offset_cross",
+    "suite": "round7",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.3335646644788333e-10,
+    "area_rel": 1.3061307715835338e-10
+   },
+   {
+    "name": "common_cyl_unequal_cross",
+    "suite": "round7",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 4.437077221432942e-10,
+    "area_rel": 5.522778817174545e-10
+   },
+   {
+    "name": "csink_corner_breakout",
+    "suite": "round7",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.196302951075614e-12,
+    "area_rel": 1.4028081462956971e-12
+   },
+   {
+    "name": "csink_edge_breakout_x",
+    "suite": "round7",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 3.67803556019584e-11,
+    "area_rel": 2.793358977239131e-11
+   },
+   {
+    "name": "csink_edge_breakout_x2",
+    "suite": "round7",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 5.4797857690576786e-11,
+    "area_rel": 3.683763851440892e-10
+   },
+   {
+    "name": "csink_side_edge_breakout",
+    "suite": "round7",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 4.550351143705449e-11,
+    "area_rel": 1.1921011523266266e-10
+   },
+   {
+    "name": "cut_box_split_two",
+    "suite": "round7",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 6.496390726949488e-16,
+    "area_rel": 3.667317345858582e-16,
+    "solids": 2
+   },
+   {
+    "name": "cut_cyl_cross_notch",
+    "suite": "round7",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.1483241901019735e-10,
+    "area_rel": 1.354412252832936e-10
+   },
+   {
+    "name": "cut_cyl_from_side_blind",
+    "suite": "round7",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.864107694946585e-11,
+    "area_rel": 4.1399007805175084e-11
+   },
+   {
+    "name": "cut_cyl_split_two",
+    "suite": "round7",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 2.0678653929007243e-16,
+    "area_rel": 1.9046128618822458e-16,
+    "solids": 2
+   },
+   {
+    "name": "fillet_cylthru_outer_vert",
+    "suite": "round7",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 3.678518446678888e-16,
+    "area_rel": 2.6413522292994183e-16
+   },
+   {
+    "name": "fillet_cylthru_rim_both",
+    "suite": "round7",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 7.357252326309382e-16,
+    "area_rel": 2.6490302361836295e-16
+   },
+   {
+    "name": "fillet_cylthru_rim_top",
+    "suite": "round7",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 6.12386660223272e-16,
+    "area_rel": 2.637284559470597e-16
+   },
+   {
+    "name": "fillet_sidehole_outer_edge",
+    "suite": "round7",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 4.305446861008757e-16,
+    "area_rel": 0.0
+   },
+   {
+    "name": "fuse_L_box_box",
+    "suite": "round7",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 2.3684757858670006e-16,
+    "area_rel": 1.2688263138573217e-16
+   },
+   {
+    "name": "fuse_L_cyl_box",
+    "suite": "round7",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 3.6444292550213504e-16,
+    "area_rel": 1.6310259909186777e-16
+   },
+   {
+    "name": "fuse_L_cyl_cyl",
+    "suite": "round7",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.6127140248291037e-11,
+    "area_rel": 9.763121358996556e-11
+   },
+   {
+    "name": "fuse_T_box_box",
+    "suite": "round7",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 2.0595441616234788e-16,
+    "area_rel": 2.2379298764097643e-16
+   },
+   {
+    "name": "fuse_T_cyl_box",
+    "suite": "round7",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.5147968522311588e-16,
+    "area_rel": 1.6156112149882446e-16
+   },
+   {
+    "name": "fuse_T_cyl_cyl",
+    "suite": "round7",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.5522112979725648e-11,
+    "area_rel": 9.767146430832891e-11
+   },
+   {
+    "name": "fuse_T_three_cyl",
+    "suite": "round7",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 4.8788543008471544e-11,
+    "area_rel": 9.643772369701625e-11
+   },
+   {
+    "name": "fuse_cross_cyl_box_protrude",
+    "suite": "round7",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 6.3708793393829325e-16,
+    "area_rel": 1.2713124965374857e-16
+   },
+   {
+    "name": "hole_side_meets_blind_floor_rim",
+    "suite": "round7",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 4.191374287609699e-08,
+    "area_rel": 8.043654233746416e-08
+   },
+   {
+    "name": "hole_side_tangent_top",
+    "suite": "round7",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 7.944310734100819e-16,
+    "area_rel": 0.0
+   },
+   {
+    "name": "hole_tangent_side_x",
+    "suite": "round7",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 7.340047658842372e-16,
+    "area_rel": 2.625642582524823e-16
+   },
+   {
+    "name": "hole_tangent_side_y",
+    "suite": "round7",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 7.340047658842372e-16,
+    "area_rel": 2.625642582524823e-16
+   },
+   {
+    "name": "hole_tangent_two_sides",
+    "suite": "round7",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 8.563388935316099e-16,
+    "area_rel": 6.564106456312056e-16,
+    "solids": 2
+   },
+   {
+    "name": "holes_rims_cross",
+    "suite": "round7",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.7221956093701842e-16,
+    "area_rel": 1.9035776268688015e-16
+   },
+   {
+    "name": "holes_rims_tangent",
+    "suite": "round7",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.7441306743478763e-16,
+    "area_rel": 1.831632548461624e-16
+   },
+   {
+    "name": "slot_blind_cross_hole",
+    "suite": "round7",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.6187130528309454e-16,
+    "area_rel": 2.2226454201375847e-16
+   },
+   {
+    "name": "slot_diagonal_cross_hole",
+    "suite": "round7",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.5826184814057346e-16,
+    "area_rel": 5.762668940267867e-16
+   },
+   {
+    "name": "slot_thru_cross_hole",
+    "suite": "round7",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 6.484915527872141e-16,
+    "area_rel": 1.6286365099462534e-16
+   },
+   {
+    "name": "slot_thru_ends_holes",
+    "suite": "round7",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 3.4711222331195676e-16,
+    "area_rel": 3.1700809446514234e-16
+   },
+   {
+    "name": "slot_top_cross_side_hole",
+    "suite": "round7",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 4.513105965705085e-16,
+    "area_rel": 1.5785909719609686e-16
+   },
+   {
+    "name": "sphere_common_cyl_through",
+    "suite": "round7",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 7.10861609070715e-15,
+    "area_rel": 1.7451994148758875e-15
+   },
+   {
+    "name": "sphere_minus_cyl_through",
+    "suite": "round7",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 7.053154678000421e-15,
+    "area_rel": 8.650095359811816e-15
+   },
+   {
+    "name": "xholes_2axis_30deg_thru",
+    "suite": "round7",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.6687926437817052e-12,
+    "area_rel": 5.188257947008003e-12
+   },
+   {
+    "name": "xholes_2axis_45deg_thru",
+    "suite": "round7",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 2.4116131526555643e-12,
+    "area_rel": 7.753368724457094e-12
+   },
+   {
+    "name": "xholes_2axis_60deg_thru",
+    "suite": "round7",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 9.880728406583322e-13,
+    "area_rel": 3.0194415680476637e-12
+   },
+   {
+    "name": "xholes_2axis_center_xy_thru",
+    "suite": "round7",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 3.183802951236181e-13,
+    "area_rel": 7.542795435214452e-13
+   },
+   {
+    "name": "xholes_2axis_center_xz_thru",
+    "suite": "round7",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.792267078863142e-13,
+    "area_rel": 3.5775298224447276e-13
+   },
+   {
+    "name": "xholes_2axis_center_yz_thru",
+    "suite": "round7",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.6366433093526197e-13,
+    "area_rel": 3.5429946508370875e-13
+   },
+   {
+    "name": "xholes_2axis_offcenter_xy_thru",
+    "suite": "round7",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.1112626459286284e-13,
+    "area_rel": 5.978344442902396e-13
+   },
+   {
+    "name": "xholes_2axis_offcenter_xz_thru",
+    "suite": "round7",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.4842266278866324e-11,
+    "area_rel": 3.921956375392294e-11
+   },
+   {
+    "name": "xholes_3axis_center_thru",
+    "suite": "round7",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.5085777788047607e-11,
+    "area_rel": 3.732540130543356e-11
+   },
+   {
+    "name": "xholes_blind_two_ends",
+    "suite": "round7",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 3.708472338066966e-15,
+    "area_rel": 2.0609647437349657e-13
+   },
+   {
+    "name": "xholes_blind_x_z",
+    "suite": "round7",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 5.623041458007673e-13,
+    "area_rel": 5.664887303711323e-14
+   },
+   {
+    "name": "xholes_unequal_oblique_30",
+    "suite": "round7",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.410443039288851e-10,
+    "area_rel": 4.4792143505180273e-10
+   }
+  ],
+  "tangent_family": [
+   {
+    "name": "box_cut_cone_tangent_side",
+    "suite": "tangent_family",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 8.416244599340709e-11,
+    "area_rel": 1.121623986856208e-10
+   },
+   {
+    "name": "box_cut_cyl_near_tangent_break",
+    "suite": "tangent_family",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 8.5633865561999475e-16,
+    "area_rel": 2.6303477294990294e-16
+   },
+   {
+    "name": "box_cut_cyl_near_tangent_wall",
+    "suite": "tangent_family",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 6.116706382368642e-16,
+    "area_rel": 2.625642582524823e-16
+   },
+   {
+    "name": "box_cut_cyl_tangent_side_through",
+    "suite": "tangent_family",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 8.487782450228627e-16,
+    "area_rel": 2.5880861767943273e-16
+   },
+   {
+    "name": "box_cut_sphere_near_tangent_wall",
+    "suite": "tangent_family",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 4.874141615346312e-16,
+    "area_rel": 3.7873268821698804e-16
+   },
+   {
+    "name": "box_cut_sphere_tangent_side_inside",
+    "suite": "tangent_family",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 6.092677019182889e-16,
+    "area_rel": 3.7873268821698804e-16
+   },
+   {
+    "name": "box_fuse_cone_tangent_side",
+    "suite": "tangent_family",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 4.021111273966321e-16,
+    "area_rel": 4.1450680178758587e-16
+   },
+   {
+    "name": "box_fuse_cyl_tangent_side",
+    "suite": "tangent_family",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 3.265223312503321e-16,
+    "area_rel": 3.460367117392306e-16
+   },
+   {
+    "name": "box_fuse_sphere_tangent_top",
+    "suite": "tangent_family",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 6.031666910949481e-16,
+    "area_rel": 2.375702790860411e-16,
+    "solids": 2
+   },
+   {
+    "name": "fuse_two_equal_cyl_gap_near",
+    "suite": "tangent_family",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 0.0,
+    "area_rel": 1.2062548125254228e-16,
+    "solids": 2
+   },
+   {
+    "name": "fuse_two_equal_cyl_overlap_near",
+    "suite": "tangent_family",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.4475066438267075e-16,
+    "area_rel": 8.469202130106075e-16
+   },
+   {
+    "name": "fuse_two_equal_cyl_tangent",
+    "suite": "tangent_family",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 0.0,
+    "area_rel": 2.412509625050845e-16,
+    "solids": 2
+   }
+  ],
+  "random20": [
+   {
+    "name": "r01_mounting_plate",
+    "suite": "random20",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 0.0,
+    "area_rel": 1.8555084465461594e-16
+   },
+   {
+    "name": "r02_l_bracket",
+    "suite": "random20",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 6.063298011819522e-16,
+    "area_rel": 1.6842494477276448e-16
+   },
+   {
+    "name": "r03_stepped_shaft",
+    "suite": "random20",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 2.0827421223460536e-16,
+    "area_rel": 0.0
+   },
+   {
+    "name": "r04_bush",
+    "suite": "random20",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.809382218788134e-16,
+    "area_rel": 2.5848317411259053e-16
+   },
+   {
+    "name": "r05_cone_bushing",
+    "suite": "random20",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 2.40582677290389e-16,
+    "area_rel": 1.600583566940727e-16
+   },
+   {
+    "name": "r06_sphere_flat_cap",
+    "suite": "random20",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 2.7140733281822e-16,
+    "area_rel": 7.754495223377715e-16
+   },
+   {
+    "name": "r07_dome_block",
+    "suite": "random20",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 0.0,
+    "area_rel": 0.0
+   },
+   {
+    "name": "r08_side_drilled_cyl",
+    "suite": "random20",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 5.171891008638326e-08,
+    "area_rel": 1.3017212776233295e-07
+   },
+   {
+    "name": "r09_t_bar_cyl",
+    "suite": "random20",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 9.763824848975826e-11,
+    "area_rel": 6.851419917749508e-11
+   },
+   {
+    "name": "r10_cross_block",
+    "suite": "random20",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 3.4106051316484815e-16,
+    "area_rel": 2.6749844169792005e-16
+   },
+   {
+    "name": "r11_drilled_sphere",
+    "suite": "random20",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 3.50168851161204e-15,
+    "area_rel": 4.6689180154827155e-15
+   },
+   {
+    "name": "r12_slot_block",
+    "suite": "random20",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 0.0,
+    "area_rel": 2.2321793966224046e-16
+   },
+   {
+    "name": "r13_funnel",
+    "suite": "random20",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 2.1931905682280404e-16,
+    "area_rel": 0.0
+   },
+   {
+    "name": "r14_torus_hub",
+    "suite": "random20",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.0580755662938015e-15,
+    "area_rel": 2.444423644320352e-15
+   },
+   {
+    "name": "r15_sphere_side_cut",
+    "suite": "random20",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 3.2469597456563746e-09,
+    "area_rel": 1.4306743018466533e-09
+   },
+   {
+    "name": "r16_rocket_body",
+    "suite": "random20",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 6.462079352814765e-16,
+    "area_rel": 2.132588598876222e-16
+   },
+   {
+    "name": "r17_double_sphere",
+    "suite": "random20",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.296630285954694e-09,
+    "area_rel": 1.1195878860464478e-09
+   },
+   {
+    "name": "r18_half_torus",
+    "suite": "random20",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 3.8396283208361704e-16,
+    "area_rel": 8.211253065509397e-16
+   },
+   {
+    "name": "r19_flanged_bush",
+    "suite": "random20",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 7.219480174715748e-16,
+    "area_rel": 0.0
+   },
+   {
+    "name": "r20_countersunk_plate",
+    "suite": "random20",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 4.65720634823873e-16,
+    "area_rel": 3.7043497878056696e-16
+   }
+  ],
+  "round8": [
+   {
+    "name": "bugs_L_concave_flag",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 7.579122514774403e-16,
+    "area_rel": 6.496390726949488e-16
+   },
+   {
+    "name": "bugs_bp_cone_edge",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.12138144442385e-11,
+    "area_rel": 1.2179448357532796e-11
+   },
+   {
+    "name": "bugs_cone_edge_x",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 9.718853544043651e-13,
+    "area_rel": 2.6036399118636824e-12
+   },
+   {
+    "name": "bugs_cone_y_top",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 3.214544388300596e-12,
+    "area_rel": 7.229853367445807e-12
+   },
+   {
+    "name": "bugs_csk_near_edge",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 4.67180702209297e-12,
+    "area_rel": 6.742526310071708e-12
+   },
+   {
+    "name": "bugs_cyl_on_concave_edge",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 4.583472013881503e-16,
+    "area_rel": 0.0
+   },
+   {
+    "name": "bugs_cyl_seam_on_face",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 4.583472013881503e-16,
+    "area_rel": 2.2550774903467145e-16
+   },
+   {
+    "name": "new_box_fillet_shell",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.3254349766027291e-15,
+    "area_rel": 3.8296179064927304e-16
+   },
+   {
+    "name": "new_bracket_left",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 3.417959017345646e-16,
+    "area_rel": 0.0
+   },
+   {
+    "name": "new_bracket_right_mirror",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 3.417959017345646e-16,
+    "area_rel": 0.0
+   },
+   {
+    "name": "new_brk_cut_flush_top",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 7.801586541959572e-16,
+    "area_rel": 1.2986870962897302e-16
+   },
+   {
+    "name": "new_brk_cut_splits",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 7.180221329786277e-16,
+    "area_rel": 2.368475785867001e-16,
+    "solids": 2
+   },
+   {
+    "name": "new_brk_cuts_share_face",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 7.795668872339386e-16,
+    "area_rel": 3.789561257387201e-16
+   },
+   {
+    "name": "new_brk_cuts_touch_line",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 7.944310734100818e-16,
+    "area_rel": 2.4397707372495993e-16
+   },
+   {
+    "name": "new_brk_fillet_exact_max",
+    "suite": "round8",
+    "status": "REFUSED-expected",
+    "detail": "FILLET_TOO_LARGE: 'f' (fillet) has radius = 10: the radius is too large for the faces beside the edge. Try a smaller value: it must fit between the faces beside the selected edges (under about half their narrowest width). Run inspect on the base shape to check which edges the selector chose and how wide those faces are.",
+    "code": "FILLET_TOO_LARGE"
+   },
+   {
+    "name": "new_brk_fillet_hole_beside",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 2.19970546511567e-11,
+    "area_rel": 0.0
+   },
+   {
+    "name": "new_brk_fillet_near_max",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 4.3401467115681252e-16,
+    "area_rel": 0.0
+   },
+   {
+    "name": "new_brk_fillet_tiny",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.8264935185947676e-12,
+    "area_rel": 2.019795978449732e-12
+   },
+   {
+    "name": "new_brk_fillet_too_big",
+    "suite": "round8",
+    "status": "REFUSED-expected",
+    "detail": "FILLET_TOO_LARGE: 'f' (fillet) has radius = 12: the radius is too large for the faces beside the edge. Try a smaller value: it must fit between the faces beside the selected edges (under about half their narrowest width). Run inspect on the base shape to check which edges the selector chose and how wide those faces are.",
+    "code": "FILLET_TOO_LARGE"
+   },
+   {
+    "name": "new_brk_fuse_touching_edge",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 5.684341886080803e-16,
+    "area_rel": 2.8421709430404013e-16,
+    "solids": 2
+   },
+   {
+    "name": "new_brk_fuse_touching_face",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 6.821210263296963e-16,
+    "area_rel": 4.872293045212117e-16
+   },
+   {
+    "name": "new_brk_hole_on_corner",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 3.471959724445289e-16,
+    "area_rel": 2.890980224288641e-16
+   },
+   {
+    "name": "new_brk_hole_over_edge",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 6.066158841482257e-16,
+    "area_rel": 1.3839300835287952e-16
+   },
+   {
+    "name": "new_brk_hole_tangent_edge",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 7.340047658842372e-16,
+    "area_rel": 2.625642582524823e-16
+   },
+   {
+    "name": "new_brk_thin_wall_cut",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 5.316263156959008e-15,
+    "area_rel": 3.8402525915962723e-16
+   },
+   {
+    "name": "new_brk_thin_wall_shell",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 4.3496698556937254e-15,
+    "area_rel": 3.8402525915962723e-16
+   },
+   {
+    "name": "new_cup",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 9.768427914684934e-16,
+    "area_rel": 2.411927111811448e-16
+   },
+   {
+    "name": "new_enclosure_box",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.2655789819731704e-15,
+    "area_rel": 1.625392270136294e-16
+   },
+   {
+    "name": "new_enclosure_box_sq",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 9.273079506380722e-16,
+    "area_rel": 0.0
+   },
+   {
+    "name": "new_enclosure_lid",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.4393064761908752e-15,
+    "area_rel": 2.2080639724482323e-16
+   },
+   {
+    "name": "new_enclosure_lid_sq",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.1869419944455985e-16,
+    "area_rel": 0.0
+   },
+   {
+    "name": "new_flat_pulley_setscrew",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.3575148771613698e-07,
+    "area_rel": 1.1251904384326648e-07
+   },
+   {
+    "name": "new_gear_hub",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 2.0426887795418287e-05,
+    "area_rel": 1.438848873775548e-05
+   },
+   {
+    "name": "new_gear_plain",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 2.320011322159275e-05,
+    "area_rel": 1.6036767333729875e-05
+   },
+   {
+    "name": "new_heat_sink",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 9.980134933952873e-16,
+    "area_rel": 0.0
+   },
+   {
+    "name": "new_import_arm_cut",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.0795536380244883e-09,
+    "area_rel": 6.20842698169337e-10
+   },
+   {
+    "name": "new_knob",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.0389029161949155e-15,
+    "area_rel": 4.3886099647527226e-16
+   },
+   {
+    "name": "new_knob_scaled_125",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 2.659591465458983e-15,
+    "area_rel": 0.0
+   },
+   {
+    "name": "new_l_bracket",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.2026341055592747e-16,
+    "area_rel": 5.784260125492053e-16
+   },
+   {
+    "name": "new_phone_stand",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 8.77495713633088e-16,
+    "area_rel": 3.76848279238222e-16
+   },
+   {
+    "name": "new_pipe_clip",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.7858376196809414e-07,
+    "area_rel": 5.073188415269691e-08
+   },
+   {
+    "name": "new_pipe_clip_cyl",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 2.3512485767441022e-07,
+    "area_rel": 4.795564521707736e-08
+   },
+   {
+    "name": "new_pipe_flange",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 4.948106200219114e-16,
+    "area_rel": 1.1245535350714898e-16
+   },
+   {
+    "name": "new_plate_fillet_after_holes",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 4.21735430186581e-16,
+    "area_rel": 1.1415806591132367e-16
+   },
+   {
+    "name": "new_plate_fillet_after_holes_1call",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 0.0,
+    "area_rel": 0.0
+   },
+   {
+    "name": "new_slotted_plate",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 2.910852913332426e-16,
+    "area_rel": 1.354580126406792e-16
+   },
+   {
+    "name": "new_standoff_nut_trap",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 3.7407226194677517e-16,
+    "area_rel": 2.1764319115183643e-16
+   },
+   {
+    "name": "new_v_pulley",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 3.867211732487614e-08,
+    "area_rel": 1.6095105954687146e-08
+   },
+   {
+    "name": "new_xmm_convex_drop",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 2.5741897789856404e-12,
+    "area_rel": 7.92763322667517e-13
+   },
+   {
+    "name": "practice_wrist_pivot_spacer",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 3.846475805246883e-16,
+    "area_rel": 1.8358179979587397e-16
+   },
+   {
+    "name": "practice_x_motor_mount",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 2.597272118863554e-12,
+    "area_rel": 1.584641006481698e-12
+   },
+   {
+    "name": "practice_x_motor_mount_raw",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.4047351215220506e-15,
+    "area_rel": 1.1005933101344957e-15
+   },
+   {
+    "name": "r2_bp_both_in",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 3.4500410274075963e-10,
+    "area_rel": 2.4450328536693995e-09
+   },
+   {
+    "name": "r2_bp_cone_edge",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.12138144442385e-11,
+    "area_rel": 1.2179448357532796e-11
+   },
+   {
+    "name": "r2_bp_cone_in",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 5.817998154231561e-16,
+    "area_rel": 2.801163269376193e-16
+   },
+   {
+    "name": "r2_bp_cyl_edge",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 0.0,
+    "area_rel": 0.0
+   },
+   {
+    "name": "r2_bp_sphere",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 4.705144411446832e-16,
+    "area_rel": 1.3778005894218082e-16
+   },
+   {
+    "name": "r2_cone_csk_flush",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 5.852211612455801e-16,
+    "area_rel": 3.7028844978756595e-16
+   },
+   {
+    "name": "r2_cone_edge_x",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 9.718853544043651e-13,
+    "area_rel": 2.6036399118636824e-12
+   },
+   {
+    "name": "r2_sphere_edge",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.7150921053294513e-10,
+    "area_rel": 1.2988961540652971e-09
+   },
+   {
+    "name": "r2_sphere_full_in",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 7.05771661717025e-16,
+    "area_rel": 5.244942602149767e-16
+   },
+   {
+    "name": "r3_cone_fuse_side",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 2.492265159127186e-12,
+    "area_rel": 5.52738043726332e-12
+   },
+   {
+    "name": "r3_cone_y_top",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 3.214544388300596e-12,
+    "area_rel": 7.229853367445807e-12
+   },
+   {
+    "name": "r3_csk_near_edge",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 4.67180702209297e-12,
+    "area_rel": 6.742526310071708e-12
+   },
+   {
+    "name": "r3_magnet_hub",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.6097068732163875e-16,
+    "area_rel": 0.0
+   },
+   {
+    "name": "r3_torus_side",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.4829026383071478e-08,
+    "area_rel": 1.276460809087484e-07
+   },
+   {
+    "name": "r_angled_hole",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 3.002370594608617e-12,
+    "area_rel": 1.1016300377448542e-12
+   },
+   {
+    "name": "r_ball_pocket",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.2753008373024336e-11,
+    "area_rel": 1.1809573606640336e-11
+   },
+   {
+    "name": "r_carriage_block",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 5.92721497271759e-16,
+    "area_rel": 1.9908212161617344e-16
+   },
+   {
+    "name": "r_chamfer_bottom",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 3.0378935649042865e-16,
+    "area_rel": 0.0
+   },
+   {
+    "name": "r_coplanar_fuse",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 4.279975067166722e-16,
+    "area_rel": 4.547473508864642e-16
+   },
+   {
+    "name": "r_cross_holes",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 3.183802951236181e-13,
+    "area_rel": 7.542795435214452e-13
+   },
+   {
+    "name": "r_ebox",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 8.164463193191541e-16,
+    "area_rel": 1.322528573714152e-16
+   },
+   {
+    "name": "r_ebox_holes",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 4.153091216428745e-16,
+    "area_rel": 1.3374445257623406e-16
+   },
+   {
+    "name": "r_fillet_all",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 0.0,
+    "area_rel": 8.221367805875311e-16
+   },
+   {
+    "name": "r_flush_cut",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 7.340047658842372e-16,
+    "area_rel": 3.6741349051248226e-16
+   },
+   {
+    "name": "r_idler_ring",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 0.0,
+    "area_rel": 1.949765321969972e-16
+   },
+   {
+    "name": "r_idler_ring_rev",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.1605745964106979e-15,
+    "area_rel": 0.0
+   },
+   {
+    "name": "r_l_inner_fillet",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 3.8764429334354e-16,
+    "area_rel": 2.472722540319599e-16
+   },
+   {
+    "name": "r_lift_shim",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.4794137712488016e-16,
+    "area_rel": 1.524075319060086e-16
+   },
+   {
+    "name": "r_magnet_hub",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 3.3464317007172927e-16,
+    "area_rel": 3.467195267227226e-16
+   },
+   {
+    "name": "r_nema_plate",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 4.1157450870457096e-16,
+    "area_rel": 5.63994601058031e-16
+   },
+   {
+    "name": "r_pivot_spacer",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 3.846475805246883e-16,
+    "area_rel": 1.8358179979587397e-16
+   },
+   {
+    "name": "r_sector",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.3237205878081162e-16,
+    "area_rel": 2.85509396344335e-16
+   },
+   {
+    "name": "r_sliver",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 5.551115123125784e-16,
+    "area_rel": 1.417541617476509e-16
+   },
+   {
+    "name": "r_tangent_hole",
+    "suite": "round8",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 4.893365105894914e-16,
+    "area_rel": 3.6741349051248226e-16
+   }
+  ],
+  "round9": [
+   {
+    "name": "r9_bearing_pillow_block",
+    "suite": "round9",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 8.494171665172493e-07,
+    "area_rel": 6.207110051991955e-07
+   },
+   {
+    "name": "r9_bracket_ribs_linear",
+    "suite": "round9",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 4.74619469661314e-07,
+    "area_rel": 2.4686935546176655e-07
+   },
+   {
+    "name": "r9_bracket_wall_gussets",
+    "suite": "round9",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 8.069344035351716e-12,
+    "area_rel": 1.7692877692759063e-12
+   },
+   {
+    "name": "r9_cable_clip_dual",
+    "suite": "round9",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 4.3507962388795602e-16,
+    "area_rel": 5.804689643195596e-16
+   },
+   {
+    "name": "r9_cable_comb_6finger",
+    "suite": "round9",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.898438199123668e-16,
+    "area_rel": 3.5243380394828373e-16
+   },
+   {
+    "name": "r9_drawer_handle_bar",
+    "suite": "round9",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 5.9235000655267316e-08,
+    "area_rel": 2.68311346557352e-06
+   },
+   {
+    "name": "r9_enclosure_base_posts",
+    "suite": "round9",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.7509392045542604e-15,
+    "area_rel": 4.35286636950837e-16
+   },
+   {
+    "name": "r9_enclosure_lid_vented",
+    "suite": "round9",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.1287841143327287e-11,
+    "area_rel": 2.569671910812732e-11
+   },
+   {
+    "name": "r9_fan_duct_elbow_sweep",
+    "suite": "round9",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 4.7885830154520425e-14,
+    "area_rel": 2.8395893740400147e-16
+   },
+   {
+    "name": "r9_fan_duct_square_loft",
+    "suite": "round9",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 2.8796628616651885e-16,
+    "area_rel": 2.591565737471809e-16
+   },
+   {
+    "name": "r9_fan_grille_ring",
+    "suite": "round9",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 2.2485526602415655e-16,
+    "area_rel": 6.566513297558298e-16
+   },
+   {
+    "name": "r9_flange_bolt_circle_revolve",
+    "suite": "round9",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 3.344625235713272e-16,
+    "area_rel": 2.1585715769702562e-16
+   },
+   {
+    "name": "r9_flange_octagon_bolts",
+    "suite": "round9",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.3578784699901485e-16,
+    "area_rel": 2.063569532150443e-16
+   },
+   {
+    "name": "r9_gear_on_shaft",
+    "suite": "round9",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 3.090093640328796e-05,
+    "area_rel": 1.6680614470603034e-05
+   },
+   {
+    "name": "r9_hinge_leaf_left",
+    "suite": "round9",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 2.426457314795355e-16,
+    "area_rel": 5.687804903100091e-16
+   },
+   {
+    "name": "r9_hinge_leaf_right",
+    "suite": "round9",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 5.165045901015187e-07,
+    "area_rel": 5.518452249375431e-07
+   },
+   {
+    "name": "r9_hinge_pin_headed",
+    "suite": "round9",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.4132734947947497e-16,
+    "area_rel": 2.9241844366485672e-16
+   },
+   {
+    "name": "r9_knob_fluted_skirt",
+    "suite": "round9",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 2.616327658756812e-15,
+    "area_rel": 2.2212263744186764e-15
+   },
+   {
+    "name": "r9_knob_wing_finger",
+    "suite": "round9",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 2.67974876339418e-16,
+    "area_rel": 3.2160389596579346e-16
+   },
+   {
+    "name": "r9_motor_mount_30_slots",
+    "suite": "round9",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 2.851911538958754e-16,
+    "area_rel": 8.076111284766793e-16
+   },
+   {
+    "name": "r9_motor_mount_u_bracket",
+    "suite": "round9",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 6.082784440215845e-16,
+    "area_rel": 1.8358860553379626e-16
+   },
+   {
+    "name": "r9_name_tag_text_cut",
+    "suite": "round9",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.1808042155660771e-15,
+    "area_rel": 4.45544349955786e-16
+   },
+   {
+    "name": "r9_param_box_chamfer",
+    "suite": "round9",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 2.1675749350920535e-15,
+    "area_rel": 0.0
+   },
+   {
+    "name": "r9_pcb_stand_posts",
+    "suite": "round9",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.159456496787623e-16,
+    "area_rel": 3.741069019835311e-16
+   },
+   {
+    "name": "r9_pen_cup_hex",
+    "suite": "round9",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 6.426838817898237e-16,
+    "area_rel": 1.9779692751081325e-16
+   },
+   {
+    "name": "r9_phone_stand_wedge",
+    "suite": "round9",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.2861019320400168e-16,
+    "area_rel": 0.0
+   },
+   {
+    "name": "r9_pipe_clamp_arch",
+    "suite": "round9",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 4.1437031507039406e-16,
+    "area_rel": 2.285693718643268e-16
+   },
+   {
+    "name": "r9_pipe_clamp_split",
+    "suite": "round9",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 3.522443470636143e-15,
+    "area_rel": 3.3128892690812277e-15
+   },
+   {
+    "name": "r9_pulley_flanged_vgroove",
+    "suite": "round9",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 4.434997006330274e-08,
+    "area_rel": 1.2574494313862758e-07
+   },
+   {
+    "name": "r9_pulley_timing_belt",
+    "suite": "round9",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.1419150737073064e-06,
+    "area_rel": 9.77463759399803e-07
+   },
+   {
+    "name": "r9_servo_horn_arm",
+    "suite": "round9",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 1.627118114964738e-09,
+    "area_rel": 8.566604239706717e-10
+   },
+   {
+    "name": "r9_snap_clip_cable_c",
+    "suite": "round9",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 6.490213042569265e-16,
+    "area_rel": 1.040302973345271e-15
+   },
+   {
+    "name": "r9_snap_clip_cantilever",
+    "suite": "round9",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 5.113473963254413e-16,
+    "area_rel": 0.0
+   },
+   {
+    "name": "r9_standoff_hex_male_female",
+    "suite": "round9",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 3.5739265509741504e-16,
+    "area_rel": 2.0672375051040314e-16
+   },
+   {
+    "name": "r9_standoff_round_knurl",
+    "suite": "round9",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 2.687077647630676e-15,
+    "area_rel": 1.6554049138729314e-16
+   },
+   {
+    "name": "r9_thread_insert_boss",
+    "suite": "round9",
+    "status": "REFUSED-expected",
+    "detail": "BAD_INPUT: an ISO V thread with depth 9 and pitch 1.5 has a groove mouth 10.392304845413266 wide, which is not smaller than the pitch; the crest would vanish. Keep 2 * depth * tan(30 deg) < pitch (depth under 1.2990381056766578 for pitch 1.5).",
+    "code": "BAD_INPUT"
+   },
+   {
+    "name": "r9_thread_insert_boss_grooves",
+    "suite": "round9",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 2.2585712359602753e-16,
+    "area_rel": 5.672969581159586e-16
+   },
+   {
+    "name": "r9_vase_hollow_revolve",
+    "suite": "round9",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 2.2765251130533343e-15,
+    "area_rel": 3.9865498893612213e-16
+   },
+   {
+    "name": "r9_vase_stack_loft",
+    "suite": "round9",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 4.1723540511823205e-16,
+    "area_rel": 1.5359650450675016e-16
+   },
+   {
+    "name": "r9_zip_tie_anchor",
+    "suite": "round9",
+    "status": "OK",
+    "detail": "",
+    "volume_rel": 6.253902124216969e-16,
+    "area_rel": 6.695201039051017e-16
+   }
+  ]
+ }
+}

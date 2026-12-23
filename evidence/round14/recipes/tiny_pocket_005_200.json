@@ -1,0 +1,36 @@
+{
+ "ops": [
+  {
+   "id": "plate",
+   "op": "box",
+   "size": [
+    200,
+    200,
+    10
+   ]
+  },
+  {
+   "id": "tool",
+   "op": "box",
+   "size": [
+    0.05,
+    0.05,
+    0.1
+   ],
+   "at": [
+    99.975,
+    99.975,
+    9.95
+   ]
+  },
+  {
+   "id": "pocketed",
+   "op": "cut",
+   "base": "plate",
+   "tools": [
+    "tool"
+   ]
+  }
+ ],
+ "result": "pocketed"
+}

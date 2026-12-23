@@ -1,0 +1,182 @@
+{
+ "e01_mount_plate_4holes": {
+  "part": "e01_mount_plate_4holes",
+  "source": "../bench/recipes/e01_mount_plate_4holes.json",
+  "step": "evidence\\blend_fuzz\\seed_20261223\\work\\e01_mount_plate_4holes.step",
+  "bytes": 12711
+ },
+ "e02_spacer_tube": {
+  "part": "e02_spacer_tube",
+  "source": "../bench/recipes/e02_spacer_tube.json",
+  "step": "evidence\\blend_fuzz\\seed_20261223\\work\\e02_spacer_tube.step",
+  "bytes": 4768
+ },
+ "e04_l_bracket": {
+  "part": "e04_l_bracket",
+  "source": "../bench/recipes/e04_l_bracket.json",
+  "step": "evidence\\blend_fuzz\\seed_20261223\\work\\e04_l_bracket.step",
+  "bytes": 15137
+ },
+ "e05_u_channel": {
+  "part": "e05_u_channel",
+  "source": "../bench/recipes/e05_u_channel.json",
+  "step": "evidence\\blend_fuzz\\seed_20261223\\work\\e05_u_channel.step",
+  "bytes": 14642
+ },
+ "e06_slotted_plate": {
+  "part": "e06_slotted_plate",
+  "source": "../bench/recipes/e06_slotted_plate.json",
+  "step": "evidence\\blend_fuzz\\seed_20261223\\work\\e06_slotted_plate.step",
+  "bytes": 12865
+ },
+ "e08_stepped_shaft": {
+  "part": "e08_stepped_shaft",
+  "source": "../bench/recipes/e08_stepped_shaft.json",
+  "step": "evidence\\blend_fuzz\\seed_20261223\\work\\e08_stepped_shaft.step",
+  "bytes": 6668
+ },
+ "e09_rounded_plate": {
+  "part": "e09_rounded_plate",
+  "source": "../bench/recipes/e09_rounded_plate.json",
+  "step": "evidence\\blend_fuzz\\seed_20261223\\work\\e09_rounded_plate.step",
+  "bytes": 12190
+ },
+ "e10_chamfered_bar": {
+  "part": "e10_chamfered_bar",
+  "source": "../bench/recipes/e10_chamfered_bar.json",
+  "step": "evidence\\blend_fuzz\\seed_20261223\\work\\e10_chamfered_bar.step",
+  "bytes": 9529
+ },
+ "e13_cable_clip_ring": {
+  "part": "e13_cable_clip_ring",
+  "source": "../bench/recipes/e13_cable_clip_ring.json",
+  "step": "evidence\\blend_fuzz\\seed_20261223\\work\\e13_cable_clip_ring.step",
+  "bytes": 7410
+ },
+ "e14_pocket_plate": {
+  "part": "e14_pocket_plate",
+  "source": "../bench/recipes/e14_pocket_plate.json",
+  "step": "evidence\\blend_fuzz\\seed_20261223\\work\\e14_pocket_plate.step",
+  "bytes": 12072
+ },
+ "e15_vpulley_keyway": {
+  "part": "e15_vpulley_keyway",
+  "source": "../bench/recipes/e15_vpulley_keyway.json",
+  "step": "evidence\\blend_fuzz\\seed_20261223\\work\\e15_vpulley_keyway.step",
+  "bytes": 12000
+ },
+ "h03_lid_rim_top_rounded": {
+  "part": "h03_lid_rim_top_rounded",
+  "source": "../bench/recipes/h03_lid_rim_top_rounded.json",
+  "step": "evidence\\blend_fuzz\\seed_20261223\\work\\h03_lid_rim_top_rounded.step",
+  "bytes": 21745
+ },
+ "h07_gusset_fillet": {
+  "part": "h07_gusset_fillet",
+  "source": "../bench/recipes/h07_gusset_fillet.json",
+  "step": "evidence\\blend_fuzz\\seed_20261223\\work\\h07_gusset_fillet.step",
+  "bytes": 24248
+ },
+ "h10_heatsink_rounded": {
+  "part": "h10_heatsink_rounded",
+  "source": "../bench/recipes/h10_heatsink_rounded.json",
+  "step": "evidence\\blend_fuzz\\seed_20261223\\work\\h10_heatsink_rounded.step",
+  "bytes": 55158
+ },
+ "m06_countersunk_plate": {
+  "part": "m06_countersunk_plate",
+  "source": "../bench/recipes/m06_countersunk_plate.json",
+  "step": "evidence\\blend_fuzz\\seed_20261223\\work\\m06_countersunk_plate.step",
+  "bytes": 11335
+ },
+ "flat_plate_001_slot": {
+  "part": "flat_plate_001_slot",
+  "source": "evidence/round14/recipes/flat_plate_001_slot.json",
+  "step": "evidence\\blend_fuzz\\seed_20261223\\work\\flat_plate_001_slot.step",
+  "bytes": 12370
+ },
+ "cone_through_hole": {
+  "part": "cone_through_hole",
+  "source": "evidence/round14/recipes/cone_through_hole.json",
+  "step": "evidence\\blend_fuzz\\seed_20261223\\work\\cone_through_hole.step",
+  "bytes": 4629
+ },
+ "stacked_ring_shaft_revolve": {
+  "part": "stacked_ring_shaft_revolve",
+  "source": "evidence/round14/recipes/stacked_ring_shaft_revolve.json",
+  "step": "evidence\\blend_fuzz\\seed_20261223\\work\\stacked_ring_shaft_revolve.step",
+  "bytes": 21002
+ },
+ "nested_8_box_pockets_boss": {
+  "part": "nested_8_box_pockets_boss",
+  "source": "evidence/round14/recipes/nested_8_box_pockets_boss.json",
+  "step": "evidence\\blend_fuzz\\seed_20261223\\work\\nested_8_box_pockets_boss.step",
+  "bytes": 44295
+ },
+ "dshape_01": {
+  "part": "dshape_01",
+  "source": "evidence/round3/recipes/dshape_01.json",
+  "step": "evidence\\blend_fuzz\\seed_20261223\\work\\dshape_01.step",
+  "bytes": 8560
+ },
+ "enc_01": {
+  "part": "enc_01",
+  "source": "evidence/round3/recipes/enc_01.json",
+  "step": "evidence\\blend_fuzz\\seed_20261223\\work\\enc_01.step",
+  "bytes": 27814
+ },
+ "fil_01": {
+  "part": "fil_01",
+  "source": "evidence/round3/recipes/fil_01.json",
+  "step": "evidence\\blend_fuzz\\seed_20261223\\work\\fil_01.step",
+  "bytes": 29116
+ },
+ "ch_01": {
+  "part": "ch_01",
+  "source": "evidence/round4/recipes/ch_01.json",
+  "step": "evidence\\blend_fuzz\\seed_20261223\\work\\ch_01.step",
+  "bytes": 9058
+ },
+ "camera_mount": {
+  "part": "camera_mount",
+  "source": "evidence/round5/recipes/camera_mount.json",
+  "step": "evidence\\blend_fuzz\\seed_20261223\\work\\camera_mount.step",
+  "bytes": 36807
+ },
+ "camera_stand_base": {
+  "part": "camera_stand_base",
+  "source": "evidence/round5/recipes/camera_stand_base.json",
+  "step": "evidence\\blend_fuzz\\seed_20261223\\work\\camera_stand_base.step",
+  "bytes": 29505
+ },
+ "led_holder_mx": {
+  "part": "led_holder_mx",
+  "source": "evidence/round5/recipes/led_holder_mx.json",
+  "step": "evidence\\blend_fuzz\\seed_20261223\\work\\led_holder_mx.step",
+  "bytes": 19825
+ },
+ "encl_shell_lid_side_port": {
+  "part": "encl_shell_lid_side_port",
+  "source": "evidence/round6/recipes/encl_shell_lid_side_port.json",
+  "step": "evidence\\blend_fuzz\\seed_20261223\\work\\encl_shell_lid_side_port.step",
+  "bytes": 34841
+ },
+ "common_cyl_oblique45": {
+  "part": "common_cyl_oblique45",
+  "source": "evidence/round7/recipes/common_cyl_oblique45.json",
+  "step": "evidence\\blend_fuzz\\seed_20261223\\work\\common_cyl_oblique45.step",
+  "bytes": 6221
+ },
+ "r9_bearing_pillow_block": {
+  "part": "r9_bearing_pillow_block",
+  "source": "evidence/round9/recipes/r9_bearing_pillow_block.json",
+  "step": "evidence\\blend_fuzz\\seed_20261223\\work\\r9_bearing_pillow_block.step",
+  "bytes": 57970
+ },
+ "r12_slot_block": {
+  "part": "r12_slot_block",
+  "source": "evidence/random20/recipes/r12_slot_block.json",
+  "step": "evidence\\blend_fuzz\\seed_20261223\\work\\r12_slot_block.step",
+  "bytes": 18320
+ }
+}

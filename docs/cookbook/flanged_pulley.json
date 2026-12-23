@@ -1,0 +1,61 @@
+{
+  "ops": [
+    {
+      "id": "flange_low",
+      "op": "cylinder",
+      "radius": 16,
+      "height": 3
+    },
+    {
+      "id": "drum",
+      "op": "cylinder",
+      "radius": 11,
+      "height": 10,
+      "at": [
+        0,
+        0,
+        3
+      ]
+    },
+    {
+      "id": "flange_high",
+      "op": "cylinder",
+      "radius": 16,
+      "height": 3,
+      "at": [
+        0,
+        0,
+        13
+      ]
+    },
+    {
+      "id": "body",
+      "op": "fuse",
+      "base": "flange_low",
+      "tools": [
+        "drum",
+        "flange_high"
+      ]
+    },
+    {
+      "id": "bore",
+      "op": "cylinder",
+      "radius": 4,
+      "height": 20,
+      "at": [
+        0,
+        0,
+        -2
+      ]
+    },
+    {
+      "id": "pulley",
+      "op": "cut",
+      "base": "body",
+      "tools": [
+        "bore"
+      ]
+    }
+  ],
+  "result": "pulley"
+}

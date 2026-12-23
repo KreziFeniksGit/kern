@@ -1,0 +1,44 @@
+{
+ "name": "print_cross_bore_cut",
+ "family": "cross_bore",
+ "case": 0,
+ "recipe": {
+  "ops": [
+   {
+    "id": "blk",
+    "op": "box",
+    "size": [40, 40, 40],
+    "at": [-20, -20, 0],
+    "line": 1
+   },
+   {
+    "id": "main",
+    "op": "cylinder",
+    "radius": 5,
+    "height": 60,
+    "at": [0, 0, -1],
+    "dir": [0, 0, 1],
+    "line": 2
+   },
+   {
+    "id": "branch",
+    "op": "cylinder",
+    "radius": 5.5,
+    "height": 40,
+    "at": [-2, 0, 20],
+    "dir": [1, 0, 0],
+    "line": 3
+   },
+   {
+    "id": "part",
+    "op": "cut",
+    "base": "blk",
+    "tools": ["main", "branch"],
+    "line": 4
+   }
+  ],
+  "result": "part"
+ },
+ "expected_volume": null,
+ "note": "a block with a 10 mm through hole and an 11 mm cross hole whose flat end stops 2 mm past the axis; the branch is wider than the hole it breaks into"
+}

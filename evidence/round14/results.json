@@ -1,0 +1,2410 @@
+[
+ {
+  "name": "thin_shell_box_04",
+  "category": "thin wall 0.4 mm",
+  "prompt": "Open-top rectangular box 60 x 40 x 20 mm, wall and floor 0.4 mm thick.",
+  "recipe": "evidence/round14/recipes/thin_shell_box_04.json",
+  "cmd": [
+   "kern",
+   "measure",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/thin_shell_box_04.json",
+   "--json"
+  ],
+  "exit": 0,
+  "elapsed_s": 0.028,
+  "timeout": false,
+  "heat_c": 75.0,
+  "stdout": "{\"ok\":true,\"result\":\"tray\",\"volume\":2515.4560000000147,\"area\":12657.28000000001,\"center\":[30.0,19.99999999999999,6.383594545084535],\"inertia\":[684723.1646994783,1225257.9486994785,1691639.8353066652,-7.995240025593375e-10,1.729148851073271e-10,1.4371095044699393e-10],\"bbox\":{\"min\":[0.0,0.0,0.0],\"max\":[60.0,40.0,20.0],\"size\":[60.0,40.0,20.0]}}",
+  "stderr": "",
+  "slow_over_5s": false,
+  "volume": 2515.4560000000147,
+  "area": 12657.28000000001,
+  "bbox": {
+   "min": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max": [
+    60.0,
+    40.0,
+    20.0
+   ],
+   "size": [
+    60.0,
+    40.0,
+    20.0
+   ]
+  },
+  "center": [
+   30.0,
+   19.99999999999999,
+   6.383594545084535
+  ],
+  "volume_rel": 9.400626465378929e-15,
+  "bbox_size_rel": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_min_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_max_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "volume_ok_1pct": true,
+  "bbox_ok_1pct": true,
+  "correct_1pct": true,
+  "classification": "OK",
+  "detail": ""
+ },
+ {
+  "name": "thin_wall_tube_04",
+  "category": "thin wall 0.4 mm",
+  "prompt": "Cylindrical sleeve OD 40 mm, ID 39.2 mm, height 50 mm (0.4 mm wall).",
+  "recipe": "evidence/round14/recipes/thin_wall_tube_04.json",
+  "cmd": [
+   "kern",
+   "measure",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/thin_wall_tube_04.json",
+   "--json"
+  ],
+  "exit": 0,
+  "elapsed_s": 0.079,
+  "timeout": false,
+  "heat_c": 75.0,
+  "stdout": "{\"ok\":true,\"result\":\"tube\",\"volume\":2488.141381643116,\"area\":12540.232563481306,\"center\":[-2.4830958000501142e-14,-7.177199351112124e-15,25.0],\"inertia\":[1006138.0242996262,1006138.0242996272,975550.4729146296,-2.857261873568667e-10,3.624933551496898e-11,-4.457254008075115e-10],\"bbox\":{\"min\":[-20.0,-20.0,0.0],\"max\":[20.0,20.0,50.0],\"size\":[40.0,40.0,50.0]}}",
+  "stderr": "",
+  "slow_over_5s": false,
+  "volume": 2488.141381643116,
+  "area": 12540.232563481306,
+  "bbox": {
+   "min": [
+    -20.0,
+    -20.0,
+    0.0
+   ],
+   "max": [
+    20.0,
+    20.0,
+    50.0
+   ],
+   "size": [
+    40.0,
+    40.0,
+    50.0
+   ]
+  },
+  "center": [
+   -2.4830958000501142e-14,
+   -7.177199351112124e-15,
+   25.0
+  ],
+  "volume_rel": 5.117444659198789e-15,
+  "bbox_size_rel": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_min_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_max_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "volume_ok_1pct": true,
+  "bbox_ok_1pct": true,
+  "correct_1pct": true,
+  "classification": "OK",
+  "detail": ""
+ },
+ {
+  "name": "thin_sleeve_both_open_04",
+  "category": "thin wall 0.4 mm",
+  "prompt": "Rectangular sleeve 50 x 30 x 100 mm, 0.4 mm wall, open at both 50 x 30 ends.",
+  "recipe": "evidence/round14/recipes/thin_sleeve_both_open_04.json",
+  "cmd": [
+   "kern",
+   "measure",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/thin_sleeve_both_open_04.json",
+   "--json"
+  ],
+  "exit": 0,
+  "elapsed_s": 0.035,
+  "timeout": false,
+  "heat_c": 75.0,
+  "stdout": "{\"ok\":true,\"result\":\"sleeve\",\"volume\":6335.9999999998945,\"area\":31806.72000000001,\"center\":[24.99999999999999,14.999999999999963,49.99999999999994],\"inertia\":[6322193.920000002,7550097.919999974,3312291.8399999607,-2.155569335292246e-9,3.135763648742799e-9,-4.591953484123088e-10],\"bbox\":{\"min\":[0.0,0.0,0.0],\"max\":[50.0,30.0,100.0],\"size\":[50.0,30.0,100.0]}}",
+  "stderr": "",
+  "slow_over_5s": false,
+  "volume": 6335.9999999998945,
+  "area": 31806.72000000001,
+  "bbox": {
+   "min": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max": [
+    50.0,
+    30.0,
+    100.0
+   ],
+   "size": [
+    50.0,
+    30.0,
+    100.0
+   ]
+  },
+  "center": [
+   24.99999999999999,
+   14.999999999999963,
+   49.99999999999994
+  ],
+  "volume_rel": 1.6651102494580126e-14,
+  "bbox_size_rel": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_min_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_max_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "volume_ok_1pct": true,
+  "bbox_ok_1pct": true,
+  "correct_1pct": true,
+  "classification": "OK",
+  "detail": ""
+ },
+ {
+  "name": "fillet_plate_half_thickness",
+  "category": "fillet radius = half wall",
+  "prompt": "40 x 20 x 0.4 mm plate with all four vertical edges rounded R0.2 (radius = half the 0.4 mm wall thickness).",
+  "recipe": "evidence/round14/recipes/fillet_plate_half_thickness.json",
+  "cmd": [
+   "kern",
+   "measure",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/fillet_plate_half_thickness.json",
+   "--json"
+  ],
+  "exit": 0,
+  "elapsed_s": 0.035,
+  "timeout": false,
+  "heat_c": 75.0,
+  "stdout": "{\"ok\":true,\"result\":\"rounded\",\"volume\":319.98626548245744,\"area\":1647.7939822368603,\"center\":[20.0,10.0,0.2],\"inertia\":[10669.571923129806,42665.463839270546,53326.50279532082,1.4210854715202004e-13,-1.7723149946883395e-14,1.0836349498032945e-15],\"bbox\":{\"min\":[0.0,0.0,0.0],\"max\":[40.0,20.0,0.4],\"size\":[40.0,20.0,0.4]}}",
+  "stderr": "",
+  "slow_over_5s": false,
+  "volume": 319.98626548245744,
+  "area": 1647.7939822368603,
+  "bbox": {
+   "min": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max": [
+    40.0,
+    20.0,
+    0.4
+   ],
+   "size": [
+    40.0,
+    20.0,
+    0.4
+   ]
+  },
+  "center": [
+   20.0,
+   10.0,
+   0.2
+  ],
+  "volume_rel": 0.0,
+  "bbox_size_rel": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_min_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_max_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "volume_ok_1pct": true,
+  "bbox_ok_1pct": true,
+  "correct_1pct": true,
+  "classification": "OK",
+  "detail": ""
+ },
+ {
+  "name": "hole_edge_01_box",
+  "category": "hole 0.1 mm from edge",
+  "prompt": "20 x 20 x 10 mm block with a 2 mm through hole whose centre is 1.1 mm from one side (0.1 mm wall between hole and side).",
+  "recipe": "evidence/round14/recipes/hole_edge_01_box.json",
+  "cmd": [
+   "kern",
+   "measure",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/hole_edge_01_box.json",
+   "--json"
+  ],
+  "exit": 0,
+  "elapsed_s": 0.047,
+  "timeout": false,
+  "heat_c": 75.0,
+  "stdout": "{\"ok\":true,\"result\":\"hole1\",\"volume\":3968.584073464104,\"area\":1656.5486677646165,\"center\":[10.070453779230494,10.0,5.0],\"inertia\":[166397.0132972336,163888.85875662806,264142.80416279327,-2.627934116324595e-13,-3.025171131165116e-13,-5.086352271266735e-14],\"bbox\":{\"min\":[0.0,0.0,0.0],\"max\":[20.0,20.0,10.0],\"size\":[20.0,20.0,10.0]}}",
+  "stderr": "",
+  "slow_over_5s": false,
+  "volume": 3968.584073464104,
+  "area": 1656.5486677646165,
+  "bbox": {
+   "min": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max": [
+    20.0,
+    20.0,
+    10.0
+   ],
+   "size": [
+    20.0,
+    20.0,
+    10.0
+   ]
+  },
+  "center": [
+   10.070453779230494,
+   10.0,
+   5.0
+  ],
+  "volume_rel": 5.729340017351878e-16,
+  "bbox_size_rel": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_min_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_max_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "volume_ok_1pct": true,
+  "bbox_ok_1pct": true,
+  "correct_1pct": true,
+  "classification": "OK",
+  "detail": ""
+ },
+ {
+  "name": "hole_edge_01_three",
+  "category": "hole 0.1 mm from edge",
+  "prompt": "30 x 20 x 10 mm plate with three 2 mm through holes: one centred 1.1 mm from both adjacent sides at a corner, one 1.1 mm from the right side, one 1.1 mm from the front side.",
+  "recipe": "evidence/round14/recipes/hole_edge_01_three.json",
+  "cmd": [
+   "kern",
+   "measure",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/hole_edge_01_three.json",
+   "--json"
+  ],
+  "exit": 0,
+  "elapsed_s": 0.069,
+  "timeout": false,
+  "heat_c": 75.0,
+  "stdout": "{\"ok\":true,\"result\":\"drilled\",\"volume\":5905.752220392307,\"area\":2369.6460032938485,\"center\":[15.0,10.0,5.0],\"inertia\":[244214.12880988378,487051.29755969904,632836.2226963778,3886.46427175593,-1.5382147546397728e-13,5.340968898654992e-13],\"bbox\":{\"min\":[0.0,0.0,0.0],\"max\":[30.0,20.0,10.0],\"size\":[30.0,20.0,10.0]}}",
+  "stderr": "",
+  "slow_over_5s": false,
+  "volume": 5905.752220392307,
+  "area": 2369.6460032938485,
+  "bbox": {
+   "min": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max": [
+    30.0,
+    20.0,
+    10.0
+   ],
+   "size": [
+    30.0,
+    20.0,
+    10.0
+   ]
+  },
+  "center": [
+   15.0,
+   10.0,
+   5.0
+  ],
+  "volume_rel": 1.5400150020389992e-16,
+  "bbox_size_rel": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_min_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_max_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "volume_ok_1pct": true,
+  "bbox_ok_1pct": true,
+  "correct_1pct": true,
+  "classification": "OK",
+  "detail": ""
+ },
+ {
+  "name": "linear_220_holes",
+  "category": "pattern 200+ holes",
+  "prompt": "500 x 20 x 5 mm strip with 220 through holes of diameter 1 mm in a single line, 2 mm pitch starting at x = 2 mm, y = 10 mm.",
+  "recipe": "evidence/round14/recipes/linear_220_holes.json",
+  "cmd": [
+   "kern",
+   "measure",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/linear_220_holes.json",
+   "--json"
+  ],
+  "exit": 0,
+  "elapsed_s": 0.869,
+  "timeout": false,
+  "heat_c": 75.0,
+  "stdout": "{\"ok\":true,\"result\":\"drilled\",\"volume\":49136.06202026342,\"area\":28310.176727053622,\"center\":[250.50989437049404,10.0,2.5],\"inertia\":[1768979.4664185047,1027091721.2021029,1028655967.0767703,-1.4936883017923296e-10,2.484949743460153e-9,-3.667096535838913e-12],\"bbox\":{\"min\":[0.0,0.0,0.0],\"max\":[500.0,20.0,5.0],\"size\":[500.0,20.0,5.0]}}",
+  "stderr": "",
+  "slow_over_5s": false,
+  "volume": 49136.06202026342,
+  "area": 28310.176727053622,
+  "bbox": {
+   "min": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max": [
+    500.0,
+    20.0,
+    5.0
+   ],
+   "size": [
+    500.0,
+    20.0,
+    5.0
+   ]
+  },
+  "center": [
+   250.50989437049404,
+   10.0,
+   2.5
+  ],
+  "volume_rel": 1.2586608933995386e-14,
+  "bbox_size_rel": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_min_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_max_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "volume_ok_1pct": true,
+  "bbox_ok_1pct": true,
+  "correct_1pct": true,
+  "classification": "OK",
+  "detail": ""
+ },
+ {
+  "name": "polar_240_holes",
+  "category": "pattern 200+ holes",
+  "prompt": "Disc diameter 100 mm (radius 50) x 5 mm thick, with 240 through holes of diameter 0.8 mm on a 40 mm radius circle, equally spaced all round.",
+  "recipe": "evidence/round14/recipes/polar_240_holes.json",
+  "cmd": [
+   "kern",
+   "measure",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/polar_240_holes.json",
+   "--json"
+  ],
+  "exit": 0,
+  "elapsed_s": 2.359,
+  "timeout": false,
+  "heat_c": 75.0,
+  "stdout": "{\"ok\":true,\"result\":\"drilled\",\"volume\":38666.72238038276,\"area\":20053.41422639478,\"center\":[6.58966184247473e-16,-6.946444896602724e-16,2.5],\"inertia\":[24141675.518773086,24141675.518773094,48122239.69429458,-5.85657744522905e-10,6.40654632079127e-12,-2.1848219360148012e-11],\"bbox\":{\"min\":[-50.0,-50.0,0.0],\"max\":[50.0,50.0,5.0],\"size\":[100.0,100.0,5.0]}}",
+  "stderr": "",
+  "slow_over_5s": false,
+  "volume": 38666.72238038276,
+  "area": 20053.41422639478,
+  "bbox": {
+   "min": [
+    -50.0,
+    -50.0,
+    0.0
+   ],
+   "max": [
+    50.0,
+    50.0,
+    5.0
+   ],
+   "size": [
+    100.0,
+    100.0,
+    5.0
+   ]
+  },
+  "center": [
+   6.58966184247473e-16,
+   -6.946444896602724e-16,
+   2.5
+  ],
+  "volume_rel": 1.091392069571263e-14,
+  "bbox_size_rel": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_min_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_max_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "volume_ok_1pct": true,
+  "bbox_ok_1pct": true,
+  "correct_1pct": true,
+  "classification": "OK",
+  "detail": ""
+ },
+ {
+  "name": "linear_250_square_pockets",
+  "category": "pattern 200+ holes",
+  "prompt": "300 x 10 x 2 mm plate with 250 square pockets 0.8 x 0.8 mm, 0.6 mm deep, in one row at 1 mm pitch, the first pocket flush with the left end of the plate (it spans x = 0 to 0.8 mm).",
+  "recipe": "evidence/round14/recipes/linear_250_square_pockets.json",
+  "cmd": [
+   "kern",
+   "measure",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/linear_250_square_pockets.json",
+   "--json"
+  ],
+  "exit": 0,
+  "elapsed_s": 0.081,
+  "timeout": false,
+  "heat_c": 75.0,
+  "stdout": "{\"ok\":true,\"result\":\"pocketed\",\"volume\":5904.000000000094,\"area\":7720.000000000123,\"center\":[150.40162601626014,5.0,0.9886178861788656],\"inertia\":[51944.1951219514,44442431.21951226,44490476.784390315,4.47493802934711e-11,-1686.829268292637,-2.3952824871335276e-13],\"bbox\":{\"min\":[0.0,0.0,0.0],\"max\":[300.0,10.0,2.0],\"size\":[300.0,10.0,2.0]}}",
+  "stderr": "",
+  "slow_over_5s": false,
+  "volume": 5904.000000000094,
+  "area": 7720.000000000123,
+  "bbox": {
+   "min": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max": [
+    300.0,
+    10.0,
+    2.0
+   ],
+   "size": [
+    300.0,
+    10.0,
+    2.0
+   ]
+  },
+  "center": [
+   150.40162601626014,
+   5.0,
+   0.9886178861788656
+  ],
+  "volume_rel": 1.5866862175239095e-14,
+  "bbox_size_rel": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_min_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_max_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "volume_ok_1pct": true,
+  "bbox_ok_1pct": true,
+  "correct_1pct": true,
+  "classification": "OK",
+  "detail": ""
+ },
+ {
+  "name": "tiny_hole_005_200",
+  "category": "tiny 0.05 mm feature on 200 mm part",
+  "prompt": "200 x 200 x 10 mm plate with a single 0.05 mm diameter through hole at its centre.",
+  "recipe": "evidence/round14/recipes/tiny_hole_005_200.json",
+  "cmd": [
+   "kern",
+   "measure",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/tiny_hole_005_200.json",
+   "--json"
+  ],
+  "exit": 0,
+  "elapsed_s": 0.041,
+  "timeout": false,
+  "heat_c": 75.0,
+  "stdout": "{\"ok\":true,\"result\":\"tiny\",\"volume\":399999.98036504595,\"area\":88001.56686933598,\"center\":[100.0,100.0,5.0],\"inertia\":[1336666666.503039,1336666666.5030386,2666666666.6666603,2.5884174914328522e-8,-4.662857919602083e-10,4.0644802763940116e-10],\"bbox\":{\"min\":[0.0,0.0,0.0],\"max\":[200.0,200.0,10.0],\"size\":[200.0,200.0,10.0]}}",
+  "stderr": "",
+  "slow_over_5s": false,
+  "volume": 399999.98036504595,
+  "area": 88001.56686933598,
+  "bbox": {
+   "min": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max": [
+    200.0,
+    200.0,
+    10.0
+   ],
+   "size": [
+    200.0,
+    200.0,
+    10.0
+   ]
+  },
+  "center": [
+   100.0,
+   100.0,
+   5.0
+  ],
+  "volume_rel": 1.4551915942682355e-16,
+  "bbox_size_rel": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_min_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_max_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "volume_ok_1pct": true,
+  "bbox_ok_1pct": true,
+  "correct_1pct": true,
+  "classification": "OK",
+  "detail": ""
+ },
+ {
+  "name": "tiny_fillet_005_200",
+  "category": "tiny 0.05 mm feature on 200 mm part",
+  "prompt": "200 x 200 x 5 mm plate with all four vertical edges filleted R0.05 mm.",
+  "recipe": "evidence/round14/recipes/tiny_fillet_005_200.json",
+  "cmd": [
+   "kern",
+   "measure",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/tiny_fillet_005_200.json",
+   "--json"
+  ],
+  "exit": 0,
+  "elapsed_s": 0.033,
+  "timeout": false,
+  "heat_c": 75.0,
+  "stdout": "{\"ok\":true,\"result\":\"rounded\",\"volume\":199999.9892699081,\"area\":83999.56650429002,\"center\":[100.0,99.99999999999999,2.5],\"inertia\":[667083226.0340259,667083226.0340259,1333333118.779427,2.999149728566406e-8,-1.3328764368041233e-10,-1.4442868768760638e-10],\"bbox\":{\"min\":[0.0,0.0,0.0],\"max\":[200.0,200.0,5.0],\"size\":[200.0,200.0,5.0]}}",
+  "stderr": "",
+  "slow_over_5s": false,
+  "volume": 199999.9892699081,
+  "area": 83999.56650429002,
+  "bbox": {
+   "min": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max": [
+    200.0,
+    200.0,
+    5.0
+   ],
+   "size": [
+    200.0,
+    200.0,
+    5.0
+   ]
+  },
+  "center": [
+   100.0,
+   99.99999999999999,
+   2.5
+  ],
+  "volume_rel": 2.9103832018167654e-16,
+  "bbox_size_rel": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_min_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_max_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "volume_ok_1pct": true,
+  "bbox_ok_1pct": true,
+  "correct_1pct": true,
+  "classification": "OK",
+  "detail": ""
+ },
+ {
+  "name": "tiny_pocket_005_200",
+  "category": "tiny 0.05 mm feature on 200 mm part",
+  "prompt": "200 x 200 x 10 mm plate with a 0.05 x 0.05 mm square pocket 0.05 mm deep at its centre.",
+  "recipe": "evidence/round14/recipes/tiny_pocket_005_200.json",
+  "cmd": [
+   "kern",
+   "measure",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/tiny_pocket_005_200.json",
+   "--json"
+  ],
+  "exit": 0,
+  "elapsed_s": 0.023,
+  "timeout": false,
+  "heat_c": 75.0,
+  "stdout": "{\"ok\":true,\"result\":\"pocketed\",\"volume\":399999.9998750001,\"area\":88000.01000000001,\"center\":[100.0,100.0,4.999999998445313],\"inertia\":[1336666666.6635725,1336666666.6635725,2666666666.6666665,2.5514942241957743e-8,-4.666516253893395e-10,-5.246284458627847e-10],\"bbox\":{\"min\":[0.0,0.0,0.0],\"max\":[200.0,200.0,10.0],\"size\":[200.0,200.0,10.0]}}",
+  "stderr": "",
+  "slow_over_5s": false,
+  "volume": 399999.9998750001,
+  "area": 88000.01000000001,
+  "bbox": {
+   "min": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max": [
+    200.0,
+    200.0,
+    10.0
+   ],
+   "size": [
+    200.0,
+    200.0,
+    10.0
+   ]
+  },
+  "center": [
+   100.0,
+   100.0,
+   4.999999998445313
+  ],
+  "volume_rel": 2.910383046582865e-16,
+  "bbox_size_rel": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_min_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_max_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "volume_ok_1pct": true,
+  "bbox_ok_1pct": true,
+  "correct_1pct": true,
+  "classification": "OK",
+  "detail": ""
+ },
+ {
+  "name": "far_100k_box_hole",
+  "category": "far from origin 1e5 mm",
+  "prompt": "100 x 60 x 20 mm block with its corner at (100000, 100000, 100000) and a 10 mm through hole at the block centre.",
+  "recipe": "evidence/round14/recipes/far_100k_box_hole.json",
+  "cmd": [
+   "kern",
+   "measure",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/far_100k_box_hole.json",
+   "--json"
+  ],
+  "exit": 0,
+  "elapsed_s": 0.039,
+  "timeout": false,
+  "heat_c": 75.0,
+  "stdout": "{\"ok\":true,\"result\":\"drilled\",\"volume\":118429.20367320419,\"area\":18871.238898038733,\"center\":[100050.0,100030.0,100010.0],\"inertia\":[39937822.64539942,103937822.64540109,135980365.0459184,-2.5642243883794436e-10,7.503420107468628e-11,6.968337018520288e-11],\"bbox\":{\"min\":[100000.0,100000.0,100000.0],\"max\":[100100.0,100060.0,100020.0],\"size\":[100.0,60.0,20.0]}}",
+  "stderr": "",
+  "slow_over_5s": false,
+  "volume": 118429.20367320419,
+  "area": 18871.238898038733,
+  "bbox": {
+   "min": [
+    100000.0,
+    100000.0,
+    100000.0
+   ],
+   "max": [
+    100100.0,
+    100060.0,
+    100020.0
+   ],
+   "size": [
+    100.0,
+    60.0,
+    20.0
+   ]
+  },
+  "center": [
+   100050.0,
+   100030.0,
+   100010.0
+  ],
+  "volume_rel": 7.741086074654856e-15,
+  "bbox_size_rel": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_min_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_max_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "volume_ok_1pct": true,
+  "bbox_ok_1pct": true,
+  "correct_1pct": true,
+  "classification": "OK",
+  "detail": ""
+ },
+ {
+  "name": "far_100k_fillet_shell",
+  "category": "far from origin 1e5 mm",
+  "prompt": "80 x 50 x 20 mm open-top box at (100000, 100000, 100000), four vertical edges rounded R4, shell 2 mm thick with the top open.",
+  "recipe": "evidence/round14/recipes/far_100k_fillet_shell.json",
+  "cmd": [
+   "kern",
+   "measure",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/far_100k_fillet_shell.json",
+   "--json"
+  ],
+  "exit": 0,
+  "elapsed_s": 0.046,
+  "timeout": false,
+  "heat_c": 75.0,
+  "stdout": "{\"ok\":true,\"result\":\"tray\",\"volume\":16859.11497809428,\"area\":17365.38046054746,\"center\":[100040.0,100025.0,100006.2710857152],\"inertia\":[6104858.968772391,12707082.27504222,17486272.80479712,8.149072527885441e-10,1.8463282940839978e-10,4.765359853967407e-10],\"bbox\":{\"min\":[100000.0,100000.0,100000.0],\"max\":[100080.0,100050.0,100020.0],\"size\":[80.0,50.0,20.0]}}",
+  "stderr": "",
+  "slow_over_5s": false,
+  "volume": 16859.11497809428,
+  "area": 17365.38046054746,
+  "bbox": {
+   "min": [
+    100000.0,
+    100000.0,
+    100000.0
+   ],
+   "max": [
+    100080.0,
+    100050.0,
+    100020.0
+   ],
+   "size": [
+    80.0,
+    50.0,
+    20.0
+   ]
+  },
+  "center": [
+   100040.0,
+   100025.0,
+   100006.2710857152
+  ],
+  "volume_rel": 2.3866048519583766e-13,
+  "bbox_size_rel": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_min_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_max_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "volume_ok_1pct": true,
+  "bbox_ok_1pct": true,
+  "correct_1pct": true,
+  "classification": "OK",
+  "detail": ""
+ },
+ {
+  "name": "far_neg_100k_holes",
+  "category": "far from origin 1e5 mm",
+  "prompt": "40 x 40 x 20 mm plate at (-100000, -100000, 50000) with two 6 mm through holes 10 mm apart along x.",
+  "recipe": "evidence/round14/recipes/far_neg_100k_holes.json",
+  "cmd": [
+   "kern",
+   "measure",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/far_neg_100k_holes.json",
+   "--json"
+  ],
+  "exit": 0,
+  "elapsed_s": 0.073,
+  "timeout": false,
+  "heat_c": 75.0,
+  "stdout": "{\"ok\":true,\"result\":\"drilled\",\"volume\":30869.026644709094,\"area\":7040.884901331164,\"center\":[-99980.1831890212,-99980.0,50010.0],\"inertia\":[5293089.531440839,5235504.954166525,8470659.375960175,-5.837508200197342e-11,2.7778161204387746e-11,-2.326827619469896e-11],\"bbox\":{\"min\":[-100000.0,-100000.0,50000.0],\"max\":[-99960.0,-99960.0,50020.0],\"size\":[40.0,40.0,20.0]}}",
+  "stderr": "",
+  "slow_over_5s": false,
+  "volume": 30869.026644709094,
+  "area": 7040.884901331164,
+  "bbox": {
+   "min": [
+    -100000.0,
+    -100000.0,
+    50000.0
+   ],
+   "max": [
+    -99960.0,
+    -99960.0,
+    50020.0
+   ],
+   "size": [
+    40.0,
+    40.0,
+    20.0
+   ]
+  },
+  "center": [
+   -99980.1831890212,
+   -99980.0,
+   50010.0
+  ],
+  "volume_rel": 4.596230879242885e-14,
+  "bbox_size_rel": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_min_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_max_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "volume_ok_1pct": true,
+  "bbox_ok_1pct": true,
+  "correct_1pct": true,
+  "classification": "OK",
+  "detail": ""
+ },
+ {
+  "name": "flat_plate_001",
+  "category": "very flat 0.01 mm plate",
+  "prompt": "100 x 50 x 0.01 mm plate.",
+  "recipe": "evidence/round14/recipes/flat_plate_001.json",
+  "cmd": [
+   "kern",
+   "measure",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/flat_plate_001.json",
+   "--json"
+  ],
+  "exit": 0,
+  "elapsed_s": 0.031,
+  "timeout": false,
+  "heat_c": 75.0,
+  "stdout": "{\"ok\":true,\"result\":\"plate\",\"volume\":49.999999999999986,\"area\":10003.000000000002,\"center\":[50.0,25.0,0.005],\"inertia\":[10416.667083333341,41666.66708333335,52083.33333333334,-3.2684965844964614e-13,-6.537739100087592e-17,3.529078071440317e-17],\"bbox\":{\"min\":[0.0,0.0,0.0],\"max\":[100.0,50.0,0.01],\"size\":[100.0,50.0,0.01]}}",
+  "stderr": "",
+  "slow_over_5s": false,
+  "volume": 49.999999999999986,
+  "area": 10003.000000000002,
+  "bbox": {
+   "min": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max": [
+    100.0,
+    50.0,
+    0.01
+   ],
+   "size": [
+    100.0,
+    50.0,
+    0.01
+   ]
+  },
+  "center": [
+   50.0,
+   25.0,
+   0.005
+  ],
+  "volume_rel": 2.842170943040401e-16,
+  "bbox_size_rel": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_min_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_max_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "volume_ok_1pct": true,
+  "bbox_ok_1pct": true,
+  "correct_1pct": true,
+  "classification": "OK",
+  "detail": ""
+ },
+ {
+  "name": "flat_plate_001_hole",
+  "category": "very flat 0.01 mm plate",
+  "prompt": "100 x 50 x 0.01 mm plate with a 10 mm through hole at (25, 25).",
+  "recipe": "evidence/round14/recipes/flat_plate_001_hole.json",
+  "cmd": [
+   "kern",
+   "measure",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/flat_plate_001_hole.json",
+   "--json"
+  ],
+  "exit": 0,
+  "elapsed_s": 0.062,
+  "timeout": false,
+  "heat_c": 75.0,
+  "stdout": "{\"ok\":true,\"result\":\"drilled\",\"volume\":49.214601836602554,\"area\":9846.23452658587,\"center\":[50.3989660253704,25.0,0.005],\"inertia\":[10411.758338267122,41163.050806554136,51574.80832457788,-1.0736903736757443e-13,6.549407553568928e-17,-3.616848787926546e-17],\"bbox\":{\"min\":[0.0,0.0,0.0],\"max\":[100.0,50.0,0.01],\"size\":[100.0,50.0,0.01]}}",
+  "stderr": "",
+  "slow_over_5s": false,
+  "volume": 49.214601836602554,
+  "area": 9846.23452658587,
+  "bbox": {
+   "min": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max": [
+    100.0,
+    50.0,
+    0.01
+   ],
+   "size": [
+    100.0,
+    50.0,
+    0.01
+   ]
+  },
+  "center": [
+   50.3989660253704,
+   25.0,
+   0.005
+  ],
+  "volume_rel": 0.0,
+  "bbox_size_rel": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_min_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_max_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "volume_ok_1pct": true,
+  "bbox_ok_1pct": true,
+  "correct_1pct": true,
+  "classification": "OK",
+  "detail": ""
+ },
+ {
+  "name": "flat_plate_001_slot",
+  "category": "very flat 0.01 mm plate",
+  "prompt": "100 x 50 x 0.01 mm plate with a 6 mm wide through slot between end centres (20, 25) and (80, 25).",
+  "recipe": "evidence/round14/recipes/flat_plate_001_slot.json",
+  "cmd": [
+   "kern",
+   "measure",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/flat_plate_001_slot.json",
+   "--json"
+  ],
+  "exit": 0,
+  "elapsed_s": 0.044,
+  "timeout": false,
+  "heat_c": 75.0,
+  "stdout": "{\"ok\":true,\"result\":\"slotted\",\"volume\":46.117256661176924,\"area\":9227.839827794598,\"center\":[50.0,25.0,0.005],\"inertia\":[10405.230878464783,40309.96187352401,50715.191983367855,-6.429297168891725e-14,5.5443674432787635e-17,-8.310787788671723e-17],\"bbox\":{\"min\":[0.0,0.0,0.0],\"max\":[100.0,50.0,0.01],\"size\":[100.0,50.0,0.01]}}",
+  "stderr": "",
+  "slow_over_5s": false,
+  "volume": 46.117256661176924,
+  "area": 9227.839827794598,
+  "bbox": {
+   "min": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max": [
+    100.0,
+    50.0,
+    0.01
+   ],
+   "size": [
+    100.0,
+    50.0,
+    0.01
+   ]
+  },
+  "center": [
+   50.0,
+   25.0,
+   0.005
+  ],
+  "volume_rel": 1.5407307095052325e-16,
+  "bbox_size_rel": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_min_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_max_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "volume_ok_1pct": true,
+  "bbox_ok_1pct": true,
+  "correct_1pct": true,
+  "classification": "OK",
+  "detail": ""
+ },
+ {
+  "name": "flat_plate_001_fillet",
+  "category": "very flat 0.01 mm plate",
+  "prompt": "100 x 50 x 0.01 mm plate with four vertical corner fillets R0.005 mm.",
+  "recipe": "evidence/round14/recipes/flat_plate_001_fillet.json",
+  "cmd": [
+   "kern",
+   "measure",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/flat_plate_001_fillet.json",
+   "--json"
+  ],
+  "exit": 0,
+  "elapsed_s": 0.03,
+  "timeout": false,
+  "heat_c": 75.0,
+  "stdout": "{\"ok\":true,\"result\":\"rounded\",\"volume\":49.999999785398174,\"area\":10002.999871238899,\"center\":[50.00000000000001,25.000000000000004,0.005],\"inertia\":[10416.666949219165,41666.66654685272,52083.33266273857,9.20041820506868e-13,1.1516418543148164e-16,-6.996085661628741e-17],\"bbox\":{\"min\":[0.0,0.0,0.0],\"max\":[100.0,50.0,0.01],\"size\":[100.0,50.0,0.01]}}",
+  "stderr": "",
+  "slow_over_5s": false,
+  "volume": 49.999999785398174,
+  "area": 10002.999871238899,
+  "bbox": {
+   "min": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max": [
+    100.0,
+    50.0,
+    0.01
+   ],
+   "size": [
+    100.0,
+    50.0,
+    0.01
+   ]
+  },
+  "center": [
+   50.00000000000001,
+   25.000000000000004,
+   0.005
+  ],
+  "volume_rel": 1.4210854776195514e-16,
+  "bbox_size_rel": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_min_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_max_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "volume_ok_1pct": true,
+  "bbox_ok_1pct": true,
+  "correct_1pct": true,
+  "classification": "OK",
+  "detail": ""
+ },
+ {
+  "name": "sphere_through_hole",
+  "category": "sphere/cone/torus with holes",
+  "prompt": "Sphere radius 30 mm centred at the origin with a 10 mm diameter hole drilled straight through along z from its north pole.",
+  "recipe": "evidence/round14/recipes/sphere_through_hole.json",
+  "cmd": [
+   "kern",
+   "measure",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/sphere_through_hole.json",
+   "--json"
+  ],
+  "exit": 0,
+  "elapsed_s": 0.031,
+  "timeout": false,
+  "heat_c": 75.0,
+  "stdout": "{\"ok\":true,\"result\":\"drilled\",\"volume\":108417.82457704825,\"area\":13010.138949245806,\"center\":[-2.9455741550528907e-15,1.3074149836972962e-15,-6.001953649459695e-16],\"inertia\":[39301461.40918001,39301461.40918003,40656684.216393135,2.1340237930429623e-9,-2.1719090413475514e-11,-1.7007203245060785e-10],\"bbox\":{\"min\":[-30.0,-30.0,-29.58039891549808],\"max\":[30.0,30.0,29.58039891549808],\"size\":[60.0,60.0,59.16079783099616]}}",
+  "stderr": "",
+  "slow_over_5s": false,
+  "volume": 108417.82457704825,
+  "area": 13010.138949245806,
+  "bbox": {
+   "min": [
+    -30.0,
+    -30.0,
+    -29.58039891549808
+   ],
+   "max": [
+    30.0,
+    30.0,
+    29.58039891549808
+   ],
+   "size": [
+    60.0,
+    60.0,
+    59.16079783099616
+   ]
+  },
+  "center": [
+   -2.9455741550528907e-15,
+   1.3074149836972962e-15,
+   -6.001953649459695e-16
+  ],
+  "volume_rel": 4.0266207014766405e-16,
+  "bbox_size_rel": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_min_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_max_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "volume_ok_1pct": true,
+  "bbox_ok_1pct": true,
+  "correct_1pct": true,
+  "classification": "OK",
+  "detail": ""
+ },
+ {
+  "name": "cone_through_hole",
+  "category": "sphere/cone/torus with holes",
+  "prompt": "Cone base radius 30 mm, top radius 10 mm, height 40 mm, with a 12 mm through hole on its axis.",
+  "recipe": "evidence/round14/recipes/cone_through_hole.json",
+  "cmd": [
+   "kern",
+   "measure",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/cone_through_hole.json",
+   "--json"
+  ],
+  "exit": 0,
+  "elapsed_s": 0.045,
+  "timeout": false,
+  "heat_c": 75.0,
+  "stdout": "{\"ok\":true,\"result\":\"drilled\",\"volume\":49930.37924105376,\"area\":10043.214241087007,\"center\":[9.092754204166855e-16,-3.171580036268265e-16,13.28859060402684],\"inertia\":[12417112.493161399,12417112.4931614,15123878.361793552,1.5830204827285592e-10,1.5777693789197877e-10,5.412989107665979e-10],\"bbox\":{\"min\":[-30.0,-30.0,0.0],\"max\":[30.0,30.0,40.0],\"size\":[60.0,60.0,40.0]}}",
+  "stderr": "",
+  "slow_over_5s": false,
+  "volume": 49930.37924105376,
+  "area": 10043.214241087007,
+  "bbox": {
+   "min": [
+    -30.0,
+    -30.0,
+    0.0
+   ],
+   "max": [
+    30.0,
+    30.0,
+    40.0
+   ],
+   "size": [
+    60.0,
+    60.0,
+    40.0
+   ]
+  },
+  "center": [
+   9.092754204166855e-16,
+   -3.171580036268265e-16,
+   13.28859060402684
+  ],
+  "volume_rel": 4.3716617366693168e-16,
+  "bbox_size_rel": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_min_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_max_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "volume_ok_1pct": true,
+  "bbox_ok_1pct": true,
+  "correct_1pct": true,
+  "classification": "OK",
+  "detail": ""
+ },
+ {
+  "name": "torus_vertical_hole",
+  "category": "sphere/cone/torus with holes",
+  "prompt": "Torus major radius 30 mm, tube radius 10 mm, with a 4 mm diameter vertical hole through the tube at its outermost radius x = 30 mm.",
+  "recipe": "evidence/round14/recipes/torus_vertical_hole.json",
+  "cmd": [
+   "kern",
+   "measure",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/torus_vertical_hole.json",
+   "--json"
+  ],
+  "exit": 1,
+  "elapsed_s": 0.101,
+  "timeout": false,
+  "heat_c": 75.0,
+  "stdout": "{\"ok\":false,\"error\":{\"op\":\"drilled\",\"code\":\"NOT_IMPLEMENTED\",\"message\":\"'drilled' (hole) cannot cut this solid: this build trims a cone or torus only along circles about its own axis, and the hole meets the base in a different curve (for example, a vertical hole through the tube of a torus). Holes in boxes, cylinders, prisms and spheres build; put the hole in one of those bodies, or drill the stock before adding the cone or torus.\"}}",
+  "stderr": "",
+  "slow_over_5s": false,
+  "classification": "CLEAN_REFUSAL",
+  "error": {
+   "op": "drilled",
+   "code": "NOT_IMPLEMENTED",
+   "message": "'drilled' (hole) cannot cut this solid: this build trims a cone or torus only along circles about its own axis, and the hole meets the base in a different curve (for example, a vertical hole through the tube of a torus). Holes in boxes, cylinders, prisms and spheres build; put the hole in one of those bodies, or drill the stock before adding the cone or torus."
+  },
+  "detail": "NOT_IMPLEMENTED: 'drilled' (hole) cannot cut this solid: this build trims a cone or torus only along circles about its own axis, and the hole meets the base in a different curve (for example, a vertical hole through the tube of a torus). Holes in boxes, cylinders, prisms and spheres build; put the hole in one of those bodies, or drill the stock before adding the cone or torus."
+ },
+ {
+  "name": "torus_on_plate_holes",
+  "category": "sphere/cone/torus with holes",
+  "prompt": "100 x 60 x 5 mm plate occupying z = -5 to 0 (top face at z = 0), with a torus (major radius 25, tube radius 5) standing on its top face at the plate centre (50, 30), and two 6 mm through holes in the plate at (15, 15) and (85, 45).",
+  "recipe": "evidence/round14/recipes/torus_on_plate_holes.json",
+  "cmd": [
+   "kern",
+   "measure",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/torus_on_plate_holes.json",
+   "--json"
+  ],
+  "exit": 0,
+  "elapsed_s": 0.06,
+  "timeout": false,
+  "heat_c": 75.0,
+  "stdout": "{\"ok\":true,\"result\":\"drilled\",\"volume\":42054.262162538624,\"area\":18610.200424230836,\"center\":[50.0,30.0,-0.2998058579033871],\"inertia\":[13536115.462952971,29253372.1241299,41530697.10518246,148440.2528821173,2.3074171374687794e-10,-2.509147392982023e-10],\"bbox\":{\"min\":[0.0,0.0,-5.0],\"max\":[100.0,60.0,10.0],\"size\":[100.0,60.0,15.0]}}",
+  "stderr": "",
+  "slow_over_5s": false,
+  "volume": 42054.262162538624,
+  "area": 18610.200424230836,
+  "bbox": {
+   "min": [
+    0.0,
+    0.0,
+    -5.0
+   ],
+   "max": [
+    100.0,
+    60.0,
+    10.0
+   ],
+   "size": [
+    100.0,
+    60.0,
+    15.0
+   ]
+  },
+  "center": [
+   50.0,
+   30.0,
+   -0.2998058579033871
+  ],
+  "volume_rel": 1.7301356010151935e-16,
+  "bbox_size_rel": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_min_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_max_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "volume_ok_1pct": true,
+  "bbox_ok_1pct": true,
+  "correct_1pct": true,
+  "classification": "OK",
+  "detail": ""
+ },
+ {
+  "name": "nested_6_holes",
+  "category": "nested booleans 6+ tools",
+  "prompt": "80 x 60 x 20 mm block with six 6 mm through holes: five in a row at y = 10 mm and x = 10..70 mm, plus one at (40, 45). Cut them in three nested operations: first three, then two, then one.",
+  "recipe": "evidence/round14/recipes/nested_6_holes.json",
+  "cmd": [
+   "kern",
+   "measure",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/nested_6_holes.json",
+   "--json"
+  ],
+  "exit": 0,
+  "elapsed_s": 0.12,
+  "timeout": false,
+  "heat_c": 75.0,
+  "stdout": "{\"ok\":true,\"result\":\"cut3\",\"volume\":92607.07993412306,\"area\":17122.654703996952,\"center\":[40.0,30.519035560068584,10.0],\"inertia\":[30596112.582532138,53006923.569618694,77429230.82320932,4.929355986594519e-10,5.078145504058268e-11,-8.64927666987819e-12],\"bbox\":{\"min\":[0.0,0.0,0.0],\"max\":[80.0,60.0,20.0],\"size\":[80.0,60.0,20.0]}}",
+  "stderr": "",
+  "slow_over_5s": false,
+  "volume": 92607.07993412306,
+  "area": 17122.654703996952,
+  "bbox": {
+   "min": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max": [
+    80.0,
+    60.0,
+    20.0
+   ],
+   "size": [
+    80.0,
+    60.0,
+    20.0
+   ]
+  },
+  "center": [
+   40.0,
+   30.519035560068584,
+   10.0
+  ],
+  "volume_rel": 3.1427219687130835e-16,
+  "bbox_size_rel": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_min_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_max_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "volume_ok_1pct": true,
+  "bbox_ok_1pct": true,
+  "correct_1pct": true,
+  "classification": "OK",
+  "detail": ""
+ },
+ {
+  "name": "nested_8_box_pockets_boss",
+  "category": "nested booleans 6+ tools",
+  "prompt": "100 x 60 x 20 mm block with six 4 x 4 mm through square pockets at y = 10 mm and x = 10..85 mm, plus a 10 x 10 x 5 mm boss at (45, 40, 20) with a 4 mm through hole. Use nested cuts for the pockets, then fuse the boss, then cut its hole.",
+  "recipe": "evidence/round14/recipes/nested_8_box_pockets_boss.json",
+  "cmd": [
+   "kern",
+   "measure",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/nested_8_box_pockets_boss.json",
+   "--json"
+  ],
+  "exit": 0,
+  "elapsed_s": 0.048,
+  "timeout": false,
+  "heat_c": 75.0,
+  "stdout": "{\"ok\":true,\"result\":\"done\",\"volume\":118517.1681469282,\"area\":20390.8318530718,\"center\":[50.00810009229051,30.34693304646757,10.04610810334101],\"inertia\":[39468527.96813512,102746022.38622907,134204617.69935599,17613.055724608374,44.2637792074911,-80073.17658613338],\"bbox\":{\"min\":[0.0,0.0,0.0],\"max\":[100.0,60.0,25.0],\"size\":[100.0,60.0,25.0]}}",
+  "stderr": "",
+  "slow_over_5s": false,
+  "volume": 118517.1681469282,
+  "area": 20390.8318530718,
+  "bbox": {
+   "min": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max": [
+    100.0,
+    60.0,
+    25.0
+   ],
+   "size": [
+    100.0,
+    60.0,
+    25.0
+   ]
+  },
+  "center": [
+   50.00810009229051,
+   30.34693304646757,
+   10.04610810334101
+  ],
+  "volume_rel": 0.0,
+  "bbox_size_rel": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_min_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_max_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "volume_ok_1pct": true,
+  "bbox_ok_1pct": true,
+  "correct_1pct": true,
+  "classification": "OK",
+  "detail": ""
+ },
+ {
+  "name": "nested_8_mixed_tools",
+  "category": "nested booleans 6+ tools",
+  "prompt": "120 x 80 x 10 mm base plate with four R5 x 20 mm posts centred at its corners (20,20), (100,20), (20,60), (100,60), three 10 x 10 mm through square pockets with lower-left corners at (45,15), (55,35), (45,55) and one 8 mm through hole centred at (85, 40); combine all eight tools in nested fuse/cut steps.",
+  "recipe": "evidence/round14/recipes/nested_8_mixed_tools.json",
+  "cmd": [
+   "kern",
+   "measure",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/nested_8_mixed_tools.json",
+   "--json"
+  ],
+  "exit": 0,
+  "elapsed_s": 0.093,
+  "timeout": false,
+  "heat_c": 75.0,
+  "stdout": "{\"ok\":true,\"result\":\"done\",\"volume\":95638.93782901544,\"area\":25207.433508808233,\"center\":[60.07772597181005,40.0,5.328484686771237],\"inertia\":[52750092.15936892,120805266.29224963,171353696.92532587,-1.497819692684018e-9,2441.8334203162376,1.4662163321007933e-10],\"bbox\":{\"min\":[0.0,0.0,0.0],\"max\":[120.0,80.0,20.0],\"size\":[120.0,80.0,20.0]}}",
+  "stderr": "",
+  "slow_over_5s": false,
+  "volume": 95638.93782901544,
+  "area": 25207.433508808233,
+  "bbox": {
+   "min": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max": [
+    120.0,
+    80.0,
+    20.0
+   ],
+   "size": [
+    120.0,
+    80.0,
+    20.0
+   ]
+  },
+  "center": [
+   60.07772597181005,
+   40.0,
+   5.328484686771237
+  ],
+  "volume_rel": 1.5215471395534484e-16,
+  "bbox_size_rel": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_min_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_max_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "volume_ok_1pct": true,
+  "bbox_ok_1pct": true,
+  "correct_1pct": true,
+  "classification": "OK",
+  "detail": ""
+ },
+ {
+  "name": "revolve_arc_dome",
+  "category": "revolve with arcs",
+  "prompt": "Solid of revolution around z: radius 20 mm cylinder from z = 0 to 10 mm, topped by a hemispherical dome of radius 20 mm reaching z = 30 mm.",
+  "recipe": "evidence/round14/recipes/revolve_arc_dome.json",
+  "cmd": [
+   "kern",
+   "measure",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/revolve_arc_dome.json",
+   "--json"
+  ],
+  "exit": 0,
+  "elapsed_s": 0.024,
+  "timeout": false,
+  "heat_c": 75.0,
+  "stdout": "{\"ok\":true,\"result\":\"dome\",\"volume\":29321.531433504737,\"area\":5026.548245743666,\"center\":[7.067547622737892e-16,-6.667774905940907e-16,12.142857142857144],\"inertia\":[4221702.127824,4221702.127823997,5194099.853935124,-5.631198342370172e-11,-2.156125798735695e-11,1.0155348238925575e-10],\"bbox\":{\"min\":[-20.0,-20.0,0.0],\"max\":[20.0,20.0,30.0],\"size\":[40.0,40.0,30.0]}}",
+  "stderr": "",
+  "slow_over_5s": false,
+  "volume": 29321.531433504737,
+  "area": 5026.548245743666,
+  "bbox": {
+   "min": [
+    -20.0,
+    -20.0,
+    0.0
+   ],
+   "max": [
+    20.0,
+    20.0,
+    30.0
+   ],
+   "size": [
+    40.0,
+    40.0,
+    30.0
+   ]
+  },
+  "center": [
+   7.067547622737892e-16,
+   -6.667774905940907e-16,
+   12.142857142857144
+  ],
+  "volume_rel": 0.0,
+  "bbox_size_rel": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_min_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_max_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "volume_ok_1pct": true,
+  "bbox_ok_1pct": true,
+  "correct_1pct": true,
+  "classification": "OK",
+  "detail": ""
+ },
+ {
+  "name": "revolve_arc_groove_cylinder",
+  "category": "revolve with arcs",
+  "prompt": "Solid cylinder radius 20 mm, height 30 mm, with a semicircular groove of radius 3 mm cut all round its outside at mid-height (arc profile in a 360-degree revolve).",
+  "recipe": "evidence/round14/recipes/revolve_arc_groove_cylinder.json",
+  "cmd": [
+   "kern",
+   "measure",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/revolve_arc_groove_cylinder.json",
+   "--json"
+  ],
+  "exit": 0,
+  "elapsed_s": 0.021,
+  "timeout": false,
+  "heat_c": 75.0,
+  "stdout": "{\"ok\":true,\"result\":\"grooved\",\"volume\":36035.680386410684,\"area\":6600.458262919522,\"center\":[-8.953339836534272e-16,8.546742002595834e-16,15.0],\"inertia\":[6300311.391368692,6300311.391368694,6953343.235432734,-1.9034973597342744e-10,-7.988809613834748e-11,4.709121981250076e-12],\"bbox\":{\"min\":[-20.0,-20.0,0.0],\"max\":[20.0,20.0,30.0],\"size\":[40.0,40.0,30.0]}}",
+  "stderr": "",
+  "slow_over_5s": false,
+  "volume": 36035.680386410684,
+  "area": 6600.458262919522,
+  "bbox": {
+   "min": [
+    -20.0,
+    -20.0,
+    0.0
+   ],
+   "max": [
+    20.0,
+    20.0,
+    30.0
+   ],
+   "size": [
+    40.0,
+    40.0,
+    30.0
+   ]
+  },
+  "center": [
+   -8.953339836534272e-16,
+   8.546742002595834e-16,
+   15.0
+  ],
+  "volume_rel": 6.057294494925574e-16,
+  "bbox_size_rel": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_min_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_max_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "volume_ok_1pct": true,
+  "bbox_ok_1pct": true,
+  "correct_1pct": true,
+  "classification": "OK",
+  "detail": ""
+ },
+ {
+  "name": "revolve_partial90_block",
+  "category": "revolve with arcs",
+  "prompt": "90-degree partial revolve around z of a 20 x 10 mm rectangular profile lying from radius 10 to 30 mm (a quarter of a ring).",
+  "recipe": "evidence/round14/recipes/revolve_partial90_block.json",
+  "cmd": [
+   "kern",
+   "measure",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/revolve_partial90_block.json",
+   "--json"
+  ],
+  "exit": 0,
+  "elapsed_s": 0.029,
+  "timeout": false,
+  "heat_c": 75.0,
+  "stdout": "{\"ok\":true,\"result\":\"quarter\",\"volume\":6283.185307179586,\"area\":2284.9555921538754,\"center\":[13.7934284012976,13.793428401297597,5.0],\"inertia\":[427725.74290893506,427725.74290893506,750731.7306982102,195430.46144579165,4.6270821418326304e-12,-2.738539859377088e-12],\"bbox\":{\"min\":[6.123233995736765e-16,0.0,0.0],\"max\":[30.0,30.0,10.0],\"size\":[30.0,30.0,10.0]}}",
+  "stderr": "",
+  "slow_over_5s": false,
+  "volume": 6283.185307179586,
+  "area": 2284.9555921538754,
+  "bbox": {
+   "min": [
+    6.123233995736765e-16,
+    0.0,
+    0.0
+   ],
+   "max": [
+    30.0,
+    30.0,
+    10.0
+   ],
+   "size": [
+    30.0,
+    30.0,
+    10.0
+   ]
+  },
+  "center": [
+   13.7934284012976,
+   13.793428401297597,
+   5.0
+  ],
+  "volume_rel": 0.0,
+  "bbox_size_rel": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_min_err_frac": [
+   2.041077998578922e-17,
+   0.0,
+   0.0
+  ],
+  "bbox_max_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "volume_ok_1pct": true,
+  "bbox_ok_1pct": true,
+  "correct_1pct": true,
+  "classification": "OK",
+  "detail": ""
+ },
+ {
+  "name": "revolve_vgroove_pulley_bore",
+  "category": "revolve with arcs",
+  "prompt": "Pulley 60 mm diameter x 20 mm wide with a 4 mm deep, 8 mm wide V-groove around its rim at mid-width and a 16 mm central bore (revolve the grooved profile, then drill the bore).",
+  "recipe": "evidence/round14/recipes/revolve_vgroove_pulley_bore.json",
+  "cmd": [
+   "kern",
+   "measure",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/revolve_vgroove_pulley_bore.json",
+   "--json"
+  ],
+  "exit": 0,
+  "elapsed_s": 0.382,
+  "timeout": false,
+  "heat_c": 75.0,
+  "stdout": "{\"ok\":true,\"result\":\"bored\",\"volume\":49645.54150712831,\"area\":10510.410832830466,\"center\":[-1.3744977356919716e-15,-5.416965688386851e-16,10.0],\"inertia\":[13214242.41775308,13214242.417753074,22942312.24657414,-1.4608768051556962e-10,1.1217280885649457e-11,-8.235621934762137e-11],\"bbox\":{\"min\":[-30.0,-30.0,0.0],\"max\":[30.0,30.0,20.0],\"size\":[60.0,60.0,20.0]}}",
+  "stderr": "",
+  "slow_over_5s": false,
+  "volume": 49645.54150712831,
+  "area": 10510.410832830466,
+  "bbox": {
+   "min": [
+    -30.0,
+    -30.0,
+    0.0
+   ],
+   "max": [
+    30.0,
+    30.0,
+    20.0
+   ],
+   "size": [
+    60.0,
+    60.0,
+    20.0
+   ]
+  },
+  "center": [
+   -1.3744977356919716e-15,
+   -5.416965688386851e-16,
+   10.0
+  ],
+  "volume_rel": 2.9311625549048413e-16,
+  "bbox_size_rel": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_min_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_max_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "volume_ok_1pct": true,
+  "bbox_ok_1pct": true,
+  "correct_1pct": true,
+  "classification": "OK",
+  "detail": ""
+ },
+ {
+  "name": "sweep_arc_90_tube",
+  "category": "sweep along curved path",
+  "prompt": "Round rod 6 mm diameter swept along a path 20 mm up, around a 90-degree bend of centreline radius 20 mm, then 20 mm horizontally.",
+  "recipe": "evidence/round14/recipes/sweep_arc_90_tube.json",
+  "cmd": [
+   "kern",
+   "measure",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/sweep_arc_90_tube.json",
+   "--json"
+  ],
+  "exit": 0,
+  "elapsed_s": 0.022,
+  "timeout": false,
+  "heat_c": 75.0,
+  "stdout": "{\"ok\":true,\"result\":\"rod\",\"volume\":2019.2377513903687,\"area\":1402.7071686915267,\"center\":[11.567007119941614,6.740827954772628e-17,28.43299288005839],\"inertia\":[344460.4586489489,679834.347416596,344460.45864894905,1.3183415551348656e-11,-254787.65560963814,-5.892247881727865e-12],\"bbox\":{\"min\":[-3.0,-3.0,0.0],\"max\":[40.0,3.0,43.0],\"size\":[43.0,6.0,43.0]}}",
+  "stderr": "",
+  "slow_over_5s": false,
+  "volume": 2019.2377513903687,
+  "area": 1402.7071686915267,
+  "bbox": {
+   "min": [
+    -3.0,
+    -3.0,
+    0.0
+   ],
+   "max": [
+    40.0,
+    3.0,
+    43.0
+   ],
+   "size": [
+    43.0,
+    6.0,
+    43.0
+   ]
+  },
+  "center": [
+   11.567007119941614,
+   6.740827954772628e-17,
+   28.43299288005839
+  ],
+  "volume_rel": 3.3781114970736574e-16,
+  "bbox_size_rel": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_min_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_max_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "volume_ok_1pct": true,
+  "bbox_ok_1pct": true,
+  "correct_1pct": true,
+  "classification": "OK",
+  "detail": ""
+ },
+ {
+  "name": "sweep_arc_hollow_quarter",
+  "category": "sweep along curved path",
+  "prompt": "Hollow tube OD 10 mm, ID 6 mm bent through a 90-degree arc of centreline radius 20 mm (only the arc, no straight ends).",
+  "recipe": "evidence/round14/recipes/sweep_arc_hollow_quarter.json",
+  "cmd": [
+   "kern",
+   "measure",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/sweep_arc_hollow_quarter.json",
+   "--json"
+  ],
+  "exit": 0,
+  "elapsed_s": 0.022,
+  "timeout": false,
+  "heat_c": 75.0,
+  "stdout": "{\"ok\":true,\"result\":\"elbow\",\"volume\":1579.1367041742967,\"area\":1679.6676690891704,\"center\":[6.997041149392148,2.6339588978105466e-16,13.002958850607849],\"inertia\":[82388.39579858046,137931.4676261291,82388.39579858058,-4.165894183920832e-13,-53115.97214361581,1.8161920743857854e-12],\"bbox\":{\"min\":[-5.0,-5.0,0.0],\"max\":[20.0,5.0,25.0],\"size\":[25.0,10.0,25.0]}}",
+  "stderr": "",
+  "slow_over_5s": false,
+  "volume": 1579.1367041742967,
+  "area": 1679.6676690891704,
+  "bbox": {
+   "min": [
+    -5.0,
+    -5.0,
+    0.0
+   ],
+   "max": [
+    20.0,
+    5.0,
+    25.0
+   ],
+   "size": [
+    25.0,
+    10.0,
+    25.0
+   ]
+  },
+  "center": [
+   6.997041149392148,
+   2.6339588978105466e-16,
+   13.002958850607849
+  ],
+  "volume_rel": 2.8797212406271283e-16,
+  "bbox_size_rel": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_min_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_max_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "volume_ok_1pct": true,
+  "bbox_ok_1pct": true,
+  "correct_1pct": true,
+  "classification": "OK",
+  "detail": ""
+ },
+ {
+  "name": "sweep_two_arcs_path",
+  "category": "sweep along curved path",
+  "prompt": "Round rod 4 mm diameter swept along a 180-degree semicircular bend of radius 20 mm, written as two 90-degree arcs joined tangentially.",
+  "recipe": "evidence/round14/recipes/sweep_two_arcs_path.json",
+  "cmd": [
+   "kern",
+   "measure",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/sweep_two_arcs_path.json",
+   "--json"
+  ],
+  "exit": 1,
+  "elapsed_s": 0.029,
+  "timeout": false,
+  "heat_c": 75.0,
+  "stdout": "{\"ok\":false,\"error\":{\"op\":\"rod\",\"code\":\"NOT_IMPLEMENTED\",\"message\":\"'rod' (sweep) cannot be built by this kernel yet: the sweep path has 2 circular arc segments; this build supports one arc with straight tangent runs before and after it. A path with several arcs would need joined free-form or surface-of-revolution pieces, which this kernel does not build.\"}}",
+  "stderr": "",
+  "slow_over_5s": false,
+  "classification": "CLEAN_REFUSAL",
+  "error": {
+   "op": "rod",
+   "code": "NOT_IMPLEMENTED",
+   "message": "'rod' (sweep) cannot be built by this kernel yet: the sweep path has 2 circular arc segments; this build supports one arc with straight tangent runs before and after it. A path with several arcs would need joined free-form or surface-of-revolution pieces, which this kernel does not build."
+  },
+  "detail": "NOT_IMPLEMENTED: 'rod' (sweep) cannot be built by this kernel yet: the sweep path has 2 circular arc segments; this build supports one arc with straight tangent runs before and after it. A path with several arcs would need joined free-form or surface-of-revolution pieces, which this kernel does not build."
+ },
+ {
+  "name": "sweep_polygon_curved",
+  "category": "sweep along curved path",
+  "prompt": "4 x 4 mm square bar swept along a 90-degree arc of centreline radius 20 mm.",
+  "recipe": "evidence/round14/recipes/sweep_polygon_curved.json",
+  "cmd": [
+   "kern",
+   "measure",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/sweep_polygon_curved.json",
+   "--json"
+  ],
+  "exit": 1,
+  "elapsed_s": 0.027,
+  "timeout": false,
+  "heat_c": 75.0,
+  "stdout": "{\"ok\":false,\"error\":{\"op\":\"bar\",\"code\":\"NOT_IMPLEMENTED\",\"message\":\"'bar' (sweep) cannot be built by this kernel yet: the sweep profile is a plain polygon, not a circle; a curved sweep needs a full circular profile written with arc_through entries, for example [[-r, 0, 0], {\\\"arc_through\\\": [0, -r, 0]}, [r, 0, 0], {\\\"arc_through\\\": [0, r, 0]}].\"}}",
+  "stderr": "",
+  "slow_over_5s": false,
+  "classification": "CLEAN_REFUSAL",
+  "error": {
+   "op": "bar",
+   "code": "NOT_IMPLEMENTED",
+   "message": "'bar' (sweep) cannot be built by this kernel yet: the sweep profile is a plain polygon, not a circle; a curved sweep needs a full circular profile written with arc_through entries, for example [[-r, 0, 0], {\"arc_through\": [0, -r, 0]}, [r, 0, 0], {\"arc_through\": [0, r, 0]}]."
+  },
+  "detail": "NOT_IMPLEMENTED: 'bar' (sweep) cannot be built by this kernel yet: the sweep profile is a plain polygon, not a circle; a curved sweep needs a full circular profile written with arc_through entries, for example [[-r, 0, 0], {\"arc_through\": [0, -r, 0]}, [r, 0, 0], {\"arc_through\": [0, r, 0]}]."
+ },
+ {
+  "name": "stacked_ring_shaft_revolve",
+  "category": "helical-looking stacked rings",
+  "prompt": "Diameter 16 mm x 50 mm shaft with nine annular semicircular grooves 1 mm deep and 2 mm wide at 5 mm pitch from z = 5 to 45 mm (helical-looking stacked rings, made by a revolved arc profile).",
+  "recipe": "evidence/round14/recipes/stacked_ring_shaft_revolve.json",
+  "cmd": [
+   "kern",
+   "measure",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/stacked_ring_shaft_revolve.json",
+   "--json"
+  ],
+  "exit": 0,
+  "elapsed_s": 0.021,
+  "timeout": false,
+  "heat_c": 75.0,
+  "stdout": "{\"ok\":true,\"result\":\"shaft\",\"volume\":9380.184086451984,\"area\":3318.7449965251035,\"center\":[2.1687982363389096e-16,3.484952925994719e-16,25.0],\"inertia\":[2123543.072394614,2123543.072394614,282940.30112832435,6.01957719781332e-12,-2.3667179327446775e-13,5.281724059849613e-12],\"bbox\":{\"min\":[-8.0,-8.0,0.0],\"max\":[8.0,8.0,50.0],\"size\":[16.0,16.0,50.0]}}",
+  "stderr": "",
+  "slow_over_5s": false,
+  "volume": 9380.184086451984,
+  "area": 3318.7449965251035,
+  "bbox": {
+   "min": [
+    -8.0,
+    -8.0,
+    0.0
+   ],
+   "max": [
+    8.0,
+    8.0,
+    50.0
+   ],
+   "size": [
+    16.0,
+    16.0,
+    50.0
+   ]
+  },
+  "center": [
+   2.1687982363389096e-16,
+   3.484952925994719e-16,
+   25.0
+  ],
+  "volume_rel": 1.9391830552377595e-16,
+  "bbox_size_rel": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_min_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_max_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "volume_ok_1pct": true,
+  "bbox_ok_1pct": true,
+  "correct_1pct": true,
+  "classification": "OK",
+  "detail": ""
+ },
+ {
+  "name": "stacked_tori_on_core",
+  "category": "helical-looking stacked rings",
+  "prompt": "R10 x 50 mm vertical core shaft with eight R12 major / R3 tube tori stacked on it at 6.2 mm pitch from z = 4 mm (oversized rings fused onto the core, looking like a coarse helical thread).",
+  "recipe": "evidence/round14/recipes/stacked_tori_on_core.json",
+  "cmd": [
+   "kern",
+   "measure",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/stacked_tori_on_core.json",
+   "--json"
+  ],
+  "exit": 0,
+  "elapsed_s": 0.126,
+  "timeout": false,
+  "heat_c": 75.0,
+  "stdout": "{\"ok\":true,\"result\":\"stack\",\"volume\":31268.939284765875,\"area\":10522.212934182477,\"center\":[3.74441357290331e-16,-1.2638100966574988e-16,25.3483547399089],\"inertia\":[8062777.090227357,8062777.090227357,3218603.993186745,6.572040364023189e-11,2.0847370042659986e-10,2.7503726105763836e-10],\"bbox\":{\"min\":[-15.0,-15.0,0.0],\"max\":[15.0,15.0,50.4],\"size\":[30.0,30.0,50.4]}}",
+  "stderr": "",
+  "slow_over_5s": false,
+  "volume": 31268.939284765875,
+  "area": 10522.212934182477,
+  "bbox": {
+   "min": [
+    -15.0,
+    -15.0,
+    0.0
+   ],
+   "max": [
+    15.0,
+    15.0,
+    50.4
+   ],
+   "size": [
+    30.0,
+    30.0,
+    50.4
+   ]
+  },
+  "center": [
+   3.74441357290331e-16,
+   -1.2638100966574988e-16,
+   25.3483547399089
+  ],
+  "volume_rel": 0.0,
+  "bbox_size_rel": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_min_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_max_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "volume_ok_1pct": true,
+  "bbox_ok_1pct": true,
+  "correct_1pct": true,
+  "classification": "OK",
+  "detail": ""
+ },
+ {
+  "name": "sphere_box_hemisphere_common",
+  "category": "sphere/cone/torus with holes",
+  "prompt": "Common (intersection) of a radius-30 mm sphere at the origin and the half-space box z >= 0 (100 x 100 x 100 mm box from z = 0).",
+  "recipe": "evidence/round14/recipes/sphere_box_hemisphere_common.json",
+  "cmd": [
+   "kern",
+   "measure",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/sphere_box_hemisphere_common.json",
+   "--json"
+  ],
+  "exit": 0,
+  "elapsed_s": 0.031,
+  "timeout": false,
+  "heat_c": 75.0,
+  "stdout": "{\"ok\":true,\"result\":\"hemi\",\"volume\":56548.667764616315,\"area\":8482.30016469244,\"center\":[-1.0711794038311688e-15,2.5171145345745324e-16,11.250000000000002],\"inertia\":[13200579.631302612,13200579.631302614,20357520.39526186,-1.96905602933839e-10,5.52523360397572e-10,1.418514194995169e-10],\"bbox\":{\"min\":[-30.0,-30.0,0.0],\"max\":[30.0,30.0,30.0],\"size\":[60.0,60.0,30.0]}}",
+  "stderr": "",
+  "slow_over_5s": false,
+  "volume": 56548.667764616315,
+  "area": 8482.30016469244,
+  "bbox": {
+   "min": [
+    -30.0,
+    -30.0,
+    0.0
+   ],
+   "max": [
+    30.0,
+    30.0,
+    30.0
+   ],
+   "size": [
+    60.0,
+    60.0,
+    30.0
+   ]
+  },
+  "center": [
+   -1.0711794038311688e-15,
+   2.5171145345745324e-16,
+   11.250000000000002
+  ],
+  "volume_rel": 7.720030800162706e-16,
+  "bbox_size_rel": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_min_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_max_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "volume_ok_1pct": true,
+  "bbox_ok_1pct": true,
+  "correct_1pct": true,
+  "classification": "OK",
+  "detail": ""
+ },
+ {
+  "name": "sphere_box_octant_common",
+  "category": "sphere/cone/torus with holes",
+  "prompt": "Common (intersection) of a radius-50 mm sphere at the origin and the positive octant box x,y,z >= 0 (100 mm cube from the origin).",
+  "recipe": "evidence/round14/recipes/sphere_box_octant_common.json",
+  "cmd": [
+   "kern",
+   "measure",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/sphere_box_octant_common.json",
+   "--json"
+  ],
+  "exit": 0,
+  "elapsed_s": 0.042,
+  "timeout": false,
+  "heat_c": 75.0,
+  "stdout": "{\"ok\":true,\"result\":\"octant\",\"volume\":65449.84694978739,\"area\":9817.477042468105,\"center\":[18.75,18.749999999999996,18.75],\"inertia\":[19430423.31321814,19430423.31321813,19430423.313218147,2176378.48495127,2176378.484951285,2176378.4849512847],\"bbox\":{\"min\":[0.0,0.0,0.0],\"max\":[50.0,50.0,50.0],\"size\":[50.0,50.0,50.0]}}",
+  "stderr": "",
+  "slow_over_5s": false,
+  "volume": 65449.84694978739,
+  "area": 9817.477042468105,
+  "bbox": {
+   "min": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max": [
+    50.0,
+    50.0,
+    50.0
+   ],
+   "size": [
+    50.0,
+    50.0,
+    50.0
+   ]
+  },
+  "center": [
+   18.75,
+   18.749999999999996,
+   18.75
+  ],
+  "volume_rel": 5.558422176117148e-16,
+  "bbox_size_rel": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_min_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_max_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "volume_ok_1pct": true,
+  "bbox_ok_1pct": true,
+  "correct_1pct": true,
+  "classification": "OK",
+  "detail": ""
+ },
+ {
+  "name": "box_rim_fillet_then_shell",
+  "category": "fillet radius = half wall",
+  "prompt": "40 x 30 x 20 mm box with its four top rim edges rounded R2, then hollowed with 1.5 mm walls open at the bottom.",
+  "recipe": "evidence/round14/recipes/box_rim_fillet_then_shell.json",
+  "cmd": [
+   "kern",
+   "measure",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/box_rim_fillet_then_shell.json",
+   "--json"
+  ],
+  "exit": 1,
+  "elapsed_s": 0.035,
+  "timeout": false,
+  "heat_c": 75.0,
+  "stdout": "{\"ok\":false,\"error\":{\"op\":\"hollow\",\"code\":\"NOT_IMPLEMENTED\",\"message\":\"'hollow' (shell) cannot be built by this kernel yet: shelling this solid is only built when it is a prism: every side face must be a plane or a cylinder parallel to one axis, with two planar ends. A rounded rim (a fillet round an end) is not such a prism: its blend faces are not parallel to the ends, and offsetting the blend is not derived yet.\"}}",
+  "stderr": "",
+  "slow_over_5s": false,
+  "classification": "CLEAN_REFUSAL",
+  "error": {
+   "op": "hollow",
+   "code": "NOT_IMPLEMENTED",
+   "message": "'hollow' (shell) cannot be built by this kernel yet: shelling this solid is only built when it is a prism: every side face must be a plane or a cylinder parallel to one axis, with two planar ends. A rounded rim (a fillet round an end) is not such a prism: its blend faces are not parallel to the ends, and offsetting the blend is not derived yet."
+  },
+  "detail": "NOT_IMPLEMENTED: 'hollow' (shell) cannot be built by this kernel yet: shelling this solid is only built when it is a prism: every side face must be a plane or a cylinder parallel to one axis, with two planar ends. A rounded rim (a fillet round an end) is not such a prism: its blend faces are not parallel to the ends, and offsetting the blend is not derived yet."
+ },
+ {
+  "name": "tube_rim_fillet_half_wall",
+  "category": "fillet radius = half wall",
+  "prompt": "Tube OD 40 mm, ID 38.4 mm, height 20 mm (0.8 mm wall) with its top outer circular rim filleted R0.4 mm (radius = half the wall).",
+  "recipe": "evidence/round14/recipes/tube_rim_fillet_half_wall.json",
+  "cmd": [
+   "kern",
+   "measure",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/tube_rim_fillet_half_wall.json",
+   "--json"
+  ],
+  "exit": 0,
+  "elapsed_s": 0.077,
+  "timeout": false,
+  "heat_c": 75.0,
+  "stdout": "{\"ok\":true,\"result\":\"rimmed\",\"volume\":1966.1113622658431,\"area\":5101.412670125341,\"center\":[-6.50308452381368e-15,-1.3925885469812273e-14,9.978347619443756],\"inertia\":[443039.29003061,443039.2900306103,755563.8096407668,3.89588374668119e-11,-2.39698838370153e-12,-3.927549492204073e-11],\"bbox\":{\"min\":[-20.0,-20.0,0.0],\"max\":[20.0,20.0,20.0],\"size\":[40.0,40.0,20.0]}}",
+  "stderr": "",
+  "slow_over_5s": false,
+  "volume": 1966.1113622658431,
+  "area": 5101.412670125341,
+  "bbox": {
+   "min": [
+    -20.0,
+    -20.0,
+    0.0
+   ],
+   "max": [
+    20.0,
+    20.0,
+    20.0
+   ],
+   "size": [
+    40.0,
+    40.0,
+    20.0
+   ]
+  },
+  "center": [
+   -6.50308452381368e-15,
+   -1.3925885469812273e-14,
+   9.978347619443756
+  ],
+  "volume_rel": 4.047623544244144e-15,
+  "bbox_size_rel": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_min_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bbox_max_err_frac": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "volume_ok_1pct": true,
+  "bbox_ok_1pct": true,
+  "correct_1pct": true,
+  "classification": "OK",
+  "detail": ""
+ }
+]

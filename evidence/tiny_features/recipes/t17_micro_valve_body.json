@@ -1,0 +1,94 @@
+{
+ "ops": [
+  {
+   "id": "block",
+   "op": "box",
+   "size": [
+    9,
+    7,
+    6
+   ]
+  },
+  {
+   "at": [
+    4.5,
+    0,
+    3
+   ],
+   "base": "block",
+   "diameter": 1.2,
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "id": "main_bore",
+   "op": "hole"
+  },
+  {
+   "base": "main_bore",
+   "diameter": 0.05,
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "face": [
+    4.5,
+    2,
+    6
+   ],
+   "id": "pilot_ports",
+   "op": "hole",
+   "positions": [
+    [
+     4.5,
+     2,
+     6
+    ],
+    [
+     4.5,
+     5,
+     6
+    ]
+   ]
+  },
+  {
+   "base": "pilot_ports",
+   "distance": 0.1,
+   "edges": [
+    {
+     "near": [
+      4.5,
+      0,
+      6
+     ]
+    },
+    {
+     "near": [
+      9,
+      3.5,
+      6
+     ]
+    },
+    {
+     "near": [
+      4.5,
+      7,
+      6
+     ]
+    },
+    {
+     "near": [
+      0,
+      3.5,
+      6
+     ]
+    }
+   ],
+   "id": "edge",
+   "op": "chamfer"
+  }
+ ],
+ "result": "edge"
+}

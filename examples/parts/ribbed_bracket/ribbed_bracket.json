@@ -1,0 +1,147 @@
+{
+ "ops": [
+  {
+   "id": "base",
+   "op": "box",
+   "size": [
+    60,
+    40,
+    8
+   ],
+   "line": 1
+  },
+  {
+   "id": "wall",
+   "op": "box",
+   "size": [
+    8,
+    40,
+    40
+   ],
+   "at": [
+    0,
+    0,
+    8
+   ],
+   "line": 2
+  },
+  {
+   "id": "rib_a",
+   "op": "prism",
+   "vector": [
+    0,
+    6,
+    0
+   ],
+   "polygon": [
+    [
+     4,
+     4,
+     6
+    ],
+    [
+     28,
+     4,
+     6
+    ],
+    [
+     4,
+     4,
+     28
+    ]
+   ],
+   "line": 3
+  },
+  {
+   "id": "rib_b",
+   "op": "prism",
+   "vector": [
+    0,
+    6,
+    0
+   ],
+   "polygon": [
+    [
+     4,
+     30,
+     6
+    ],
+    [
+     28,
+     30,
+     6
+    ],
+    [
+     4,
+     30,
+     28
+    ]
+   ],
+   "line": 4
+  },
+  {
+   "id": "body",
+   "op": "fuse",
+   "base": "base",
+   "tools": [
+    "wall",
+    "rib_a",
+    "rib_b"
+   ],
+   "line": 5
+  },
+  {
+   "id": "hole_a",
+   "op": "cylinder",
+   "radius": 2.5,
+   "height": 12,
+   "at": [
+    20,
+    20,
+    -1
+   ],
+   "line": 6
+  },
+  {
+   "id": "hole_b",
+   "op": "cylinder",
+   "radius": 2.5,
+   "height": 12,
+   "at": [
+    45,
+    20,
+    -1
+   ],
+   "line": 7
+  },
+  {
+   "id": "wall_hole",
+   "op": "cylinder",
+   "radius": 3,
+   "height": 46,
+   "at": [
+    4,
+    -3,
+    40
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "line": 8
+  },
+  {
+   "id": "bracket",
+   "op": "cut",
+   "base": "body",
+   "tools": [
+    "hole_a",
+    "hole_b",
+    "wall_hole"
+   ],
+   "line": 9
+  }
+ ],
+ "result": "bracket"
+}

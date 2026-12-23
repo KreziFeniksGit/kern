@@ -1,0 +1,70 @@
+{
+ "ops": [
+  {
+   "id": "block",
+   "op": "box",
+   "size": [
+    50,
+    40,
+    16
+   ],
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "cham",
+   "op": "chamfer",
+   "base": "block",
+   "distance": 3,
+   "edges": [
+    {
+     "near": [
+      0,
+      0,
+      8.0
+     ]
+    },
+    {
+     "near": [
+      50,
+      0,
+      8.0
+     ]
+    },
+    {
+     "near": [
+      50,
+      40,
+      8.0
+     ]
+    },
+    {
+     "near": [
+      0,
+      40,
+      8.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "part",
+   "op": "shell",
+   "base": "cham",
+   "thickness": 2,
+   "open_faces": [
+    {
+     "near": [
+      25,
+      20,
+      16
+     ]
+    }
+   ]
+  }
+ ],
+ "result": "part"
+}

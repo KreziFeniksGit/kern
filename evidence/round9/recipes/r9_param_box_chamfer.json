@@ -1,0 +1,129 @@
+{
+ "params": {
+  "L": 84,
+  "W": 54,
+  "H": 28,
+  "wall": 2.5
+ },
+ "ops": [
+  {
+   "id": "box",
+   "op": "box",
+   "size": [
+    "L",
+    "W",
+    "H"
+   ],
+   "line": 1
+  },
+  {
+   "id": "hollow",
+   "op": "shell",
+   "base": "box",
+   "thickness": "wall",
+   "open_faces": [
+    {
+     "near": [
+      "L / 2",
+      "W / 2",
+      "H"
+     ]
+    }
+   ],
+   "line": 2
+  },
+  {
+   "id": "top_chamfer",
+   "op": "chamfer",
+   "base": "hollow",
+   "distance": 2,
+   "edges": [
+    {
+     "near": [
+      0,
+      "W / 2",
+      "H"
+     ]
+    },
+    {
+     "near": [
+      "L",
+      "W / 2",
+      "H"
+     ]
+    },
+    {
+     "near": [
+      "L / 2",
+      0,
+      "H"
+     ]
+    },
+    {
+     "near": [
+      "L / 2",
+      "W",
+      "H"
+     ]
+    }
+   ],
+   "line": 3
+  },
+  {
+   "id": "bottom_chamfer",
+   "op": "chamfer",
+   "base": "top_chamfer",
+   "distance": 1.5,
+   "edges": [
+    {
+     "near": [
+      0,
+      "W / 2",
+      0
+     ]
+    },
+    {
+     "near": [
+      "L",
+      "W / 2",
+      0
+     ]
+    },
+    {
+     "near": [
+      "L / 2",
+      0,
+      0
+     ]
+    },
+    {
+     "near": [
+      "L / 2",
+      "W",
+      0
+     ]
+    }
+   ],
+   "line": 4
+  },
+  {
+   "id": "cable_notch",
+   "op": "slot",
+   "base": "bottom_chamfer",
+   "from": [
+    "L / 2 - 8",
+    0,
+    "H / 2"
+   ],
+   "to": [
+    "L / 2 + 8",
+    0,
+    "H / 2"
+   ],
+   "width": 10,
+   "depth": 4,
+   "line": 5
+  }
+ ],
+ "result": "cable_notch"
+}

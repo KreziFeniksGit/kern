@@ -1,0 +1,46 @@
+{
+ "ops": [
+  {
+   "id": "disc",
+   "op": "cylinder",
+   "radius": 24,
+   "height": 16,
+   "line": 1
+  },
+  {
+   "id": "bore",
+   "op": "cylinder",
+   "radius": 5,
+   "height": 20,
+   "at": [
+    0,
+    0,
+    -2
+   ],
+   "line": 2
+  },
+  {
+   "id": "groove",
+   "op": "torus",
+   "radius1": 22,
+   "radius2": 3,
+   "at": [
+    0,
+    0,
+    8
+   ],
+   "line": 3
+  },
+  {
+   "id": "pulley",
+   "op": "cut",
+   "base": "disc",
+   "tools": [
+    "bore",
+    "groove"
+   ],
+   "line": 4
+  }
+ ],
+ "result": "pulley"
+}

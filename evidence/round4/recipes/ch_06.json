@@ -1,0 +1,1 @@
+{"ops":[{"id":"b","op":"cylinder","radius":10,"height":20,"at":[0,0,0],"line":1},{"id":"c","op":"chamfer","base":"b","distance":2.0,"edges":[{"near":[7.0710678118654755,7.0710678118654755,20]}],"line":2}],"result":"c"}

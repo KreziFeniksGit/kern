@@ -1,0 +1,1 @@
+{"ops":[{"id":"a","op":"import","path":"examples/parts/enclosure/enclosure.step","line":1},{"id":"u","op":"slot","base":"a","from":[80,20,15],"to":[80,35,15],"width":6,"depth":3,"line":2}],"result":"u"}

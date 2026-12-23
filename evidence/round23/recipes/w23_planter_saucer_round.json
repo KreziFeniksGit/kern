@@ -1,0 +1,35 @@
+{
+ "ops": [
+  {
+   "id": "outer",
+   "op": "cone",
+   "radius1": 26,
+   "radius2": 30,
+   "height": 8,
+   "line": 1
+  },
+  {
+   "id": "inner",
+   "op": "cone",
+   "radius1": 23,
+   "radius2": 27,
+   "height": 10,
+   "at": [
+    0,
+    0,
+    2
+   ],
+   "line": 2
+  },
+  {
+   "id": "saucer",
+   "op": "cut",
+   "base": "outer",
+   "tools": [
+    "inner"
+   ],
+   "line": 3
+  }
+ ],
+ "result": "saucer"
+}

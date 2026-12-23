@@ -1,0 +1,93 @@
+{
+ "name": "p63_00029",
+ "case": 29,
+ "family": "cone_wall_breakout",
+ "recipe": {
+  "ops": [
+   {
+    "id": "plate",
+    "line": 1,
+    "op": "prism",
+    "polygon": [
+     [
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      -17.320508075688775,
+      9.999999999999998,
+      0.0
+     ],
+     [
+      -29.82050807568877,
+      -11.650635094610971,
+      0.0
+     ],
+     [
+      -12.499999999999998,
+      -21.65063509461097,
+      0.0
+     ]
+    ],
+    "vector": [
+     0.0,
+     0.0,
+     7.5
+    ]
+   },
+   {
+    "id": "hole",
+    "op": "cone",
+    "radius1": 1.5,
+    "radius2": 3.5,
+    "height": 22.0,
+    "at": [
+     -3.6339745962155603,
+     -8.294228634059948,
+     5.0
+    ],
+    "dir": [
+     -0.8660254037844387,
+     0.49999999999999994,
+     0.0
+    ]
+   },
+   {
+    "id": "part",
+    "op": "cut",
+    "base": "plate",
+    "tools": [
+     "hole"
+    ],
+    "line": 3
+   }
+  ],
+  "result": "part"
+ },
+ "expected_volume": null,
+ "occt": "ok",
+ "kern": "step",
+ "kern_seconds": 5.328,
+ "kern_volume": 3351.686856537376,
+ "occt_volume": 3351.2251504419273,
+ "occt_bbox": [
+  -29.82050807568433,
+  -21.650635094610003,
+  0.0,
+  4.32898161761841e-12,
+  10.000000000000002,
+  7.500000000000283
+ ],
+ "occt_solids": 1,
+ "class": "WRONG",
+ "problems": [
+  "volume 3351.68686, expected 3351.22515 (off by 1.4e-04, allowed 1e-06)",
+  "area 1887.4729, expected 1886.99053 (off by 2.6e-04, allowed 1e-06)",
+  "centre of mass is off by 0.000769",
+  "moments of inertia differ by 5.5e-05 (relative): material is in the wrong place",
+  "STEP round trip: kern read exited 1: {\"ok\":false,\"error\":{\"op\":\"\",\"line\":0,\"code\":\"BAD_INPUT\",\"message\":\"the STEP file 'C:\\\\Users\\\\user\\\\AppData\\\\Local\\\\Temp\\\\tmphu96asvb\\\\b63_25\\\\p63_00029\\\\out.step' could not be read: the file does not describe a valid solid: face 6 does not lie on the boundary: the material is not behind it\"}}"
+ ],
+ "seed": 63,
+ "note": "kern wrote a shape that disagrees with OpenCASCADE. A STEP file was written, so a user would print the wrong part; the volume and point checks above say where the material went."
+}

@@ -1,0 +1,68 @@
+{
+ "ops": [
+  {
+   "id": "rail",
+   "line": 1,
+   "op": "box",
+   "size": [
+    100,
+    30,
+    8
+   ]
+  },
+  {
+   "id": "pilot",
+   "line": 2,
+   "op": "cylinder",
+   "radius": 2,
+   "height": 10,
+   "at": [
+    12,
+    15,
+    -1
+   ]
+  },
+  {
+   "id": "pilots",
+   "line": 3,
+   "op": "linear",
+   "base": "rail",
+   "tool": "pilot",
+   "count": 6,
+   "step": [
+    14,
+    0,
+    0
+   ],
+   "mode": "cut"
+  },
+  {
+   "id": "sink",
+   "line": 4,
+   "op": "cone",
+   "radius1": 0,
+   "radius2": 14,
+   "height": 4,
+   "at": [
+    12,
+    15,
+    4
+   ]
+  },
+  {
+   "id": "strip",
+   "line": 5,
+   "op": "linear",
+   "base": "pilots",
+   "tool": "sink",
+   "count": 6,
+   "step": [
+    14,
+    0,
+    0
+   ],
+   "mode": "cut"
+  }
+ ],
+ "result": "strip"
+}

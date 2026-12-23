@@ -1,0 +1,3512 @@
+{
+ "cases": [
+  {
+   "name": "tf_a_000",
+   "family": "a",
+   "description": "through hole r=1.931 tangent to top side",
+   "expected": "through hole r=1.931 tangent to top side"
+  },
+  {
+   "name": "tf_a_001",
+   "family": "a",
+   "description": "through hole r=4.744 tangent to two sides at bl",
+   "expected": "through hole r=4.744 tangent to two sides at bl"
+  },
+  {
+   "name": "tf_a_002",
+   "family": "a",
+   "description": "blind hole r=3.233 depth 4.873 tangent to left side",
+   "expected": "blind hole r=3.233 depth 4.873 tangent to left side"
+  },
+  {
+   "name": "tf_a_003",
+   "family": "a",
+   "description": "horizontal through hole r=2.674 along y tangent to top face",
+   "expected": "horizontal through hole r=2.674 along y tangent to top face"
+  },
+  {
+   "name": "tf_a_004",
+   "family": "a",
+   "description": "horizontal through hole r=1.171 along x tangent to bottom face",
+   "expected": "horizontal through hole r=1.171 along x tangent to bottom face"
+  },
+  {
+   "name": "tf_a_005",
+   "family": "a",
+   "description": "two through holes tangent to sides",
+   "expected": "cyl standards: 3.0510 6.0990 right bottom"
+  },
+  {
+   "name": "tf_a_006",
+   "family": "a",
+   "description": "through slot w=8.716 tangent to left side",
+   "expected": "slot tangent to left side"
+  },
+  {
+   "name": "tf_a_007",
+   "family": "a",
+   "description": "through hole r=4.988 tangent to bottom side",
+   "expected": "through hole r=4.988 tangent to bottom side"
+  },
+  {
+   "name": "tf_a_008",
+   "family": "a",
+   "description": "through hole r=2.205 tangent to two sides at bl",
+   "expected": "through hole r=2.205 tangent to two sides at bl"
+  },
+  {
+   "name": "tf_a_009",
+   "family": "a",
+   "description": "blind hole r=5.156 depth 8.927 tangent to top side",
+   "expected": "blind hole r=5.156 depth 8.927 tangent to top side"
+  },
+  {
+   "name": "tf_a_010",
+   "family": "a",
+   "description": "horizontal through hole r=2.155 along y tangent to top face",
+   "expected": "horizontal through hole r=2.155 along y tangent to top face"
+  },
+  {
+   "name": "tf_a_011",
+   "family": "a",
+   "description": "horizontal through hole r=1.930 along x tangent to bottom face",
+   "expected": "horizontal through hole r=1.930 along x tangent to bottom face"
+  },
+  {
+   "name": "tf_a_012",
+   "family": "a",
+   "description": "two through holes tangent to sides",
+   "expected": "cyl standards: 2.9120 4.2590 left bottom"
+  },
+  {
+   "name": "tf_a_013",
+   "family": "a",
+   "description": "through slot w=4.350 tangent to bottom side",
+   "expected": "slot tangent to bottom side"
+  },
+  {
+   "name": "tf_a_014",
+   "family": "a",
+   "description": "through hole r=3.481 tangent to left side",
+   "expected": "through hole r=3.481 tangent to left side"
+  },
+  {
+   "name": "tf_a_015",
+   "family": "a",
+   "description": "through hole r=5.073 tangent to two sides at tl",
+   "expected": "through hole r=5.073 tangent to two sides at tl"
+  },
+  {
+   "name": "tf_a_016",
+   "family": "a",
+   "description": "blind hole r=6.065 depth 5.466 tangent to right side",
+   "expected": "blind hole r=6.065 depth 5.466 tangent to right side"
+  },
+  {
+   "name": "tf_a_017",
+   "family": "a",
+   "description": "horizontal through hole r=1.696 along y tangent to bottom face",
+   "expected": "horizontal through hole r=1.696 along y tangent to bottom face"
+  },
+  {
+   "name": "tf_a_018",
+   "family": "a",
+   "description": "horizontal through hole r=1.789 along x tangent to bottom face",
+   "expected": "horizontal through hole r=1.789 along x tangent to bottom face"
+  },
+  {
+   "name": "tf_a_019",
+   "family": "a",
+   "description": "two through holes tangent to sides",
+   "expected": "cyl standards: 2.3850 4.4300 left bottom"
+  },
+  {
+   "name": "tf_a_020",
+   "family": "a",
+   "description": "through slot w=6.448 tangent to top side",
+   "expected": "slot tangent to top side"
+  },
+  {
+   "name": "tf_a_021",
+   "family": "a",
+   "description": "through hole r=7.364 tangent to right side",
+   "expected": "through hole r=7.364 tangent to right side"
+  },
+  {
+   "name": "tf_a_022",
+   "family": "a",
+   "description": "through hole r=1.375 tangent to two sides at tl",
+   "expected": "through hole r=1.375 tangent to two sides at tl"
+  },
+  {
+   "name": "tf_a_023",
+   "family": "a",
+   "description": "blind hole r=5.745 depth 1.913 tangent to left side",
+   "expected": "blind hole r=5.745 depth 1.913 tangent to left side"
+  },
+  {
+   "name": "tf_a_024",
+   "family": "a",
+   "description": "horizontal through hole r=2.784 along y tangent to bottom face",
+   "expected": "horizontal through hole r=2.784 along y tangent to bottom face"
+  },
+  {
+   "name": "tf_a_025",
+   "family": "a",
+   "description": "horizontal through hole r=1.130 along x tangent to top face",
+   "expected": "horizontal through hole r=1.130 along x tangent to top face"
+  },
+  {
+   "name": "tf_a_026",
+   "family": "a",
+   "description": "two through holes tangent to sides",
+   "expected": "cyl standards: 6.0270 4.7220 right bottom"
+  },
+  {
+   "name": "tf_a_027",
+   "family": "a",
+   "description": "through slot w=2.124 tangent to right side",
+   "expected": "slot tangent to right side"
+  },
+  {
+   "name": "tf_a_028",
+   "family": "a",
+   "description": "through hole r=1.276 tangent to left side",
+   "expected": "through hole r=1.276 tangent to left side"
+  },
+  {
+   "name": "tf_a_029",
+   "family": "a",
+   "description": "through hole r=6.295 tangent to two sides at tr",
+   "expected": "through hole r=6.295 tangent to two sides at tr"
+  },
+  {
+   "name": "tf_a_030",
+   "family": "a",
+   "description": "blind hole r=1.527 depth 4.207 tangent to top side",
+   "expected": "blind hole r=1.527 depth 4.207 tangent to top side"
+  },
+  {
+   "name": "tf_a_031",
+   "family": "a",
+   "description": "horizontal through hole r=1.765 along y tangent to bottom face",
+   "expected": "horizontal through hole r=1.765 along y tangent to bottom face"
+  },
+  {
+   "name": "tf_a_032",
+   "family": "a",
+   "description": "horizontal through hole r=1.030 along x tangent to top face",
+   "expected": "horizontal through hole r=1.030 along x tangent to top face"
+  },
+  {
+   "name": "tf_a_033",
+   "family": "a",
+   "description": "two through holes tangent to sides",
+   "expected": "cyl standards: 2.7880 1.3770 left top"
+  },
+  {
+   "name": "tf_a_034",
+   "family": "a",
+   "description": "through slot w=10.384 tangent to top side",
+   "expected": "slot tangent to top side"
+  },
+  {
+   "name": "tf_a_035",
+   "family": "a",
+   "description": "through hole r=9.496 tangent to top side",
+   "expected": "through hole r=9.496 tangent to top side"
+  },
+  {
+   "name": "tf_a_036",
+   "family": "a",
+   "description": "through hole r=7.598 tangent to two sides at tl",
+   "expected": "through hole r=7.598 tangent to two sides at tl"
+  },
+  {
+   "name": "tf_a_037",
+   "family": "a",
+   "description": "blind hole r=6.357 depth 10.323 tangent to right side",
+   "expected": "blind hole r=6.357 depth 10.323 tangent to right side"
+  },
+  {
+   "name": "tf_a_038",
+   "family": "a",
+   "description": "horizontal through hole r=3.120 along y tangent to bottom face",
+   "expected": "horizontal through hole r=3.120 along y tangent to bottom face"
+  },
+  {
+   "name": "tf_a_039",
+   "family": "a",
+   "description": "horizontal through hole r=1.831 along x tangent to top face",
+   "expected": "horizontal through hole r=1.831 along x tangent to top face"
+  },
+  {
+   "name": "tf_a_040",
+   "family": "a",
+   "description": "two through holes tangent to sides",
+   "expected": "cyl standards: 4.3670 8.9560 right top"
+  },
+  {
+   "name": "tf_a_041",
+   "family": "a",
+   "description": "through slot w=10.386 tangent to right side",
+   "expected": "slot tangent to right side"
+  },
+  {
+   "name": "tf_a_042",
+   "family": "a",
+   "description": "through hole r=6.226 tangent to left side",
+   "expected": "through hole r=6.226 tangent to left side"
+  },
+  {
+   "name": "tf_a_043",
+   "family": "a",
+   "description": "through hole r=1.909 tangent to two sides at bl",
+   "expected": "through hole r=1.909 tangent to two sides at bl"
+  },
+  {
+   "name": "tf_a_044",
+   "family": "a",
+   "description": "blind hole r=3.990 depth 5.376 tangent to left side",
+   "expected": "blind hole r=3.990 depth 5.376 tangent to left side"
+  },
+  {
+   "name": "tf_a_045",
+   "family": "a",
+   "description": "horizontal through hole r=1.684 along y tangent to top face",
+   "expected": "horizontal through hole r=1.684 along y tangent to top face"
+  },
+  {
+   "name": "tf_a_046",
+   "family": "a",
+   "description": "horizontal through hole r=1.842 along x tangent to bottom face",
+   "expected": "horizontal through hole r=1.842 along x tangent to bottom face"
+  },
+  {
+   "name": "tf_a_047",
+   "family": "a",
+   "description": "two through holes tangent to sides",
+   "expected": "cyl standards: 1.4690 3.4400 left top"
+  },
+  {
+   "name": "tf_a_048",
+   "family": "a",
+   "description": "through slot w=7.094 tangent to left side",
+   "expected": "slot tangent to left side"
+  },
+  {
+   "name": "tf_a_049",
+   "family": "a",
+   "description": "through hole r=2.140 tangent to top side",
+   "expected": "through hole r=2.140 tangent to top side"
+  },
+  {
+   "name": "tf_a_050",
+   "family": "a",
+   "description": "through hole r=4.572 tangent to two sides at tr",
+   "expected": "through hole r=4.572 tangent to two sides at tr"
+  },
+  {
+   "name": "tf_a_051",
+   "family": "a",
+   "description": "blind hole r=4.461 depth 10.606 tangent to right side",
+   "expected": "blind hole r=4.461 depth 10.606 tangent to right side"
+  },
+  {
+   "name": "tf_a_052",
+   "family": "a",
+   "description": "horizontal through hole r=1.072 along y tangent to bottom face",
+   "expected": "horizontal through hole r=1.072 along y tangent to bottom face"
+  },
+  {
+   "name": "tf_a_053",
+   "family": "a",
+   "description": "horizontal through hole r=2.301 along x tangent to bottom face",
+   "expected": "horizontal through hole r=2.301 along x tangent to bottom face"
+  },
+  {
+   "name": "tf_a_054",
+   "family": "a",
+   "description": "two through holes tangent to sides",
+   "expected": "cyl standards: 2.1560 2.2230 left top"
+  },
+  {
+   "name": "tf_a_055",
+   "family": "a",
+   "description": "through slot w=7.202 tangent to left side",
+   "expected": "slot tangent to left side"
+  },
+  {
+   "name": "tf_a_056",
+   "family": "a",
+   "description": "through hole r=4.789 tangent to left side",
+   "expected": "through hole r=4.789 tangent to left side"
+  },
+  {
+   "name": "tf_a_057",
+   "family": "a",
+   "description": "through hole r=3.172 tangent to two sides at tr",
+   "expected": "through hole r=3.172 tangent to two sides at tr"
+  },
+  {
+   "name": "tf_a_058",
+   "family": "a",
+   "description": "blind hole r=5.617 depth 10.277 tangent to left side",
+   "expected": "blind hole r=5.617 depth 10.277 tangent to left side"
+  },
+  {
+   "name": "tf_a_059",
+   "family": "a",
+   "description": "horizontal through hole r=2.576 along y tangent to top face",
+   "expected": "horizontal through hole r=2.576 along y tangent to top face"
+  },
+  {
+   "name": "tf_a_060",
+   "family": "a",
+   "description": "horizontal through hole r=3.304 along x tangent to top face",
+   "expected": "horizontal through hole r=3.304 along x tangent to top face"
+  },
+  {
+   "name": "tf_a_061",
+   "family": "a",
+   "description": "two through holes tangent to sides",
+   "expected": "cyl standards: 8.4400 5.3710 right top"
+  },
+  {
+   "name": "tf_a_062",
+   "family": "a",
+   "description": "through slot w=9.440 tangent to right side",
+   "expected": "slot tangent to right side"
+  },
+  {
+   "name": "tf_a_063",
+   "family": "a",
+   "description": "through hole r=5.344 tangent to top side",
+   "expected": "through hole r=5.344 tangent to top side"
+  },
+  {
+   "name": "tf_a_064",
+   "family": "a",
+   "description": "through hole r=3.423 tangent to two sides at tl",
+   "expected": "through hole r=3.423 tangent to two sides at tl"
+  },
+  {
+   "name": "tf_a_065",
+   "family": "a",
+   "description": "blind hole r=2.963 depth 3.626 tangent to left side",
+   "expected": "blind hole r=2.963 depth 3.626 tangent to left side"
+  },
+  {
+   "name": "tf_a_066",
+   "family": "a",
+   "description": "horizontal through hole r=3.438 along y tangent to top face",
+   "expected": "horizontal through hole r=3.438 along y tangent to top face"
+  },
+  {
+   "name": "tf_a_067",
+   "family": "a",
+   "description": "horizontal through hole r=2.765 along x tangent to bottom face",
+   "expected": "horizontal through hole r=2.765 along x tangent to bottom face"
+  },
+  {
+   "name": "tf_a_068",
+   "family": "a",
+   "description": "two through holes tangent to sides",
+   "expected": "cyl standards: 1.6400 3.3510 right bottom"
+  },
+  {
+   "name": "tf_a_069",
+   "family": "a",
+   "description": "through slot w=6.940 tangent to right side",
+   "expected": "slot tangent to right side"
+  },
+  {
+   "name": "tf_a_070",
+   "family": "a",
+   "description": "through hole r=10.255 tangent to right side",
+   "expected": "through hole r=10.255 tangent to right side"
+  },
+  {
+   "name": "tf_a_071",
+   "family": "a",
+   "description": "through hole r=6.873 tangent to two sides at tr",
+   "expected": "through hole r=6.873 tangent to two sides at tr"
+  },
+  {
+   "name": "tf_a_072",
+   "family": "a",
+   "description": "blind hole r=4.834 depth 5.671 tangent to right side",
+   "expected": "blind hole r=4.834 depth 5.671 tangent to right side"
+  },
+  {
+   "name": "tf_a_073",
+   "family": "a",
+   "description": "horizontal through hole r=2.721 along y tangent to top face",
+   "expected": "horizontal through hole r=2.721 along y tangent to top face"
+  },
+  {
+   "name": "tf_a_074",
+   "family": "a",
+   "description": "horizontal through hole r=2.531 along x tangent to bottom face",
+   "expected": "horizontal through hole r=2.531 along x tangent to bottom face"
+  },
+  {
+   "name": "tf_a_075",
+   "family": "a",
+   "description": "two through holes tangent to sides",
+   "expected": "cyl standards: 2.0350 1.3410 right bottom"
+  },
+  {
+   "name": "tf_a_076",
+   "family": "a",
+   "description": "through slot w=6.798 tangent to left side",
+   "expected": "slot tangent to left side"
+  },
+  {
+   "name": "tf_a_077",
+   "family": "a",
+   "description": "through hole r=3.013 tangent to top side",
+   "expected": "through hole r=3.013 tangent to top side"
+  },
+  {
+   "name": "tf_a_078",
+   "family": "a",
+   "description": "through hole r=5.067 tangent to two sides at bl",
+   "expected": "through hole r=5.067 tangent to two sides at bl"
+  },
+  {
+   "name": "tf_a_079",
+   "family": "a",
+   "description": "blind hole r=8.280 depth 2.148 tangent to left side",
+   "expected": "blind hole r=8.280 depth 2.148 tangent to left side"
+  },
+  {
+   "name": "tf_a_080",
+   "family": "a",
+   "description": "horizontal through hole r=1.966 along y tangent to bottom face",
+   "expected": "horizontal through hole r=1.966 along y tangent to bottom face"
+  },
+  {
+   "name": "tf_a_081",
+   "family": "a",
+   "description": "horizontal through hole r=1.507 along x tangent to top face",
+   "expected": "horizontal through hole r=1.507 along x tangent to top face"
+  },
+  {
+   "name": "tf_a_082",
+   "family": "a",
+   "description": "two through holes tangent to sides",
+   "expected": "cyl standards: 4.7830 1.8270 left bottom"
+  },
+  {
+   "name": "tf_a_083",
+   "family": "a",
+   "description": "through slot w=4.276 tangent to bottom side",
+   "expected": "slot tangent to bottom side"
+  },
+  {
+   "name": "tf_a_084",
+   "family": "a",
+   "description": "through hole r=3.120 tangent to top side",
+   "expected": "through hole r=3.120 tangent to top side"
+  },
+  {
+   "name": "tf_a_085",
+   "family": "a",
+   "description": "through hole r=8.714 tangent to two sides at bl",
+   "expected": "through hole r=8.714 tangent to two sides at bl"
+  },
+  {
+   "name": "tf_a_086",
+   "family": "a",
+   "description": "blind hole r=7.691 depth 2.844 tangent to bottom side",
+   "expected": "blind hole r=7.691 depth 2.844 tangent to bottom side"
+  },
+  {
+   "name": "tf_a_087",
+   "family": "a",
+   "description": "horizontal through hole r=2.507 along y tangent to top face",
+   "expected": "horizontal through hole r=2.507 along y tangent to top face"
+  },
+  {
+   "name": "tf_a_088",
+   "family": "a",
+   "description": "horizontal through hole r=1.664 along x tangent to bottom face",
+   "expected": "horizontal through hole r=1.664 along x tangent to bottom face"
+  },
+  {
+   "name": "tf_a_089",
+   "family": "a",
+   "description": "two through holes tangent to sides",
+   "expected": "cyl standards: 1.5330 1.8470 left bottom"
+  },
+  {
+   "name": "tf_b_000",
+   "family": "b",
+   "description": "chain of 6 tangent vertical holes (one cut)",
+   "expected": "tangent chain touching",
+   "meta": {
+    "n": 6,
+    "radii": [
+     2.167,
+     1.631,
+     4.023,
+     3.742,
+     4.088,
+     2.777
+    ],
+    "theta": 1.5707963267948966,
+    "margin": 3.7444180922552794,
+    "sequential": false
+   }
+  },
+  {
+   "name": "tf_b_001",
+   "family": "b",
+   "description": "chain of 4 tangent vertical holes (sequential)",
+   "expected": "tangent chain touching",
+   "meta": {
+    "n": 4,
+    "radii": [
+     3.965,
+     2.773,
+     2.212,
+     2.637
+    ],
+    "theta": 0.0,
+    "margin": 0.0,
+    "sequential": true
+   }
+  },
+  {
+   "name": "tf_b_002",
+   "family": "b",
+   "description": "chain of 4 boxes touching along faces",
+   "expected": "touching box cut chain"
+  },
+  {
+   "name": "tf_b_003",
+   "family": "b",
+   "description": "chain of 5 slots with touching end caps",
+   "expected": "tangent capsule chain"
+  },
+  {
+   "name": "tf_b_004",
+   "family": "b",
+   "description": "mixed chain of 5 touching cylinders and slots",
+   "expected": "mixed tangent cut chain"
+  },
+  {
+   "name": "tf_b_005",
+   "family": "b",
+   "description": "chain of 3 tangent vertical holes in a row",
+   "expected": "tangent row chain"
+  },
+  {
+   "name": "tf_b_006",
+   "family": "b",
+   "description": "chain of 5 tangent vertical holes (one cut)",
+   "expected": "tangent chain touching",
+   "meta": {
+    "n": 5,
+    "radii": [
+     4.007,
+     3.711,
+     4.1,
+     3.138,
+     3.045
+    ],
+    "theta": 0.7853981633974483,
+    "margin": 3.6849918769924126,
+    "sequential": false
+   }
+  },
+  {
+   "name": "tf_b_007",
+   "family": "b",
+   "description": "chain of 3 tangent vertical holes (sequential)",
+   "expected": "tangent chain touching",
+   "meta": {
+    "n": 3,
+    "radii": [
+     2.66,
+     3.537,
+     1.902
+    ],
+    "theta": 1.5707963267948966,
+    "margin": 5.294241131781383,
+    "sequential": true
+   }
+  },
+  {
+   "name": "tf_b_008",
+   "family": "b",
+   "description": "chain of 3 boxes touching along full faces",
+   "expected": "touching box cut chain"
+  },
+  {
+   "name": "tf_b_009",
+   "family": "b",
+   "description": "chain of 3 slots with touching end caps",
+   "expected": "tangent capsule chain"
+  },
+  {
+   "name": "tf_b_010",
+   "family": "b",
+   "description": "mixed chain of 3 touching cylinders and slots",
+   "expected": "mixed tangent cut chain"
+  },
+  {
+   "name": "tf_b_011",
+   "family": "b",
+   "description": "chain of 5 tangent vertical holes in a row",
+   "expected": "tangent row chain"
+  },
+  {
+   "name": "tf_b_012",
+   "family": "b",
+   "description": "chain of 6 tangent vertical holes (one cut)",
+   "expected": "tangent chain touching",
+   "meta": {
+    "n": 6,
+    "radii": [
+     1.491,
+     1.413,
+     1.862,
+     4.185,
+     3.652,
+     1.345
+    ],
+    "theta": 0.7853981633974483,
+    "margin": 2.39555305451552,
+    "sequential": false
+   }
+  },
+  {
+   "name": "tf_b_013",
+   "family": "b",
+   "description": "chain of 3 tangent vertical holes (sequential)",
+   "expected": "tangent chain touching",
+   "meta": {
+    "n": 3,
+    "radii": [
+     4.149,
+     4.066,
+     3.445
+    ],
+    "theta": 2.2,
+    "margin": 3.0822338604595148,
+    "sequential": true
+   }
+  },
+  {
+   "name": "tf_b_014",
+   "family": "b",
+   "description": "chain of 3 boxes touching along full faces",
+   "expected": "touching box cut chain"
+  },
+  {
+   "name": "tf_b_015",
+   "family": "b",
+   "description": "chain of 4 slots with touching end caps",
+   "expected": "tangent capsule chain"
+  },
+  {
+   "name": "tf_b_016",
+   "family": "b",
+   "description": "mixed chain of 4 touching cylinders and slots",
+   "expected": "mixed tangent cut chain"
+  },
+  {
+   "name": "tf_b_017",
+   "family": "b",
+   "description": "chain of 4 tangent vertical holes in a row",
+   "expected": "tangent row chain"
+  },
+  {
+   "name": "tf_b_018",
+   "family": "b",
+   "description": "chain of 6 tangent vertical holes (one cut)",
+   "expected": "tangent chain touching",
+   "meta": {
+    "n": 6,
+    "radii": [
+     3.817,
+     3.773,
+     2.849,
+     2.886,
+     2.008,
+     3.803
+    ],
+    "theta": 0.35,
+    "margin": 0.0,
+    "sequential": false
+   }
+  },
+  {
+   "name": "tf_b_019",
+   "family": "b",
+   "description": "chain of 6 tangent vertical holes (sequential)",
+   "expected": "tangent chain touching",
+   "meta": {
+    "n": 6,
+    "radii": [
+     2.845,
+     1.648,
+     3.431,
+     2.316,
+     3.068,
+     3.373
+    ],
+    "theta": 0.0,
+    "margin": 0.0,
+    "sequential": true
+   }
+  },
+  {
+   "name": "tf_b_020",
+   "family": "b",
+   "description": "chain of 5 boxes touching along faces",
+   "expected": "touching box cut chain"
+  },
+  {
+   "name": "tf_b_021",
+   "family": "b",
+   "description": "chain of 5 slots with touching end caps",
+   "expected": "tangent capsule chain"
+  },
+  {
+   "name": "tf_b_022",
+   "family": "b",
+   "description": "mixed chain of 3 touching cylinders and slots",
+   "expected": "mixed tangent cut chain"
+  },
+  {
+   "name": "tf_b_023",
+   "family": "b",
+   "description": "chain of 3 tangent vertical holes in a row",
+   "expected": "tangent row chain"
+  },
+  {
+   "name": "tf_b_024",
+   "family": "b",
+   "description": "chain of 5 tangent vertical holes (one cut)",
+   "expected": "tangent chain touching",
+   "meta": {
+    "n": 5,
+    "radii": [
+     1.695,
+     3.51,
+     2.852,
+     3.903,
+     3.417
+    ],
+    "theta": 1.1,
+    "margin": 5.411539704751336,
+    "sequential": false
+   }
+  },
+  {
+   "name": "tf_b_025",
+   "family": "b",
+   "description": "chain of 6 tangent vertical holes (sequential)",
+   "expected": "tangent chain touching",
+   "meta": {
+    "n": 6,
+    "radii": [
+     3.872,
+     3.541,
+     1.287,
+     2.53,
+     1.859,
+     2.566
+    ],
+    "theta": 2.2,
+    "margin": 5.444869511405701,
+    "sequential": true
+   }
+  },
+  {
+   "name": "tf_b_026",
+   "family": "b",
+   "description": "chain of 6 boxes touching along faces",
+   "expected": "touching box cut chain"
+  },
+  {
+   "name": "tf_b_027",
+   "family": "b",
+   "description": "chain of 3 slots with touching end caps",
+   "expected": "tangent capsule chain"
+  },
+  {
+   "name": "tf_b_028",
+   "family": "b",
+   "description": "mixed chain of 5 touching cylinders and slots",
+   "expected": "mixed tangent cut chain"
+  },
+  {
+   "name": "tf_b_029",
+   "family": "b",
+   "description": "chain of 5 tangent vertical holes in a row",
+   "expected": "tangent row chain"
+  },
+  {
+   "name": "tf_b_030",
+   "family": "b",
+   "description": "chain of 5 tangent vertical holes (one cut)",
+   "expected": "tangent chain touching",
+   "meta": {
+    "n": 5,
+    "radii": [
+     3.187,
+     2.768,
+     2.389,
+     1.293,
+     3.767
+    ],
+    "theta": 1.1,
+    "margin": 0.0,
+    "sequential": false
+   }
+  },
+  {
+   "name": "tf_b_031",
+   "family": "b",
+   "description": "chain of 6 tangent vertical holes (sequential)",
+   "expected": "tangent chain touching",
+   "meta": {
+    "n": 6,
+    "radii": [
+     1.972,
+     2.327,
+     3.378,
+     1.504,
+     1.983,
+     3.832
+    ],
+    "theta": -0.6,
+    "margin": 0.0,
+    "sequential": true
+   }
+  },
+  {
+   "name": "tf_b_032",
+   "family": "b",
+   "description": "chain of 6 boxes touching along faces",
+   "expected": "touching box cut chain"
+  },
+  {
+   "name": "tf_b_033",
+   "family": "b",
+   "description": "chain of 4 slots with touching end caps",
+   "expected": "tangent capsule chain"
+  },
+  {
+   "name": "tf_b_034",
+   "family": "b",
+   "description": "mixed chain of 3 touching cylinders and slots",
+   "expected": "mixed tangent cut chain"
+  },
+  {
+   "name": "tf_b_035",
+   "family": "b",
+   "description": "chain of 4 tangent vertical holes in a row",
+   "expected": "tangent row chain"
+  },
+  {
+   "name": "tf_b_036",
+   "family": "b",
+   "description": "chain of 4 tangent vertical holes (one cut)",
+   "expected": "tangent chain touching",
+   "meta": {
+    "n": 4,
+    "radii": [
+     1.69,
+     2.734,
+     3.095,
+     1.219
+    ],
+    "theta": 0.35,
+    "margin": 0.0,
+    "sequential": false
+   }
+  },
+  {
+   "name": "tf_b_037",
+   "family": "b",
+   "description": "chain of 5 tangent vertical holes (sequential)",
+   "expected": "tangent chain touching",
+   "meta": {
+    "n": 5,
+    "radii": [
+     2.676,
+     3.638,
+     2.758,
+     1.733,
+     1.583
+    ],
+    "theta": 0.0,
+    "margin": 4.342053888962408,
+    "sequential": true
+   }
+  },
+  {
+   "name": "tf_b_038",
+   "family": "b",
+   "description": "chain of 4 boxes touching along faces",
+   "expected": "touching box cut chain"
+  },
+  {
+   "name": "tf_b_039",
+   "family": "b",
+   "description": "chain of 3 slots with touching end caps",
+   "expected": "tangent capsule chain"
+  },
+  {
+   "name": "tf_b_040",
+   "family": "b",
+   "description": "mixed chain of 4 touching cylinders and slots",
+   "expected": "mixed tangent cut chain"
+  },
+  {
+   "name": "tf_b_041",
+   "family": "b",
+   "description": "chain of 5 tangent vertical holes in a row",
+   "expected": "tangent row chain"
+  },
+  {
+   "name": "tf_b_042",
+   "family": "b",
+   "description": "chain of 5 tangent vertical holes (one cut)",
+   "expected": "tangent chain touching",
+   "meta": {
+    "n": 5,
+    "radii": [
+     2.627,
+     1.529,
+     2.665,
+     2.18,
+     2.987
+    ],
+    "theta": -0.6,
+    "margin": 3.9114878618439812,
+    "sequential": false
+   }
+  },
+  {
+   "name": "tf_b_043",
+   "family": "b",
+   "description": "chain of 4 tangent vertical holes (sequential)",
+   "expected": "tangent chain touching",
+   "meta": {
+    "n": 4,
+    "radii": [
+     3.953,
+     2.93,
+     3.701,
+     3.155
+    ],
+    "theta": 2.2,
+    "margin": 0.0,
+    "sequential": true
+   }
+  },
+  {
+   "name": "tf_b_044",
+   "family": "b",
+   "description": "chain of 5 boxes touching along full faces",
+   "expected": "touching box cut chain"
+  },
+  {
+   "name": "tf_b_045",
+   "family": "b",
+   "description": "chain of 3 slots with touching end caps",
+   "expected": "tangent capsule chain"
+  },
+  {
+   "name": "tf_b_046",
+   "family": "b",
+   "description": "mixed chain of 3 touching cylinders and slots",
+   "expected": "mixed tangent cut chain"
+  },
+  {
+   "name": "tf_b_047",
+   "family": "b",
+   "description": "chain of 5 tangent vertical holes in a row",
+   "expected": "tangent row chain"
+  },
+  {
+   "name": "tf_b_048",
+   "family": "b",
+   "description": "chain of 6 tangent vertical holes (one cut)",
+   "expected": "tangent chain touching",
+   "meta": {
+    "n": 6,
+    "radii": [
+     3.808,
+     3.269,
+     1.861,
+     2.923,
+     1.306,
+     4.121
+    ],
+    "theta": 0.0,
+    "margin": 2.2818995418368693,
+    "sequential": false
+   }
+  },
+  {
+   "name": "tf_b_049",
+   "family": "b",
+   "description": "chain of 6 tangent vertical holes (sequential)",
+   "expected": "tangent chain touching",
+   "meta": {
+    "n": 6,
+    "radii": [
+     3.279,
+     1.358,
+     3.819,
+     1.933,
+     3.268,
+     2.79
+    ],
+    "theta": 0.7853981633974483,
+    "margin": 0.0,
+    "sequential": true
+   }
+  },
+  {
+   "name": "tf_b_050",
+   "family": "b",
+   "description": "chain of 3 boxes touching along faces",
+   "expected": "touching box cut chain"
+  },
+  {
+   "name": "tf_b_051",
+   "family": "b",
+   "description": "chain of 5 slots with touching end caps",
+   "expected": "tangent capsule chain"
+  },
+  {
+   "name": "tf_b_052",
+   "family": "b",
+   "description": "mixed chain of 4 touching cylinders and slots",
+   "expected": "mixed tangent cut chain"
+  },
+  {
+   "name": "tf_b_053",
+   "family": "b",
+   "description": "chain of 3 tangent vertical holes in a row",
+   "expected": "tangent row chain"
+  },
+  {
+   "name": "tf_b_054",
+   "family": "b",
+   "description": "chain of 6 tangent vertical holes (one cut)",
+   "expected": "tangent chain touching",
+   "meta": {
+    "n": 6,
+    "radii": [
+     2.702,
+     3.255,
+     3.728,
+     3.214,
+     1.283,
+     2.858
+    ],
+    "theta": 2.2,
+    "margin": 2.1903704419251304,
+    "sequential": false
+   }
+  },
+  {
+   "name": "tf_b_055",
+   "family": "b",
+   "description": "chain of 5 tangent vertical holes (sequential)",
+   "expected": "tangent chain touching",
+   "meta": {
+    "n": 5,
+    "radii": [
+     3.716,
+     3.351,
+     4.08,
+     1.445,
+     3.413
+    ],
+    "theta": 0.35,
+    "margin": 0.0,
+    "sequential": true
+   }
+  },
+  {
+   "name": "tf_b_056",
+   "family": "b",
+   "description": "chain of 3 boxes touching along full faces",
+   "expected": "touching box cut chain"
+  },
+  {
+   "name": "tf_b_057",
+   "family": "b",
+   "description": "chain of 4 slots with touching end caps",
+   "expected": "tangent capsule chain"
+  },
+  {
+   "name": "tf_b_058",
+   "family": "b",
+   "description": "mixed chain of 4 touching cylinders and slots",
+   "expected": "mixed tangent cut chain"
+  },
+  {
+   "name": "tf_b_059",
+   "family": "b",
+   "description": "chain of 3 tangent vertical holes in a row",
+   "expected": "tangent row chain"
+  },
+  {
+   "name": "tf_b_060",
+   "family": "b",
+   "description": "chain of 5 tangent vertical holes (one cut)",
+   "expected": "tangent chain touching",
+   "meta": {
+    "n": 5,
+    "radii": [
+     4.044,
+     2.603,
+     1.722,
+     2.086,
+     2.212
+    ],
+    "theta": 0.0,
+    "margin": 2.936124851519234,
+    "sequential": false
+   }
+  },
+  {
+   "name": "tf_b_061",
+   "family": "b",
+   "description": "chain of 5 tangent vertical holes (sequential)",
+   "expected": "tangent chain touching",
+   "meta": {
+    "n": 5,
+    "radii": [
+     1.597,
+     1.944,
+     2.556,
+     1.755,
+     3.163
+    ],
+    "theta": 1.5707963267948966,
+    "margin": 4.26413997034197,
+    "sequential": true
+   }
+  },
+  {
+   "name": "tf_b_062",
+   "family": "b",
+   "description": "chain of 6 boxes touching along full faces",
+   "expected": "touching box cut chain"
+  },
+  {
+   "name": "tf_b_063",
+   "family": "b",
+   "description": "chain of 5 slots with touching end caps",
+   "expected": "tangent capsule chain"
+  },
+  {
+   "name": "tf_b_064",
+   "family": "b",
+   "description": "mixed chain of 4 touching cylinders and slots",
+   "expected": "mixed tangent cut chain"
+  },
+  {
+   "name": "tf_b_065",
+   "family": "b",
+   "description": "chain of 4 tangent vertical holes in a row",
+   "expected": "tangent row chain"
+  },
+  {
+   "name": "tf_b_066",
+   "family": "b",
+   "description": "chain of 6 tangent vertical holes (one cut)",
+   "expected": "tangent chain touching",
+   "meta": {
+    "n": 6,
+    "radii": [
+     4.01,
+     3.183,
+     3.372,
+     3.507,
+     1.754,
+     1.24
+    ],
+    "theta": 2.2,
+    "margin": 0.0,
+    "sequential": false
+   }
+  },
+  {
+   "name": "tf_b_067",
+   "family": "b",
+   "description": "chain of 5 tangent vertical holes (sequential)",
+   "expected": "tangent chain touching",
+   "meta": {
+    "n": 5,
+    "radii": [
+     2.898,
+     3.577,
+     2.068,
+     1.441,
+     2.152
+    ],
+    "theta": -0.6,
+    "margin": 0.0,
+    "sequential": true
+   }
+  },
+  {
+   "name": "tf_b_068",
+   "family": "b",
+   "description": "chain of 5 boxes touching along full faces",
+   "expected": "touching box cut chain"
+  },
+  {
+   "name": "tf_b_069",
+   "family": "b",
+   "description": "chain of 4 slots with touching end caps",
+   "expected": "tangent capsule chain"
+  },
+  {
+   "name": "tf_b_070",
+   "family": "b",
+   "description": "mixed chain of 3 touching cylinders and slots",
+   "expected": "mixed tangent cut chain"
+  },
+  {
+   "name": "tf_b_071",
+   "family": "b",
+   "description": "chain of 3 tangent vertical holes in a row",
+   "expected": "tangent row chain"
+  },
+  {
+   "name": "tf_b_072",
+   "family": "b",
+   "description": "chain of 5 tangent vertical holes (one cut)",
+   "expected": "tangent chain touching",
+   "meta": {
+    "n": 5,
+    "radii": [
+     2.47,
+     2.381,
+     2.055,
+     3.03,
+     3.219
+    ],
+    "theta": 0.7853981633974483,
+    "margin": 2.4391600726927227,
+    "sequential": false
+   }
+  },
+  {
+   "name": "tf_b_073",
+   "family": "b",
+   "description": "chain of 3 tangent vertical holes (sequential)",
+   "expected": "tangent chain touching",
+   "meta": {
+    "n": 3,
+    "radii": [
+     2.868,
+     1.465,
+     3.945
+    ],
+    "theta": -0.6,
+    "margin": 0.0,
+    "sequential": true
+   }
+  },
+  {
+   "name": "tf_b_074",
+   "family": "b",
+   "description": "chain of 6 boxes touching along faces",
+   "expected": "touching box cut chain"
+  },
+  {
+   "name": "tf_b_075",
+   "family": "b",
+   "description": "chain of 4 slots with touching end caps",
+   "expected": "tangent capsule chain"
+  },
+  {
+   "name": "tf_b_076",
+   "family": "b",
+   "description": "mixed chain of 5 touching cylinders and slots",
+   "expected": "mixed tangent cut chain"
+  },
+  {
+   "name": "tf_b_077",
+   "family": "b",
+   "description": "chain of 5 tangent vertical holes in a row",
+   "expected": "tangent row chain"
+  },
+  {
+   "name": "tf_b_078",
+   "family": "b",
+   "description": "chain of 3 tangent vertical holes (one cut)",
+   "expected": "tangent chain touching",
+   "meta": {
+    "n": 3,
+    "radii": [
+     1.221,
+     1.888,
+     1.938
+    ],
+    "theta": 1.1,
+    "margin": 2.517705453645615,
+    "sequential": false
+   }
+  },
+  {
+   "name": "tf_b_079",
+   "family": "b",
+   "description": "chain of 6 tangent vertical holes (sequential)",
+   "expected": "tangent chain touching",
+   "meta": {
+    "n": 6,
+    "radii": [
+     1.846,
+     3.137,
+     2.901,
+     1.832,
+     2.564,
+     3.543
+    ],
+    "theta": 2.2,
+    "margin": 5.173079769261696,
+    "sequential": true
+   }
+  },
+  {
+   "name": "tf_b_080",
+   "family": "b",
+   "description": "chain of 4 boxes touching along full faces",
+   "expected": "touching box cut chain"
+  },
+  {
+   "name": "tf_b_081",
+   "family": "b",
+   "description": "chain of 3 slots with touching end caps",
+   "expected": "tangent capsule chain"
+  },
+  {
+   "name": "tf_b_082",
+   "family": "b",
+   "description": "mixed chain of 5 touching cylinders and slots",
+   "expected": "mixed tangent cut chain"
+  },
+  {
+   "name": "tf_b_083",
+   "family": "b",
+   "description": "chain of 4 tangent vertical holes in a row",
+   "expected": "tangent row chain"
+  },
+  {
+   "name": "tf_b_084",
+   "family": "b",
+   "description": "chain of 4 tangent vertical holes (one cut)",
+   "expected": "tangent chain touching",
+   "meta": {
+    "n": 4,
+    "radii": [
+     4.107,
+     2.917,
+     2.519,
+     4.152
+    ],
+    "theta": 1.1,
+    "margin": 0.0,
+    "sequential": false
+   }
+  },
+  {
+   "name": "tf_b_085",
+   "family": "b",
+   "description": "chain of 5 tangent vertical holes (sequential)",
+   "expected": "tangent chain touching",
+   "meta": {
+    "n": 5,
+    "radii": [
+     4.089,
+     3.958,
+     3.032,
+     4.11,
+     4.165
+    ],
+    "theta": -0.6,
+    "margin": 0.0,
+    "sequential": true
+   }
+  },
+  {
+   "name": "tf_b_086",
+   "family": "b",
+   "description": "chain of 3 boxes touching along faces",
+   "expected": "touching box cut chain"
+  },
+  {
+   "name": "tf_b_087",
+   "family": "b",
+   "description": "chain of 4 slots with touching end caps",
+   "expected": "tangent capsule chain"
+  },
+  {
+   "name": "tf_b_088",
+   "family": "b",
+   "description": "mixed chain of 5 touching cylinders and slots",
+   "expected": "mixed tangent cut chain"
+  },
+  {
+   "name": "tf_b_089",
+   "family": "b",
+   "description": "chain of 4 tangent vertical holes in a row",
+   "expected": "tangent row chain"
+  },
+  {
+   "name": "tf_c_000",
+   "family": "c",
+   "description": "hole near left side (gap 1.0e-04): x = r +1.0e-04",
+   "expected": {
+    "kind": "near_side",
+    "offset": 0.0001,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_001",
+   "family": "c",
+   "description": "hole near right side (gap 1.0e-04)",
+   "expected": {
+    "kind": "near_side",
+    "offset": 0.0001,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_002",
+   "family": "c",
+   "description": "hole near bottom-left corner (gap 1.0e-04)",
+   "expected": {
+    "kind": "near_corner",
+    "offset": 0.0001,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_003",
+   "family": "c",
+   "description": "hole near corner with mixed offset 1.0e-04",
+   "expected": {
+    "kind": "near_corner_mixed",
+    "offset": 0.0001
+   }
+  },
+  {
+   "name": "tf_c_004",
+   "family": "c",
+   "description": "horizontal hole near top face (gap 1.0e-04)",
+   "expected": {
+    "kind": "near_top",
+    "offset": 0.0001,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_005",
+   "family": "c",
+   "description": "horizontal hole near bottom face (gap 1.0e-04)",
+   "expected": {
+    "kind": "near_bottom",
+    "offset": 0.0001,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_006",
+   "family": "c",
+   "description": "pair of vertical holes near-tangent (gap 1.0e-04)",
+   "expected": {
+    "kind": "near_pair",
+    "offset": 0.0001,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_007",
+   "family": "c",
+   "description": "diagonal pair near-tangent (gap 1.0e-04)",
+   "expected": {
+    "kind": "near_pair_diag",
+    "offset": 0.0001,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_008",
+   "family": "c",
+   "description": "slot near bottom side (gap 1.0e-04)",
+   "expected": {
+    "kind": "near_slot",
+    "offset": 0.0001,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_009",
+   "family": "c",
+   "description": "slot near left side (gap 1.0e-04)",
+   "expected": {
+    "kind": "near_slot",
+    "offset": 0.0001,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_010",
+   "family": "c",
+   "description": "hole near left side (gap 3.0e-05): x = r +3.0e-05",
+   "expected": {
+    "kind": "near_side",
+    "offset": 3e-05,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_011",
+   "family": "c",
+   "description": "hole near right side (gap 3.0e-05)",
+   "expected": {
+    "kind": "near_side",
+    "offset": 3e-05,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_012",
+   "family": "c",
+   "description": "hole near bottom-left corner (gap 3.0e-05)",
+   "expected": {
+    "kind": "near_corner",
+    "offset": 3e-05,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_013",
+   "family": "c",
+   "description": "hole near corner with mixed offset 3.0e-05",
+   "expected": {
+    "kind": "near_corner_mixed",
+    "offset": 3e-05
+   }
+  },
+  {
+   "name": "tf_c_014",
+   "family": "c",
+   "description": "horizontal hole near top face (gap 3.0e-05)",
+   "expected": {
+    "kind": "near_top",
+    "offset": 3e-05,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_015",
+   "family": "c",
+   "description": "horizontal hole near bottom face (gap 3.0e-05)",
+   "expected": {
+    "kind": "near_bottom",
+    "offset": 3e-05,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_016",
+   "family": "c",
+   "description": "pair of vertical holes near-tangent (gap 3.0e-05)",
+   "expected": {
+    "kind": "near_pair",
+    "offset": 3e-05,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_017",
+   "family": "c",
+   "description": "diagonal pair near-tangent (gap 3.0e-05)",
+   "expected": {
+    "kind": "near_pair_diag",
+    "offset": 3e-05,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_018",
+   "family": "c",
+   "description": "slot near bottom side (gap 3.0e-05)",
+   "expected": {
+    "kind": "near_slot",
+    "offset": 3e-05,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_019",
+   "family": "c",
+   "description": "slot near left side (gap 3.0e-05)",
+   "expected": {
+    "kind": "near_slot",
+    "offset": 3e-05,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_020",
+   "family": "c",
+   "description": "hole near left side (gap 1.0e-05): x = r +1.0e-05",
+   "expected": {
+    "kind": "near_side",
+    "offset": 1e-05,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_021",
+   "family": "c",
+   "description": "hole near right side (gap 1.0e-05)",
+   "expected": {
+    "kind": "near_side",
+    "offset": 1e-05,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_022",
+   "family": "c",
+   "description": "hole near bottom-left corner (gap 1.0e-05)",
+   "expected": {
+    "kind": "near_corner",
+    "offset": 1e-05,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_023",
+   "family": "c",
+   "description": "hole near corner with mixed offset 1.0e-05",
+   "expected": {
+    "kind": "near_corner_mixed",
+    "offset": 1e-05
+   }
+  },
+  {
+   "name": "tf_c_024",
+   "family": "c",
+   "description": "horizontal hole near top face (gap 1.0e-05)",
+   "expected": {
+    "kind": "near_top",
+    "offset": 1e-05,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_025",
+   "family": "c",
+   "description": "horizontal hole near bottom face (gap 1.0e-05)",
+   "expected": {
+    "kind": "near_bottom",
+    "offset": 1e-05,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_026",
+   "family": "c",
+   "description": "pair of vertical holes near-tangent (gap 1.0e-05)",
+   "expected": {
+    "kind": "near_pair",
+    "offset": 1e-05,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_027",
+   "family": "c",
+   "description": "diagonal pair near-tangent (gap 1.0e-05)",
+   "expected": {
+    "kind": "near_pair_diag",
+    "offset": 1e-05,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_028",
+   "family": "c",
+   "description": "slot near bottom side (gap 1.0e-05)",
+   "expected": {
+    "kind": "near_slot",
+    "offset": 1e-05,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_029",
+   "family": "c",
+   "description": "slot near left side (gap 1.0e-05)",
+   "expected": {
+    "kind": "near_slot",
+    "offset": 1e-05,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_030",
+   "family": "c",
+   "description": "hole near left side (gap 3.0e-06): x = r +3.0e-06",
+   "expected": {
+    "kind": "near_side",
+    "offset": 3e-06,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_031",
+   "family": "c",
+   "description": "hole near right side (gap 3.0e-06)",
+   "expected": {
+    "kind": "near_side",
+    "offset": 3e-06,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_032",
+   "family": "c",
+   "description": "hole near bottom-left corner (gap 3.0e-06)",
+   "expected": {
+    "kind": "near_corner",
+    "offset": 3e-06,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_033",
+   "family": "c",
+   "description": "hole near corner with mixed offset 3.0e-06",
+   "expected": {
+    "kind": "near_corner_mixed",
+    "offset": 3e-06
+   }
+  },
+  {
+   "name": "tf_c_034",
+   "family": "c",
+   "description": "horizontal hole near top face (gap 3.0e-06)",
+   "expected": {
+    "kind": "near_top",
+    "offset": 3e-06,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_035",
+   "family": "c",
+   "description": "horizontal hole near bottom face (gap 3.0e-06)",
+   "expected": {
+    "kind": "near_bottom",
+    "offset": 3e-06,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_036",
+   "family": "c",
+   "description": "pair of vertical holes near-tangent (gap 3.0e-06)",
+   "expected": {
+    "kind": "near_pair",
+    "offset": 3e-06,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_037",
+   "family": "c",
+   "description": "diagonal pair near-tangent (gap 3.0e-06)",
+   "expected": {
+    "kind": "near_pair_diag",
+    "offset": 3e-06,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_038",
+   "family": "c",
+   "description": "slot near bottom side (gap 3.0e-06)",
+   "expected": {
+    "kind": "near_slot",
+    "offset": 3e-06,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_039",
+   "family": "c",
+   "description": "slot near left side (gap 3.0e-06)",
+   "expected": {
+    "kind": "near_slot",
+    "offset": 3e-06,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_040",
+   "family": "c",
+   "description": "hole near left side (gap 1.0e-06): x = r +1.0e-06",
+   "expected": {
+    "kind": "near_side",
+    "offset": 1e-06,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_041",
+   "family": "c",
+   "description": "hole near right side (gap 1.0e-06)",
+   "expected": {
+    "kind": "near_side",
+    "offset": 1e-06,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_042",
+   "family": "c",
+   "description": "hole near bottom-left corner (gap 1.0e-06)",
+   "expected": {
+    "kind": "near_corner",
+    "offset": 1e-06,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_043",
+   "family": "c",
+   "description": "hole near corner with mixed offset 1.0e-06",
+   "expected": {
+    "kind": "near_corner_mixed",
+    "offset": 1e-06
+   }
+  },
+  {
+   "name": "tf_c_044",
+   "family": "c",
+   "description": "horizontal hole near top face (gap 1.0e-06)",
+   "expected": {
+    "kind": "near_top",
+    "offset": 1e-06,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_045",
+   "family": "c",
+   "description": "horizontal hole near bottom face (gap 1.0e-06)",
+   "expected": {
+    "kind": "near_bottom",
+    "offset": 1e-06,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_046",
+   "family": "c",
+   "description": "pair of vertical holes near-tangent (gap 1.0e-06)",
+   "expected": {
+    "kind": "near_pair",
+    "offset": 1e-06,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_047",
+   "family": "c",
+   "description": "diagonal pair near-tangent (gap 1.0e-06)",
+   "expected": {
+    "kind": "near_pair_diag",
+    "offset": 1e-06,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_048",
+   "family": "c",
+   "description": "slot near bottom side (gap 1.0e-06)",
+   "expected": {
+    "kind": "near_slot",
+    "offset": 1e-06,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_049",
+   "family": "c",
+   "description": "slot near left side (gap 1.0e-06)",
+   "expected": {
+    "kind": "near_slot",
+    "offset": 1e-06,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_050",
+   "family": "c",
+   "description": "hole near left side (gap 3.0e-07): x = r +3.0e-07",
+   "expected": {
+    "kind": "near_side",
+    "offset": 3e-07,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_051",
+   "family": "c",
+   "description": "hole near right side (gap 3.0e-07)",
+   "expected": {
+    "kind": "near_side",
+    "offset": 3e-07,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_052",
+   "family": "c",
+   "description": "hole near bottom-left corner (gap 3.0e-07)",
+   "expected": {
+    "kind": "near_corner",
+    "offset": 3e-07,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_053",
+   "family": "c",
+   "description": "hole near corner with mixed offset 3.0e-07",
+   "expected": {
+    "kind": "near_corner_mixed",
+    "offset": 3e-07
+   }
+  },
+  {
+   "name": "tf_c_054",
+   "family": "c",
+   "description": "horizontal hole near top face (gap 3.0e-07)",
+   "expected": {
+    "kind": "near_top",
+    "offset": 3e-07,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_055",
+   "family": "c",
+   "description": "horizontal hole near bottom face (gap 3.0e-07)",
+   "expected": {
+    "kind": "near_bottom",
+    "offset": 3e-07,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_056",
+   "family": "c",
+   "description": "pair of vertical holes near-tangent (gap 3.0e-07)",
+   "expected": {
+    "kind": "near_pair",
+    "offset": 3e-07,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_057",
+   "family": "c",
+   "description": "diagonal pair near-tangent (gap 3.0e-07)",
+   "expected": {
+    "kind": "near_pair_diag",
+    "offset": 3e-07,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_058",
+   "family": "c",
+   "description": "slot near bottom side (gap 3.0e-07)",
+   "expected": {
+    "kind": "near_slot",
+    "offset": 3e-07,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_059",
+   "family": "c",
+   "description": "slot near left side (gap 3.0e-07)",
+   "expected": {
+    "kind": "near_slot",
+    "offset": 3e-07,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_060",
+   "family": "c",
+   "description": "hole near left side (gap 1.0e-07): x = r +1.0e-07",
+   "expected": {
+    "kind": "near_side",
+    "offset": 1e-07,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_061",
+   "family": "c",
+   "description": "hole near right side (gap 1.0e-07)",
+   "expected": {
+    "kind": "near_side",
+    "offset": 1e-07,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_062",
+   "family": "c",
+   "description": "hole near bottom-left corner (gap 1.0e-07)",
+   "expected": {
+    "kind": "near_corner",
+    "offset": 1e-07,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_063",
+   "family": "c",
+   "description": "hole near corner with mixed offset 1.0e-07",
+   "expected": {
+    "kind": "near_corner_mixed",
+    "offset": 1e-07
+   }
+  },
+  {
+   "name": "tf_c_064",
+   "family": "c",
+   "description": "horizontal hole near top face (gap 1.0e-07)",
+   "expected": {
+    "kind": "near_top",
+    "offset": 1e-07,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_065",
+   "family": "c",
+   "description": "horizontal hole near bottom face (gap 1.0e-07)",
+   "expected": {
+    "kind": "near_bottom",
+    "offset": 1e-07,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_066",
+   "family": "c",
+   "description": "pair of vertical holes near-tangent (gap 1.0e-07)",
+   "expected": {
+    "kind": "near_pair",
+    "offset": 1e-07,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_067",
+   "family": "c",
+   "description": "diagonal pair near-tangent (gap 1.0e-07)",
+   "expected": {
+    "kind": "near_pair_diag",
+    "offset": 1e-07,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_068",
+   "family": "c",
+   "description": "slot near bottom side (gap 1.0e-07)",
+   "expected": {
+    "kind": "near_slot",
+    "offset": 1e-07,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_069",
+   "family": "c",
+   "description": "slot near left side (gap 1.0e-07)",
+   "expected": {
+    "kind": "near_slot",
+    "offset": 1e-07,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_070",
+   "family": "c",
+   "description": "hole near left side (gap 3.0e-08): x = r +3.0e-08",
+   "expected": {
+    "kind": "near_side",
+    "offset": 3e-08,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_071",
+   "family": "c",
+   "description": "hole near right side (gap 3.0e-08)",
+   "expected": {
+    "kind": "near_side",
+    "offset": 3e-08,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_072",
+   "family": "c",
+   "description": "hole near bottom-left corner (gap 3.0e-08)",
+   "expected": {
+    "kind": "near_corner",
+    "offset": 3e-08,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_073",
+   "family": "c",
+   "description": "hole near corner with mixed offset 3.0e-08",
+   "expected": {
+    "kind": "near_corner_mixed",
+    "offset": 3e-08
+   }
+  },
+  {
+   "name": "tf_c_074",
+   "family": "c",
+   "description": "horizontal hole near top face (gap 3.0e-08)",
+   "expected": {
+    "kind": "near_top",
+    "offset": 3e-08,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_075",
+   "family": "c",
+   "description": "horizontal hole near bottom face (gap 3.0e-08)",
+   "expected": {
+    "kind": "near_bottom",
+    "offset": 3e-08,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_076",
+   "family": "c",
+   "description": "pair of vertical holes near-tangent (gap 3.0e-08)",
+   "expected": {
+    "kind": "near_pair",
+    "offset": 3e-08,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_077",
+   "family": "c",
+   "description": "diagonal pair near-tangent (gap 3.0e-08)",
+   "expected": {
+    "kind": "near_pair_diag",
+    "offset": 3e-08,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_078",
+   "family": "c",
+   "description": "slot near bottom side (gap 3.0e-08)",
+   "expected": {
+    "kind": "near_slot",
+    "offset": 3e-08,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_079",
+   "family": "c",
+   "description": "slot near left side (gap 3.0e-08)",
+   "expected": {
+    "kind": "near_slot",
+    "offset": 3e-08,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_080",
+   "family": "c",
+   "description": "hole near left side (gap 1.0e-08): x = r +1.0e-08",
+   "expected": {
+    "kind": "near_side",
+    "offset": 1e-08,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_081",
+   "family": "c",
+   "description": "hole near right side (gap 1.0e-08)",
+   "expected": {
+    "kind": "near_side",
+    "offset": 1e-08,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_082",
+   "family": "c",
+   "description": "hole near bottom-left corner (gap 1.0e-08)",
+   "expected": {
+    "kind": "near_corner",
+    "offset": 1e-08,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_083",
+   "family": "c",
+   "description": "hole near corner with mixed offset 1.0e-08",
+   "expected": {
+    "kind": "near_corner_mixed",
+    "offset": 1e-08
+   }
+  },
+  {
+   "name": "tf_c_084",
+   "family": "c",
+   "description": "horizontal hole near top face (gap 1.0e-08)",
+   "expected": {
+    "kind": "near_top",
+    "offset": 1e-08,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_085",
+   "family": "c",
+   "description": "horizontal hole near bottom face (gap 1.0e-08)",
+   "expected": {
+    "kind": "near_bottom",
+    "offset": 1e-08,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_086",
+   "family": "c",
+   "description": "pair of vertical holes near-tangent (gap 1.0e-08)",
+   "expected": {
+    "kind": "near_pair",
+    "offset": 1e-08,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_087",
+   "family": "c",
+   "description": "diagonal pair near-tangent (gap 1.0e-08)",
+   "expected": {
+    "kind": "near_pair_diag",
+    "offset": 1e-08,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_088",
+   "family": "c",
+   "description": "slot near bottom side (gap 1.0e-08)",
+   "expected": {
+    "kind": "near_slot",
+    "offset": 1e-08,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_089",
+   "family": "c",
+   "description": "slot near left side (gap 1.0e-08)",
+   "expected": {
+    "kind": "near_slot",
+    "offset": 1e-08,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_090",
+   "family": "c",
+   "description": "hole near left side (gap 3.0e-09): x = r +3.0e-09",
+   "expected": {
+    "kind": "near_side",
+    "offset": 3e-09,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_091",
+   "family": "c",
+   "description": "hole near right side (gap 3.0e-09)",
+   "expected": {
+    "kind": "near_side",
+    "offset": 3e-09,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_092",
+   "family": "c",
+   "description": "hole near bottom-left corner (gap 3.0e-09)",
+   "expected": {
+    "kind": "near_corner",
+    "offset": 3e-09,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_093",
+   "family": "c",
+   "description": "hole near corner with mixed offset 3.0e-09",
+   "expected": {
+    "kind": "near_corner_mixed",
+    "offset": 3e-09
+   }
+  },
+  {
+   "name": "tf_c_094",
+   "family": "c",
+   "description": "horizontal hole near top face (gap 3.0e-09)",
+   "expected": {
+    "kind": "near_top",
+    "offset": 3e-09,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_095",
+   "family": "c",
+   "description": "horizontal hole near bottom face (gap 3.0e-09)",
+   "expected": {
+    "kind": "near_bottom",
+    "offset": 3e-09,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_096",
+   "family": "c",
+   "description": "pair of vertical holes near-tangent (gap 3.0e-09)",
+   "expected": {
+    "kind": "near_pair",
+    "offset": 3e-09,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_097",
+   "family": "c",
+   "description": "diagonal pair near-tangent (gap 3.0e-09)",
+   "expected": {
+    "kind": "near_pair_diag",
+    "offset": 3e-09,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_098",
+   "family": "c",
+   "description": "slot near bottom side (gap 3.0e-09)",
+   "expected": {
+    "kind": "near_slot",
+    "offset": 3e-09,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_099",
+   "family": "c",
+   "description": "slot near left side (gap 3.0e-09)",
+   "expected": {
+    "kind": "near_slot",
+    "offset": 3e-09,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_100",
+   "family": "c",
+   "description": "hole near left side (gap 1.0e-09): x = r +1.0e-09",
+   "expected": {
+    "kind": "near_side",
+    "offset": 1e-09,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_101",
+   "family": "c",
+   "description": "hole near right side (gap 1.0e-09)",
+   "expected": {
+    "kind": "near_side",
+    "offset": 1e-09,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_102",
+   "family": "c",
+   "description": "hole near bottom-left corner (gap 1.0e-09)",
+   "expected": {
+    "kind": "near_corner",
+    "offset": 1e-09,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_103",
+   "family": "c",
+   "description": "hole near corner with mixed offset 1.0e-09",
+   "expected": {
+    "kind": "near_corner_mixed",
+    "offset": 1e-09
+   }
+  },
+  {
+   "name": "tf_c_104",
+   "family": "c",
+   "description": "horizontal hole near top face (gap 1.0e-09)",
+   "expected": {
+    "kind": "near_top",
+    "offset": 1e-09,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_105",
+   "family": "c",
+   "description": "horizontal hole near bottom face (gap 1.0e-09)",
+   "expected": {
+    "kind": "near_bottom",
+    "offset": 1e-09,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_106",
+   "family": "c",
+   "description": "pair of vertical holes near-tangent (gap 1.0e-09)",
+   "expected": {
+    "kind": "near_pair",
+    "offset": 1e-09,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_107",
+   "family": "c",
+   "description": "diagonal pair near-tangent (gap 1.0e-09)",
+   "expected": {
+    "kind": "near_pair_diag",
+    "offset": 1e-09,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_108",
+   "family": "c",
+   "description": "slot near bottom side (gap 1.0e-09)",
+   "expected": {
+    "kind": "near_slot",
+    "offset": 1e-09,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_c_109",
+   "family": "c",
+   "description": "slot near left side (gap 1.0e-09)",
+   "expected": {
+    "kind": "near_slot",
+    "offset": 1e-09,
+    "gap": true
+   }
+  },
+  {
+   "name": "tf_d_000",
+   "family": "d",
+   "description": "vertical hole r=2.553 internally tangent to a rounded corner arc (R=7.882, W=50.70, D=50.09)",
+   "expected": {
+    "kind": "arc_tangent_single",
+    "radius": 2.553,
+    "arc": 7.882
+   }
+  },
+  {
+   "name": "tf_d_001",
+   "family": "d",
+   "description": "vertical hole r=2.532 internally tangent to two adjacent rounded arcs (R=4.518)",
+   "expected": {
+    "kind": "arc_tangent_two",
+    "radius": 2.532,
+    "arc": 4.518
+   }
+  },
+  {
+   "name": "tf_d_002",
+   "family": "d",
+   "description": "vertical hole r=13.510 containing a rounded corner arc (R=12.281)",
+   "expected": {
+    "kind": "arc_enclose",
+    "radius": 13.51,
+    "arc": 12.281
+   }
+  },
+  {
+   "name": "tf_d_003",
+   "family": "d",
+   "description": "slot w=5.068 with cap center internally tangent to rounded corner arc (R=8.734)",
+   "expected": {
+    "kind": "arc_tangent_slot",
+    "radius": 2.534,
+    "arc": 8.734
+   }
+  },
+  {
+   "name": "tf_d_004",
+   "family": "d",
+   "description": "vertical hole r=1.380 internally tangent to a rounded corner arc (R=6.687, W=40.73, D=51.95)",
+   "expected": {
+    "kind": "arc_tangent_single",
+    "radius": 1.38,
+    "arc": 6.687
+   }
+  },
+  {
+   "name": "tf_d_005",
+   "family": "d",
+   "description": "vertical hole r=1.064 internally tangent to two adjacent rounded arcs (R=3.777)",
+   "expected": {
+    "kind": "arc_tangent_two",
+    "radius": 1.064,
+    "arc": 3.777
+   }
+  },
+  {
+   "name": "tf_d_006",
+   "family": "d",
+   "description": "vertical hole r=7.714 containing a rounded corner arc (R=6.051)",
+   "expected": {
+    "kind": "arc_enclose",
+    "radius": 7.714,
+    "arc": 6.051
+   }
+  },
+  {
+   "name": "tf_d_007",
+   "family": "d",
+   "description": "slot w=4.596 with cap center internally tangent to rounded corner arc (R=6.400)",
+   "expected": {
+    "kind": "arc_tangent_slot",
+    "radius": 2.298,
+    "arc": 6.4
+   }
+  },
+  {
+   "name": "tf_d_008",
+   "family": "d",
+   "description": "vertical hole r=2.772 internally tangent to a rounded corner arc (R=11.872, W=42.45, D=44.40)",
+   "expected": {
+    "kind": "arc_tangent_single",
+    "radius": 2.772,
+    "arc": 11.872
+   }
+  },
+  {
+   "name": "tf_d_009",
+   "family": "d",
+   "description": "vertical hole r=1.245 internally tangent to two adjacent rounded arcs (R=3.631)",
+   "expected": {
+    "kind": "arc_tangent_two",
+    "radius": 1.245,
+    "arc": 3.631
+   }
+  },
+  {
+   "name": "tf_d_010",
+   "family": "d",
+   "description": "vertical hole r=8.872 containing a rounded corner arc (R=6.944)",
+   "expected": {
+    "kind": "arc_enclose",
+    "radius": 8.872,
+    "arc": 6.944
+   }
+  },
+  {
+   "name": "tf_d_011",
+   "family": "d",
+   "description": "slot w=4.036 with cap center internally tangent to rounded corner arc (R=8.866)",
+   "expected": {
+    "kind": "arc_tangent_slot",
+    "radius": 2.018,
+    "arc": 8.866
+   }
+  },
+  {
+   "name": "tf_d_012",
+   "family": "d",
+   "description": "vertical hole r=3.269 internally tangent to a rounded corner arc (R=7.032, W=45.72, D=51.59)",
+   "expected": {
+    "kind": "arc_tangent_single",
+    "radius": 3.269,
+    "arc": 7.032
+   }
+  },
+  {
+   "name": "tf_d_013",
+   "family": "d",
+   "description": "vertical hole r=2.938 internally tangent to two adjacent rounded arcs (R=6.909)",
+   "expected": {
+    "kind": "arc_tangent_two",
+    "radius": 2.938,
+    "arc": 6.909
+   }
+  },
+  {
+   "name": "tf_d_014",
+   "family": "d",
+   "description": "vertical hole r=10.448 containing a rounded corner arc (R=9.008)",
+   "expected": {
+    "kind": "arc_enclose",
+    "radius": 10.448,
+    "arc": 9.008
+   }
+  },
+  {
+   "name": "tf_d_015",
+   "family": "d",
+   "description": "slot w=2.780 with cap center internally tangent to rounded corner arc (R=9.253)",
+   "expected": {
+    "kind": "arc_tangent_slot",
+    "radius": 1.39,
+    "arc": 9.253
+   }
+  },
+  {
+   "name": "tf_d_016",
+   "family": "d",
+   "description": "vertical hole r=2.495 internally tangent to a rounded corner arc (R=13.750, W=50.31, D=50.29)",
+   "expected": {
+    "kind": "arc_tangent_single",
+    "radius": 2.495,
+    "arc": 13.75
+   }
+  },
+  {
+   "name": "tf_d_017",
+   "family": "d",
+   "description": "vertical hole r=2.969 internally tangent to two adjacent rounded arcs (R=6.646)",
+   "expected": {
+    "kind": "arc_tangent_two",
+    "radius": 2.969,
+    "arc": 6.646
+   }
+  },
+  {
+   "name": "tf_d_018",
+   "family": "d",
+   "description": "vertical hole r=11.664 containing a rounded corner arc (R=9.639)",
+   "expected": {
+    "kind": "arc_enclose",
+    "radius": 11.664,
+    "arc": 9.639
+   }
+  },
+  {
+   "name": "tf_d_019",
+   "family": "d",
+   "description": "slot w=4.816 with cap center internally tangent to rounded corner arc (R=6.773)",
+   "expected": {
+    "kind": "arc_tangent_slot",
+    "radius": 2.408,
+    "arc": 6.773
+   }
+  },
+  {
+   "name": "tf_d_020",
+   "family": "d",
+   "description": "vertical hole r=1.915 internally tangent to a rounded corner arc (R=7.671, W=35.19, D=50.21)",
+   "expected": {
+    "kind": "arc_tangent_single",
+    "radius": 1.915,
+    "arc": 7.671
+   }
+  },
+  {
+   "name": "tf_d_021",
+   "family": "d",
+   "description": "vertical hole r=1.837 internally tangent to two adjacent rounded arcs (R=3.967)",
+   "expected": {
+    "kind": "arc_tangent_two",
+    "radius": 1.837,
+    "arc": 3.967
+   }
+  },
+  {
+   "name": "tf_d_022",
+   "family": "d",
+   "description": "vertical hole r=12.126 containing a rounded corner arc (R=9.809)",
+   "expected": {
+    "kind": "arc_enclose",
+    "radius": 12.126,
+    "arc": 9.809
+   }
+  },
+  {
+   "name": "tf_d_023",
+   "family": "d",
+   "description": "slot w=5.322 with cap center internally tangent to rounded corner arc (R=9.261)",
+   "expected": {
+    "kind": "arc_tangent_slot",
+    "radius": 2.661,
+    "arc": 9.261
+   }
+  },
+  {
+   "name": "tf_d_024",
+   "family": "d",
+   "description": "vertical hole r=1.626 internally tangent to a rounded corner arc (R=6.988, W=46.40, D=36.10)",
+   "expected": {
+    "kind": "arc_tangent_single",
+    "radius": 1.626,
+    "arc": 6.988
+   }
+  },
+  {
+   "name": "tf_d_025",
+   "family": "d",
+   "description": "vertical hole r=1.429 internally tangent to two adjacent rounded arcs (R=3.055)",
+   "expected": {
+    "kind": "arc_tangent_two",
+    "radius": 1.429,
+    "arc": 3.055
+   }
+  },
+  {
+   "name": "tf_d_026",
+   "family": "d",
+   "description": "vertical hole r=8.259 containing a rounded corner arc (R=6.506)",
+   "expected": {
+    "kind": "arc_enclose",
+    "radius": 8.259,
+    "arc": 6.506
+   }
+  },
+  {
+   "name": "tf_d_027",
+   "family": "d",
+   "description": "slot w=1.804 with cap center internally tangent to rounded corner arc (R=12.636)",
+   "expected": {
+    "kind": "arc_tangent_slot",
+    "radius": 0.902,
+    "arc": 12.636
+   }
+  },
+  {
+   "name": "tf_d_028",
+   "family": "d",
+   "description": "vertical hole r=3.128 internally tangent to a rounded corner arc (R=13.310, W=50.36, D=54.61)",
+   "expected": {
+    "kind": "arc_tangent_single",
+    "radius": 3.128,
+    "arc": 13.31
+   }
+  },
+  {
+   "name": "tf_d_029",
+   "family": "d",
+   "description": "vertical hole r=1.397 internally tangent to two adjacent rounded arcs (R=4.558)",
+   "expected": {
+    "kind": "arc_tangent_two",
+    "radius": 1.397,
+    "arc": 4.558
+   }
+  },
+  {
+   "name": "tf_d_030",
+   "family": "d",
+   "description": "vertical hole r=9.275 containing a rounded corner arc (R=6.786)",
+   "expected": {
+    "kind": "arc_enclose",
+    "radius": 9.275,
+    "arc": 6.786
+   }
+  },
+  {
+   "name": "tf_d_031",
+   "family": "d",
+   "description": "slot w=3.818 with cap center internally tangent to rounded corner arc (R=8.904)",
+   "expected": {
+    "kind": "arc_tangent_slot",
+    "radius": 1.909,
+    "arc": 8.904
+   }
+  },
+  {
+   "name": "tf_d_032",
+   "family": "d",
+   "description": "vertical hole r=2.926 internally tangent to a rounded corner arc (R=9.148, W=42.99, D=42.13)",
+   "expected": {
+    "kind": "arc_tangent_single",
+    "radius": 2.926,
+    "arc": 9.148
+   }
+  },
+  {
+   "name": "tf_d_033",
+   "family": "d",
+   "description": "vertical hole r=1.394 internally tangent to two adjacent rounded arcs (R=3.567)",
+   "expected": {
+    "kind": "arc_tangent_two",
+    "radius": 1.394,
+    "arc": 3.567
+   }
+  },
+  {
+   "name": "tf_d_034",
+   "family": "d",
+   "description": "vertical hole r=11.372 containing a rounded corner arc (R=9.756)",
+   "expected": {
+    "kind": "arc_enclose",
+    "radius": 11.372,
+    "arc": 9.756
+   }
+  },
+  {
+   "name": "tf_d_035",
+   "family": "d",
+   "description": "slot w=2.402 with cap center internally tangent to rounded corner arc (R=8.260)",
+   "expected": {
+    "kind": "arc_tangent_slot",
+    "radius": 1.201,
+    "arc": 8.26
+   }
+  },
+  {
+   "name": "tf_d_036",
+   "family": "d",
+   "description": "vertical hole r=2.470 internally tangent to a rounded corner arc (R=8.957, W=40.27, D=42.42)",
+   "expected": {
+    "kind": "arc_tangent_single",
+    "radius": 2.47,
+    "arc": 8.957
+   }
+  },
+  {
+   "name": "tf_d_037",
+   "family": "d",
+   "description": "vertical hole r=2.141 internally tangent to two adjacent rounded arcs (R=4.684)",
+   "expected": {
+    "kind": "arc_tangent_two",
+    "radius": 2.141,
+    "arc": 4.684
+   }
+  },
+  {
+   "name": "tf_d_038",
+   "family": "d",
+   "description": "vertical hole r=7.382 containing a rounded corner arc (R=6.400)",
+   "expected": {
+    "kind": "arc_enclose",
+    "radius": 7.382,
+    "arc": 6.4
+   }
+  },
+  {
+   "name": "tf_d_039",
+   "family": "d",
+   "description": "slot w=5.462 with cap center internally tangent to rounded corner arc (R=7.270)",
+   "expected": {
+    "kind": "arc_tangent_slot",
+    "radius": 2.731,
+    "arc": 7.27
+   }
+  },
+  {
+   "name": "tf_d_040",
+   "family": "d",
+   "description": "vertical hole r=2.353 internally tangent to a rounded corner arc (R=9.007, W=63.15, D=30.77)",
+   "expected": {
+    "kind": "arc_tangent_single",
+    "radius": 2.353,
+    "arc": 9.007
+   }
+  },
+  {
+   "name": "tf_d_041",
+   "family": "d",
+   "description": "vertical hole r=1.414 internally tangent to two adjacent rounded arcs (R=4.407)",
+   "expected": {
+    "kind": "arc_tangent_two",
+    "radius": 1.414,
+    "arc": 4.407
+   }
+  },
+  {
+   "name": "tf_d_042",
+   "family": "d",
+   "description": "vertical hole r=7.860 containing a rounded corner arc (R=6.145)",
+   "expected": {
+    "kind": "arc_enclose",
+    "radius": 7.86,
+    "arc": 6.145
+   }
+  },
+  {
+   "name": "tf_d_043",
+   "family": "d",
+   "description": "slot w=5.216 with cap center internally tangent to rounded corner arc (R=8.584)",
+   "expected": {
+    "kind": "arc_tangent_slot",
+    "radius": 2.608,
+    "arc": 8.584
+   }
+  },
+  {
+   "name": "tf_d_044",
+   "family": "d",
+   "description": "vertical hole r=2.780 internally tangent to a rounded corner arc (R=10.659, W=51.83, D=39.76)",
+   "expected": {
+    "kind": "arc_tangent_single",
+    "radius": 2.78,
+    "arc": 10.659
+   }
+  },
+  {
+   "name": "tf_d_045",
+   "family": "d",
+   "description": "vertical hole r=1.669 internally tangent to two adjacent rounded arcs (R=5.047)",
+   "expected": {
+    "kind": "arc_tangent_two",
+    "radius": 1.669,
+    "arc": 5.047
+   }
+  },
+  {
+   "name": "tf_d_046",
+   "family": "d",
+   "description": "vertical hole r=11.757 containing a rounded corner arc (R=10.581)",
+   "expected": {
+    "kind": "arc_enclose",
+    "radius": 11.757,
+    "arc": 10.581
+   }
+  },
+  {
+   "name": "tf_d_047",
+   "family": "d",
+   "description": "slot w=3.264 with cap center internally tangent to rounded corner arc (R=9.733)",
+   "expected": {
+    "kind": "arc_tangent_slot",
+    "radius": 1.632,
+    "arc": 9.733
+   }
+  },
+  {
+   "name": "tf_d_048",
+   "family": "d",
+   "description": "vertical hole r=1.884 internally tangent to a rounded corner arc (R=11.470, W=40.90, D=41.51)",
+   "expected": {
+    "kind": "arc_tangent_single",
+    "radius": 1.884,
+    "arc": 11.47
+   }
+  },
+  {
+   "name": "tf_d_049",
+   "family": "d",
+   "description": "vertical hole r=2.714 internally tangent to two adjacent rounded arcs (R=4.942)",
+   "expected": {
+    "kind": "arc_tangent_two",
+    "radius": 2.714,
+    "arc": 4.942
+   }
+  },
+  {
+   "name": "tf_d_050",
+   "family": "d",
+   "description": "vertical hole r=11.605 containing a rounded corner arc (R=10.992)",
+   "expected": {
+    "kind": "arc_enclose",
+    "radius": 11.605,
+    "arc": 10.992
+   }
+  },
+  {
+   "name": "tf_d_051",
+   "family": "d",
+   "description": "slot w=5.856 with cap center internally tangent to rounded corner arc (R=6.206)",
+   "expected": {
+    "kind": "arc_tangent_slot",
+    "radius": 2.928,
+    "arc": 6.206
+   }
+  },
+  {
+   "name": "tf_d_052",
+   "family": "d",
+   "description": "vertical hole r=1.140 internally tangent to a rounded corner arc (R=8.820, W=62.91, D=51.17)",
+   "expected": {
+    "kind": "arc_tangent_single",
+    "radius": 1.14,
+    "arc": 8.82
+   }
+  },
+  {
+   "name": "tf_d_053",
+   "family": "d",
+   "description": "vertical hole r=1.983 internally tangent to two adjacent rounded arcs (R=3.539)",
+   "expected": {
+    "kind": "arc_tangent_two",
+    "radius": 1.983,
+    "arc": 3.539
+   }
+  },
+  {
+   "name": "tf_d_054",
+   "family": "d",
+   "description": "vertical hole r=7.781 containing a rounded corner arc (R=6.199)",
+   "expected": {
+    "kind": "arc_enclose",
+    "radius": 7.781,
+    "arc": 6.199
+   }
+  },
+  {
+   "name": "tf_d_055",
+   "family": "d",
+   "description": "slot w=2.926 with cap center internally tangent to rounded corner arc (R=9.580)",
+   "expected": {
+    "kind": "arc_tangent_slot",
+    "radius": 1.463,
+    "arc": 9.58
+   }
+  },
+  {
+   "name": "tf_d_056",
+   "family": "d",
+   "description": "vertical hole r=3.969 internally tangent to a rounded corner arc (R=10.348, W=41.01, D=43.29)",
+   "expected": {
+    "kind": "arc_tangent_single",
+    "radius": 3.969,
+    "arc": 10.348
+   }
+  },
+  {
+   "name": "tf_d_057",
+   "family": "d",
+   "description": "vertical hole r=1.554 internally tangent to two adjacent rounded arcs (R=4.648)",
+   "expected": {
+    "kind": "arc_tangent_two",
+    "radius": 1.554,
+    "arc": 4.648
+   }
+  },
+  {
+   "name": "tf_d_058",
+   "family": "d",
+   "description": "vertical hole r=12.285 containing a rounded corner arc (R=10.710)",
+   "expected": {
+    "kind": "arc_enclose",
+    "radius": 12.285,
+    "arc": 10.71
+   }
+  },
+  {
+   "name": "tf_d_059",
+   "family": "d",
+   "description": "slot w=5.914 with cap center internally tangent to rounded corner arc (R=10.767)",
+   "expected": {
+    "kind": "arc_tangent_slot",
+    "radius": 2.957,
+    "arc": 10.767
+   }
+  },
+  {
+   "name": "tf_d_060",
+   "family": "d",
+   "description": "vertical hole r=2.128 internally tangent to a rounded corner arc (R=8.390, W=36.24, D=36.38)",
+   "expected": {
+    "kind": "arc_tangent_single",
+    "radius": 2.128,
+    "arc": 8.39
+   }
+  },
+  {
+   "name": "tf_d_061",
+   "family": "d",
+   "description": "vertical hole r=2.688 internally tangent to two adjacent rounded arcs (R=4.690)",
+   "expected": {
+    "kind": "arc_tangent_two",
+    "radius": 2.688,
+    "arc": 4.69
+   }
+  },
+  {
+   "name": "tf_d_062",
+   "family": "d",
+   "description": "vertical hole r=14.790 containing a rounded corner arc (R=12.636)",
+   "expected": {
+    "kind": "arc_enclose",
+    "radius": 14.79,
+    "arc": 12.636
+   }
+  },
+  {
+   "name": "tf_d_063",
+   "family": "d",
+   "description": "slot w=3.888 with cap center internally tangent to rounded corner arc (R=13.942)",
+   "expected": {
+    "kind": "arc_tangent_slot",
+    "radius": 1.944,
+    "arc": 13.942
+   }
+  },
+  {
+   "name": "tf_d_064",
+   "family": "d",
+   "description": "vertical hole r=3.455 internally tangent to a rounded corner arc (R=9.083, W=55.82, D=46.55)",
+   "expected": {
+    "kind": "arc_tangent_single",
+    "radius": 3.455,
+    "arc": 9.083
+   }
+  },
+  {
+   "name": "tf_d_065",
+   "family": "d",
+   "description": "vertical hole r=1.655 internally tangent to two adjacent rounded arcs (R=3.857)",
+   "expected": {
+    "kind": "arc_tangent_two",
+    "radius": 1.655,
+    "arc": 3.857
+   }
+  },
+  {
+   "name": "tf_d_066",
+   "family": "d",
+   "description": "vertical hole r=8.928 containing a rounded corner arc (R=8.289)",
+   "expected": {
+    "kind": "arc_enclose",
+    "radius": 8.928,
+    "arc": 8.289
+   }
+  },
+  {
+   "name": "tf_d_067",
+   "family": "d",
+   "description": "slot w=1.814 with cap center internally tangent to rounded corner arc (R=10.989)",
+   "expected": {
+    "kind": "arc_tangent_slot",
+    "radius": 0.907,
+    "arc": 10.989
+   }
+  },
+  {
+   "name": "tf_d_068",
+   "family": "d",
+   "description": "vertical hole r=3.901 internally tangent to a rounded corner arc (R=7.249, W=49.16, D=39.55)",
+   "expected": {
+    "kind": "arc_tangent_single",
+    "radius": 3.901,
+    "arc": 7.249
+   }
+  },
+  {
+   "name": "tf_d_069",
+   "family": "d",
+   "description": "vertical hole r=1.622 internally tangent to two adjacent rounded arcs (R=3.835)",
+   "expected": {
+    "kind": "arc_tangent_two",
+    "radius": 1.622,
+    "arc": 3.835
+   }
+  },
+  {
+   "name": "tf_d_070",
+   "family": "d",
+   "description": "vertical hole r=9.239 containing a rounded corner arc (R=7.820)",
+   "expected": {
+    "kind": "arc_enclose",
+    "radius": 9.239,
+    "arc": 7.82
+   }
+  },
+  {
+   "name": "tf_d_071",
+   "family": "d",
+   "description": "slot w=2.354 with cap center internally tangent to rounded corner arc (R=6.346)",
+   "expected": {
+    "kind": "arc_tangent_slot",
+    "radius": 1.177,
+    "arc": 6.346
+   }
+  },
+  {
+   "name": "tf_d_072",
+   "family": "d",
+   "description": "vertical hole r=3.441 internally tangent to a rounded corner arc (R=7.219, W=36.63, D=47.49)",
+   "expected": {
+    "kind": "arc_tangent_single",
+    "radius": 3.441,
+    "arc": 7.219
+   }
+  },
+  {
+   "name": "tf_d_073",
+   "family": "d",
+   "description": "vertical hole r=2.621 internally tangent to two adjacent rounded arcs (R=6.341)",
+   "expected": {
+    "kind": "arc_tangent_two",
+    "radius": 2.621,
+    "arc": 6.341
+   }
+  },
+  {
+   "name": "tf_d_074",
+   "family": "d",
+   "description": "vertical hole r=8.324 containing a rounded corner arc (R=6.707)",
+   "expected": {
+    "kind": "arc_enclose",
+    "radius": 8.324,
+    "arc": 6.707
+   }
+  },
+  {
+   "name": "tf_d_075",
+   "family": "d",
+   "description": "slot w=4.438 with cap center internally tangent to rounded corner arc (R=10.060)",
+   "expected": {
+    "kind": "arc_tangent_slot",
+    "radius": 2.219,
+    "arc": 10.06
+   }
+  },
+  {
+   "name": "tf_d_076",
+   "family": "d",
+   "description": "vertical hole r=3.243 internally tangent to a rounded corner arc (R=9.192, W=63.13, D=35.25)",
+   "expected": {
+    "kind": "arc_tangent_single",
+    "radius": 3.243,
+    "arc": 9.192
+   }
+  },
+  {
+   "name": "tf_d_077",
+   "family": "d",
+   "description": "vertical hole r=1.881 internally tangent to two adjacent rounded arcs (R=5.757)",
+   "expected": {
+    "kind": "arc_tangent_two",
+    "radius": 1.881,
+    "arc": 5.757
+   }
+  },
+  {
+   "name": "tf_d_078",
+   "family": "d",
+   "description": "vertical hole r=9.547 containing a rounded corner arc (R=8.713)",
+   "expected": {
+    "kind": "arc_enclose",
+    "radius": 9.547,
+    "arc": 8.713
+   }
+  },
+  {
+   "name": "tf_d_079",
+   "family": "d",
+   "description": "slot w=5.950 with cap center internally tangent to rounded corner arc (R=10.273)",
+   "expected": {
+    "kind": "arc_tangent_slot",
+    "radius": 2.975,
+    "arc": 10.273
+   }
+  },
+  {
+   "name": "tf_d_080",
+   "family": "d",
+   "description": "vertical hole r=2.234 internally tangent to a rounded corner arc (R=10.145, W=34.44, D=42.35)",
+   "expected": {
+    "kind": "arc_tangent_single",
+    "radius": 2.234,
+    "arc": 10.145
+   }
+  },
+  {
+   "name": "tf_d_081",
+   "family": "d",
+   "description": "vertical hole r=1.298 internally tangent to two adjacent rounded arcs (R=2.804)",
+   "expected": {
+    "kind": "arc_tangent_two",
+    "radius": 1.298,
+    "arc": 2.804
+   }
+  },
+  {
+   "name": "tf_d_082",
+   "family": "d",
+   "description": "vertical hole r=7.592 containing a rounded corner arc (R=6.672)",
+   "expected": {
+    "kind": "arc_enclose",
+    "radius": 7.592,
+    "arc": 6.672
+   }
+  },
+  {
+   "name": "tf_d_083",
+   "family": "d",
+   "description": "slot w=4.650 with cap center internally tangent to rounded corner arc (R=7.361)",
+   "expected": {
+    "kind": "arc_tangent_slot",
+    "radius": 2.325,
+    "arc": 7.361
+   }
+  },
+  {
+   "name": "tf_d_084",
+   "family": "d",
+   "description": "vertical hole r=1.462 internally tangent to a rounded corner arc (R=6.195, W=35.88, D=31.27)",
+   "expected": {
+    "kind": "arc_tangent_single",
+    "radius": 1.462,
+    "arc": 6.195
+   }
+  },
+  {
+   "name": "tf_d_085",
+   "family": "d",
+   "description": "vertical hole r=2.601 internally tangent to two adjacent rounded arcs (R=5.170)",
+   "expected": {
+    "kind": "arc_tangent_two",
+    "radius": 2.601,
+    "arc": 5.17
+   }
+  },
+  {
+   "name": "tf_d_086",
+   "family": "d",
+   "description": "vertical hole r=8.121 containing a rounded corner arc (R=6.588)",
+   "expected": {
+    "kind": "arc_enclose",
+    "radius": 8.121,
+    "arc": 6.588
+   }
+  },
+  {
+   "name": "tf_d_087",
+   "family": "d",
+   "description": "slot w=3.764 with cap center internally tangent to rounded corner arc (R=7.123)",
+   "expected": {
+    "kind": "arc_tangent_slot",
+    "radius": 1.882,
+    "arc": 7.123
+   }
+  },
+  {
+   "name": "tf_d_088",
+   "family": "d",
+   "description": "vertical hole r=3.933 internally tangent to a rounded corner arc (R=7.591, W=53.00, D=40.54)",
+   "expected": {
+    "kind": "arc_tangent_single",
+    "radius": 3.933,
+    "arc": 7.591
+   }
+  },
+  {
+   "name": "tf_d_089",
+   "family": "d",
+   "description": "vertical hole r=2.244 internally tangent to two adjacent rounded arcs (R=6.136)",
+   "expected": {
+    "kind": "arc_tangent_two",
+    "radius": 2.244,
+    "arc": 6.136
+   }
+  },
+  {
+   "name": "tf_d_090",
+   "family": "d",
+   "description": "vertical hole r=15.428 containing a rounded corner arc (R=12.970)",
+   "expected": {
+    "kind": "arc_enclose",
+    "radius": 15.428,
+    "arc": 12.97
+   }
+  },
+  {
+   "name": "tf_d_091",
+   "family": "d",
+   "description": "slot w=1.900 with cap center internally tangent to rounded corner arc (R=10.670)",
+   "expected": {
+    "kind": "arc_tangent_slot",
+    "radius": 0.95,
+    "arc": 10.67
+   }
+  },
+  {
+   "name": "tf_d_092",
+   "family": "d",
+   "description": "vertical hole r=2.676 internally tangent to a rounded corner arc (R=7.190, W=54.16, D=31.20)",
+   "expected": {
+    "kind": "arc_tangent_single",
+    "radius": 2.676,
+    "arc": 7.19
+   }
+  },
+  {
+   "name": "tf_d_093",
+   "family": "d",
+   "description": "vertical hole r=2.644 internally tangent to two adjacent rounded arcs (R=4.721)",
+   "expected": {
+    "kind": "arc_tangent_two",
+    "radius": 2.644,
+    "arc": 4.721
+   }
+  },
+  {
+   "name": "tf_d_094",
+   "family": "d",
+   "description": "vertical hole r=14.424 containing a rounded corner arc (R=12.394)",
+   "expected": {
+    "kind": "arc_enclose",
+    "radius": 14.424,
+    "arc": 12.394
+   }
+  }
+ ]
+}

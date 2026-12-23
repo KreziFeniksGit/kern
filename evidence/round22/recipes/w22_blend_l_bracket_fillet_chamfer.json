@@ -1,0 +1,71 @@
+{
+ "ops": [
+  {
+   "id": "base",
+   "line": 1,
+   "op": "box",
+   "size": [
+    40,
+    30,
+    6
+   ]
+  },
+  {
+   "id": "upright",
+   "line": 2,
+   "op": "box",
+   "size": [
+    6,
+    30,
+    35
+   ],
+   "at": [
+    0,
+    0,
+    6
+   ]
+  },
+  {
+   "id": "blank",
+   "line": 3,
+   "op": "fuse",
+   "base": "base",
+   "tools": [
+    "upright"
+   ]
+  },
+  {
+   "id": "inside",
+   "line": 4,
+   "op": "fillet",
+   "base": "blank",
+   "radius": 3,
+   "edges": [
+    {
+     "near": [
+      6,
+      15,
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bracket",
+   "line": 5,
+   "op": "chamfer",
+   "base": "inside",
+   "distance": 1,
+   "edges": [
+    {
+     "face": [
+      3,
+      15,
+      41
+     ]
+    }
+   ]
+  }
+ ],
+ "result": "bracket"
+}

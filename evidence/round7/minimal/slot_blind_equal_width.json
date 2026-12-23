@@ -1,0 +1,47 @@
+{
+ "ops": [
+  {
+   "id": "plate",
+   "op": "box",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    20.0,
+    20.0,
+    8.0
+   ]
+  },
+  {
+   "id": "holed",
+   "op": "hole",
+   "base": "plate",
+   "diameter": 4,
+   "at": [
+    10,
+    10,
+    8
+   ]
+  },
+  {
+   "id": "body",
+   "op": "slot",
+   "base": "holed",
+   "from": [
+    4,
+    10,
+    8
+   ],
+   "to": [
+    16,
+    10,
+    8
+   ],
+   "width": 4,
+   "depth": 2
+  }
+ ],
+ "result": "body"
+}

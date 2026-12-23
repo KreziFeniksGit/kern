@@ -1,0 +1,105 @@
+{
+ "ops": [
+  {
+   "id": "base",
+   "op": "box",
+   "size": [
+    90,
+    60,
+    6
+   ],
+   "line": 1
+  },
+  {
+   "id": "back",
+   "op": "box",
+   "size": [
+    90,
+    5,
+    40
+   ],
+   "at": [
+    0,
+    55,
+    6
+   ],
+   "line": 2
+  },
+  {
+   "id": "lip",
+   "op": "box",
+   "size": [
+    90,
+    8,
+    12
+   ],
+   "at": [
+    0,
+    0,
+    6
+   ],
+   "line": 3
+  },
+  {
+   "id": "rail1",
+   "op": "box",
+   "size": [
+    5,
+    47,
+    10
+   ],
+   "at": [
+    0,
+    8,
+    6
+   ],
+   "line": 4
+  },
+  {
+   "id": "rail2",
+   "op": "box",
+   "size": [
+    5,
+    47,
+    10
+   ],
+   "at": [
+    85,
+    8,
+    6
+   ],
+   "line": 5
+  },
+  {
+   "id": "holder",
+   "op": "fuse",
+   "base": "base",
+   "tools": [
+    "back",
+    "lip",
+    "rail1",
+    "rail2"
+   ],
+   "line": 6
+  },
+  {
+   "id": "card_slot",
+   "op": "slot",
+   "base": "holder",
+   "from": [
+    22,
+    30,
+    6
+   ],
+   "to": [
+    68,
+    30,
+    6
+   ],
+   "width": 4,
+   "depth": 4,
+   "line": 7
+  }
+ ],
+ "result": "card_slot"
+}

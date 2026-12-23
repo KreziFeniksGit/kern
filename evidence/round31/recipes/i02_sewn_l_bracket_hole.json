@@ -1,0 +1,21 @@
+{
+ "ops": [
+  {
+   "id": "body",
+   "op": "import",
+   "path": "evidence/round31/step/sewn_l_bracket.step"
+  },
+  {
+   "id": "part",
+   "op": "hole",
+   "base": "body",
+   "diameter": 5,
+   "at": [
+    5,
+    7,
+    8
+   ]
+  }
+ ],
+ "result": "part"
+}

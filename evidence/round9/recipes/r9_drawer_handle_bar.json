@@ -1,0 +1,119 @@
+{
+ "ops": [
+  {
+   "id": "rose_a",
+   "op": "cylinder",
+   "radius": 8,
+   "height": 3,
+   "at": [
+    20,
+    0,
+    0
+   ],
+   "line": 1
+  },
+  {
+   "id": "rose_b",
+   "op": "cylinder",
+   "radius": 8,
+   "height": 3,
+   "at": [
+    140,
+    0,
+    0
+   ],
+   "line": 2
+  },
+  {
+   "id": "post_a",
+   "op": "cylinder",
+   "radius": 5,
+   "height": 24,
+   "at": [
+    20,
+    0,
+    0
+   ],
+   "line": 3
+  },
+  {
+   "id": "post_b",
+   "op": "cylinder",
+   "radius": 5,
+   "height": 24,
+   "at": [
+    140,
+    0,
+    0
+   ],
+   "line": 4
+  },
+  {
+   "id": "bar",
+   "op": "cylinder",
+   "radius": 6,
+   "height": 144,
+   "at": [
+    8,
+    0,
+    23
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "line": 5
+  },
+  {
+   "id": "handle",
+   "op": "fuse",
+   "base": "rose_a",
+   "tools": [
+    "rose_b",
+    "post_a",
+    "post_b",
+    "bar"
+   ],
+   "line": 6
+  },
+  {
+   "id": "soft",
+   "op": "fillet",
+   "base": "handle",
+   "radius": 2,
+   "edges": [
+    {
+     "near": [
+      8,
+      4.242640687,
+      27.242640687
+     ]
+    },
+    {
+     "near": [
+      152,
+      4.242640687,
+      27.242640687
+     ]
+    },
+    {
+     "near": [
+      23.535533906,
+      3.535533906,
+      3
+     ]
+    },
+    {
+     "near": [
+      136.464466094,
+      3.535533906,
+      3
+     ]
+    }
+   ],
+   "line": 7
+  }
+ ],
+ "result": "soft"
+}

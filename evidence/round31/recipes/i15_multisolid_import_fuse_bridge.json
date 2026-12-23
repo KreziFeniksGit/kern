@@ -1,0 +1,32 @@
+{
+ "ops": [
+  {
+   "id": "body",
+   "op": "import",
+   "path": "evidence/round31/step/multisolid_two_blocks.step"
+  },
+  {
+   "id": "bridge",
+   "op": "box",
+   "size": [
+    26,
+    12,
+    8
+   ],
+   "at": [
+    -3,
+    -6,
+    2
+   ]
+  },
+  {
+   "id": "part",
+   "op": "fuse",
+   "base": "body",
+   "tools": [
+    "bridge"
+   ]
+  }
+ ],
+ "result": "part"
+}

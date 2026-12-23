@@ -1,0 +1,145 @@
+{
+  "ops": [
+    {
+      "id": "base",
+      "op": "box",
+      "size": [
+        100,
+        50,
+        6
+      ]
+    },
+    {
+      "id": "wall_a",
+      "op": "box",
+      "size": [
+        6,
+        50,
+        34
+      ],
+      "at": [
+        0,
+        0,
+        6
+      ]
+    },
+    {
+      "id": "wall_b",
+      "op": "box",
+      "size": [
+        6,
+        50,
+        34
+      ],
+      "at": [
+        94,
+        0,
+        6
+      ]
+    },
+    {
+      "id": "top",
+      "op": "box",
+      "size": [
+        100,
+        50,
+        6
+      ],
+      "at": [
+        0,
+        0,
+        40
+      ]
+    },
+    {
+      "id": "frame",
+      "op": "fuse",
+      "base": "base",
+      "tools": [
+        "wall_a",
+        "wall_b",
+        "top"
+      ]
+    },
+    {
+      "id": "hole_a",
+      "op": "cylinder",
+      "radius": 6,
+      "height": 10,
+      "at": [
+        25,
+        15,
+        38
+      ]
+    },
+    {
+      "id": "hole_b",
+      "op": "cylinder",
+      "radius": 6,
+      "height": 10,
+      "at": [
+        50,
+        15,
+        38
+      ]
+    },
+    {
+      "id": "hole_c",
+      "op": "cylinder",
+      "radius": 6,
+      "height": 10,
+      "at": [
+        75,
+        15,
+        38
+      ]
+    },
+    {
+      "id": "hole_d",
+      "op": "cylinder",
+      "radius": 6,
+      "height": 10,
+      "at": [
+        25,
+        35,
+        38
+      ]
+    },
+    {
+      "id": "hole_e",
+      "op": "cylinder",
+      "radius": 6,
+      "height": 10,
+      "at": [
+        50,
+        35,
+        38
+      ]
+    },
+    {
+      "id": "hole_f",
+      "op": "cylinder",
+      "radius": 6,
+      "height": 10,
+      "at": [
+        75,
+        35,
+        38
+      ]
+    },
+    {
+      "id": "rack",
+      "op": "cut",
+      "base": "frame",
+      "tools": [
+        "hole_a",
+        "hole_b",
+        "hole_c",
+        "hole_d",
+        "hole_e",
+        "hole_f"
+      ]
+    }
+  ],
+  "result": "rack"
+}

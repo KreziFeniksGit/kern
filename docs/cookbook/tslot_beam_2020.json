@@ -1,0 +1,158 @@
+{
+  "ops": [
+    {
+      "id": "bar",
+      "op": "box",
+      "size": [
+        100,
+        20,
+        20
+      ]
+    },
+    {
+      "id": "top_neck",
+      "op": "box",
+      "size": [
+        100,
+        4,
+        3
+      ],
+      "at": [
+        0,
+        8,
+        18
+      ]
+    },
+    {
+      "id": "top_channel",
+      "op": "box",
+      "size": [
+        100,
+        8,
+        3
+      ],
+      "at": [
+        0,
+        6,
+        15
+      ]
+    },
+    {
+      "id": "bottom_neck",
+      "op": "box",
+      "size": [
+        100,
+        4,
+        3
+      ],
+      "at": [
+        0,
+        8,
+        -1
+      ]
+    },
+    {
+      "id": "bottom_channel",
+      "op": "box",
+      "size": [
+        100,
+        8,
+        3
+      ],
+      "at": [
+        0,
+        6,
+        2
+      ]
+    },
+    {
+      "id": "left_neck",
+      "op": "box",
+      "size": [
+        100,
+        3,
+        4
+      ],
+      "at": [
+        0,
+        -1,
+        8
+      ]
+    },
+    {
+      "id": "left_channel",
+      "op": "box",
+      "size": [
+        100,
+        3,
+        8
+      ],
+      "at": [
+        0,
+        2,
+        6
+      ]
+    },
+    {
+      "id": "right_neck",
+      "op": "box",
+      "size": [
+        100,
+        3,
+        4
+      ],
+      "at": [
+        0,
+        18,
+        8
+      ]
+    },
+    {
+      "id": "right_channel",
+      "op": "box",
+      "size": [
+        100,
+        3,
+        8
+      ],
+      "at": [
+        0,
+        15,
+        6
+      ]
+    },
+    {
+      "id": "center_bore",
+      "op": "cylinder",
+      "radius": 2,
+      "height": 110,
+      "at": [
+        -5,
+        10,
+        10
+      ],
+      "dir": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "beam",
+      "op": "cut",
+      "base": "bar",
+      "tools": [
+        "top_neck",
+        "top_channel",
+        "bottom_neck",
+        "bottom_channel",
+        "left_neck",
+        "left_channel",
+        "right_neck",
+        "right_channel",
+        "center_bore"
+      ]
+    }
+  ],
+  "result": "beam"
+}

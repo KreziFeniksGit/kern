@@ -1,0 +1,20 @@
+{
+ "tool": "tools/museum.py",
+ "mode": "check",
+ "generated_at": "2026-12-20T22:56:35+01:00",
+ "kern": "target/release/kern.exe",
+ "baseline": "tools/museum_baseline.json",
+ "counts": {
+  "recipe_files": 1761,
+  "recipes": 1574,
+  "baseline_recipes": 1574,
+  "measured": 1574,
+  "built": 1483,
+  "refused": 91,
+  "duplicates": 187
+ },
+ "total_time_ms": 294408.71,
+ "baseline_total_time_ms": 308057.01,
+ "failures": [],
+ "ok": true
+}

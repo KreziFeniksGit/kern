@@ -1,0 +1,98 @@
+{
+ "ops": [
+  {
+   "id": "plate",
+   "op": "box",
+   "size": [
+    70,
+    45,
+    10
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "col",
+   "op": "prism",
+   "polygon": [
+    [
+     0,
+     0,
+     10
+    ],
+    [
+     20,
+     0,
+     10
+    ],
+    [
+     20,
+     0,
+     30
+    ],
+    [
+     0,
+     0,
+     45
+    ]
+   ],
+   "vector": [
+    0,
+    45,
+    0
+   ]
+  },
+  {
+   "id": "fused",
+   "op": "fuse",
+   "base": "plate",
+   "tools": [
+    "col"
+   ]
+  },
+  {
+   "id": "h1",
+   "op": "hole",
+   "base": "fused",
+   "diameter": 5.0,
+   "at": [
+    10,
+    22.5,
+    37.5
+   ],
+   "face": [
+    10,
+    22.5,
+    37.5
+   ],
+   "counterbore": {
+    "diameter": 9,
+    "depth": 4
+   }
+  },
+  {
+   "id": "body",
+   "op": "hole",
+   "base": "h1",
+   "diameter": 6.0,
+   "at": [
+    50,
+    22.5,
+    10
+   ],
+   "face": [
+    50,
+    22.5,
+    10
+   ],
+   "counterbore": {
+    "diameter": 10,
+    "depth": 3
+   }
+  }
+ ],
+ "result": "body"
+}

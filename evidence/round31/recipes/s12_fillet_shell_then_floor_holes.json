@@ -1,0 +1,98 @@
+{
+ "ops": [
+  {
+   "id": "block",
+   "op": "box",
+   "size": [
+    50,
+    40,
+    16
+   ],
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "rounded",
+   "op": "fillet",
+   "base": "block",
+   "radius": 5,
+   "edges": [
+    {
+     "near": [
+      0,
+      0,
+      8.0
+     ]
+    },
+    {
+     "near": [
+      50,
+      0,
+      8.0
+     ]
+    },
+    {
+     "near": [
+      50,
+      40,
+      8.0
+     ]
+    },
+    {
+     "near": [
+      0,
+      40,
+      8.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cup",
+   "op": "shell",
+   "base": "rounded",
+   "thickness": 2,
+   "open_faces": [
+    {
+     "near": [
+      25,
+      20,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "id": "part",
+   "op": "hole",
+   "base": "cup",
+   "diameter": 5,
+   "positions": [
+    [
+     10,
+     10,
+     0
+    ],
+    [
+     40,
+     10,
+     0
+    ],
+    [
+     10,
+     30,
+     0
+    ],
+    [
+     40,
+     30,
+     0
+    ]
+   ]
+  }
+ ],
+ "result": "part"
+}

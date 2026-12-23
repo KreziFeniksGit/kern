@@ -1,0 +1,29 @@
+{
+ "ops": [
+  {
+   "id": "body",
+   "op": "import",
+   "path": "evidence/round31/step/bspline_revolve_vase.step"
+  },
+  {
+   "id": "plug",
+   "op": "cylinder",
+   "radius": 6,
+   "height": 20,
+   "at": [
+    0,
+    0,
+    18
+   ]
+  },
+  {
+   "id": "part",
+   "op": "fuse",
+   "base": "body",
+   "tools": [
+    "plug"
+   ]
+  }
+ ],
+ "result": "part"
+}

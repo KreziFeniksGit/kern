@@ -1,0 +1,65 @@
+{
+ "ops": [
+  {
+   "id": "base",
+   "op": "cone",
+   "radius1": 20.0,
+   "radius2": 12.0,
+   "height": 24.0,
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "line": 1
+  },
+  {
+   "id": "tool",
+   "op": "cylinder",
+   "radius": 2.0879,
+   "height": 7.913867475,
+   "at": [
+    -4.2785,
+    0.0,
+    22.5
+   ],
+   "line": 2
+  },
+  {
+   "id": "pattern",
+   "op": "linear",
+   "base": "base",
+   "tool": "tool",
+   "count": 2,
+   "step": [
+    8.557,
+    0,
+    0
+   ],
+   "mode": "fuse",
+   "line": 3
+  },
+  {
+   "id": "finish",
+   "op": "chamfer",
+   "base": "pattern",
+   "distance": 0.508,
+   "edges": [
+    {
+     "face": [
+      0.0,
+      5.4,
+      24.0
+     ]
+    }
+   ],
+   "line": 4
+  }
+ ],
+ "result": "finish"
+}

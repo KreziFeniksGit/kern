@@ -1,0 +1,1694 @@
+{
+ "count": 195,
+ "entries": [
+  {
+   "round": 22,
+   "name": "w22_twisted_handle_bar",
+   "file": "results.json",
+   "kind": "audit_reason",
+   "message": "kern mesh refused: the shape built by 'bar' could not be meshed: face 0 could not be triangulated: a face needs triangles finer than the chart can resolve"
+  },
+  {
+   "round": 22,
+   "name": "w22_twisted_hex_lamp_stem",
+   "file": "results.json",
+   "kind": "audit_reason",
+   "message": "kern mesh refused: the shape built by 'stem' could not be meshed: face 0 could not be triangulated: a face needs triangles finer than the chart can resolve"
+  },
+  {
+   "round": 22,
+   "name": "w22_vase_smooth_round_loft",
+   "file": "results.json",
+   "kind": "kern_mesh.problem",
+   "message": "bbox differs: max abs 1.429e-01, rel 2.552e-03"
+  },
+  {
+   "round": 22,
+   "name": "w22_vase_smooth_round_loft",
+   "file": "results.json",
+   "kind": "audit_reason",
+   "message": "kern mesh audit: bbox differs: max abs 1.429e-01, rel 2.552e-03"
+  },
+  {
+   "round": 22,
+   "name": "w22_twisted_handle_bar",
+   "file": "pc_results.json",
+   "kind": "kern_mesh.error",
+   "code": "INVALID_RESULT",
+   "op": "bar",
+   "message": "the shape built by 'bar' could not be meshed: face 0 could not be triangulated: a face needs triangles finer than the chart can resolve"
+  },
+  {
+   "round": 22,
+   "name": "w22_twisted_hex_lamp_stem",
+   "file": "pc_results.json",
+   "kind": "kern_mesh.error",
+   "code": "INVALID_RESULT",
+   "op": "stem",
+   "message": "the shape built by 'stem' could not be meshed: face 0 could not be triangulated: a face needs triangles finer than the chart can resolve"
+  },
+  {
+   "round": 24,
+   "name": "w24_curved_ball_cbore_offcenter",
+   "file": "results.json",
+   "kind": "kern_error",
+   "code": "NOT_IMPLEMENTED",
+   "op": "part",
+   "message": "the 'part' (hole) has a counterbore on a sphere face at [11.313708498984763, 0, 27.31370849898476]. A counterbore seats on a plane, so this one is not built: put the hole on a planar face."
+  },
+  {
+   "round": 24,
+   "name": "w24_curved_tube_radial_cbore",
+   "file": "results.json",
+   "kind": "kern_error",
+   "code": "NOT_IMPLEMENTED",
+   "op": "part",
+   "message": "the 'part' (hole) has a counterbore on a cylinder face at [15, 0, 12]. A counterbore seats on a plane, so this one is not built: put the hole on a planar face."
+  },
+  {
+   "round": 24,
+   "name": "w24_angled_edge_breakout_csk",
+   "file": "results.json",
+   "kind": "audit_reason",
+   "message": "area diff 0.6126% > 0.5%"
+  },
+  {
+   "round": 24,
+   "name": "w24_slot_fillet_shell_side",
+   "file": "results.json",
+   "kind": "kern_error",
+   "code": "NOT_IMPLEMENTED",
+   "op": "part",
+   "message": "'part' (slot) cannot be built by this kernel yet: the kept region of the cylinder face is the complement of its boundary loop; it needs the surface's pole or seam edges, which this build does not emit."
+  },
+  {
+   "round": 24,
+   "name": "w24_slot_fillet_shell_vertical_corner",
+   "file": "results.json",
+   "kind": "kern_error",
+   "code": "NOT_IMPLEMENTED",
+   "op": "part",
+   "message": "'part' (slot) cannot be built by this kernel yet: the kept region of the cylinder face is the complement of its boundary loop; it needs the surface's pole or seam edges, which this build does not emit."
+  },
+  {
+   "round": 24,
+   "name": "w24_curved_ball_cbore_offcenter",
+   "file": "pc_results.json",
+   "kind": "kern_mesh.error",
+   "code": "NOT_IMPLEMENTED",
+   "op": "part",
+   "message": "the 'part' (hole) has a counterbore on a sphere face at [11.313708498984763, 0, 27.31370849898476]. A counterbore seats on a plane, so this one is not built: put the hole on a planar face."
+  },
+  {
+   "round": 24,
+   "name": "w24_curved_tube_radial_cbore",
+   "file": "pc_results.json",
+   "kind": "kern_mesh.error",
+   "code": "NOT_IMPLEMENTED",
+   "op": "part",
+   "message": "the 'part' (hole) has a counterbore on a cylinder face at [15, 0, 12]. A counterbore seats on a plane, so this one is not built: put the hole on a planar face."
+  },
+  {
+   "round": 24,
+   "name": "w24_slot_fillet_shell_side",
+   "file": "pc_results.json",
+   "kind": "kern_mesh.error",
+   "code": "NOT_IMPLEMENTED",
+   "op": "part",
+   "message": "'part' (slot) cannot be built by this kernel yet: the kept region of the cylinder face is the complement of its boundary loop; it needs the surface's pole or seam edges, which this build does not emit."
+  },
+  {
+   "round": 24,
+   "name": "w24_slot_fillet_shell_vertical_corner",
+   "file": "pc_results.json",
+   "kind": "kern_mesh.error",
+   "code": "NOT_IMPLEMENTED",
+   "op": "part",
+   "message": "'part' (slot) cannot be built by this kernel yet: the kept region of the cylinder face is the complement of its boundary loop; it needs the surface's pole or seam edges, which this build does not emit."
+  },
+  {
+   "round": 26,
+   "name": "w21_wall_hook_plate",
+   "param": "plate_h",
+   "value": 8,
+   "kind": "kern_refused",
+   "code": "BAD_INPUT",
+   "message": "'holes' (hole) is placed at [10, 0, -2], which is not on a face of the base. Give a point on a face: inspect reports a \"near\" point for every face."
+  },
+  {
+   "round": 26,
+   "name": "w21_l_bracket_slots",
+   "param": "bracket_depth",
+   "value": 10,
+   "kind": "kern_refused",
+   "code": "BAD_INPUT",
+   "message": "the counterbore depth is not less than the hole depth, so the wider step would pass through the whole hole. Raise 'depth' or lower the counterbore depth."
+  },
+  {
+   "round": 26,
+   "name": "w21_l_bracket_slots",
+   "param": "bracket_depth",
+   "value": 18,
+   "kind": "kern_refused",
+   "code": "BAD_INPUT",
+   "message": "the counterbore depth is not less than the hole depth, so the wider step would pass through the whole hole. Raise 'depth' or lower the counterbore depth."
+  },
+  {
+   "round": 26,
+   "name": "w21_l_bracket_slots",
+   "param": "base_t",
+   "value": 30,
+   "kind": "kern_refused",
+   "code": "BAD_INPUT",
+   "message": "'holes' (hole) is placed at [20, 42, 25], which is not on a face of the base. Give a point on a face: inspect reports a \"near\" point for every face."
+  },
+  {
+   "round": 26,
+   "name": "w21_l_bracket_slots",
+   "param": "side_hole_d",
+   "value": 10,
+   "kind": "kern_refused",
+   "code": "BAD_INPUT",
+   "message": "the counterbore 'diameter' must be a finite number greater than the hole diameter."
+  },
+  {
+   "round": 26,
+   "name": "w21_l_bracket_slots",
+   "param": "side_hole_d",
+   "value": 14,
+   "kind": "kern_refused",
+   "code": "BAD_INPUT",
+   "message": "the counterbore 'diameter' must be a finite number greater than the hole diameter."
+  },
+  {
+   "round": 26,
+   "name": "w21_l_bracket_slots",
+   "param": "cbore_d",
+   "value": 0.2,
+   "kind": "kern_refused",
+   "code": "BAD_INPUT",
+   "message": "the counterbore 'diameter' must be a finite number greater than the hole diameter."
+  },
+  {
+   "round": 26,
+   "name": "w21_l_bracket_slots",
+   "param": "cbore_d",
+   "value": 2,
+   "kind": "kern_refused",
+   "code": "BAD_INPUT",
+   "message": "the counterbore 'diameter' must be a finite number greater than the hole diameter."
+  },
+  {
+   "round": 26,
+   "name": "w21_l_bracket_slots",
+   "param": "cbore_d",
+   "value": 4,
+   "kind": "kern_refused",
+   "code": "BAD_INPUT",
+   "message": "the counterbore 'diameter' must be a finite number greater than the hole diameter."
+  },
+  {
+   "round": 26,
+   "name": "w21_l_bracket_slots",
+   "param": "cbore_d",
+   "value": 5,
+   "kind": "kern_refused",
+   "code": "BAD_INPUT",
+   "message": "the counterbore 'diameter' must be a finite number greater than the hole diameter."
+  },
+  {
+   "round": 26,
+   "name": "w21_bearing_608_pillow",
+   "param": "base_len",
+   "value": 20,
+   "kind": "kern_refused",
+   "code": "BAD_INPUT",
+   "message": "'bolts' (hole) is placed at [10, 13, 10], which is not on a face of the base. Give a point on a face: inspect reports a \"near\" point for every face."
+  },
+  {
+   "round": 26,
+   "name": "w21_bearing_608_pillow",
+   "param": "base_len",
+   "value": 20,
+   "kind": "fc_error",
+   "message": "RuntimeError: face point [10, 13, 10] on 0 faces"
+  },
+  {
+   "round": 26,
+   "name": "w21_bearing_608_pillow",
+   "param": "housing_r",
+   "value": 17,
+   "kind": "kern_refused",
+   "code": "NOT_IMPLEMENTED",
+   "message": "'seated' (cut) cannot be built by this kernel yet: the boundary left on the plane face at [0.000000, 0.000000, 10.000000] does not close into a loop (open chain of 1 arcs from [0.000000, 26.000000, 10.000000] to [0.000000, 0.000000, 10.000000]), so the result cannot be sewn; a pair of surfaces that leaves an open trace on a face is not built yet."
+  },
+  {
+   "round": 26,
+   "name": "w21_bearing_608_pillow",
+   "param": "housing_r",
+   "value": 32,
+   "kind": "kern_refused",
+   "code": "BAD_INPUT",
+   "message": "'bolts' (hole) is placed at [10, 13, 10], which is not on a face of the base. Give a point on a face: inspect reports a \"near\" point for every face."
+  },
+  {
+   "round": 26,
+   "name": "w21_bearing_608_pillow",
+   "param": "housing_r",
+   "value": 32,
+   "kind": "fc_error",
+   "message": "RuntimeError: face point [10, 13, 10] on 0 faces"
+  },
+  {
+   "round": 26,
+   "name": "w21_bearing_608_pillow",
+   "param": "housing_r",
+   "value": 45,
+   "kind": "kern_refused",
+   "code": "BAD_INPUT",
+   "message": "'bolts' (hole) is placed at [10, 13, 10], which is not on a face of the base. Give a point on a face: inspect reports a \"near\" point for every face."
+  },
+  {
+   "round": 26,
+   "name": "w21_bearing_608_pillow",
+   "param": "housing_r",
+   "value": 45,
+   "kind": "fc_error",
+   "message": "RuntimeError: face point [10, 13, 10] on 0 faces"
+  },
+  {
+   "round": 26,
+   "name": "w21_hex_bolt_flange",
+   "param": "head_af",
+   "value": 2,
+   "kind": "kern_refused",
+   "code": "SELECTOR_NO_MATCH",
+   "message": "'head' (chamfer) has a near selector point: no edge passes through the selector point. Run inspect on the base shape and copy the \"near\" point of the edge or face you meant: a point on a corner, or on the surface at large, belongs to more than one entity and selects none of them."
+  },
+  {
+   "round": 26,
+   "name": "w21_hex_bolt_flange",
+   "param": "head_h",
+   "value": 0.5,
+   "kind": "kern_refused",
+   "code": "NOT_IMPLEMENTED",
+   "message": "'head' (chamfer) cannot be built by this kernel yet: the blend would cut through other geometry of the solid (the edge that passes through (9.165, 0.125, 0.000) runs through the material it removes), which is not built."
+  },
+  {
+   "round": 26,
+   "name": "w21_hex_bolt_flange",
+   "param": "head_h",
+   "value": 0.5,
+   "kind": "fc_error",
+   "message": "OCCError: class StdFail_NotDone BRep_API: command not done"
+  },
+  {
+   "round": 26,
+   "name": "w21_hex_bolt_flange",
+   "param": "chamfer_d",
+   "value": 5,
+   "kind": "kern_refused",
+   "code": "SELECTOR_NO_MATCH",
+   "message": "'head' (chamfer) has a near selector point: no edge passes through the selector point. Run inspect on the base shape and copy the \"near\" point of the edge or face you meant: a point on a corner, or on the surface at large, belongs to more than one entity and selects none of them."
+  },
+  {
+   "round": 26,
+   "name": "w21_hex_bolt_flange",
+   "param": "chamfer_d",
+   "value": 9,
+   "kind": "kern_refused",
+   "code": "NOT_IMPLEMENTED",
+   "message": "'head' (chamfer) cannot be built by this kernel yet: the blend of the edge from (9.238, 0.000, 7.000) to (4.619, 8.000, 7.000) is not built: the flat runs into the face at the end of the edge and would have to be trimmed by it in a way this kernel does not build."
+  },
+  {
+   "round": 26,
+   "name": "w21_hex_bolt_flange",
+   "param": "chamfer_d",
+   "value": 9,
+   "kind": "fc_error",
+   "message": "OCCError: class StdFail_NotDone BRep_API: command not done"
+  },
+  {
+   "round": 26,
+   "name": "w21_cable_block_closed",
+   "param": "block_len",
+   "value": 30,
+   "kind": "kern_refused",
+   "code": "INVALID_RESULT",
+   "message": "the shape built by 'mounts' is not a valid closed solid: edge 32 is used 1 times; a closed solid needs exactly 2"
+  },
+  {
+   "round": 26,
+   "name": "w21_cable_block_closed",
+   "param": "channel_r",
+   "value": 7,
+   "kind": "kern_refused",
+   "code": "NOT_IMPLEMENTED",
+   "message": "'channeled' (cut) cannot be built by this kernel yet: this solid type is not supported yet."
+  },
+  {
+   "round": 26,
+   "name": "w21_cable_block_closed",
+   "param": "channel_spacing",
+   "value": 36,
+   "kind": "kern_refused",
+   "code": "INVALID_RESULT",
+   "message": "the shape built by 'mounts' is not a valid closed solid: edge 36 is used 1 times; a closed solid needs exactly 2"
+  },
+  {
+   "round": 26,
+   "name": "w22_vent_grille_linear_holes",
+   "param": "hole_count",
+   "value": 1,
+   "kind": "kern_refused",
+   "code": "BAD_INPUT",
+   "message": "the 'linear' pattern has count 1; a pattern needs at least 2 copies. Use the tool 'hole' once, or raise 'count'."
+  },
+  {
+   "round": 26,
+   "name": "w22_linear_countersunk_strip",
+   "param": "rail_t",
+   "value": 4,
+   "kind": "kern_refused",
+   "code": "NOT_IMPLEMENTED",
+   "message": "'strip' (linear) cannot be built by this kernel yet: the plane and cone pair has a tangency or an open intersection this build cannot follow."
+  },
+  {
+   "round": 26,
+   "name": "w22_linear_countersunk_strip",
+   "param": "csk_r",
+   "value": 14,
+   "kind": "kern_refused",
+   "code": "NOT_IMPLEMENTED",
+   "message": "'strip' (linear) cannot be built by this kernel yet: the cylinder and cone pair has a tangency or an open intersection this build cannot follow."
+  },
+  {
+   "round": 26,
+   "name": "w22_linear_countersunk_strip",
+   "param": "count",
+   "value": 1,
+   "kind": "kern_refused",
+   "code": "BAD_INPUT",
+   "message": "the 'linear' pattern has count 1; a pattern needs at least 2 copies. Use the tool 'pilot' once, or raise 'count'."
+  },
+  {
+   "round": 26,
+   "name": "w22_dual_pattern_filter_plate",
+   "param": "disc_r",
+   "value": 4,
+   "kind": "kern_refused",
+   "code": "EMPTY_RESULT",
+   "message": "'plate' (polar) removes every point, so there is no solid to write. Check that every tool lies on the base and is no larger than intended."
+  },
+  {
+   "round": 26,
+   "name": "w22_dual_pattern_filter_plate",
+   "param": "disc_r",
+   "value": 4,
+   "kind": "fc_error",
+   "message": "ValueError: Null shape"
+  },
+  {
+   "round": 26,
+   "name": "w22_blend_stepped_shaft_fillet_chamfer",
+   "param": "lower_r",
+   "value": 6,
+   "kind": "kern_refused",
+   "code": "SELECTOR_AMBIGUOUS",
+   "message": "'neck' (fillet) has a near selector point: more than one edge passes through the selector point. Run inspect on the base shape and copy the \"near\" point of the edge or face you meant: a point on a corner, or on the surface at large, belongs to more than one entity and selects none of them."
+  },
+  {
+   "round": 26,
+   "name": "w22_blend_stepped_shaft_fillet_chamfer",
+   "param": "lower_r",
+   "value": 6,
+   "kind": "fc_error",
+   "message": "RuntimeError: edge selector [6, 0, 20] matches 0"
+  },
+  {
+   "round": 26,
+   "name": "w22_blend_stepped_shaft_fillet_chamfer",
+   "param": "lower_r",
+   "value": 8,
+   "kind": "kern_refused",
+   "code": "NOT_IMPLEMENTED",
+   "message": "'neck' (fillet) cannot be built by this kernel yet: the blend of the edge through (-6.000, 0.000, 20.000) is not built: the blend does not fit on the planar face beside the edge: its new rim would touch or cross another boundary of that face, leaving no material between them."
+  },
+  {
+   "round": 26,
+   "name": "w22_blend_stepped_shaft_fillet_chamfer",
+   "param": "lower_r",
+   "value": 8,
+   "kind": "fc_error",
+   "message": "OCCError: class StdFail_NotDone BRep_API: command not done"
+  },
+  {
+   "round": 26,
+   "name": "w22_blend_stepped_shaft_fillet_chamfer",
+   "param": "upper_r",
+   "value": 0.2,
+   "kind": "kern_refused",
+   "code": "NOT_IMPLEMENTED",
+   "message": "'shaft' (chamfer) cannot be built by this kernel yet: the blend of the edge through (-0.200, 0.000, 50.000) is not built: the blend does not fit on the planar face beside the edge: its new rim would touch or cross another boundary of that face, leaving no material between them."
+  },
+  {
+   "round": 26,
+   "name": "w22_blend_stepped_shaft_fillet_chamfer",
+   "param": "upper_r",
+   "value": 0.2,
+   "kind": "fc_error",
+   "message": "OCCError: class StdFail_NotDone BRep_API: command not done"
+  },
+  {
+   "round": 26,
+   "name": "w22_blend_stepped_shaft_fillet_chamfer",
+   "param": "upper_r",
+   "value": 1,
+   "kind": "kern_refused",
+   "code": "NOT_IMPLEMENTED",
+   "message": "'shaft' (chamfer) cannot be built by this kernel yet: the blend of the edge through (-1.000, 0.000, 50.000) is not built: the chamfer flat has zero width or reaches the edge's axis at this distance."
+  },
+  {
+   "round": 26,
+   "name": "w22_blend_stepped_shaft_fillet_chamfer",
+   "param": "upper_r",
+   "value": 8,
+   "kind": "kern_refused",
+   "code": "NOT_IMPLEMENTED",
+   "message": "'neck' (fillet) cannot be built by this kernel yet: the blend of the edge through (-8.000, 0.000, 20.000) is not built: the blend does not fit on the planar face beside the edge: its new rim would touch or cross another boundary of that face, leaving no material between them."
+  },
+  {
+   "round": 26,
+   "name": "w22_blend_stepped_shaft_fillet_chamfer",
+   "param": "upper_r",
+   "value": 8,
+   "kind": "fc_error",
+   "message": "OCCError: class StdFail_NotDone BRep_API: command not done"
+  },
+  {
+   "round": 26,
+   "name": "w22_blend_stepped_shaft_fillet_chamfer",
+   "param": "upper_r",
+   "value": 10,
+   "kind": "kern_refused",
+   "code": "SELECTOR_AMBIGUOUS",
+   "message": "'neck' (fillet) has a near selector point: more than one edge passes through the selector point. Run inspect on the base shape and copy the \"near\" point of the edge or face you meant: a point on a corner, or on the surface at large, belongs to more than one entity and selects none of them."
+  },
+  {
+   "round": 26,
+   "name": "w22_blend_stepped_shaft_fillet_chamfer",
+   "param": "upper_r",
+   "value": 10,
+   "kind": "fc_error",
+   "message": "RuntimeError: edge selector [10, 0, 20] matches 0"
+  },
+  {
+   "round": 26,
+   "name": "w22_blend_stepped_shaft_fillet_chamfer",
+   "param": "upper_h",
+   "value": 0.5,
+   "kind": "kern_refused",
+   "code": "NOT_IMPLEMENTED",
+   "message": "'neck' (fillet) cannot be built by this kernel yet: the blend of the edge through (-6.000, 0.000, 20.000) is not built: the blend does not fit on the face beside the edge: its new rim would touch or cross another boundary of that face, leaving no material between them."
+  },
+  {
+   "round": 26,
+   "name": "w22_blend_stepped_shaft_fillet_chamfer",
+   "param": "upper_h",
+   "value": 0.5,
+   "kind": "fc_error",
+   "message": "OCCError: class StdFail_NotDone BRep_API: command not done"
+  },
+  {
+   "round": 26,
+   "name": "w22_blend_stepped_shaft_fillet_chamfer",
+   "param": "upper_h",
+   "value": 2,
+   "kind": "kern_refused",
+   "code": "NOT_IMPLEMENTED",
+   "message": "'neck' (fillet) cannot be built by this kernel yet: the circular blend of the edge through (-6.000, 0.000, 20.000) does not fit: it would reach the far end of the cylinder face beside it and leave no strip of that face; a blend that eats a whole face is not built here."
+  },
+  {
+   "round": 26,
+   "name": "w22_blend_stepped_shaft_fillet_chamfer",
+   "param": "upper_h",
+   "value": 2,
+   "kind": "fc_error",
+   "message": "OCCError: class StdFail_NotDone BRep_API: command not done"
+  },
+  {
+   "round": 26,
+   "name": "w22_blend_stepped_shaft_fillet_chamfer",
+   "param": "fillet_r",
+   "value": 5,
+   "kind": "kern_refused",
+   "code": "NOT_IMPLEMENTED",
+   "message": "'neck' (fillet) cannot be built by this kernel yet: the blend of the edge through (-6.000, 0.000, 20.000) is not built: the blend does not fit on the planar face beside the edge: its new rim would touch or cross another boundary of that face, leaving no material between them."
+  },
+  {
+   "round": 26,
+   "name": "w22_blend_stepped_shaft_fillet_chamfer",
+   "param": "fillet_r",
+   "value": 5,
+   "kind": "fc_error",
+   "message": "OCCError: class StdFail_NotDone BRep_API: command not done"
+  },
+  {
+   "round": 26,
+   "name": "w22_blend_stepped_shaft_fillet_chamfer",
+   "param": "fillet_r",
+   "value": 8,
+   "kind": "kern_refused",
+   "code": "NOT_IMPLEMENTED",
+   "message": "'neck' (fillet) cannot be built by this kernel yet: the blend of the edge through (-6.000, 0.000, 20.000) is not built: the blend does not fit on the planar face beside the edge: its new rim would touch or cross another boundary of that face, leaving no material between them."
+  },
+  {
+   "round": 26,
+   "name": "w22_blend_stepped_shaft_fillet_chamfer",
+   "param": "fillet_r",
+   "value": 8,
+   "kind": "fc_error",
+   "message": "OCCError: class StdFail_NotDone BRep_API: command not done"
+  },
+  {
+   "round": 26,
+   "name": "w22_polar_radial_ribs_vase",
+   "param": "rib_count",
+   "value": 1,
+   "kind": "kern_refused",
+   "code": "BAD_INPUT",
+   "message": "the 'polar' pattern has count 1; a pattern needs at least 2 copies. Use the tool 'rib' once, or raise 'count'."
+  },
+  {
+   "round": 26,
+   "name": "w23_planter_pot_drain",
+   "param": "outer_r1",
+   "value": 1,
+   "kind": "kern_refused",
+   "code": "NOT_IMPLEMENTED",
+   "message": "'hollow' (cut) cannot be built by this kernel yet: the kept region of the cone face is bounded by a number of latitude circles this build does not chain."
+  },
+  {
+   "round": 26,
+   "name": "w23_planter_pot_drain",
+   "param": "outer_r1",
+   "value": 8,
+   "kind": "kern_refused",
+   "code": "NOT_IMPLEMENTED",
+   "message": "'hollow' (cut) cannot be built by this kernel yet: the kept region of the cone face is bounded by a number of latitude circles this build does not chain."
+  },
+  {
+   "round": 26,
+   "name": "w23_planter_pot_drain",
+   "param": "outer_r1",
+   "value": 15,
+   "kind": "kern_refused",
+   "code": "NOT_IMPLEMENTED",
+   "message": "'hollow' (cut) cannot be built by this kernel yet: the kept region of the cone face is bounded by a number of latitude circles this build does not chain."
+  },
+  {
+   "round": 26,
+   "name": "w23_planter_pot_drain",
+   "param": "outer_r1",
+   "value": 30,
+   "kind": "kern_refused",
+   "code": "BAD_INPUT",
+   "message": "'outer' (cone) has radius1 = 30: a cone with radius1 == radius2 is a cylinder; write that instead."
+  },
+  {
+   "round": 26,
+   "name": "w23_planter_pot_drain",
+   "param": "outer_r1",
+   "value": 30,
+   "kind": "fc_error",
+   "message": "OCCDomainError: creation of cone failed"
+  },
+  {
+   "round": 26,
+   "name": "w23_planter_pot_drain",
+   "param": "drain_ring",
+   "value": 22,
+   "kind": "kern_refused",
+   "code": "SELECTOR_AMBIGUOUS",
+   "message": "'drains' (hole) is placed at [22, 0, 0], which lies on the boundary of more than one face. Move the point into the middle of one face, or name the face with 'face'."
+  },
+  {
+   "round": 26,
+   "name": "w23_planter_pot_drain",
+   "param": "drain_ring",
+   "value": 28,
+   "kind": "kern_refused",
+   "code": "BAD_INPUT",
+   "message": "'drains' (hole) is placed at [28, 0, 0], which is not on a face of the base. Give a point on a face: inspect reports a \"near\" point for every face."
+  },
+  {
+   "round": 26,
+   "name": "w23_knob_star_five",
+   "param": "lobe_count",
+   "value": 1,
+   "kind": "kern_refused",
+   "code": "BAD_INPUT",
+   "message": "the 'polar' pattern has count 1; a pattern needs at least 2 copies. Use the tool 'grip' once, or raise 'count'."
+  },
+  {
+   "round": 26,
+   "name": "w23_pulley_flanged",
+   "param": "drum_h",
+   "value": 1,
+   "kind": "kern_refused",
+   "code": "NOT_IMPLEMENTED",
+   "message": "'pulley' (cut) cannot be built by this kernel yet: the kept region of the torus face is bounded by a number of latitude circles this build does not chain."
+  },
+  {
+   "round": 26,
+   "name": "w23_pulley_flanged",
+   "param": "drum_h",
+   "value": 2,
+   "kind": "kern_refused",
+   "code": "NOT_IMPLEMENTED",
+   "message": "'pulley' (cut) cannot be built by this kernel yet: the kept region of the torus face is bounded by a number of latitude circles this build does not chain."
+  },
+  {
+   "round": 26,
+   "name": "w23_pulley_flanged",
+   "param": "flange_t",
+   "value": 7,
+   "kind": "kern_refused",
+   "code": "NOT_IMPLEMENTED",
+   "message": "'pulley' (cut) cannot be built by this kernel yet: the kept region of the torus face is boundary in one place and not in another, with no edge between."
+  },
+  {
+   "round": 26,
+   "name": "w23_pulley_flanged",
+   "param": "groove_major_r",
+   "value": 0.5,
+   "kind": "kern_refused",
+   "code": "NOT_IMPLEMENTED",
+   "message": "'groove' (torus) cannot be built by this kernel yet: a torus whose tube reaches its own axis (radius2 >= radius1) is a horn or spindle torus; this build cannot write one as a STEP it can read back."
+  },
+  {
+   "round": 26,
+   "name": "w23_pulley_flanged",
+   "param": "groove_major_r",
+   "value": 15.5,
+   "kind": "kern_refused",
+   "code": "NOT_IMPLEMENTED",
+   "message": "'pulley' (cut) cannot be built by this kernel yet: the kept region of the torus face is boundary in one place and not in another, with no edge between."
+  },
+  {
+   "round": 26,
+   "name": "w23_card_holder_block",
+   "param": "block_w",
+   "value": 20,
+   "kind": "kern_refused",
+   "code": "BAD_INPUT",
+   "message": "'s1' (slot) is placed at [-8, 10, 10], which is not on a face of the base. Give a point on a face: inspect reports a \"near\" point for every face."
+  },
+  {
+   "round": 26,
+   "name": "w23_card_holder_block",
+   "param": "block_w",
+   "value": 20,
+   "kind": "fc_error",
+   "message": "RuntimeError: face point [-8.0, 10, 10] on 0 faces"
+  },
+  {
+   "round": 26,
+   "name": "w23_card_holder_block",
+   "param": "block_w",
+   "value": 30,
+   "kind": "kern_refused",
+   "code": "BAD_INPUT",
+   "message": "'s1' (slot) is placed at [-3, 10, 10], which is not on a face of the base. Give a point on a face: inspect reports a \"near\" point for every face."
+  },
+  {
+   "round": 26,
+   "name": "w23_card_holder_block",
+   "param": "block_w",
+   "value": 30,
+   "kind": "fc_error",
+   "message": "RuntimeError: face point [-3.0, 10, 10] on 0 faces"
+  },
+  {
+   "round": 26,
+   "name": "w23_card_holder_block",
+   "param": "slot_spacing",
+   "value": 0.5,
+   "kind": "kern_refused",
+   "code": "BAD_INPUT",
+   "message": "'s2' (slot) is placed at [29.75, 10, 10], which is not on a face of the base. Give a point on a face: inspect reports a \"near\" point for every face."
+  },
+  {
+   "round": 26,
+   "name": "w23_card_holder_block",
+   "param": "slot_spacing",
+   "value": 0.5,
+   "kind": "fc_error",
+   "message": "RuntimeError: face point [29.75, 10, 10] on 0 faces"
+  },
+  {
+   "round": 26,
+   "name": "w23_card_holder_block",
+   "param": "slot_spacing",
+   "value": 30,
+   "kind": "kern_refused",
+   "code": "BAD_INPUT",
+   "message": "'s1' (slot) is placed at [-15, 10, 10], which is not on a face of the base. Give a point on a face: inspect reports a \"near\" point for every face."
+  },
+  {
+   "round": 26,
+   "name": "w23_card_holder_block",
+   "param": "slot_spacing",
+   "value": 30,
+   "kind": "fc_error",
+   "message": "RuntimeError: face point [-15.0, 10, 10] on 0 faces"
+  },
+  {
+   "round": 26,
+   "name": "w24_angled_wedge_cbore_normal",
+   "param": "hole_d",
+   "value": 10,
+   "kind": "kern_refused",
+   "code": "BAD_INPUT",
+   "message": "the counterbore 'diameter' must be a finite number greater than the hole diameter."
+  },
+  {
+   "round": 26,
+   "name": "w24_angled_wedge_cbore_normal",
+   "param": "hole_d",
+   "value": 14,
+   "kind": "kern_refused",
+   "code": "BAD_INPUT",
+   "message": "the counterbore 'diameter' must be a finite number greater than the hole diameter."
+  },
+  {
+   "round": 26,
+   "name": "w24_angled_wedge_cbore_normal",
+   "param": "hole_d",
+   "value": 20,
+   "kind": "kern_refused",
+   "code": "BAD_INPUT",
+   "message": "the counterbore 'diameter' must be a finite number greater than the hole diameter."
+  },
+  {
+   "round": 26,
+   "name": "w24_angled_wedge_cbore_normal",
+   "param": "cbore_d",
+   "value": 0.2,
+   "kind": "kern_refused",
+   "code": "BAD_INPUT",
+   "message": "the counterbore 'diameter' must be a finite number greater than the hole diameter."
+  },
+  {
+   "round": 26,
+   "name": "w24_angled_wedge_cbore_normal",
+   "param": "cbore_d",
+   "value": 1,
+   "kind": "kern_refused",
+   "code": "BAD_INPUT",
+   "message": "the counterbore 'diameter' must be a finite number greater than the hole diameter."
+  },
+  {
+   "round": 26,
+   "name": "w24_angled_wedge_cbore_normal",
+   "param": "cbore_d",
+   "value": 4,
+   "kind": "kern_refused",
+   "code": "BAD_INPUT",
+   "message": "the counterbore 'diameter' must be a finite number greater than the hole diameter."
+  },
+  {
+   "round": 26,
+   "name": "w24_angled_wedge_cbore_normal",
+   "param": "cbore_d",
+   "value": 6,
+   "kind": "kern_refused",
+   "code": "BAD_INPUT",
+   "message": "the counterbore 'diameter' must be a finite number greater than the hole diameter."
+  },
+  {
+   "round": 26,
+   "name": "w24_angled_wedge_cbore_normal",
+   "param": "cbore_depth",
+   "value": 12,
+   "kind": "kern_refused",
+   "code": "BAD_INPUT",
+   "message": "the counterbore depth is not less than the hole depth, so the wider step would pass through the whole hole. Raise 'depth' or lower the counterbore depth."
+  },
+  {
+   "round": 26,
+   "name": "w24_angled_wedge_cbore_normal",
+   "param": "cbore_depth",
+   "value": 16,
+   "kind": "kern_refused",
+   "code": "BAD_INPUT",
+   "message": "the counterbore depth is not less than the hole depth, so the wider step would pass through the whole hole. Raise 'depth' or lower the counterbore depth."
+  },
+  {
+   "round": 26,
+   "name": "w24_curved_collar_cross_holes",
+   "param": "outer_r",
+   "value": 1,
+   "kind": "kern_refused",
+   "code": "EMPTY_RESULT",
+   "message": "'part' (hole) removes every point, so there is no solid to write. Check that every tool lies on the base and is no larger than intended."
+  },
+  {
+   "round": 26,
+   "name": "w24_curved_collar_cross_holes",
+   "param": "outer_r",
+   "value": 1,
+   "kind": "fc_error",
+   "message": "RuntimeError: face point [1, 0, 10] on 0 faces"
+  },
+  {
+   "round": 26,
+   "name": "w24_curved_collar_cross_holes",
+   "param": "outer_r",
+   "value": 3,
+   "kind": "kern_refused",
+   "code": "EMPTY_RESULT",
+   "message": "'part' (hole) removes every point, so there is no solid to write. Check that every tool lies on the base and is no larger than intended."
+  },
+  {
+   "round": 26,
+   "name": "w24_curved_collar_cross_holes",
+   "param": "outer_r",
+   "value": 3,
+   "kind": "fc_error",
+   "message": "RuntimeError: face point [3, 0, 10] on 0 faces"
+  },
+  {
+   "round": 26,
+   "name": "w24_curved_collar_cross_holes",
+   "param": "outer_r",
+   "value": 6,
+   "kind": "kern_refused",
+   "code": "EMPTY_RESULT",
+   "message": "'part' (hole) removes every point, so there is no solid to write. Check that every tool lies on the base and is no larger than intended."
+  },
+  {
+   "round": 26,
+   "name": "w24_curved_collar_cross_holes",
+   "param": "outer_r",
+   "value": 6,
+   "kind": "fc_error",
+   "message": "RuntimeError: face point [6, 0, 10] on 0 faces"
+  },
+  {
+   "round": 26,
+   "name": "w24_curved_collar_cross_holes",
+   "param": "bore_r",
+   "value": 15,
+   "kind": "kern_refused",
+   "code": "EMPTY_RESULT",
+   "message": "'part' (hole) removes every point, so there is no solid to write. Check that every tool lies on the base and is no larger than intended."
+  },
+  {
+   "round": 26,
+   "name": "w24_curved_collar_cross_holes",
+   "param": "bore_r",
+   "value": 15,
+   "kind": "fc_error",
+   "message": "RuntimeError: face point [15, 0, 10] on 0 faces"
+  },
+  {
+   "round": 26,
+   "name": "w24_curved_collar_cross_holes",
+   "param": "hole_z",
+   "value": 2,
+   "kind": "kern_refused",
+   "code": "NOT_IMPLEMENTED",
+   "message": "the shape built by 'part' cannot be measured exactly: its face integrals disagree with an independent chart rule, so no volume is reported."
+  },
+  {
+   "round": 26,
+   "name": "w24_curved_collar_cross_holes",
+   "param": "hole_z",
+   "value": 20,
+   "kind": "kern_refused",
+   "code": "SELECTOR_AMBIGUOUS",
+   "message": "'part' (hole) is placed at [15, 0, 20], which lies on the boundary of more than one face. Move the point into the middle of one face, or name the face with 'face'."
+  },
+  {
+   "round": 26,
+   "name": "w24_curved_collar_cross_holes",
+   "param": "hole_z",
+   "value": 20,
+   "kind": "fc_error",
+   "message": "RuntimeError: face point [15, 0, 20] on 2 faces"
+  },
+  {
+   "round": 26,
+   "name": "w24_slot_fillet_top_channel",
+   "param": "plate_w",
+   "value": 4,
+   "kind": "kern_refused",
+   "code": "BAD_INPUT",
+   "message": "'part' (slot) is placed at [-14, 3.2, 8], which is not on a face of the base. Give a point on a face: inspect reports a \"near\" point for every face."
+  },
+  {
+   "round": 26,
+   "name": "w24_slot_fillet_top_channel",
+   "param": "plate_w",
+   "value": 4,
+   "kind": "fc_error",
+   "message": "RuntimeError: face point [-14.0, 3.2, 8] on 0 faces"
+  },
+  {
+   "round": 26,
+   "name": "w24_slot_fillet_top_channel",
+   "param": "plate_w",
+   "value": 10,
+   "kind": "kern_refused",
+   "code": "BAD_INPUT",
+   "message": "'part' (slot) is placed at [-11, 3.2, 8], which is not on a face of the base. Give a point on a face: inspect reports a \"near\" point for every face."
+  },
+  {
+   "round": 26,
+   "name": "w24_slot_fillet_top_channel",
+   "param": "plate_w",
+   "value": 10,
+   "kind": "fc_error",
+   "message": "RuntimeError: face point [-11.0, 3.2, 8] on 0 faces"
+  },
+  {
+   "round": 26,
+   "name": "w24_slot_fillet_top_channel",
+   "param": "plate_w",
+   "value": 20,
+   "kind": "kern_refused",
+   "code": "BAD_INPUT",
+   "message": "'part' (slot) is placed at [-6, 3.2, 8], which is not on a face of the base. Give a point on a face: inspect reports a \"near\" point for every face."
+  },
+  {
+   "round": 26,
+   "name": "w24_slot_fillet_top_channel",
+   "param": "plate_w",
+   "value": 20,
+   "kind": "fc_error",
+   "message": "RuntimeError: face point [-6.0, 3.2, 8] on 0 faces"
+  },
+  {
+   "round": 26,
+   "name": "w24_slot_fillet_top_channel",
+   "param": "plate_y",
+   "value": 1,
+   "kind": "kern_refused",
+   "code": "FILLET_TOO_LARGE",
+   "message": "'rounded' (fillet) has radius = 3: the radius is too large for the faces beside the edge. Try a smaller value: it must fit between the faces beside the selected edges (under about half their narrowest width). Run inspect on the base shape to check which edges the selector chose and how wide those faces are."
+  },
+  {
+   "round": 26,
+   "name": "w24_slot_fillet_top_channel",
+   "param": "plate_y",
+   "value": 1,
+   "kind": "fc_error",
+   "message": "OCCError: class StdFail_NotDone BRep_API: command not done"
+  },
+  {
+   "round": 26,
+   "name": "w24_slot_fillet_top_channel",
+   "param": "plate_y",
+   "value": 3,
+   "kind": "kern_refused",
+   "code": "FILLET_TOO_LARGE",
+   "message": "'rounded' (fillet) has radius = 3: the radius is too large for the faces beside the edge. Try a smaller value: it must fit between the faces beside the selected edges (under about half their narrowest width). Run inspect on the base shape to check which edges the selector chose and how wide those faces are."
+  },
+  {
+   "round": 26,
+   "name": "w24_slot_fillet_top_channel",
+   "param": "plate_y",
+   "value": 3,
+   "kind": "fc_error",
+   "message": "OCCError: class StdFail_NotDone BRep_API: command not done"
+  },
+  {
+   "round": 26,
+   "name": "w24_slot_fillet_top_channel",
+   "param": "plate_y",
+   "value": 6,
+   "kind": "kern_refused",
+   "code": "FILLET_TOO_LARGE",
+   "message": "'rounded' (fillet) has radius = 3: the radius is too large for the faces beside the edge. Try a smaller value: it must fit between the faces beside the selected edges (under about half their narrowest width). Run inspect on the base shape to check which edges the selector chose and how wide those faces are."
+  },
+  {
+   "round": 26,
+   "name": "w24_slot_fillet_top_channel",
+   "param": "plate_y",
+   "value": 6,
+   "kind": "fc_error",
+   "message": "OCCError: class StdFail_NotDone BRep_API: command not done"
+  },
+  {
+   "round": 26,
+   "name": "w24_slot_fillet_top_channel",
+   "param": "plate_t",
+   "value": 0.5,
+   "kind": "kern_refused",
+   "code": "FILLET_TOO_LARGE",
+   "message": "'rounded' (fillet) has radius = 3: the radius is too large for the faces beside the edge. Try a smaller value: it must fit between the faces beside the selected edges (under about half their narrowest width). Run inspect on the base shape to check which edges the selector chose and how wide those faces are."
+  },
+  {
+   "round": 26,
+   "name": "w24_slot_fillet_top_channel",
+   "param": "plate_t",
+   "value": 0.5,
+   "kind": "fc_error",
+   "message": "OCCError: class StdFail_NotDone BRep_API: command not done"
+  },
+  {
+   "round": 26,
+   "name": "w24_slot_fillet_top_channel",
+   "param": "plate_t",
+   "value": 1.5,
+   "kind": "kern_refused",
+   "code": "FILLET_TOO_LARGE",
+   "message": "'rounded' (fillet) has radius = 3: the radius is too large for the faces beside the edge. Try a smaller value: it must fit between the faces beside the selected edges (under about half their narrowest width). Run inspect on the base shape to check which edges the selector chose and how wide those faces are."
+  },
+  {
+   "round": 26,
+   "name": "w24_slot_fillet_top_channel",
+   "param": "plate_t",
+   "value": 1.5,
+   "kind": "fc_error",
+   "message": "OCCError: class StdFail_NotDone BRep_API: command not done"
+  },
+  {
+   "round": 26,
+   "name": "w24_slot_fillet_top_channel",
+   "param": "plate_t",
+   "value": 3,
+   "kind": "kern_refused",
+   "code": "FILLET_TOO_LARGE",
+   "message": "'rounded' (fillet) has radius = 3: the radius is too large for the faces beside the edge. Try a smaller value: it must fit between the faces beside the selected edges (under about half their narrowest width). Run inspect on the base shape to check which edges the selector chose and how wide those faces are."
+  },
+  {
+   "round": 26,
+   "name": "w24_slot_fillet_top_channel",
+   "param": "plate_t",
+   "value": 3,
+   "kind": "fc_error",
+   "message": "OCCError: class StdFail_NotDone BRep_API: command not done"
+  },
+  {
+   "round": 26,
+   "name": "w24_slot_fillet_top_channel",
+   "param": "fillet_r",
+   "value": 0.2,
+   "kind": "kern_refused",
+   "code": "NOT_IMPLEMENTED",
+   "message": "'part' (slot) cannot be built by this kernel yet: the boundary left on the plane face at [0.000000, 0.000000, 8.000000] does not close into a loop (open chain of 6 arcs from [0.000000, 39.800000, 8.000000] to [14.000000, 0.200000, 8.000000]), so the result cannot be sewn; a pair of surfaces that leaves an open trace on a face is not built yet."
+  },
+  {
+   "round": 26,
+   "name": "w24_slot_fillet_top_channel",
+   "param": "fillet_r",
+   "value": 4,
+   "kind": "kern_refused",
+   "code": "BAD_INPUT",
+   "message": "'part' (slot) is placed at [14, 3.2, 8], which is not on a face of the base. Give a point on a face: inspect reports a \"near\" point for every face."
+  },
+  {
+   "round": 26,
+   "name": "w24_slot_fillet_top_channel",
+   "param": "fillet_r",
+   "value": 4,
+   "kind": "fc_error",
+   "message": "RuntimeError: face point [14, 3.2, 8] on 0 faces"
+  },
+  {
+   "round": 26,
+   "name": "w24_slot_fillet_top_channel",
+   "param": "fillet_r",
+   "value": 8,
+   "kind": "kern_refused",
+   "code": "FILLET_TOO_LARGE",
+   "message": "'rounded' (fillet) has radius = 8: the radius is too large for the faces beside the edge. Try a smaller value: it must fit between the faces beside the selected edges (under about half their narrowest width). Run inspect on the base shape to check which edges the selector chose and how wide those faces are."
+  },
+  {
+   "round": 26,
+   "name": "w24_slot_fillet_top_channel",
+   "param": "fillet_r",
+   "value": 8,
+   "kind": "fc_error",
+   "message": "OCCError: class StdFail_NotDone BRep_API: command not done"
+  },
+  {
+   "round": 26,
+   "name": "w24_slot_fillet_top_channel",
+   "param": "slot_w",
+   "value": 6.4,
+   "kind": "kern_refused",
+   "code": "NOT_IMPLEMENTED",
+   "message": "'part' (slot) cannot be built by this kernel yet: two cylinders tangent inside each other intersect in a curve that crosses itself at the tangent point, which this build cannot split."
+  },
+  {
+   "round": 26,
+   "name": "w24_chain_tab_tray",
+   "param": "body_l",
+   "value": 10,
+   "kind": "kern_refused",
+   "code": "NOT_IMPLEMENTED",
+   "message": "'hollowed' (shell) cannot be built by this kernel yet: two moved profile edges of this prism miss each other and one of them is curved, so the sharp inner corner between them is not derived yet."
+  },
+  {
+   "round": 26,
+   "name": "w24_chain_tab_tray",
+   "param": "body_l",
+   "value": 25,
+   "kind": "kern_refused",
+   "code": "NOT_IMPLEMENTED",
+   "message": "'hollowed' (shell) cannot be built by this kernel yet: a hole is too close to the side of this prism: the wall round the hole and the side wall would run into each other, so the shell is not built."
+  },
+  {
+   "round": 26,
+   "name": "w24_chain_tab_tray",
+   "param": "body_l",
+   "value": 25,
+   "kind": "fc_error",
+   "message": "OCCError: BRep_API: command not done"
+  },
+  {
+   "round": 26,
+   "name": "w24_chain_tab_tray",
+   "param": "body_l",
+   "value": 45,
+   "kind": "fc_error",
+   "message": "RuntimeError: face point [19.5, 22, 16] on 0 faces"
+  },
+  {
+   "round": 26,
+   "name": "w24_chain_tab_tray",
+   "param": "body_d",
+   "value": 4,
+   "kind": "kern_refused",
+   "code": "FILLET_TOO_LARGE",
+   "message": "'rounded' (fillet) has radius = 3: the radius is too large for the faces beside the edge. Try a smaller value: it must fit between the faces beside the selected edges (under about half their narrowest width). Run inspect on the base shape to check which edges the selector chose and how wide those faces are."
+  },
+  {
+   "round": 26,
+   "name": "w24_chain_tab_tray",
+   "param": "body_d",
+   "value": 4,
+   "kind": "fc_error",
+   "message": "OCCError: class StdFail_NotDone BRep_API: command not done"
+  },
+  {
+   "round": 26,
+   "name": "w24_chain_tab_tray",
+   "param": "body_d",
+   "value": 10,
+   "kind": "kern_refused",
+   "code": "NOT_IMPLEMENTED",
+   "message": "'hollowed' (shell) cannot be built by this kernel yet: a hole is too close to the side of this prism: the wall round the hole and the side wall would run into each other, so the shell is not built."
+  },
+  {
+   "round": 26,
+   "name": "w24_chain_tab_tray",
+   "param": "body_d",
+   "value": 10,
+   "kind": "fc_error",
+   "message": "OCCError: BRep_API: command not done"
+  },
+  {
+   "round": 26,
+   "name": "w24_chain_tab_tray",
+   "param": "body_d",
+   "value": 20,
+   "kind": "kern_refused",
+   "code": "FILLET_TOO_LARGE",
+   "message": "'rounded' (fillet) has radius = 3: the radius is too large for the faces beside the edge. Try a smaller value: it must fit between the faces beside the selected edges (under about half their narrowest width). Run inspect on the base shape to check which edges the selector chose and how wide those faces are."
+  },
+  {
+   "round": 26,
+   "name": "w24_chain_tab_tray",
+   "param": "body_d",
+   "value": 20,
+   "kind": "fc_error",
+   "message": "OCCError: class StdFail_NotDone BRep_API: command not done"
+  },
+  {
+   "round": 26,
+   "name": "w24_chain_tab_tray",
+   "param": "body_h",
+   "value": 1,
+   "kind": "kern_refused",
+   "code": "BAD_INPUT",
+   "message": "'hollowed' (shell) has thickness = 2: the walls do not fit between the two ends of the prism."
+  },
+  {
+   "round": 26,
+   "name": "w24_chain_tab_tray",
+   "param": "fillet_r",
+   "value": 0.05,
+   "kind": "fc_error",
+   "message": "OCCError: BRep_API: command not done"
+  },
+  {
+   "round": 26,
+   "name": "w24_chain_tab_tray",
+   "param": "fillet_r",
+   "value": 0.2,
+   "kind": "fc_error",
+   "message": "OCCError: BRep_API: command not done"
+  },
+  {
+   "round": 26,
+   "name": "w24_chain_tab_tray",
+   "param": "fillet_r",
+   "value": 0.5,
+   "kind": "fc_error",
+   "message": "OCCError: BRep_API: command not done"
+  },
+  {
+   "round": 26,
+   "name": "w24_chain_tab_tray",
+   "param": "fillet_r",
+   "value": 1,
+   "kind": "fc_error",
+   "message": "OCCError: BRep_API: command not done"
+  },
+  {
+   "round": 26,
+   "name": "w24_chain_tab_tray",
+   "param": "fillet_r",
+   "value": 2,
+   "kind": "fc_error",
+   "message": "OCCError: "
+  },
+  {
+   "round": 26,
+   "name": "w24_chain_tab_tray",
+   "param": "fillet_r",
+   "value": 10,
+   "kind": "kern_refused",
+   "code": "FILLET_TOO_LARGE",
+   "message": "'rounded' (fillet) has radius = 10: the radius is too large for the faces beside the edge. Try a smaller value: it must fit between the faces beside the selected edges (under about half their narrowest width). Run inspect on the base shape to check which edges the selector chose and how wide those faces are."
+  },
+  {
+   "round": 26,
+   "name": "w24_chain_tab_tray",
+   "param": "fillet_r",
+   "value": 10,
+   "kind": "fc_error",
+   "message": "OCCError: class StdFail_NotDone BRep_API: command not done"
+  },
+  {
+   "round": 26,
+   "name": "w24_chain_tab_tray",
+   "param": "wall_t",
+   "value": 3,
+   "kind": "kern_refused",
+   "code": "NOT_IMPLEMENTED",
+   "message": "'hollowed' (shell) cannot be built by this kernel yet: two holes in this prism are too close: the walls round them would run into each other, so the shell is not built."
+  },
+  {
+   "round": 26,
+   "name": "w24_chain_tab_tray",
+   "param": "wall_t",
+   "value": 3,
+   "kind": "fc_error",
+   "message": "OCCError: "
+  },
+  {
+   "round": 26,
+   "name": "w24_chain_tab_tray",
+   "param": "wall_t",
+   "value": 5,
+   "kind": "kern_refused",
+   "code": "NOT_IMPLEMENTED",
+   "message": "'hollowed' (shell) cannot be built by this kernel yet: a hole is too close to the side of this prism: the wall round the hole and the side wall would run into each other, so the shell is not built."
+  },
+  {
+   "round": 26,
+   "name": "w24_chain_tab_tray",
+   "param": "wall_t",
+   "value": 5,
+   "kind": "fc_error",
+   "message": "OCCError: BRep_API: command not done"
+  },
+  {
+   "round": 26,
+   "name": "w24_chain_tab_tray",
+   "param": "hole_r",
+   "value": 3,
+   "kind": "kern_refused",
+   "code": "NOT_IMPLEMENTED",
+   "message": "'hollowed' (shell) cannot be built by this kernel yet: two holes in this prism are too close: the walls round them would run into each other, so the shell is not built."
+  },
+  {
+   "round": 26,
+   "name": "w24_chain_tab_tray",
+   "param": "hole_r",
+   "value": 5,
+   "kind": "kern_refused",
+   "code": "NOT_IMPLEMENTED",
+   "message": "'hollowed' (shell) cannot be built by this kernel yet: a hole in the end face of this prism is bounded by several edges (a slot or another shaped hole), so the inner wall around it is not derived yet."
+  },
+  {
+   "round": 26,
+   "name": "w24_chain_tab_tray",
+   "param": "hole_r",
+   "value": 8,
+   "kind": "kern_refused",
+   "code": "NOT_IMPLEMENTED",
+   "message": "'hollowed' (shell) cannot be built by this kernel yet: a hole in the end face of this prism is bounded by several edges (a slot or another shaped hole), so the inner wall around it is not derived yet."
+  },
+  {
+   "round": 26,
+   "name": "w25_rpi_case_base",
+   "param": "body_w",
+   "value": 8,
+   "kind": "kern_refused",
+   "code": "BAD_INPUT",
+   "message": "'part' (hole) is placed at [6, 6, 8], which is not on a face of the base. Give a point on a face: inspect reports a \"near\" point for every face."
+  },
+  {
+   "round": 26,
+   "name": "w25_rpi_case_base",
+   "param": "body_w",
+   "value": 8,
+   "kind": "fc_error",
+   "message": "RuntimeError: face point [6, 6, 8] on 0 faces"
+  },
+  {
+   "round": 26,
+   "name": "w25_rpi_case_base",
+   "param": "body_d",
+   "value": 8,
+   "kind": "kern_refused",
+   "code": "BAD_INPUT",
+   "message": "'part' (hole) is placed at [6, 6, 8], which is not on a face of the base. Give a point on a face: inspect reports a \"near\" point for every face."
+  },
+  {
+   "round": 26,
+   "name": "w25_rpi_case_base",
+   "param": "body_d",
+   "value": 8,
+   "kind": "fc_error",
+   "message": "RuntimeError: face point [6, 6, 8] on 0 faces"
+  },
+  {
+   "round": 26,
+   "name": "w25_rpi_case_base",
+   "param": "body_h",
+   "value": 1,
+   "kind": "kern_refused",
+   "code": "BAD_INPUT",
+   "message": "'tray' (shell) has thickness = 2.5: the walls fill the box along the open face: the thickness must be less than the depth from the open face to the opposite side."
+  },
+  {
+   "round": 26,
+   "name": "w25_rpi_case_base",
+   "param": "body_h",
+   "value": 2,
+   "kind": "kern_refused",
+   "code": "BAD_INPUT",
+   "message": "'tray' (shell) has thickness = 2.5: the walls fill the box along the open face: the thickness must be less than the depth from the open face to the opposite side."
+  },
+  {
+   "round": 26,
+   "name": "w25_rpi_case_base",
+   "param": "wall_t",
+   "value": 7,
+   "kind": "kern_refused",
+   "code": "BAD_INPUT",
+   "message": "'part' (hole) is placed at [6, 6, 8], which is not on a face of the base. Give a point on a face: inspect reports a \"near\" point for every face."
+  },
+  {
+   "round": 26,
+   "name": "w25_rpi_case_base",
+   "param": "wall_t",
+   "value": 7,
+   "kind": "fc_error",
+   "message": "RuntimeError: face point [6, 6, 8] on 0 faces"
+  },
+  {
+   "round": 26,
+   "name": "w25_rpi_case_base",
+   "param": "wall_t",
+   "value": 12,
+   "kind": "kern_refused",
+   "code": "BAD_INPUT",
+   "message": "'part' (hole) is placed at [6, 6, 8], which is not on a face of the base. Give a point on a face: inspect reports a \"near\" point for every face."
+  },
+  {
+   "round": 26,
+   "name": "w25_rpi_case_base",
+   "param": "wall_t",
+   "value": 12,
+   "kind": "fc_error",
+   "message": "RuntimeError: face point [6, 6, 8] on 0 faces"
+  },
+  {
+   "round": 26,
+   "name": "w25_bike_handlebar_mount",
+   "param": "ring_r",
+   "value": 26,
+   "kind": "kern_refused",
+   "code": "BAD_INPUT",
+   "message": "'bolt' (hole) is placed at [10, -12, 15], which is not on a face of the base. Give a point on a face: inspect reports a \"near\" point for every face."
+  },
+  {
+   "round": 26,
+   "name": "w25_bike_handlebar_mount",
+   "param": "ring_r",
+   "value": 40,
+   "kind": "kern_refused",
+   "code": "BAD_INPUT",
+   "message": "'bolt' (hole) is placed at [10, -12, 15], which is not on a face of the base. Give a point on a face: inspect reports a \"near\" point for every face."
+  },
+  {
+   "round": 26,
+   "name": "w25_bike_handlebar_mount",
+   "param": "ring_h",
+   "value": 65,
+   "kind": "kern_refused",
+   "code": "BAD_INPUT",
+   "message": "'part' (hole) is placed at [44, -8, 10], which is not on a face of the base. Give a point on a face: inspect reports a \"near\" point for every face."
+  },
+  {
+   "round": 26,
+   "name": "w25_bike_handlebar_mount",
+   "param": "bolt_d",
+   "value": 8,
+   "kind": "kern_refused",
+   "code": "NOT_IMPLEMENTED",
+   "message": "'part' (hole) cannot cut this solid: this build trims a cone or torus only along circles about its own axis, and the hole meets the base in a different curve (for example, a vertical hole through the tube of a torus). Holes in boxes, cylinders, prisms and spheres build; put the hole in one of those bodies, or drill the stock before adding the cone or torus."
+  },
+  {
+   "round": 26,
+   "name": "w25_planter_pot_round",
+   "param": "bottom_r",
+   "value": 0.5,
+   "kind": "kern_refused",
+   "code": "NOT_IMPLEMENTED",
+   "message": "'carved' (cut) cannot be built by this kernel yet: the kept region of the cone face is bounded by a number of latitude circles this build does not chain."
+  },
+  {
+   "round": 26,
+   "name": "w25_planter_pot_round",
+   "param": "bottom_r",
+   "value": 3,
+   "kind": "kern_refused",
+   "code": "NOT_IMPLEMENTED",
+   "message": "'carved' (cut) cannot be built by this kernel yet: the kept region of the cone face is bounded by a number of latitude circles this build does not chain."
+  },
+  {
+   "round": 26,
+   "name": "w25_planter_pot_round",
+   "param": "bottom_r",
+   "value": 10,
+   "kind": "kern_refused",
+   "code": "NOT_IMPLEMENTED",
+   "message": "'carved' (cut) cannot be built by this kernel yet: the kept region of the cone face is bounded by a number of latitude circles this build does not chain."
+  },
+  {
+   "round": 26,
+   "name": "w25_planter_pot_round",
+   "param": "bottom_r",
+   "value": 20,
+   "kind": "kern_refused",
+   "code": "NOT_IMPLEMENTED",
+   "message": "'carved' (cut) cannot be built by this kernel yet: the kept region of the cone face is bounded by a number of latitude circles this build does not chain."
+  },
+  {
+   "round": 26,
+   "name": "w25_planter_pot_round",
+   "param": "top_r",
+   "value": 1,
+   "kind": "kern_refused",
+   "code": "NOT_IMPLEMENTED",
+   "message": "'carved' (cut) cannot be built by this kernel yet: the kept region of the cone face is bounded by a number of latitude circles this build does not chain."
+  },
+  {
+   "round": 26,
+   "name": "w25_planter_pot_round",
+   "param": "top_r",
+   "value": 5,
+   "kind": "kern_refused",
+   "code": "NOT_IMPLEMENTED",
+   "message": "'carved' (cut) cannot be built by this kernel yet: the kept region of the cone face is bounded by a number of latitude circles this build does not chain."
+  },
+  {
+   "round": 26,
+   "name": "w25_planter_pot_round",
+   "param": "top_r",
+   "value": 15,
+   "kind": "kern_refused",
+   "code": "NOT_IMPLEMENTED",
+   "message": "'carved' (cut) cannot be built by this kernel yet: the kept region of the cone face is bounded by a number of latitude circles this build does not chain."
+  },
+  {
+   "round": 26,
+   "name": "w25_planter_pot_round",
+   "param": "top_r",
+   "value": 25,
+   "kind": "kern_refused",
+   "code": "NOT_IMPLEMENTED",
+   "message": "'carved' (cut) cannot be built by this kernel yet: the kept region of the cone face is bounded by a number of latitude circles this build does not chain."
+  },
+  {
+   "round": 26,
+   "name": "w25_planter_pot_round",
+   "param": "top_r",
+   "value": 31.5,
+   "kind": "kern_refused",
+   "code": "NOT_IMPLEMENTED",
+   "message": "'carved' (cut) cannot be built by this kernel yet: the kept region of the cone face is bounded by a number of latitude circles this build does not chain."
+  },
+  {
+   "round": 26,
+   "name": "w25_planter_pot_round",
+   "param": "rim_r",
+   "value": 36,
+   "kind": "kern_refused",
+   "code": "NOT_IMPLEMENTED",
+   "message": "'carved' (cut) cannot be built by this kernel yet: this solid type is not supported yet."
+  },
+  {
+   "round": 26,
+   "name": "w25_planter_pot_round",
+   "param": "rim_r",
+   "value": 36,
+   "kind": "fc_error",
+   "message": "OCCError: Both points are equal"
+  },
+  {
+   "round": 26,
+   "name": "w25_drawer_knob_round",
+   "param": "base_r",
+   "value": 6,
+   "kind": "fc_error",
+   "message": "OCCError: Both points are equal"
+  },
+  {
+   "round": 26,
+   "name": "w25_drawer_knob_round",
+   "param": "stem_r",
+   "value": 4,
+   "kind": "kern_refused",
+   "code": "NOT_IMPLEMENTED",
+   "message": "'part' (hole) cannot cut this solid: this build trims a cone or torus only along circles about its own axis, and the hole meets the base in a different curve (for example, a vertical hole through the tube of a torus). Holes in boxes, cylinders, prisms and spheres build; put the hole in one of those bodies, or drill the stock before adding the cone or torus."
+  },
+  {
+   "round": 26,
+   "name": "w25_drawer_knob_round",
+   "param": "stem_r",
+   "value": 13,
+   "kind": "kern_refused",
+   "code": "NOT_IMPLEMENTED",
+   "message": "'grooved' (cut) cannot be built by this kernel yet: this solid type is not supported yet."
+  },
+  {
+   "round": 26,
+   "name": "w25_drawer_knob_round",
+   "param": "stem_r",
+   "value": 13,
+   "kind": "fc_error",
+   "message": "OCCError: Both points are equal"
+  },
+  {
+   "round": 26,
+   "name": "w25_drawer_knob_round",
+   "param": "head_r",
+   "value": 4,
+   "kind": "kern_refused",
+   "code": "NOT_IMPLEMENTED",
+   "message": "'part' (hole) cannot cut this solid: this build trims a cone or torus only along circles about its own axis, and the hole meets the base in a different curve (for example, a vertical hole through the tube of a torus). Holes in boxes, cylinders, prisms and spheres build; put the hole in one of those bodies, or drill the stock before adding the cone or torus."
+  },
+  {
+   "round": 26,
+   "name": "w25_drawer_knob_round",
+   "param": "groove_major_r",
+   "value": 1,
+   "kind": "kern_refused",
+   "code": "NOT_IMPLEMENTED",
+   "message": "'groove' (torus) cannot be built by this kernel yet: a torus whose tube reaches its own axis (radius2 >= radius1) is a horn or spindle torus; this build cannot write one as a STEP it can read back."
+  },
+  {
+   "round": 26,
+   "name": "w25_drawer_knob_round",
+   "param": "groove_major_r",
+   "value": 15,
+   "kind": "kern_refused",
+   "code": "NOT_IMPLEMENTED",
+   "message": "'grooved' (cut) cannot be built by this kernel yet: the kept region of the torus face is boundary in one place and not in another, with no edge between."
+  },
+  {
+   "round": 26,
+   "name": "w25_drawer_knob_round",
+   "param": "bore_d",
+   "value": 8,
+   "kind": "kern_refused",
+   "code": "BAD_INPUT",
+   "message": "the counterbore 'diameter' must be a finite number greater than the hole diameter."
+  },
+  {
+   "round": 26,
+   "name": "w25_drawer_knob_round",
+   "param": "bore_d",
+   "value": 12,
+   "kind": "kern_refused",
+   "code": "BAD_INPUT",
+   "message": "the counterbore 'diameter' must be a finite number greater than the hole diameter."
+  },
+  {
+   "round": 26,
+   "name": "w25_spur_gear_20t",
+   "param": "teeth",
+   "value": 1,
+   "kind": "kern_refused",
+   "code": "BAD_INPUT",
+   "message": "the gear has 1 teeth; at least 4 are needed for a usable involute profile"
+  },
+  {
+   "round": 26,
+   "name": "w25_spur_gear_20t",
+   "param": "teeth",
+   "value": 2,
+   "kind": "kern_refused",
+   "code": "BAD_INPUT",
+   "message": "the gear has 2 teeth; at least 4 are needed for a usable involute profile"
+  },
+  {
+   "round": 26,
+   "name": "w25_spur_gear_20t",
+   "param": "teeth",
+   "value": 3,
+   "kind": "kern_refused",
+   "code": "BAD_INPUT",
+   "message": "the gear has 3 teeth; at least 4 are needed for a usable involute profile"
+  },
+  {
+   "round": 26,
+   "name": "w25_spur_gear_20t",
+   "param": "pressure_angle",
+   "value": 45,
+   "kind": "kern_refused",
+   "code": "BAD_INPUT",
+   "message": "the pressure angle is 45 degrees; it must be between 0 and 45 (20 is the usual value)"
+  }
+ ]
+}

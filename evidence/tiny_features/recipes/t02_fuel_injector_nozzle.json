@@ -1,0 +1,72 @@
+{
+ "ops": [
+  {
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "height": 10,
+   "id": "body",
+   "op": "cylinder",
+   "radius": 4
+  },
+  {
+   "at": [
+    0,
+    0,
+    10
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "height": 3,
+   "id": "tip",
+   "op": "cone",
+   "radius1": 1.5,
+   "radius2": 0.35
+  },
+  {
+   "base": "body",
+   "id": "fused",
+   "op": "fuse",
+   "tools": [
+    "tip"
+   ]
+  },
+  {
+   "at": [
+    0,
+    0,
+    13
+   ],
+   "base": "fused",
+   "diameter": 0.05,
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "id": "bore",
+   "op": "hole"
+  },
+  {
+   "base": "bore",
+   "distance": 0.1,
+   "edges": [
+    {
+     "near": [
+      0,
+      4,
+      10
+     ]
+    }
+   ],
+   "id": "rim",
+   "op": "chamfer"
+  }
+ ],
+ "result": "rim"
+}

@@ -1,0 +1,48 @@
+{
+ "ops": [
+  {
+   "id": "shaft",
+   "op": "cylinder",
+   "radius": 2.5,
+   "height": 42,
+   "at": [
+    4,
+    0,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "line": 1
+  },
+  {
+   "id": "head",
+   "op": "cylinder",
+   "radius": 5,
+   "height": 4,
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "line": 2
+  },
+  {
+   "id": "pin",
+   "op": "fuse",
+   "base": "shaft",
+   "tools": [
+    "head"
+   ],
+   "line": 3
+  }
+ ],
+ "result": "pin"
+}

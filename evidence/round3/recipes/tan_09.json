@@ -1,0 +1,1 @@
+{"ops":[{"id":"b","op":"box","size":[20,20,5],"line":1},{"id":"u","op":"hole","base":"b","diameter":6,"at":[3.001,10,5],"line":2}],"result":"u"}

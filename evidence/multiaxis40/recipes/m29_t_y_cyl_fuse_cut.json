@@ -1,0 +1,84 @@
+{
+ "ops": [
+  {
+   "id": "c1",
+   "op": "cylinder",
+   "radius": 6,
+   "height": 50,
+   "at": [
+    -25,
+    0,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "c2",
+   "op": "cylinder",
+   "radius": 5,
+   "height": 40,
+   "at": [
+    0,
+    0,
+    -20
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "fused",
+   "op": "fuse",
+   "base": "c1",
+   "tools": [
+    "c2"
+   ]
+  },
+  {
+   "id": "hy",
+   "op": "cylinder",
+   "radius": 3.0,
+   "height": 50,
+   "at": [
+    0.0,
+    -25.0,
+    0.0
+   ],
+   "dir": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "id": "notch",
+   "op": "box",
+   "size": [
+    10,
+    8,
+    8
+   ],
+   "at": [
+    10,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "body",
+   "op": "cut",
+   "base": "fused",
+   "tools": [
+    "hy",
+    "notch"
+   ]
+  }
+ ],
+ "result": "body"
+}

@@ -1,0 +1,21 @@
+{
+ "ops": [
+  {"id": "plate", "op": "box", "size": [120, 80, 8], "at": [0, 0, 0], "line": 1},
+  {"id": "round", "op": "fillet", "base": "plate", "radius": 10,
+   "edges": [{"near": [0, 0, 4]}, {"near": [120, 0, 4]},
+             {"near": [120, 80, 4]}, {"near": [0, 80, 4]}], "line": 2},
+  {"id": "m8", "op": "cylinder", "radius": 4, "height": 16,
+   "at": [25, 20, -4], "dir": [0, 0, 1], "line": 3},
+  {"id": "m8b", "op": "cylinder", "radius": 4, "height": 16,
+   "at": [95, 20, -4], "dir": [0, 0, 1], "line": 4},
+  {"id": "m8c", "op": "cylinder", "radius": 4, "height": 16,
+   "at": [95, 60, -4], "dir": [0, 0, 1], "line": 5},
+  {"id": "m8d", "op": "cylinder", "radius": 4, "height": 16,
+   "at": [25, 60, -4], "dir": [0, 0, 1], "line": 6},
+  {"id": "bore", "op": "cylinder", "radius": 12, "height": 16,
+   "at": [60, 40, -4], "dir": [0, 0, 1], "line": 7},
+  {"id": "finished", "op": "cut", "base": "round",
+   "tools": ["m8", "m8b", "m8c", "m8d", "bore"], "line": 8}
+ ],
+ "result": "finished"
+}

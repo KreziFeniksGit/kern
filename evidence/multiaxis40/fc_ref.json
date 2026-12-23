@@ -1,0 +1,1532 @@
+{
+ "meta": {
+  "builder": "FreeCAD Part API (tools/fc_props.py -> tools/fc2.py)",
+  "heat_limit_c": 85.0,
+  "heat_wait_s": 120,
+  "recipes": 40,
+  "recipes_dir": "evidence/multiaxis40/recipes",
+  "updated": "2026-12-19T23:22:28"
+ },
+ "results": {
+  "m01_angle_plate_oblique_cross": {
+   "expect_two_solids": false,
+   "family": "oblique_holes",
+   "fc": {
+    "area": 11244.699366085299,
+    "bbox": [
+     0.0,
+     0.0,
+     -7.105427357601002e-15,
+     60.0,
+     50.0,
+     20.0
+    ],
+    "build_s": 0.048256700014462695,
+    "center": [
+     29.98792694503949,
+     25.12241484546453,
+     9.983676191745765
+    ],
+    "faces": 11,
+    "inertia": [
+     14368926.22152257,
+     19803767.996287122,
+     30255623.320355773,
+     69.48356764763594,
+     10976.973022460938,
+     -17678.336497567594
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 58891.120066759206
+   },
+   "heat_before": 54.0,
+   "recipe": "evidence/multiaxis40/recipes/m01_angle_plate_oblique_cross.json",
+   "sha256": "2db1348715483ac2c4c714feb2e6f87c15d803977c0ef143b1c3ec132a1b2214",
+   "wall_s": 0.865
+  },
+  "m02_bracket_angle_holes": {
+   "expect_two_solids": false,
+   "family": "oblique_holes",
+   "fc": {
+    "area": 12329.489146084088,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     70.0,
+     40.0,
+     42.0
+    ],
+    "build_s": 0.07394949998706579,
+    "center": [
+     26.662481889045914,
+     20.000000000000004,
+     12.006759730221598
+    ],
+    "faces": 13,
+    "inertia": [
+     11887386.411404088,
+     27392177.962509595,
+     27973332.110961847,
+     34426.61949560046,
+     5762221.878512492,
+     3.725290298461914e-09
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 46318.20073277826
+   },
+   "heat_before": 54.0,
+   "recipe": "evidence/multiaxis40/recipes/m02_bracket_angle_holes.json",
+   "sha256": "63afad85dfa2609cae2949a4375015b111978f5f82699812d7a2dfa52fed2f00",
+   "wall_s": 0.92
+  },
+  "m03_block_three_oblique_holes": {
+   "expect_two_solids": false,
+   "family": "oblique_holes",
+   "fc": {
+    "area": 12418.294836881716,
+    "bbox": [
+     -1e-07,
+     -1.0000001065814103e-07,
+     -1.0000000355271367e-07,
+     50.00000010000001,
+     50.00000010000001,
+     25.0000001
+    ],
+    "build_s": 0.23267530000885017,
+    "center": [
+     24.92031617634251,
+     25.055152118124894,
+     12.502775836273786
+    ],
+    "faces": 14,
+    "inertia": [
+     15436815.18749179,
+     15597899.069959655,
+     24862304.622811884,
+     137495.63397728652,
+     130297.8476428017,
+     249641.60451532528
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 58893.33069530049
+   },
+   "heat_before": 54.0,
+   "recipe": "evidence/multiaxis40/recipes/m03_block_three_oblique_holes.json",
+   "sha256": "3b016c3a0e2676b21fc57f0b4ca75734d251fca6a2790e4c22936228c285ad1e",
+   "wall_s": 1.087
+  },
+  "m04_cyl_multi_axis_ports": {
+   "expect_two_solids": false,
+   "family": "oblique_holes",
+   "fc": {
+    "area": 9996.61276201766,
+    "bbox": [
+     -20.0000001,
+     -20.0000001,
+     -1e-07,
+     20.0000001,
+     20.0000001,
+     40.0000001
+    ],
+    "build_s": 0.24876069999299943,
+    "center": [
+     2.5700227846029473e-05,
+     -3.461454067166616e-05,
+     20.000089819951008
+    ],
+    "faces": 8,
+    "inertia": [
+     10226385.192118064,
+     10129547.640148655,
+     9350966.575552722,
+     105972.33150385479,
+     146173.460403529,
+     -10696.286019810588
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 40079.04964500123
+   },
+   "heat_before": 54.0,
+   "recipe": "evidence/multiaxis40/recipes/m04_cyl_multi_axis_ports.json",
+   "sha256": "2481cfeccc507b547273ac946ad4ecca6705b3fb7e6916e9fc4d5ea11b5d276f",
+   "wall_s": 1.131
+  },
+  "m05_cross_angle_unequal_ports": {
+   "expect_two_solids": false,
+   "family": "oblique_holes",
+   "fc": {
+    "area": 12320.432040132775,
+    "bbox": [
+     -1.0000000244249065e-07,
+     -1e-07,
+     -1.0000003286260152e-07,
+     50.0000001,
+     50.000000100000015,
+     25.000000100000015
+    ],
+    "build_s": 0.18083060000208206,
+    "center": [
+     25.002796290088632,
+     25.36514412099994,
+     12.5033011024117
+    ],
+    "faces": 9,
+    "inertia": [
+     15377669.68955902,
+     15337178.677340694,
+     24704233.054131895,
+     151420.5858458355,
+     -97423.17826823518,
+     244929.0923562199
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 57030.93410899802
+   },
+   "heat_before": 54.0,
+   "recipe": "evidence/multiaxis40/recipes/m05_cross_angle_unequal_ports.json",
+   "sha256": "2b19932bfeaef04891d89d1da054c18c420c851efa0f184f5378fec48d844847",
+   "wall_s": 1.045
+  },
+  "m06_plate_tilted_nozzle": {
+   "expect_two_solids": false,
+   "family": "oblique_holes",
+   "fc": {
+    "area": 9268.501762523661,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     60.0,
+     40.0,
+     39.67994074017905
+    ],
+    "build_s": 0.07881380000617355,
+    "center": [
+     31.22938352031632,
+     20.00000000001622,
+     7.7508161411945045
+    ],
+    "faces": 13,
+    "inertia": [
+     4923992.951622363,
+     9231505.903122205,
+     10873762.422475435,
+     -2.8349459171295166e-06,
+     -637197.2103745444,
+     -5.315057933330536e-06
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 27983.684024355374
+   },
+   "heat_before": 54.0,
+   "recipe": "evidence/multiaxis40/recipes/m06_plate_tilted_nozzle.json",
+   "sha256": "d830e49f7741ae6a7be162f0db50bb102152888182f3fe1f59265665cd57283b",
+   "wall_s": 0.938
+  },
+  "m07_cube_three_spatial_ports": {
+   "expect_two_solids": false,
+   "family": "oblique_holes",
+   "fc": {
+    "area": 11664.466971132277,
+    "bbox": [
+     -1.0000001421085471e-07,
+     -1.0000000099920072e-07,
+     -1.0000000871525074e-07,
+     40.00000010000001,
+     40.00000010000001,
+     40.00000010000001
+    ],
+    "build_s": 0.20215640001697466,
+    "center": [
+     20.00000000278249,
+     20.00000000074073,
+     20.0000000053716
+    ],
+    "faces": 12,
+    "inertia": [
+     16502619.394363701,
+     16522186.280393131,
+     16536959.410613842,
+     69310.34894968942,
+     88112.76730110124,
+     135981.98623646423
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 61522.83517260322
+   },
+   "heat_before": 54.0,
+   "recipe": "evidence/multiaxis40/recipes/m07_cube_three_spatial_ports.json",
+   "sha256": "69f79ad9a34f66dab9c689ecf2e41270c605d6ba893870e403d45ad49a753f89",
+   "wall_s": 1.001
+  },
+  "m08_sloped_plate_two_holes": {
+   "expect_two_solids": false,
+   "family": "sloped_fasteners",
+   "fc": {
+    "area": 9431.221446355436,
+    "bbox": [
+     0.0,
+     0.0,
+     -1.1368683772161603e-13,
+     60.0,
+     40.0,
+     30.0
+    ],
+    "build_s": 0.052879299997584894,
+    "center": [
+     35.10051162501092,
+     20.021023172012054,
+     10.832978414262
+    ],
+    "faces": 10,
+    "inertia": [
+     8731816.498508785,
+     15469932.317272492,
+     19524700.213162586,
+     17464.41060864553,
+     -2197979.0969959944,
+     3307.8652956523
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 47255.420165333766
+   },
+   "heat_before": 54.0,
+   "recipe": "evidence/multiaxis40/recipes/m08_sloped_plate_two_holes.json",
+   "sha256": "bd5e2c62b5159b30c85f64ba0c22fef6e5788d69ae6fad3691011ddab079e3b3",
+   "wall_s": 0.841
+  },
+  "m09_wedge_cbore_pair_pocket": {
+   "expect_two_solids": false,
+   "family": "sloped_fasteners",
+   "fc": {
+    "area": 9890.406116541051,
+    "bbox": [
+     0.0,
+     0.0,
+     -2.2737367544323206e-13,
+     60.0,
+     40.0,
+     30.0
+    ],
+    "build_s": 0.061888800002634525,
+    "center": [
+     34.907424794343754,
+     20.000000000003173,
+     11.000275252945306
+    ],
+    "faces": 18,
+    "inertia": [
+     8626692.574860971,
+     15251251.59361305,
+     19395594.508564577,
+     -1.3150274753570557e-06,
+     -2235227.8001231253,
+     9.220093488693237e-07
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 45652.72775842259
+   },
+   "heat_before": 54.0,
+   "recipe": "evidence/multiaxis40/recipes/m09_wedge_cbore_pair_pocket.json",
+   "sha256": "7d71a56fb92aa6ecb0f19dfe5253c6cac1aef73f2e633cd1c777788a13d7dbce",
+   "wall_s": 0.799
+  },
+  "m10_wedge_csink_and_hole": {
+   "expect_two_solids": false,
+   "family": "sloped_fasteners",
+   "fc": {
+    "area": 9597.269876948189,
+    "bbox": [
+     0.0,
+     0.0,
+     -2.2737367544323206e-13,
+     60.0,
+     40.0,
+     30.0
+    ],
+    "build_s": 0.06840990000637248,
+    "center": [
+     34.94488119709425,
+     19.999999999994767,
+     11.012219620611026
+    ],
+    "faces": 15,
+    "inertia": [
+     8660689.448902298,
+     15406179.347180098,
+     19516360.006094873,
+     -1.2293457984924316e-06,
+     -2234320.209855944,
+     -2.425163984298706e-06
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 46398.98162995566
+   },
+   "heat_before": 54.0,
+   "recipe": "evidence/multiaxis40/recipes/m10_wedge_csink_and_hole.json",
+   "sha256": "2c9389ea780186e1080182594c89726a1561e49817ceaee19d04dc47b092e35b",
+   "wall_s": 0.889
+  },
+  "m11_wedge_vertical_cbore_on_slope": {
+   "expect_two_solids": false,
+   "family": "sloped_fasteners",
+   "fc": {
+    "area": 9692.74417066322,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     60.0,
+     40.0,
+     30.0
+    ],
+    "build_s": 0.04820700001437217,
+    "center": [
+     35.4731177550813,
+     20.000000000000004,
+     10.947471961500984
+    ],
+    "faces": 15,
+    "inertia": [
+     8658979.215976838,
+     15104033.708546095,
+     19218621.414048776,
+     0.0,
+     -2075099.404035546,
+     7.450580596923828e-09
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 46124.28757574209
+   },
+   "heat_before": 54.0,
+   "recipe": "evidence/multiaxis40/recipes/m11_wedge_vertical_cbore_on_slope.json",
+   "sha256": "811dee5e18e09008356a8906f33464970e5dbbbcde83b48caaa99321980d917d",
+   "wall_s": 0.887
+  },
+  "m12_wedge_csink_grid": {
+   "expect_two_solids": false,
+   "family": "sloped_fasteners",
+   "fc": {
+    "area": 9875.123244968356,
+    "bbox": [
+     0.0,
+     0.0,
+     -2.2737367544323206e-13,
+     60.0,
+     40.0,
+     30.0
+    ],
+    "build_s": 0.07963719998952001,
+    "center": [
+     34.90088742443408,
+     19.977015328193158,
+     10.991771730624182
+    ],
+    "faces": 17,
+    "inertia": [
+     8610508.115238763,
+     15262228.749983981,
+     19355058.43436867,
+     73495.0196826756,
+     -2223122.868362561,
+     12226.749868616462
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 46104.17867991221
+   },
+   "heat_before": 54.0,
+   "recipe": "evidence/multiaxis40/recipes/m12_wedge_csink_grid.json",
+   "sha256": "10a2b68c64c6008ad99346176acecebfc0bc3f6a08eec4da1036d0dfa00a70ae",
+   "wall_s": 0.901
+  },
+  "m13_bracket_sloped_and_flat_cbore": {
+   "expect_two_solids": false,
+   "family": "sloped_fasteners",
+   "fc": {
+    "area": 12829.350995997444,
+    "bbox": [
+     -1.1368683772161603e-13,
+     0.0,
+     0.0,
+     70.0,
+     45.0,
+     45.0
+    ],
+    "build_s": 0.05673480001860298,
+    "center": [
+     23.549899464180022,
+     22.499999999997783,
+     13.28243068244635
+    ],
+    "faces": 14,
+    "inertia": [
+     16371537.102395006,
+     29394864.65238414,
+     32000512.949750975,
+     -2.3990869522094727e-06,
+     6914883.441074837,
+     1.2628734111785889e-06
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 55313.28179021738
+   },
+   "heat_before": 73.0,
+   "recipe": "evidence/multiaxis40/recipes/m13_bracket_sloped_and_flat_cbore.json",
+   "sha256": "1e415b7f5e225fee3e498970dd61d6ab432f4c31dc01aa4905f295d3937c423c",
+   "wall_s": 0.855
+  },
+  "m14_chamfered_block_csink": {
+   "expect_two_solids": false,
+   "family": "sloped_fasteners",
+   "fc": {
+    "area": 8469.03837497583,
+    "bbox": [
+     0.0,
+     0.0,
+     -1.1368683772161603e-13,
+     60.0,
+     40.0,
+     20.0
+    ],
+    "build_s": 0.036231799982488155,
+    "center": [
+     27.773722109738998,
+     19.999999999998675,
+     9.39916394628622
+    ],
+    "faces": 9,
+    "inertia": [
+     7244553.921199102,
+     13224908.691641286,
+     17713005.23438319,
+     8.046627044677734e-07,
+     654824.9444116931,
+     -4.3585896492004395e-07
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 43755.74523663098
+   },
+   "heat_before": 73.0,
+   "recipe": "evidence/multiaxis40/recipes/m14_chamfered_block_csink.json",
+   "sha256": "b2170af33367f9cbd02256af506fd3e15c89722c0b968fc7ff8fd26158b0d927",
+   "wall_s": 0.789
+  },
+  "m15_shaft_keyway_cross_hole": {
+   "expect_two_solids": false,
+   "family": "slots_cylinders",
+   "fc": {
+    "area": 4959.886270875672,
+    "bbox": [
+     -1e-07,
+     -10.0000001,
+     -10.0000001,
+     60.0000001,
+     10.0000001,
+     10.0000001
+    ],
+    "build_s": 0.03654699999606237,
+    "center": [
+     30.00000035502047,
+     1.3550935692602403e-07,
+     -0.6228698378240689
+    ],
+    "faces": 9,
+    "inertia": [
+     838289.3821122216,
+     5827940.023609705,
+     5916375.66875482,
+     -9.210766755238242e-06,
+     0.03650389856193215,
+     -0.0005717515251758843
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 17149.201438521817
+   },
+   "heat_before": 66.0,
+   "recipe": "evidence/multiaxis40/recipes/m15_shaft_keyway_cross_hole.json",
+   "sha256": "6acfd5df8bd16f00f73042d6d2c745b687b91559c759ffd6a0c1848100b9d230",
+   "wall_s": 0.802
+  },
+  "m16_shaft_cross_slot_bore": {
+   "expect_two_solids": false,
+   "family": "slots_cylinders",
+   "fc": {
+    "area": 7291.357488047271,
+    "bbox": [
+     -12.0000001,
+     -12.0000001,
+     -1e-07,
+     12.0000001,
+     12.0000001,
+     60.0000001
+    ],
+    "build_s": 0.09275560002424754,
+    "center": [
+     -5.5142452807243327e-08,
+     -9.75290157942694e-08,
+     29.99719393445667
+    ],
+    "faces": 14,
+    "inertia": [
+     8136875.87859758,
+     8061240.883205008,
+     1848005.1677532208,
+     -0.00035074988615239867,
+     0.0803634970625655,
+     0.024446778587922838
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 22929.471531677184
+   },
+   "heat_before": 73.0,
+   "recipe": "evidence/multiaxis40/recipes/m16_shaft_cross_slot_bore.json",
+   "sha256": "dc8b02cc6e3ab8013fa445360fd007620f3a4ff322caa530f026bc87af91453e",
+   "wall_s": 0.843
+  },
+  "m17_plate_two_bosses_cross_slot": {
+   "expect_two_solids": false,
+   "family": "slots_cylinders",
+   "fc": {
+    "area": 10476.459912361079,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     70.0,
+     40.0,
+     28.0
+    ],
+    "build_s": 0.05850310000823811,
+    "center": [
+     35.0,
+     19.999999999999996,
+     7.99912612951865
+    ],
+    "faces": 17,
+    "inertia": [
+     4961472.887721353,
+     13663649.663006218,
+     15112116.089243487,
+     -4.307366907596588e-09,
+     9.313225746154785e-10,
+     9.813350756434317e-10
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 3,
+    "valid": true,
+    "volume": 30794.33557039192
+   },
+   "heat_before": 73.0,
+   "recipe": "evidence/multiaxis40/recipes/m17_plate_two_bosses_cross_slot.json",
+   "sha256": "6d7811f561742aa88d858c4aab9b8fbebb0f4f8bae10ff7c6d5361a782d3b63c",
+   "wall_s": 0.856
+  },
+  "m18_plate_slot_between_holes": {
+   "expect_two_solids": false,
+   "family": "slots_cylinders",
+   "fc": {
+    "area": 11418.299063211425,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     80.0,
+     50.0,
+     10.0
+    ],
+    "build_s": 0.13778620000812225,
+    "center": [
+     40.00000000000003,
+     25.000000000000004,
+     4.859184814560257
+    ],
+    "faces": 23,
+    "inertia": [
+     8571036.492072381,
+     21040520.397117615,
+     28999053.071654618,
+     3.725290298461914e-08,
+     5.587935447692871e-09,
+     9.313225746154785e-10
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 36602.71410493764
+   },
+   "heat_before": 73.0,
+   "recipe": "evidence/multiaxis40/recipes/m18_plate_slot_between_holes.json",
+   "sha256": "e306aaf36dca21c82dc91bfea3ef6251c4a188c173958c2b8b5e8bdf3994e03f",
+   "wall_s": 1.012
+  },
+  "m19_hub_cross_slot_and_bore": {
+   "expect_two_solids": false,
+   "family": "slots_cylinders",
+   "fc": {
+    "area": 11785.817117748884,
+    "bbox": [
+     -18.00000010210566,
+     -18.0000001,
+     -1e-07,
+     18.0000001,
+     18.0000001,
+     60.0000001
+    ],
+    "build_s": 0.09033179999096319,
+    "center": [
+     -4.726652507830724e-07,
+     -3.172448420532528e-05,
+     29.69599981383024
+    ],
+    "faces": 14,
+    "inertia": [
+     20860335.689968087,
+     20473292.943816505,
+     9359901.677757472,
+     -0.4443630670380621,
+     0.1390514623240212,
+     26.855617270370352
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 51627.654277163456
+   },
+   "heat_before": 73.0,
+   "recipe": "evidence/multiaxis40/recipes/m19_hub_cross_slot_and_bore.json",
+   "sha256": "da9516f57fc8b61d0849fb692e3c2b3bbd45cdc9df8f29b419d61742bd70c422",
+   "wall_s": 0.886
+  },
+  "m20_slotted_collar_shaft": {
+   "expect_two_solids": false,
+   "family": "slots_cylinders",
+   "fc": {
+    "area": 5617.371797890835,
+    "bbox": [
+     -15.0,
+     -15.0,
+     0.0,
+     15.0,
+     15.0,
+     55.0000001
+    ],
+    "build_s": 0.05605230000219308,
+    "center": [
+     -1.0233766403656417e-06,
+     2.9068519836885187e-11,
+     18.040322109580753
+    ],
+    "faces": 10,
+    "inertia": [
+     5165951.224944756,
+     5161068.526825597,
+     1788027.5902721127,
+     -1.4447356629257025e-06,
+     0.28083836081400904,
+     -7.614067958542297e-06
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 19980.45160919694
+   },
+   "heat_before": 73.0,
+   "recipe": "evidence/multiaxis40/recipes/m20_slotted_collar_shaft.json",
+   "sha256": "44fa51ff46ee84c216698987e50abdac5c4f1fbf9227478f54278da5176badd8",
+   "wall_s": 0.872
+  },
+  "m21_cone_bore_side_pocket": {
+   "expect_two_solids": false,
+   "family": "pockets_cone_sphere",
+   "fc": {
+    "area": 5633.572822138844,
+    "bbox": [
+     -20.0000001,
+     -20.0000001,
+     -1e-07,
+     20.0000001,
+     20.0000001,
+     30.000000100000005
+    ],
+    "build_s": 0.08657009998569265,
+    "center": [
+     -0.496269684012851,
+     1.4215776605014682e-12,
+     11.411628022149225
+    ],
+    "faces": 11,
+    "inertia": [
+     2738869.015381,
+     2647184.97983477,
+     2745512.6809489992,
+     -1.353192389772871e-07,
+     20887.849444812324,
+     -1.0638121262497652e-07
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 19433.874710397864
+   },
+   "heat_before": 73.0,
+   "recipe": "evidence/multiaxis40/recipes/m21_cone_bore_side_pocket.json",
+   "sha256": "ca2affb6b196b26b517a2da5a6fc889aefee11399d306253b364c8c4bf4a3058",
+   "wall_s": 0.935
+  },
+  "m22_sphere_top_pocket_plate": {
+   "expect_two_solids": false,
+   "family": "pockets_cone_sphere",
+   "fc": {
+    "area": 6913.048359196671,
+    "bbox": [
+     0.0,
+     0.0,
+     -8.0,
+     50.0,
+     40.0,
+     20.4899959967968
+    ],
+    "build_s": 0.05618700000923127,
+    "center": [
+     24.999999999406853,
+     20.000000000773415,
+     5.674400884511556
+    ],
+    "faces": 15,
+    "inertia": [
+     3341549.0471495334,
+     4541549.0471646115,
+     6451832.766698483,
+     -6.441026926040649e-06,
+     0.00019315863028168678,
+     -0.0002409825101494789
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 25134.407570670377
+   },
+   "heat_before": 73.0,
+   "recipe": "evidence/multiaxis40/recipes/m22_sphere_top_pocket_plate.json",
+   "sha256": "629a9e429c5a59c1fa1b83095b562499db8d206fb9a2f58a0b44ced4ecf9ab03",
+   "wall_s": 0.871
+  },
+  "m23_cone_curved_face_hole": {
+   "expect_two_solids": false,
+   "family": "pockets_cone_sphere",
+   "fc": {
+    "area": 6324.858121579738,
+    "bbox": [
+     -20.0000001,
+     -20.0000001,
+     -1e-07,
+     20.0000001,
+     20.0000001,
+     30.000000100000005
+    ],
+    "build_s": 0.0682463999837637,
+    "center": [
+     -0.04977945736547549,
+     2.352994791762964e-10,
+     10.747594337463337
+    ],
+    "faces": 10,
+    "inertia": [
+     2656911.756473616,
+     2504441.5233153515,
+     2542217.9021019856,
+     -5.0022437395383e-05,
+     2952.538614461071,
+     -1.6543430342615364e-05
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 16579.14649653971
+   },
+   "heat_before": 73.0,
+   "recipe": "evidence/multiaxis40/recipes/m23_cone_curved_face_hole.json",
+   "sha256": "388c238d2022d640736c1e2e789324c2c040b01ccbf56808a740563a985087d0",
+   "wall_s": 0.925
+  },
+  "m24_sphere_curved_cbore_holes": {
+   "expect_two_solids": false,
+   "family": "pockets_cone_sphere",
+   "fc": {
+    "area": 13055.814080907074,
+    "bbox": [
+     -30.0,
+     -30.0,
+     -20.0,
+     30.0,
+     30.0,
+     20.0
+    ],
+    "build_s": 0.16608469997299835,
+    "center": [
+     -4.2767846559688646e-07,
+     3.6414360217134674e-07,
+     -2.0353203465339225
+    ],
+    "faces": 19,
+    "inertia": [
+     15327144.063943725,
+     15233893.40845141,
+     24610772.3457741,
+     -0.003360581606356307,
+     -0.06634162377208067,
+     0.03127769934813855
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 53219.73634830086
+   },
+   "heat_before": 73.0,
+   "recipe": "evidence/multiaxis40/recipes/m24_sphere_curved_cbore_holes.json",
+   "sha256": "0db9a81265d58a11d6b6976b58dd900f3b1aa70dbd7b52b0646a80cb0d6793c6",
+   "wall_s": 1.001
+  },
+  "m25_block_conical_pocket": {
+   "expect_two_solids": false,
+   "family": "pockets_cone_sphere",
+   "fc": {
+    "area": 7613.115237546524,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     50.0,
+     40.0,
+     15.0
+    ],
+    "build_s": 0.02119869997841306,
+    "center": [
+     23.709827059212266,
+     20.000000000000007,
+     7.314147418556705
+    ],
+    "faces": 12,
+    "inertia": [
+     4343139.424331864,
+     5951853.890226658,
+     9336638.23362764,
+     3.725290298461914e-09,
+     -42052.71739381645,
+     4.656612873077393e-10
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 24802.876411639685
+   },
+   "heat_before": 73.0,
+   "recipe": "evidence/multiaxis40/recipes/m25_block_conical_pocket.json",
+   "sha256": "ddbcd7df1e4c574363cbec73642ee9a6255b6cea5eb1a3480e018d596a4a9b69",
+   "wall_s": 0.811
+  },
+  "m26_ball_socket_cross_holes": {
+   "expect_two_solids": false,
+   "family": "pockets_cone_sphere",
+   "fc": {
+    "area": 9951.153912754922,
+    "bbox": [
+     0.0,
+     0.0,
+     -2.696938556699069,
+     60.0,
+     50.0,
+     22.20000001099818
+    ],
+    "build_s": 0.1318518999905791,
+    "center": [
+     30.000000006783363,
+     25.000000002189818,
+     6.950943196306727
+    ],
+    "faces": 12,
+    "inertia": [
+     8590542.710046332,
+     11865090.883791052,
+     18810341.008896023,
+     -0.0012231208384037018,
+     -0.0027610938996076584,
+     -0.002109338529407978
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 40142.09388163366
+   },
+   "heat_before": 73.0,
+   "recipe": "evidence/multiaxis40/recipes/m26_ball_socket_cross_holes.json",
+   "sha256": "1914ef7cf5ba8a01563df805b96b29c71e106613432a93b2f66d2f572e937975",
+   "wall_s": 0.98
+  },
+  "m27_equal_oblique_cyl_fuse_cut": {
+   "expect_two_solids": false,
+   "family": "tilted_fuse_cut",
+   "fc": {
+    "area": 4806.84635087627,
+    "bbox": [
+     -25.0000001,
+     -8.0000001,
+     -23.33452387916738,
+     25.0000001,
+     8.0000001,
+     23.33452387914475
+    ],
+    "build_s": 0.1459000000031665,
+    "center": [
+     1.9528287359623493e-05,
+     1.75032172885095e-05,
+     1.6788445616455617e-05
+    ],
+    "faces": 12,
+    "inertia": [
+     1456460.9835006737,
+     4216731.976742263,
+     3283977.2514404757,
+     -1.1278529910277129,
+     -899437.9296661325,
+     -1.0932608059930278
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 15312.227618105384
+   },
+   "heat_before": 73.0,
+   "recipe": "evidence/multiaxis40/recipes/m27_equal_oblique_cyl_fuse_cut.json",
+   "sha256": "6f96b572a2f36dd26f5d586f307b3f9472bf6b07299b81beecf5f4e7e8171ad6",
+   "wall_s": 0.947
+  },
+  "m28_unequal_oblique_cyl_fuse_cut": {
+   "expect_two_solids": false,
+   "family": "tilted_fuse_cut",
+   "fc": {
+    "area": 5608.112062836383,
+    "bbox": [
+     -30.0000001,
+     -10.0000001,
+     -22.712481978555697,
+     30.0000001,
+     10.0000001,
+     22.71248197853866
+    ],
+    "build_s": 0.15188290001242422,
+    "center": [
+     -0.42538729342001463,
+     -0.21930303031688148,
+     1.5341087671390737e-05
+    ],
+    "faces": 13,
+    "inertia": [
+     1385027.1031894626,
+     6681740.252619511,
+     6228504.229907088,
+     -17849.627979105666,
+     -326727.7157741132,
+     -105766.70105534667
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 19921.02659999787
+   },
+   "heat_before": 73.0,
+   "recipe": "evidence/multiaxis40/recipes/m28_unequal_oblique_cyl_fuse_cut.json",
+   "sha256": "d7193e840b6d46e20b3114c3f605b8726ebb20387af09fdec716a5e18ac895f4",
+   "wall_s": 0.937
+  },
+  "m29_t_y_cyl_fuse_cut": {
+   "expect_two_solids": false,
+   "family": "tilted_fuse_cut",
+   "fc": {
+    "area": 3284.572881697409,
+    "bbox": [
+     -25.0000001,
+     -6.0000001,
+     -20.0000001,
+     25.0000001,
+     6.0000001,
+     20.0000001
+    ],
+    "build_s": 0.11792020002030768,
+    "center": [
+     -0.5782523148029399,
+     -0.09816270993384306,
+     -0.09820078824420464
+    ],
+    "faces": 12,
+    "inertia": [
+     517298.02318563865,
+     1580838.930210828,
+     1182534.610978261,
+     11216.483968878458,
+     11216.495277562706,
+     1690.7794511637712
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 7334.20737078905
+   },
+   "heat_before": 73.0,
+   "recipe": "evidence/multiaxis40/recipes/m29_t_y_cyl_fuse_cut.json",
+   "sha256": "3b9f632c9ddfa23a5e6f9238a125b12b682a33e23fdce00e5a866bde8fbd91eb",
+   "wall_s": 0.858
+  },
+  "m30_bracket_two_tilted_bosses": {
+   "expect_two_solids": false,
+   "family": "tilted_fuse_cut",
+   "fc": {
+    "area": 9189.695638414325,
+    "bbox": [
+     0.0,
+     0.0,
+     -1e-07,
+     60.0,
+     40.0,
+     43.81074394454764
+    ],
+    "build_s": 0.11780449998332188,
+    "center": [
+     29.227813810896652,
+     20.058719616086474,
+     9.285822508622259
+    ],
+    "faces": 17,
+    "inertia": [
+     6070602.1857876815,
+     9972825.037749726,
+     10396311.477045223,
+     15911.641977135092,
+     -30096.01969454158,
+     -57739.28467549104
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 29078.530609565703
+   },
+   "heat_before": 73.0,
+   "recipe": "evidence/multiaxis40/recipes/m30_bracket_two_tilted_bosses.json",
+   "sha256": "efbcc00357368eb1b8edf9f531af7316c9e3a4229180cedddd9248444e195c1f",
+   "wall_s": 0.891
+  },
+  "m31_plate_crossing_cylinders_cut": {
+   "expect_two_solids": false,
+   "family": "tilted_fuse_cut",
+   "fc": {
+    "area": 14086.350852521593,
+    "bbox": [
+     0.0,
+     -5.0000001,
+     -1e-07,
+     80.0,
+     55.0000001,
+     25.0000001
+    ],
+    "build_s": 0.13717169998562895,
+    "center": [
+     40.24144751802158,
+     25.00888219907527,
+     8.879884680665374
+    ],
+    "faces": 17,
+    "inertia": [
+     14377523.350402892,
+     31881117.633664176,
+     41691419.028273374,
+     2479.530643351376,
+     -113968.38183895499,
+     6604.056581497192
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 63945.56812164704
+   },
+   "heat_before": 73.0,
+   "recipe": "evidence/multiaxis40/recipes/m31_plate_crossing_cylinders_cut.json",
+   "sha256": "f7c36998b39c6ec4047ca08b1e5ba1ee8d34aa6854f9c71ea2d3ae7a354e5871",
+   "wall_s": 0.926
+  },
+  "m32_skew_equal_cyl_fuse_cut": {
+   "expect_two_solids": false,
+   "family": "tilted_fuse_cut",
+   "fc": {
+    "area": 5266.822441220217,
+    "bbox": [
+     -30.0000001,
+     -15.67522371369959,
+     -26.948144547235337,
+     30.0000001,
+     15.675223713694391,
+     26.948144547222476
+    ],
+    "build_s": 0.10238560001016594,
+    "center": [
+     -0.07032028463396019,
+     -0.04400441873865631,
+     -0.3788900245846754
+    ],
+    "faces": 16,
+    "inertia": [
+     2043165.6290863277,
+     5379602.618720122,
+     4196837.085200247,
+     -468191.2897125579,
+     -1151403.3083498378,
+     -582331.3477976798
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 15150.094157878611
+   },
+   "heat_before": 73.0,
+   "recipe": "evidence/multiaxis40/recipes/m32_skew_equal_cyl_fuse_cut.json",
+   "sha256": "9a738978bf7a58e00e0dd1a1900c8f947d26639154ecea0d451002c356f8b476",
+   "wall_s": 0.933
+  },
+  "m33_plate_linear_then_polar_holes": {
+   "expect_two_solids": false,
+   "family": "patterns_cross",
+   "fc": {
+    "area": 19944.379436722,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     90.0,
+     90.0,
+     8.0
+    ],
+    "build_s": 0.09133249998558313,
+    "center": [
+     45.02317409261769,
+     45.29653980280464,
+     3.999999999999999
+    ],
+    "faces": 17,
+    "inertia": [
+     43027472.99786249,
+     43247259.11270094,
+     85605314.86697474,
+     39867.439926207066,
+     0.0,
+     0.0
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 62757.86658643704
+   },
+   "heat_before": 73.0,
+   "recipe": "evidence/multiaxis40/recipes/m33_plate_linear_then_polar_holes.json",
+   "sha256": "b60446d701f90b447fa6aef008ef85786f30e4c8a501e4b6ef665d2f5f59c3a6",
+   "wall_s": 0.841
+  },
+  "m34_flange_linear_polar_holes": {
+   "expect_two_solids": false,
+   "family": "patterns_cross",
+   "fc": {
+    "area": 13947.100585611894,
+    "bbox": [
+     -40.0,
+     -40.0,
+     0.0,
+     40.0,
+     40.0,
+     10.0
+    ],
+    "build_s": 0.11468200001399964,
+    "center": [
+     -1.5056797659891812e-15,
+     0.3409710856519373,
+     5.000000000000007
+    ],
+    "faces": 17,
+    "inertia": [
+     19366480.38391973,
+     19396045.290233787,
+     38042708.257399775,
+     1.2001879143789543e-09,
+     -2.137312549166433e-11,
+     8.731149137020111e-11
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 43189.04500522565
+   },
+   "heat_before": 73.0,
+   "recipe": "evidence/multiaxis40/recipes/m34_flange_linear_polar_holes.json",
+   "sha256": "d16356bddf3b03c9440dc6d6d730e49327df73c7172357c677d3392b248ac5c2",
+   "wall_s": 0.864
+  },
+  "m35_plate_cross_groove_patterns": {
+   "expect_two_solids": false,
+   "family": "patterns_cross",
+   "fc": {
+    "area": 20040.0,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     90.0,
+     90.0,
+     8.0
+    ],
+    "build_s": 0.10291710001183674,
+    "center": [
+     45.405797101449274,
+     45.405797101449274,
+     3.92562929061785
+    ],
+    "faces": 19,
+    "inertia": [
+     42833561.51029745,
+     42833561.51029745,
+     85002827.13043478,
+     -27269.565217345953,
+     -65739.13043478131,
+     -65739.13043478131
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 62928.0
+   },
+   "heat_before": 73.0,
+   "recipe": "evidence/multiaxis40/recipes/m35_plate_cross_groove_patterns.json",
+   "sha256": "5412bd73637a0d5bb94d1c7b02e4fa80b012c7aec7634065057b29cc7c118401",
+   "wall_s": 0.882
+  },
+  "m36_polar_bosses_linear_slot": {
+   "expect_two_solids": false,
+   "family": "patterns_cross",
+   "fc": {
+    "area": 11657.798418964436,
+    "bbox": [
+     -35.0,
+     -35.0,
+     0.0,
+     35.0,
+     35.0,
+     22.0
+    ],
+    "build_s": 0.08810899997479282,
+    "center": [
+     5.762487125549747e-16,
+     -8.970469649051669e-16,
+     5.806390724806897
+    ],
+    "faces": 24,
+    "inertia": [
+     13481929.5753104,
+     13050619.334784845,
+     25270544.479840018,
+     3.4924596548080444e-10,
+     -6.359141706738527e-10,
+     -2.0662923803816772e-10
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 38273.83217951991
+   },
+   "heat_before": 73.0,
+   "recipe": "evidence/multiaxis40/recipes/m36_polar_bosses_linear_slot.json",
+   "sha256": "abe6d2e8a99d7de927bcf4d0a249990becc45ff5c3706b7b5b4eca7bd82d4e58",
+   "wall_s": 0.852
+  },
+  "m37_shell_after_floor_holes": {
+   "expect_two_solids": false,
+   "family": "shell_fillet",
+   "fc": {
+    "area": 16234.468824074655,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     60.0,
+     40.0,
+     25.0
+    ],
+    "build_s": 0.03281890001380816,
+    "center": [
+     30.00000000000002,
+     19.999999999999982,
+     10.004126898889927
+    ],
+    "faces": 17,
+    "inertia": [
+     5012650.89041567,
+     8976682.875614617,
+     11545818.83381062,
+     -343533.15667005256,
+     5.587935447692871e-09,
+     -4.6566128730773926e-09
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 19550.27630558369
+   },
+   "heat_before": 73.0,
+   "recipe": "evidence/multiaxis40/recipes/m37_shell_after_floor_holes.json",
+   "sha256": "c5c64a5e0a38e914a193ee432d04b010f7b1d8e8c643bfcebae151469080de2d",
+   "wall_s": 0.762
+  },
+  "m38_shell_after_side_hole": {
+   "expect_two_solids": false,
+   "family": "shell_fillet",
+   "fc": {
+    "area": 15552.0,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     60.0,
+     40.0,
+     30.0
+    ],
+    "build_s": 0.017135100002633408,
+    "center": [
+     30.00000000000001,
+     20.0,
+     11.684590690208667
+    ],
+    "faces": 11,
+    "inertia": [
+     6855000.794542536,
+     11584440.794542521,
+     14378567.999999985,
+     5.587935447692871e-09,
+     1.862645149230957e-09,
+     9.313225746154785e-10
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 22428.0
+   },
+   "heat_before": 73.0,
+   "recipe": "evidence/multiaxis40/recipes/m38_shell_after_side_hole.json",
+   "sha256": "3c2ab7ad1a6fd7283f76b34e65035e1324bee7c68e1de0dc03100057403372d5",
+   "wall_s": 0.759
+  },
+  "m39_plate_fillet_after_holes": {
+   "expect_two_solids": false,
+   "family": "shell_fillet",
+   "fc": {
+    "area": 7022.690230273852,
+    "bbox": [
+     -4.440892098500626e-16,
+     -4.440892098500626e-16,
+     0.0,
+     60.0,
+     40.0,
+     10.0
+    ],
+    "build_s": 0.03914989999611862,
+    "center": [
+     30.000000000000007,
+     20.0,
+     4.999999999999999
+    ],
+    "faces": 12,
+    "inertia": [
+     3380596.501376109,
+     7236500.637065101,
+     10227094.187966257,
+     1.862645149230957e-09,
+     -9.313225746154785e-10,
+     -4.656612873077393e-10
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 23400.177028497426
+   },
+   "heat_before": 73.0,
+   "recipe": "evidence/multiaxis40/recipes/m39_plate_fillet_after_holes.json",
+   "sha256": "807cf35536dedb70f51dfee340ff94f4e3482c193b1128caf202d15079f8dff0",
+   "wall_s": 0.847
+  },
+  "m40_plate_fillet_after_cbore": {
+   "expect_two_solids": false,
+   "family": "shell_fillet",
+   "fc": {
+    "area": 11468.796387061078,
+    "bbox": [
+     -4.440892098500626e-16,
+     -4.440892098500626e-16,
+     0.0,
+     80.0,
+     50.0,
+     12.0
+    ],
+    "build_s": 0.07539149999502115,
+    "center": [
+     39.99999999998757,
+     25.035309006812675,
+     5.946243226760924
+    ],
+    "faces": 17,
+    "inertia": [
+     10362480.566371892,
+     25565351.609997407,
+     34816055.25111495,
+     242530.95284590125,
+     2.7008354663848877e-06,
+     -9240.54824492056
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 46679.003020619944
+   },
+   "heat_before": 73.0,
+   "recipe": "evidence/multiaxis40/recipes/m40_plate_fillet_after_cbore.json",
+   "sha256": "e00bfa5b11ffdc71fa5407c7e74bea7d7ee748e0ea60fe2270741ae5a9388aa3",
+   "wall_s": 0.825
+  }
+ }
+}

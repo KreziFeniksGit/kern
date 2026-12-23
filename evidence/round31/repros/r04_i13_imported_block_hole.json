@@ -1,0 +1,21 @@
+{
+ "ops": [
+  {
+   "id": "body",
+   "op": "import",
+   "path": "evidence/round31/step/fillet_chamfer_block.step"
+  },
+  {
+   "id": "part",
+   "op": "hole",
+   "base": "body",
+   "diameter": 6,
+   "at": [
+    0,
+    0,
+    20
+   ]
+  }
+ ],
+ "result": "part"
+}

@@ -1,0 +1,82 @@
+{
+ "ops": [
+  {
+   "id": "plate",
+   "op": "box",
+   "size": [
+    90,
+    90,
+    8
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "lin_tool",
+   "op": "cylinder",
+   "radius": 2.5,
+   "height": 20,
+   "at": [
+    15,
+    18,
+    -5
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "lin",
+   "op": "linear",
+   "base": "plate",
+   "tool": "lin_tool",
+   "count": 5,
+   "step": [
+    14,
+    0,
+    0
+   ],
+   "mode": "cut"
+  },
+  {
+   "id": "pol_tool",
+   "op": "cylinder",
+   "radius": 3.0,
+   "height": 20,
+   "at": [
+    73,
+    45,
+    -5
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "body",
+   "op": "polar",
+   "base": "lin",
+   "tool": "pol_tool",
+   "count": 6,
+   "at": [
+    45,
+    45,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "mode": "cut"
+  }
+ ],
+ "result": "body"
+}

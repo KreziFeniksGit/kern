@@ -1,0 +1,1 @@
+{"ops":[{"id":"a","op":"import","path":"examples/parts/cup/cup.step","line":1},{"id":"c","op":"cylinder","radius":4,"height":12,"at":[-1,30,20],"dir":[1,0,0],"line":2},{"id":"u","op":"cut","base":"a","tools":["c"],"line":3}],"result":"u"}

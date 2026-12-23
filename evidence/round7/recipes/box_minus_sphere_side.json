@@ -1,0 +1,37 @@
+{
+ "ops": [
+  {
+   "id": "block",
+   "op": "box",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    20.0,
+    20.0,
+    20.0
+   ]
+  },
+  {
+   "id": "ball",
+   "op": "sphere",
+   "at": [
+    20.0,
+    10.0,
+    10.0
+   ],
+   "radius": 5.0
+  },
+  {
+   "id": "body",
+   "op": "cut",
+   "base": "block",
+   "tools": [
+    "ball"
+   ]
+  }
+ ],
+ "result": "body"
+}

@@ -1,0 +1,1 @@
+{"ops":[{"id":"b","op":"box","size":[60,40,8],"line":1},{"id":"n","op":"box","size":[15,15,10],"at":[45,25,-1],"line":2},{"id":"u","op":"cut","base":"b","tools":["n"],"line":3},{"id":"c","op":"chamfer","base":"u","distance":1.2,"edges":[{"face":[20,20,8]}],"line":4}],"result":"c"}

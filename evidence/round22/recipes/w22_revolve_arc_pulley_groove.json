@@ -1,0 +1,81 @@
+{
+ "ops": [
+  {
+   "id": "blank",
+   "line": 1,
+   "op": "revolve",
+   "angle_deg": 360,
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "polygon": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     30,
+     0,
+     0
+    ],
+    [
+     30,
+     0,
+     8
+    ],
+    {
+     "arc_through": [
+      24,
+      0,
+      14
+     ]
+    },
+    [
+     30,
+     0,
+     20
+    ],
+    [
+     30,
+     0,
+     28
+    ],
+    [
+     0,
+     0,
+     28
+    ]
+   ]
+  },
+  {
+   "id": "bore",
+   "line": 2,
+   "op": "cylinder",
+   "radius": 8,
+   "height": 40,
+   "at": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "pulley",
+   "line": 3,
+   "op": "cut",
+   "base": "blank",
+   "tools": [
+    "bore"
+   ]
+  }
+ ],
+ "result": "pulley"
+}

@@ -1,0 +1,380 @@
+{
+ "worst": {
+  "base_v": [
+   1.1811619503544523e-15,
+   22
+  ],
+  "base_a": [
+   1.4682801919765908e-15,
+   19
+  ],
+  "pat_v": [
+   7.983554659962593e-16,
+   6
+  ],
+  "pat_a": [
+   6.360919875726857e-16,
+   8
+  ],
+  "commute_v": [
+   4.663903652744229e-10,
+   10
+  ],
+  "commute_a": [
+   2.4759445463232345e-10,
+   10
+  ]
+ },
+ "entries": [
+  {
+   "index": 1,
+   "file": "random_01_cylinder_chamfer.json",
+   "base_kind": "planar",
+   "problems": [],
+   "base_rel_v": 8.481479150569378e-16,
+   "base_rel_a": 3.769546289141946e-16,
+   "pattern_rel_v": 2.817190580104625e-16,
+   "pattern_rel_a": 3.736741318596832e-16,
+   "final_ok": true
+  },
+  {
+   "index": 2,
+   "file": "random_02_box_fillet.json",
+   "base_kind": "planar",
+   "problems": [],
+   "base_rel_v": 2.7460588821646383e-16,
+   "base_rel_a": 3.16235988099071e-16,
+   "pattern_rel_v": 4.426299773246369e-16,
+   "pattern_rel_a": 1.2760395717595317e-16,
+   "final_ok": true,
+   "commute_rel_v": 0.0,
+   "commute_rel_a": 0.0
+  },
+  {
+   "index": 3,
+   "file": "random_03_sphere_chamfer.json",
+   "base_kind": "planar",
+   "problems": [],
+   "base_rel_v": 3.5499999508394757e-16,
+   "base_rel_a": 1.87499983427112e-16,
+   "final_ok": true,
+   "commute_rel_v": 3.0386733608477786e-12,
+   "commute_rel_a": 2.2865685350901753e-12
+  },
+  {
+   "index": 4,
+   "file": "random_04_sphere_fillet.json",
+   "base_kind": "planar",
+   "problems": [],
+   "base_rel_v": 3.962676673644478e-16,
+   "base_rel_a": 0.0,
+   "pattern_rel_v": 3.95983426879445e-16,
+   "pattern_rel_a": 1.6049605428589044e-16,
+   "final_ok": true
+  },
+  {
+   "index": 5,
+   "file": "random_05_box_chamfer.json",
+   "base_kind": "planar",
+   "problems": [],
+   "base_rel_v": 0.0,
+   "base_rel_a": 5.586576792217004e-16,
+   "pattern_rel_v": 0.0,
+   "pattern_rel_a": 1.388760082648912e-16,
+   "final_ok": true
+  },
+  {
+   "index": 6,
+   "file": "random_06_cone_fillet.json",
+   "base_kind": "planar",
+   "problems": [],
+   "base_rel_v": 3.906898178219993e-16,
+   "base_rel_a": 6.252194658695459e-16,
+   "pattern_rel_v": 7.983554659962593e-16,
+   "pattern_rel_a": 0.0,
+   "final_ok": true
+  },
+  {
+   "index": 7,
+   "file": "random_07_cylinder_chamfer.json",
+   "base_kind": "planar",
+   "problems": [],
+   "base_rel_v": 2.978406944507216e-16,
+   "base_rel_a": 1.3402831250282475e-16,
+   "pattern_rel_v": 0.0,
+   "pattern_rel_a": 0.0,
+   "final_ok": true,
+   "commute_rel_v": 0.0,
+   "commute_rel_a": 0.0,
+   "final_rel_v": 0.0,
+   "final_rel_a": 3.9098880483883556e-16
+  },
+  {
+   "index": 8,
+   "file": "random_08_cylinder_fillet.json",
+   "base_kind": "planar",
+   "problems": [],
+   "base_rel_v": 3.6762051429346216e-16,
+   "base_rel_a": 2.1931905682280414e-16,
+   "pattern_rel_v": 1.8229956292458508e-16,
+   "pattern_rel_a": 6.360919875726857e-16,
+   "final_ok": true
+  },
+  {
+   "index": 9,
+   "file": "random_09_cylinder_chamfer.json",
+   "base_kind": "planar",
+   "problems": [],
+   "base_rel_v": 2.9540934184296063e-16,
+   "base_rel_a": 4.3080529018765093e-16,
+   "pattern_rel_v": 0.0,
+   "pattern_rel_a": 2.1491659426939704e-16,
+   "final_ok": true,
+   "commute_rel_v": 0.0,
+   "commute_rel_a": 2.1875013794897928e-16,
+   "final_rel_v": 0.0,
+   "final_rel_a": 0.0
+  },
+  {
+   "index": 10,
+   "file": "random_10_box_fillet.json",
+   "base_kind": "planar",
+   "problems": [],
+   "base_rel_v": 3.799058904648823e-16,
+   "base_rel_a": 3.558273481114743e-16,
+   "pattern_rel_v": 0.0,
+   "pattern_rel_a": 0.0,
+   "final_ok": true,
+   "commute_rel_v": 4.663903652744229e-10,
+   "commute_rel_a": 2.4759445463232345e-10
+  },
+  {
+   "index": 11,
+   "file": "random_11_cylinder_fillet.json",
+   "base_kind": "planar",
+   "problems": [],
+   "base_rel_v": 2.978406944507216e-16,
+   "base_rel_a": 3.8293803572235646e-16,
+   "pattern_rel_v": 2.9525660123539376e-16,
+   "pattern_rel_a": 0.0,
+   "final_ok": true
+  },
+  {
+   "index": 12,
+   "file": "random_12_cone_chamfer.json",
+   "base_kind": "planar",
+   "problems": [],
+   "base_rel_v": 0.0,
+   "base_rel_a": 6.416518817965217e-16,
+   "pattern_rel_v": 0.0,
+   "pattern_rel_a": 6.172253753623939e-16,
+   "final_ok": true
+  },
+  {
+   "index": 13,
+   "file": "random_13_sphere_fillet.json",
+   "base_kind": "capsule",
+   "problems": [],
+   "base_rel_v": 4.2086002067058955e-16,
+   "base_rel_a": 1.6547143345581993e-16,
+   "final_ok": true,
+   "commute_rel_v": 2.1935475736111094e-16,
+   "commute_rel_a": 1.260345122960158e-16
+  },
+  {
+   "index": 14,
+   "file": "random_14_sphere_chamfer.json",
+   "base_kind": "capsule",
+   "problems": [],
+   "base_rel_v": 1.6355252906079466e-16,
+   "base_rel_a": 0.0,
+   "final_ok": false
+  },
+  {
+   "index": 15,
+   "file": "random_15_sphere_chamfer.json",
+   "base_kind": "planar",
+   "problems": [],
+   "base_rel_v": 1.996016232665862e-16,
+   "base_rel_a": 1.6206004448939317e-16,
+   "pattern_rel_v": 7.92987258660885e-16,
+   "pattern_rel_a": 1.5285851340727036e-16,
+   "final_ok": true
+  },
+  {
+   "index": 16,
+   "file": "random_16_cone_fillet.json",
+   "base_kind": "planar",
+   "problems": [],
+   "base_rel_v": 1.988332108558389e-16,
+   "base_rel_a": 4.16745018791731e-16,
+   "pattern_rel_v": 0.0,
+   "pattern_rel_a": 2.0680677834436941e-16,
+   "final_ok": true,
+   "commute_refused": {
+    "op": "pattern",
+    "line": 3,
+    "code": "NOT_IMPLEMENTED",
+    "message": "'pattern' (polar) cannot be built by this kernel yet: the intersection of a torus with a cone is not traced exactly yet: a torus is only cut by a plane, or by a cylinder or sphere about the same axis, in this build."
+   }
+  },
+  {
+   "index": 17,
+   "file": "random_17_cone_chamfer.json",
+   "base_kind": "planar",
+   "problems": [],
+   "base_rel_v": 4.0152726075742227e-16,
+   "base_rel_a": 5.395894194211559e-16,
+   "pattern_rel_v": 1.9722583796644728e-16,
+   "pattern_rel_a": 3.432002599181519e-16,
+   "final_ok": true
+  },
+  {
+   "index": 18,
+   "file": "random_18_box_chamfer.json",
+   "base_kind": "planar",
+   "problems": [],
+   "base_rel_v": 4.684897158857804e-16,
+   "base_rel_a": 8.569359627257489e-16,
+   "pattern_rel_v": 0.0,
+   "pattern_rel_a": 2.3626870091511363e-16,
+   "final_ok": true,
+   "commute_rel_v": 3.3596898120821813e-16,
+   "commute_rel_a": 2.412219459504329e-16,
+   "final_rel_v": 3.359689812082184e-16,
+   "final_rel_a": 1.2061097297521641e-16
+  },
+  {
+   "index": 19,
+   "file": "random_19_box_chamfer.json",
+   "base_kind": "planar",
+   "problems": [],
+   "base_rel_v": 2.583791766400364e-16,
+   "base_rel_a": 1.4682801919765908e-15,
+   "pattern_rel_v": 5.007970762901538e-16,
+   "pattern_rel_a": 3.8358209562539057e-16,
+   "final_ok": true
+  },
+  {
+   "index": 20,
+   "file": "random_20_cylinder_chamfer.json",
+   "base_kind": "planar",
+   "problems": [],
+   "base_rel_v": 2.0034682007342655e-16,
+   "base_rel_a": 3.1536073530076404e-16,
+   "pattern_rel_v": 0.0,
+   "pattern_rel_a": 4.664544448313918e-16,
+   "final_ok": true
+  },
+  {
+   "index": 21,
+   "file": "random_21_cone_fillet.json",
+   "base_kind": "planar",
+   "problems": [],
+   "base_rel_v": 1.297048185511207e-16,
+   "base_rel_a": 2.906834318570117e-16,
+   "pattern_rel_v": 0.0,
+   "pattern_rel_a": 0.0,
+   "final_ok": true
+  },
+  {
+   "index": 22,
+   "file": "random_22_box_chamfer.json",
+   "base_kind": "planar",
+   "problems": [],
+   "base_rel_v": 1.1811619503544523e-15,
+   "base_rel_a": 1.1648241569837709e-16,
+   "pattern_rel_v": 0.0,
+   "pattern_rel_a": 2.2219558501810465e-16,
+   "final_ok": true
+  },
+  {
+   "index": 23,
+   "file": "random_23_sphere_fillet.json",
+   "base_kind": "capsule",
+   "problems": [],
+   "base_rel_v": 4.269893989331724e-16,
+   "base_rel_a": 1.5810905887864684e-16,
+   "final_ok": true
+  },
+  {
+   "index": 24,
+   "file": "random_24_sphere_chamfer.json",
+   "base_kind": "planar",
+   "problems": [],
+   "base_rel_v": 7.203038635843224e-16,
+   "base_rel_a": 3.8006090530751483e-16,
+   "pattern_rel_v": 3.6002456122634448e-16,
+   "pattern_rel_a": 5.68986481051559e-16,
+   "final_ok": true
+  },
+  {
+   "index": 25,
+   "file": "random_25_cylinder_fillet.json",
+   "base_kind": "planar",
+   "problems": [],
+   "base_rel_v": 3.6762051429346216e-16,
+   "base_rel_a": 2.1931905682280414e-16,
+   "pattern_rel_v": 5.47405474874548e-16,
+   "pattern_rel_a": 2.131684256837678e-16,
+   "final_ok": true
+  },
+  {
+   "index": 26,
+   "file": "random_26_cylinder_fillet.json",
+   "base_kind": "planar",
+   "problems": [],
+   "base_rel_v": 5.482976420570102e-16,
+   "base_rel_a": 1.3111465353537202e-16,
+   "pattern_rel_v": 5.838530681828082e-16,
+   "pattern_rel_a": 0.0,
+   "final_ok": true
+  },
+  {
+   "index": 27,
+   "file": "random_27_box_chamfer.json",
+   "base_kind": "planar",
+   "problems": [],
+   "base_rel_v": 8.86447077751392e-16,
+   "base_rel_a": 0.0,
+   "pattern_rel_v": 0.0,
+   "pattern_rel_a": 2.944240011295647e-16,
+   "final_ok": true
+  },
+  {
+   "index": 28,
+   "file": "random_28_cone_fillet.json",
+   "base_kind": "planar",
+   "problems": [],
+   "base_rel_v": 5.795818919041069e-16,
+   "base_rel_a": 1.7060650816283366e-16,
+   "pattern_rel_v": 4.3294250195250226e-16,
+   "pattern_rel_a": 1.6898465730590626e-16,
+   "final_ok": true
+  },
+  {
+   "index": 29,
+   "file": "random_29_box_fillet.json",
+   "base_kind": "planar",
+   "problems": [],
+   "base_rel_v": 7.733798484463675e-16,
+   "base_rel_a": 1.8455655474288318e-16,
+   "pattern_rel_v": 1.8800315620943965e-16,
+   "pattern_rel_a": 0.0,
+   "final_ok": true,
+   "commute_rel_v": 0.0,
+   "commute_rel_a": 0.0
+  },
+  {
+   "index": 30,
+   "file": "random_30_cone_fillet.json",
+   "base_kind": "planar",
+   "problems": [],
+   "base_rel_v": 3.514311296270452e-16,
+   "base_rel_a": 1.486927294214831e-16,
+   "pattern_rel_v": 0.0,
+   "pattern_rel_a": 2.8810231343624716e-16,
+   "final_ok": true
+  }
+ ]
+}

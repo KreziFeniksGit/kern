@@ -1,0 +1,81 @@
+{
+ "ops": [
+  {
+   "id": "plate",
+   "op": "box",
+   "size": [
+    75,
+    55,
+    6.5
+   ],
+   "at": [
+    -37.5,
+    -27.5,
+    0
+   ],
+   "line": 1
+  },
+  {
+   "id": "h1",
+   "op": "cylinder",
+   "radius": 3.0,
+   "height": 8,
+   "at": [
+    -8.5,
+    0.0,
+    -1
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "line": 2
+  },
+  {
+   "id": "h2",
+   "op": "cylinder",
+   "radius": 3.0,
+   "height": 8,
+   "at": [
+    -0.0,
+    0.0,
+    -1
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "line": 3
+  },
+  {
+   "id": "part",
+   "op": "cut",
+   "base": "plate",
+   "tools": [
+    "h1",
+    "h2"
+   ],
+   "line": 4
+  },
+  {
+   "id": "featured",
+   "op": "fillet",
+   "base": "part",
+   "radius": 2.5,
+   "edges": [
+    {
+     "near": [
+      -11.5,
+      0.0,
+      6.5
+     ]
+    }
+   ],
+   "line": 5
+  }
+ ],
+ "result": "featured",
+ "status": "handed over to worker 2"
+}

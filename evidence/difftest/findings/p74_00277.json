@@ -1,0 +1,104 @@
+{
+ "name": "p74_00277",
+ "case": 277,
+ "family": "h6_import_feature",
+ "recipe": {
+  "ops": [
+   {
+    "id": "raw",
+    "op": "import",
+    "path": "@SOURCE@",
+    "line": 1
+   },
+   {
+    "id": "tool1",
+    "op": "box",
+    "size": [
+     16.0,
+     17.0,
+     11.0
+    ],
+    "at": [
+     9.45,
+     9.45,
+     17.4
+    ],
+    "line": 2
+   },
+   {
+    "id": "cut1",
+    "op": "cut",
+    "base": "raw",
+    "tools": [
+     "tool1"
+    ],
+    "line": 3
+   },
+   {
+    "id": "part",
+    "op": "fillet",
+    "base": "cut1",
+    "edges": [
+     {
+      "near": [
+       17.371120947,
+       9.45,
+       17.4
+      ]
+     }
+    ],
+    "radius": 0.5,
+    "line": 4
+   }
+  ],
+  "result": "part",
+  "import_source": {
+   "ops": [
+    {
+     "id": "body",
+     "op": "cylinder",
+     "radius": 27.0,
+     "height": 24.0,
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "dir": [
+      0,
+      0,
+      1
+     ],
+     "line": 1
+    },
+    {
+     "id": "blended",
+     "op": "fillet",
+     "base": "body",
+     "edges": [
+      {
+       "near": [
+        0.0,
+        27.0,
+        0.0
+       ]
+      }
+     ],
+     "radius": 3.5,
+     "line": 2
+    }
+   ],
+   "result": "blended"
+  }
+ },
+ "expected_volume": null,
+ "occt": "ok",
+ "kern": "error",
+ "kern_seconds": 0.047,
+ "class": "REFUSED",
+ "problems": [
+  "NOT_IMPLEMENTED: 'part' (fillet) cannot be built by this kernel yet: the blend of the edge from (25.292, 9.450, 17.400) to (9.450, 9.450, 17.400) is not built: the face at one end (25.292, 9.450, 17.400) is a cylinder that cuts across the corner instead of running smoothly into a face beside the edge, and a blend th"
+ ],
+ "seed": 74,
+ "note": "The selected fillet edge on the imported part ends on a cylinder that cuts across the corner instead of meeting a face smoothly, so kern refuses. Direct build without import refuses identically. 2 REFUSED cases in h6_import."
+}

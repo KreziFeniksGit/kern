@@ -1,0 +1,121 @@
+{
+ "ops": [
+  {
+   "id": "flat",
+   "op": "box",
+   "size": [
+    50,
+    30,
+    3
+   ],
+   "line": 1
+  },
+  {
+   "id": "upright",
+   "op": "box",
+   "size": [
+    50,
+    3,
+    38
+   ],
+   "at": [
+    0,
+    27,
+    0
+   ],
+   "line": 2
+  },
+  {
+   "id": "k1",
+   "op": "cylinder",
+   "radius": 5,
+   "height": 14,
+   "at": [
+    3,
+    30,
+    1.5
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "line": 3
+  },
+  {
+   "id": "k2",
+   "op": "cylinder",
+   "radius": 5,
+   "height": 14,
+   "at": [
+    33,
+    30,
+    1.5
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "line": 4
+  },
+  {
+   "id": "body",
+   "op": "fuse",
+   "base": "flat",
+   "tools": [
+    "upright",
+    "k1",
+    "k2"
+   ],
+   "line": 5
+  },
+  {
+   "id": "bore",
+   "op": "cylinder",
+   "radius": 2,
+   "height": 52,
+   "at": [
+    -1,
+    30,
+    1.5
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "line": 6
+  },
+  {
+   "id": "hinged",
+   "op": "cut",
+   "base": "body",
+   "tools": [
+    "bore"
+   ],
+   "line": 7
+  },
+  {
+   "id": "holes",
+   "op": "hole",
+   "base": "hinged",
+   "diameter": 4,
+   "depth": 3,
+   "positions": [
+    [
+     15,
+     14,
+     3
+    ],
+    [
+     35,
+     14,
+     3
+    ]
+   ],
+   "line": 8
+  }
+ ],
+ "result": "holes"
+}

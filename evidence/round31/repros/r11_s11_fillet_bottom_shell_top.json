@@ -1,0 +1,85 @@
+{
+ "ops": [
+  {
+   "id": "block",
+   "op": "box",
+   "size": [
+    44,
+    34,
+    14
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "rounded",
+   "op": "fillet",
+   "base": "block",
+   "radius": 6,
+   "edges": [
+    {
+     "near": [
+      0,
+      0,
+      7.0
+     ]
+    },
+    {
+     "near": [
+      44,
+      0,
+      7.0
+     ]
+    },
+    {
+     "near": [
+      44,
+      34,
+      7.0
+     ]
+    },
+    {
+     "near": [
+      0,
+      34,
+      7.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "foot",
+   "op": "fillet",
+   "base": "rounded",
+   "radius": 2,
+   "edges": [
+    {
+     "face": [
+      22,
+      17,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "part",
+   "op": "shell",
+   "base": "foot",
+   "thickness": 1,
+   "open_faces": [
+    {
+     "near": [
+      22,
+      17,
+      14
+     ]
+    }
+   ]
+  }
+ ],
+ "result": "part"
+}

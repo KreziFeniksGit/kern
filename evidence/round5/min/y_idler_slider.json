@@ -1,0 +1,1 @@
+{"ops":[{"id":"slider","op":"box","at":[169.0,3.0,37.0],"size":[5.0,17.0,19.0]},{"id":"o2","op":"cylinder","at":[168.0,12.0,46.5],"radius":2.5,"height":7.0,"dir":[1,0,0]},{"id":"slider_cut","op":"cut","base":"slider","tools":["o2"]}],"result":"slider_cut"}

@@ -1,0 +1,2981 @@
+{
+ "cone_01": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\cone_01.json",
+  "ops_after": 1,
+  "ops_before": 3,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\cone_01.json",
+  "status": "SLOWER",
+  "steps": [
+   "drop op u",
+   "drop op c",
+   "scale x0.5"
+  ],
+  "still_fails": true,
+  "verify": {
+   "bbox_rel": 0.0,
+   "detail": "kern 0.149 s > 3 x FC build 0.022 s",
+   "fc": {
+    "area": 399.99999999999994,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     10.0,
+     10.0,
+     5.0
+    ],
+    "build_s": 0.02164180000545457,
+    "faces": 6,
+    "solids": 1,
+    "valid": true,
+    "volume": 499.9999999999999
+   },
+   "kern": {
+    "area": 400.00000000000006,
+    "bbox": {
+     "max": [
+      10.0,
+      10.0,
+      5.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "faces": 6,
+    "measure_s": 0.1486,
+    "solids": 1,
+    "valid": true,
+    "volume": 500.00000000000006
+   },
+   "kern_s": 0.1486,
+   "name": "cone_01",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\cone_01.json",
+   "status": "SLOWER",
+   "step": {
+    "area": 399.99999999999994,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     10.0,
+     10.0,
+     5.0
+    ],
+    "faces": 6,
+    "solids": 1,
+    "valid": true,
+    "volume": 499.9999999999999
+   }
+  },
+  "verify_detail": "kern 0.149 s > 3 x FC build 0.022 s",
+  "verify_status": "SLOWER"
+ },
+ "cone_02": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\cone_02.json",
+  "ops_after": 1,
+  "ops_before": 3,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\cone_02.json",
+  "status": "SLOWER",
+  "steps": [
+   "drop op u",
+   "drop op b"
+  ],
+  "still_fails": true,
+  "verify": {
+   "bbox_rel": 0.0,
+   "detail": "kern 0.102 s > 3 x FC build 0.016 s",
+   "fc": {
+    "area": 158.77929607663734,
+    "bbox": [
+     0.0,
+     6.0,
+     7.0,
+     8.0,
+     14.0,
+     13.0
+    ],
+    "build_s": 0.01601400000799913,
+    "faces": 3,
+    "solids": 1,
+    "valid": true,
+    "volume": 131.94689145077132
+   },
+   "kern": {
+    "area": 158.7792960766373,
+    "bbox": {
+     "max": [
+      8.0,
+      14.0,
+      13.0
+     ],
+     "min": [
+      0.0,
+      6.0,
+      7.0
+     ]
+    },
+    "faces": 3,
+    "measure_s": 0.1017,
+    "solids": 1,
+    "valid": true,
+    "volume": 131.94689145077126
+   },
+   "kern_s": 0.1017,
+   "name": "cone_02",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\cone_02.json",
+   "status": "SLOWER",
+   "step": {
+    "area": 158.77929607663737,
+    "bbox": [
+     0.0,
+     6.0,
+     7.0,
+     8.0,
+     14.0,
+     13.000000000000002
+    ],
+    "faces": 3,
+    "solids": 1,
+    "valid": true,
+    "volume": 131.94689145077135
+   }
+  },
+  "verify_detail": "kern 0.102 s > 3 x FC build 0.016 s",
+  "verify_status": "SLOWER"
+ },
+ "cone_03": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\cone_03.json",
+  "ops_after": 3,
+  "ops_before": 3,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\cone_03.json",
+  "status": "WRONG",
+  "steps": [
+   "scale x0.5"
+  ],
+  "still_fails": true,
+  "verify": {
+   "bbox_rel": 1.0,
+   "detail": "bbox kern [-1.0, 0.0, 0.0, 10.0, 10.0, 5.0] vs FC [0.0, 0.0, 0.0, 10.0, 10.0, 5.0] (rel 1.00e+00)",
+   "fc": {
+    "area": 402.42029910137956,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     10.0,
+     10.0,
+     5.0
+    ],
+    "build_s": 0.17878380000183824,
+    "faces": 8,
+    "solids": 1,
+    "valid": true,
+    "volume": 489.5100229887288
+   },
+   "kern": {
+    "area": 402.4202991016783,
+    "bbox": {
+     "max": [
+      10.0,
+      10.0,
+      5.000000000000002
+     ],
+     "min": [
+      -1.0000000000000018,
+      0.0,
+      0.0
+     ]
+    },
+    "faces": 8,
+    "measure_s": 2.7275,
+    "solids": 1,
+    "valid": true,
+    "volume": 489.51002298829997
+   },
+   "kern_s": 2.7275,
+   "name": "cone_03",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\cone_03.json",
+   "status": "WRONG",
+   "step": {
+    "area": 402.42029836617155,
+    "bbox": [
+     -1.0000006150635556e-07,
+     0.0,
+     0.0,
+     10.0,
+     10.0,
+     5.000000100000768
+    ],
+    "faces": 8,
+    "solids": 1,
+    "valid": true,
+    "volume": 489.51002350491757
+   }
+  },
+  "verify_detail": "bbox kern [-1.0, 0.0, 0.0, 10.0, 10.0, 5.0] vs FC [0.0, 0.0, 0.0, 10.0, 10.0, 5.0] (rel 1.00e+00)",
+  "verify_status": "WRONG"
+ },
+ "cone_04": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\cone_04.json",
+  "ops_after": 3,
+  "ops_before": 3,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\cone_04.json",
+  "status": "WRONG",
+  "steps": [
+   "scale x0.5"
+  ],
+  "still_fails": true,
+  "verify": {
+   "bbox_rel": 0.173913043478,
+   "detail": "bbox kern [0.0, -0.0, 0.0, 10.0, 10.0, 5.869565] vs FC [0.0, 0.0, 0.0, 10.0, 10.0, 5.0] (rel 1.74e-01)",
+   "fc": {
+    "area": 434.91425048541254,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     10.0,
+     10.000000000000004,
+     5.0
+    ],
+    "build_s": 0.29108709999127313,
+    "faces": 8,
+    "solids": 1,
+    "valid": true,
+    "volume": 436.10873705660435
+   },
+   "kern": {
+    "area": 434.9142505623586,
+    "bbox": {
+     "max": [
+      10.0,
+      10.00000000000048,
+      5.869565217391122
+     ],
+     "min": [
+      0.0,
+      -9.545697565727096e-13,
+      0.0
+     ]
+    },
+    "faces": 8,
+    "measure_s": 6.0235,
+    "solids": 1,
+    "valid": true,
+    "volume": 436.10873705116694
+   },
+   "kern_s": 6.0235,
+   "name": "cone_04",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\cone_04.json",
+   "status": "WRONG",
+   "step": {
+    "area": 434.91425090258963,
+    "bbox": [
+     0.0,
+     -1.566746732351021e-12,
+     0.0,
+     10.0,
+     10.000000000000444,
+     5.000000000001537
+    ],
+    "faces": 8,
+    "solids": 1,
+    "valid": true,
+    "volume": 436.10873688647797
+   }
+  },
+  "verify_detail": "bbox kern [0.0, -0.0, 0.0, 10.0, 10.0, 5.869565] vs FC [0.0, 0.0, 0.0, 10.0, 10.0, 5.0] (rel 1.74e-01)",
+  "verify_status": "WRONG"
+ },
+ "cone_05": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\cone_05.json",
+  "ops_after": 3,
+  "ops_before": 3,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\cone_05.json",
+  "status": "WRONG",
+  "steps": [
+   "scale x0.5"
+  ],
+  "still_fails": true,
+  "verify": {
+   "bbox_rel": 0.899985551846,
+   "detail": "bbox kern [0.0, -0.899986, 0.0, 10.0, 10.0, 5.587333] vs FC [0.0, 0.0, 0.0, 10.0, 10.0, 5.0] (rel 9.00e-01)",
+   "fc": {
+    "area": 399.8192364201275,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     10.0,
+     10.0,
+     5.000000000000001
+    ],
+    "build_s": 0.20474400000239257,
+    "faces": 8,
+    "solids": 1,
+    "valid": true,
+    "volume": 496.0308891077235
+   },
+   "kern": {
+    "area": 399.819236355991,
+    "bbox": {
+     "max": [
+      10.0,
+      10.0,
+      5.587332979696685
+     ],
+     "min": [
+      0.0,
+      -0.8999855518460749,
+      0.0
+     ]
+    },
+    "faces": 7,
+    "measure_s": 4.0138,
+    "solids": 1,
+    "valid": true,
+    "volume": 496.03088911606136
+   },
+   "kern_s": 4.0138,
+   "name": "cone_05",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\cone_05.json",
+   "status": "WRONG",
+   "step": {
+    "area": 399.8192322406385,
+    "bbox": [
+     0.0,
+     -5.800915303666443e-14,
+     0.0,
+     10.0,
+     10.0,
+     5.0
+    ],
+    "faces": 7,
+    "solids": 1,
+    "valid": true,
+    "volume": 496.0308821997999
+   }
+  },
+  "verify_detail": "bbox kern [0.0, -0.899986, 0.0, 10.0, 10.0, 5.587333] vs FC [0.0, 0.0, 0.0, 10.0, 10.0, 5.0] (rel 9.00e-01)",
+  "verify_status": "WRONG"
+ },
+ "enc_05": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\enc_05.json",
+  "ops_after": 4,
+  "ops_before": 4,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\enc_05.json",
+  "status": "REFUSED",
+  "steps": [
+   "scale x0.5",
+   "scale x0.5",
+   "scale x0.5"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "NOT_IMPLEMENTED: 'u' (cut) cannot be built by this kernel yet: the boundary left on the plane face does not close int; FC: built volume 27.8038229",
+   "fc": {
+    "area": 230.6352288079413,
+    "bbox": [
+     -2.220446049250313e-16,
+     -2.220446049250313e-16,
+     0.0,
+     8.75,
+     5.625,
+     2.75
+    ],
+    "build_s": 0.7230718999926466,
+    "faces": 23,
+    "solids": 1,
+    "valid": true,
+    "volume": 27.803822867537143
+   },
+   "kern": {
+    "error": {
+     "code": "NOT_IMPLEMENTED",
+     "line": 4,
+     "message": "'u' (cut) cannot be built by this kernel yet: the boundary left on the plane face does not close into a loop, so the result cannot be sewn; a pair of surfaces that leaves an open trace on a face is not built yet.",
+     "op": "u"
+    },
+    "exit": 1,
+    "refused": true
+   },
+   "kern_s": 0.3548,
+   "name": "enc_05",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\enc_05.json",
+   "status": "REFUSED"
+  },
+  "verify_detail": "NOT_IMPLEMENTED: 'u' (cut) cannot be built by this kernel yet: the boundary left on the plane face does not close int; FC: built volume 27.8038229",
+  "verify_status": "REFUSED"
+ },
+ "enc_06": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\enc_06.json",
+  "ops_after": 7,
+  "ops_before": 7,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\enc_06.json",
+  "status": "REFUSED",
+  "steps": [
+   "scale x0.5",
+   "scale x0.5",
+   "scale x0.5"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "NOT_IMPLEMENTED: 'posted' (fuse) cannot be built by this kernel yet: the boundary left on the plane face does not clo; FC: built volume 31.2183864",
+   "fc": {
+    "area": 251.78843518863079,
+    "bbox": [
+     -2.220446049250313e-16,
+     -2.220446049250313e-16,
+     0.0,
+     8.75,
+     5.625,
+     2.75
+    ],
+    "build_s": 1.1800718000013148,
+    "faces": 27,
+    "solids": 1,
+    "valid": true,
+    "volume": 31.218386364519844
+   },
+   "kern": {
+    "error": {
+     "code": "NOT_IMPLEMENTED",
+     "line": 7,
+     "message": "'posted' (fuse) cannot be built by this kernel yet: the boundary left on the plane face does not close into a loop, so the result cannot be sewn; a pair of surfaces that leaves an open trace on a face is not built yet.",
+     "op": "posted"
+    },
+    "exit": 1,
+    "refused": true
+   },
+   "kern_s": 0.3048,
+   "name": "enc_06",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\enc_06.json",
+   "status": "REFUSED"
+  },
+  "verify_detail": "NOT_IMPLEMENTED: 'posted' (fuse) cannot be built by this kernel yet: the boundary left on the plane face does not clo; FC: built volume 31.2183864",
+  "verify_status": "REFUSED"
+ },
+ "enc_07": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\enc_07.json",
+  "ops_after": 7,
+  "ops_before": 8,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\enc_07.json",
+  "status": "REFUSED",
+  "steps": [
+   "drop op u",
+   "scale x0.5",
+   "scale x0.5",
+   "scale x0.5"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "NOT_IMPLEMENTED: 'posted' (fuse) cannot be built by this kernel yet: the boundary left on the plane face does not clo; FC: built volume 31.2183864",
+   "fc": {
+    "area": 251.78843518863079,
+    "bbox": [
+     -2.220446049250313e-16,
+     -2.220446049250313e-16,
+     0.0,
+     8.75,
+     5.625,
+     2.75
+    ],
+    "build_s": 1.0215716999955475,
+    "faces": 27,
+    "solids": 1,
+    "valid": true,
+    "volume": 31.218386364519844
+   },
+   "kern": {
+    "error": {
+     "code": "NOT_IMPLEMENTED",
+     "line": 7,
+     "message": "'posted' (fuse) cannot be built by this kernel yet: the boundary left on the plane face does not close into a loop, so the result cannot be sewn; a pair of surfaces that leaves an open trace on a face is not built yet.",
+     "op": "posted"
+    },
+    "exit": 1,
+    "refused": true
+   },
+   "kern_s": 0.2725,
+   "name": "enc_07",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\enc_07.json",
+   "status": "REFUSED"
+  },
+  "verify_detail": "NOT_IMPLEMENTED: 'posted' (fuse) cannot be built by this kernel yet: the boundary left on the plane face does not clo; FC: built volume 31.2183864",
+  "verify_status": "REFUSED"
+ },
+ "fil_01": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\fil_01.json",
+  "ops_after": 4,
+  "ops_before": 4,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\fil_01.json",
+  "status": "REFUSED",
+  "steps": [
+   "scale x0.5",
+   "scale x0.5"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "NOT_IMPLEMENTED: 'u' (fillet) cannot be built by this kernel yet: the blend of the edge from (13.500, 10.000, 2.000) ; FC: built volume 289.035225",
+   "fc": {
+    "area": 403.48257840973207,
+    "bbox": [
+     -2.220446049250313e-16,
+     -1.000000002220446e-07,
+     0.0,
+     15.0000001,
+     10.0,
+     2.0
+    ],
+    "build_s": 3.299734400003217,
+    "faces": 26,
+    "solids": 1,
+    "valid": true,
+    "volume": 289.0352253945557
+   },
+   "kern": {
+    "error": {
+     "code": "NOT_IMPLEMENTED",
+     "line": 4,
+     "message": "'u' (fillet) cannot be built by this kernel yet: the blend of the edge from (13.500, 10.000, 2.000) to (1.500, 10.000, 2.000) is not built: the face at one end (13.500, 10.000, 2.000) is the rounding cylinder of a fillet made by an earlier call, and blending this edge on its own would run the rounding on along the tangent edge into a corner shape this kernel does not build; name every edge that meets at that corner in the same fillet call.",
+     "op": "u"
+    },
+    "exit": 1,
+    "refused": true
+   },
+   "kern_s": 0.8569,
+   "name": "fil_01",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\fil_01.json",
+   "status": "REFUSED"
+  },
+  "verify_detail": "NOT_IMPLEMENTED: 'u' (fillet) cannot be built by this kernel yet: the blend of the edge from (13.500, 10.000, 2.000) ; FC: built volume 289.035225",
+  "verify_status": "REFUSED"
+ },
+ "fil_02": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\fil_02.json",
+  "ops_after": 4,
+  "ops_before": 4,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\fil_02.json",
+  "status": "REFUSED",
+  "steps": [
+   "scale x0.5",
+   "scale x0.5",
+   "scale x0.5",
+   "round 3 sig"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "NOT_IMPLEMENTED: 'u' (fillet) cannot be built by this kernel yet: the blend of the edge from (9.000, 6.250, 0.750) to; FC: built volume 45.8698785",
+   "fc": {
+    "area": 148.07432896970653,
+    "bbox": [
+     -2.220446049250313e-16,
+     -1.000000002220446e-07,
+     0.0,
+     10.0,
+     6.25,
+     0.75
+    ],
+    "build_s": 2.464155599998776,
+    "faces": 26,
+    "solids": 1,
+    "valid": true,
+    "volume": 45.86987851608319
+   },
+   "kern": {
+    "error": {
+     "code": "NOT_IMPLEMENTED",
+     "line": 4,
+     "message": "'u' (fillet) cannot be built by this kernel yet: the blend of the edge from (9.000, 6.250, 0.750) to (1.000, 6.250, 0.750) is not built: the face at one end (9.000, 6.250, 0.750) is the rounding cylinder of a fillet made by an earlier call, and blending this edge on its own would run the rounding on along the tangent edge into a corner shape this kernel does not build; name every edge that meets at that corner in the same fillet call.",
+     "op": "u"
+    },
+    "exit": 1,
+    "refused": true
+   },
+   "kern_s": 1.3647,
+   "name": "fil_02",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\fil_02.json",
+   "status": "REFUSED"
+  },
+  "verify_detail": "NOT_IMPLEMENTED: 'u' (fillet) cannot be built by this kernel yet: the blend of the edge from (9.000, 6.250, 0.750) to; FC: built volume 45.8698785",
+  "verify_status": "REFUSED"
+ },
+ "fil_03": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\fil_03.json",
+  "ops_after": 4,
+  "ops_before": 4,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\fil_03.json",
+  "status": "REFUSED",
+  "steps": [
+   "scale x0.5",
+   "scale x0.5"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "NOT_IMPLEMENTED: 'u' (fillet) cannot be built by this kernel yet: the blend of the edge from (13.000, 10.000, 2.500) ; FC: built volume 356.490643",
+   "fc": {
+    "area": 418.8725815849666,
+    "bbox": [
+     -4.440892098500626e-16,
+     -4.440892098500626e-16,
+     0.0,
+     15.0,
+     10.0,
+     2.5
+    ],
+    "build_s": 1.9547485999937635,
+    "faces": 22,
+    "solids": 1,
+    "valid": true,
+    "volume": 356.49064288908596
+   },
+   "kern": {
+    "error": {
+     "code": "NOT_IMPLEMENTED",
+     "line": 4,
+     "message": "'u' (fillet) cannot be built by this kernel yet: the blend of the edge from (13.000, 10.000, 2.500) to (2.000, 10.000, 2.500) is not built: the face at one end (13.000, 10.000, 2.500) is the rounding cylinder of a fillet made by an earlier call, and blending this edge on its own would run the rounding on along the tangent edge into a corner shape this kernel does not build; name every edge that meets at that corner in the same fillet call.",
+     "op": "u"
+    },
+    "exit": 1,
+    "refused": true
+   },
+   "kern_s": 0.7911,
+   "name": "fil_03",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\fil_03.json",
+   "status": "REFUSED"
+  },
+  "verify_detail": "NOT_IMPLEMENTED: 'u' (fillet) cannot be built by this kernel yet: the blend of the edge from (13.000, 10.000, 2.500) ; FC: built volume 356.490643",
+  "verify_status": "REFUSED"
+ },
+ "fil_04": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\fil_04.json",
+  "ops_after": 4,
+  "ops_before": 4,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\fil_04.json",
+  "status": "REFUSED",
+  "steps": [
+   "scale x0.5",
+   "scale x0.5",
+   "round 3 sig"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "NOT_IMPLEMENTED: 'u' (fillet) cannot be built by this kernel yet: the blend of the edge from (13.500, 10.000, 2.500) ; FC: built volume 364.713556",
+   "fc": {
+    "area": 425.04109339689023,
+    "bbox": [
+     -2.220446049250313e-16,
+     -2.7755575615628914e-16,
+     0.0,
+     15.0,
+     10.0,
+     2.5
+    ],
+    "build_s": 2.3774522000021534,
+    "faces": 30,
+    "solids": 1,
+    "valid": true,
+    "volume": 364.7135556131808
+   },
+   "kern": {
+    "error": {
+     "code": "NOT_IMPLEMENTED",
+     "line": 4,
+     "message": "'u' (fillet) cannot be built by this kernel yet: the blend of the edge from (13.500, 10.000, 2.500) to (1.500, 10.000, 2.500) is not built: the face at one end (13.500, 10.000, 2.500) is the rounding cylinder of a fillet made by an earlier call, and blending this edge on its own would run the rounding on along the tangent edge into a corner shape this kernel does not build; name every edge that meets at that corner in the same fillet call.",
+     "op": "u"
+    },
+    "exit": 1,
+    "refused": true
+   },
+   "kern_s": 1.5133,
+   "name": "fil_04",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\fil_04.json",
+   "status": "REFUSED"
+  },
+  "verify_detail": "NOT_IMPLEMENTED: 'u' (fillet) cannot be built by this kernel yet: the blend of the edge from (13.500, 10.000, 2.500) ; FC: built volume 364.713556",
+  "verify_status": "REFUSED"
+ },
+ "fil_05": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\fil_05.json",
+  "ops_after": 4,
+  "ops_before": 4,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\fil_05.json",
+  "status": "REFUSED",
+  "steps": [
+   "scale x0.5",
+   "scale x0.5",
+   "round 3 sig"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "NOT_IMPLEMENTED: 'u' (fillet) cannot be built by this kernel yet: the blend of the edge from (11.250, 7.500, 2.000) t; FC: built volume 177.773281",
+   "fc": {
+    "area": 276.19453026415096,
+    "bbox": [
+     -2.220446049250313e-16,
+     -2.7755575615628914e-16,
+     0.0,
+     12.5000001,
+     7.5000001,
+     2.0
+    ],
+    "build_s": 3.553236099993228,
+    "faces": 34,
+    "solids": 1,
+    "valid": true,
+    "volume": 177.77328057435184
+   },
+   "kern": {
+    "error": {
+     "code": "NOT_IMPLEMENTED",
+     "line": 4,
+     "message": "'u' (fillet) cannot be built by this kernel yet: the blend of the edge from (11.250, 7.500, 2.000) to (1.250, 7.500, 2.000) is not built: the face at one end (11.250, 7.500, 2.000) is the rounding cylinder of a fillet made by an earlier call, and blending this edge on its own would run the rounding on along the tangent edge into a corner shape this kernel does not build; name every edge that meets at that corner in the same fillet call.",
+     "op": "u"
+    },
+    "exit": 1,
+    "refused": true
+   },
+   "kern_s": 2.7689,
+   "name": "fil_05",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\fil_05.json",
+   "status": "REFUSED"
+  },
+  "verify_detail": "NOT_IMPLEMENTED: 'u' (fillet) cannot be built by this kernel yet: the blend of the edge from (11.250, 7.500, 2.000) t; FC: built volume 177.773281",
+  "verify_status": "REFUSED"
+ },
+ "fil_06": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\fil_06.json",
+  "ops_after": 4,
+  "ops_before": 4,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\fil_06.json",
+  "status": "REFUSED",
+  "steps": [
+   "scale x0.5",
+   "scale x0.5",
+   "round 3 sig"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "NOT_IMPLEMENTED: 'u' (fillet) cannot be built by this kernel yet: the blend of the edge from (13.500, 10.000, 2.000) ; FC: built volume 291.298285",
+   "fc": {
+    "area": 400.71997833158235,
+    "bbox": [
+     -2.220446049250313e-16,
+     -2.7755575615628914e-16,
+     0.0,
+     15.0,
+     10.0,
+     2.0
+    ],
+    "build_s": 3.5236483000044245,
+    "faces": 30,
+    "solids": 1,
+    "valid": true,
+    "volume": 291.29828463926987
+   },
+   "kern": {
+    "error": {
+     "code": "NOT_IMPLEMENTED",
+     "line": 4,
+     "message": "'u' (fillet) cannot be built by this kernel yet: the blend of the edge from (13.500, 10.000, 2.000) to (1.500, 10.000, 2.000) is not built: the face at one end (13.500, 10.000, 2.000) is the rounding cylinder of a fillet made by an earlier call, and blending this edge on its own would run the rounding on along the tangent edge into a corner shape this kernel does not build; name every edge that meets at that corner in the same fillet call.",
+     "op": "u"
+    },
+    "exit": 1,
+    "refused": true
+   },
+   "kern_s": 6.9398,
+   "name": "fil_06",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\fil_06.json",
+   "status": "REFUSED"
+  },
+  "verify_detail": "NOT_IMPLEMENTED: 'u' (fillet) cannot be built by this kernel yet: the blend of the edge from (13.500, 10.000, 2.000) ; FC: built volume 291.298285",
+  "verify_status": "REFUSED"
+ },
+ "fil_07": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\fil_07.json",
+  "ops_after": 4,
+  "ops_before": 4,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\fil_07.json",
+  "status": "REFUSED",
+  "steps": [
+   "scale x0.5",
+   "scale x0.5"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "NOT_IMPLEMENTED: 'u' (fillet) cannot be built by this kernel yet: the blend of the edge from (13.000, 10.000, 1.500) ; FC: built volume 215.575286",
+   "fc": {
+    "area": 375.0285257392866,
+    "bbox": [
+     -4.440892098500626e-16,
+     -5.273559366969494e-16,
+     0.0,
+     15.0000001,
+     10.0,
+     1.5000001
+    ],
+    "build_s": 3.8657709999970393,
+    "faces": 30,
+    "solids": 1,
+    "valid": true,
+    "volume": 215.5752856735181
+   },
+   "kern": {
+    "error": {
+     "code": "NOT_IMPLEMENTED",
+     "line": 4,
+     "message": "'u' (fillet) cannot be built by this kernel yet: the blend of the edge from (13.000, 10.000, 1.500) to (2.000, 10.000, 1.500) is not built: the face at one end (13.000, 10.000, 1.500) is the rounding cylinder of a fillet made by an earlier call, and blending this edge on its own would run the rounding on along the tangent edge into a corner shape this kernel does not build; name every edge that meets at that corner in the same fillet call.",
+     "op": "u"
+    },
+    "exit": 1,
+    "refused": true
+   },
+   "kern_s": 1.2801,
+   "name": "fil_07",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\fil_07.json",
+   "status": "REFUSED"
+  },
+  "verify_detail": "NOT_IMPLEMENTED: 'u' (fillet) cannot be built by this kernel yet: the blend of the edge from (13.000, 10.000, 1.500) ; FC: built volume 215.575286",
+  "verify_status": "REFUSED"
+ },
+ "gear_01": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\gear_01.json",
+  "ops_after": 1,
+  "ops_before": 1,
+  "reference_timeout": true,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\gear_01.json",
+  "status": "NO_REF",
+  "steps": [
+   "original kept: single gear op already minimal; FreeCAD 120 s timeout comes from tooth count, not dimensions"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "FreeCAD could not build the reference: FreeCAD timeout",
+   "family": "gear",
+   "fc": {
+    "error": "FreeCAD timeout"
+   },
+   "kern": {
+    "area": 788.8666232557737,
+    "bbox": {
+     "max": [
+      7.0,
+      7.0,
+      5.0
+     ],
+     "min": [
+      -7.0,
+      -7.000000000000001,
+      0.0
+     ]
+    },
+    "faces": 770,
+    "measure_s": 2.6045,
+    "solids": 1,
+    "valid": true,
+    "volume": 583.4211388059849
+   },
+   "kern_s": 2.6045,
+   "name": "gear_01",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\gear_01.json",
+   "status": "NO_REF",
+   "wall_s": 127.841
+  },
+  "verify_detail": "FreeCAD could not build the reference: FreeCAD timeout",
+  "verify_status": "NO_REF"
+ },
+ "gear_02": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\gear_02.json",
+  "ops_after": 1,
+  "ops_before": 1,
+  "reference_timeout": true,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\gear_02.json",
+  "status": "NO_REF",
+  "steps": [
+   "original kept: single gear op already minimal; FreeCAD 120 s timeout comes from tooth count, not dimensions"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "FreeCAD could not build the reference: FreeCAD timeout",
+   "family": "gear",
+   "fc": {
+    "error": "FreeCAD timeout"
+   },
+   "kern": {
+    "area": 1778.8988498292115,
+    "bbox": {
+     "max": [
+      11.0,
+      11.0,
+      6.0
+     ],
+     "min": [
+      -11.000000000000004,
+      -11.000000000000002,
+      0.0
+     ]
+    },
+    "faces": 1364,
+    "measure_s": 6.7941,
+    "solids": 1,
+    "valid": true,
+    "volume": 1809.4565665276327
+   },
+   "kern_s": 6.7941,
+   "name": "gear_02",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\gear_02.json",
+   "status": "NO_REF",
+   "wall_s": 136.675
+  },
+  "verify_detail": "FreeCAD could not build the reference: FreeCAD timeout",
+  "verify_status": "NO_REF"
+ },
+ "gear_03": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\gear_03.json",
+  "ops_after": 1,
+  "ops_before": 1,
+  "reference_timeout": true,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\gear_03.json",
+  "status": "NO_REF",
+  "steps": [
+   "original kept: single gear op already minimal; FreeCAD 120 s timeout comes from tooth count, not dimensions"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "FreeCAD could not build the reference: FreeCAD timeout",
+   "family": "gear",
+   "fc": {
+    "error": "FreeCAD timeout"
+   },
+   "kern": {
+    "area": 10170.970699266622,
+    "bbox": {
+     "max": [
+      31.5,
+      31.500000000000004,
+      8.0
+     ],
+     "min": [
+      -31.5,
+      -31.5,
+      0.0
+     ]
+    },
+    "faces": 2724,
+    "measure_s": 19.9983,
+    "solids": 1,
+    "valid": true,
+    "volume": 22170.03680922072
+   },
+   "kern_s": 19.9983,
+   "name": "gear_03",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\gear_03.json",
+   "status": "NO_REF",
+   "wall_s": 161.768
+  },
+  "verify_detail": "FreeCAD could not build the reference: FreeCAD timeout",
+  "verify_status": "NO_REF"
+ },
+ "gear_04": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\gear_04.json",
+  "ops_after": 1,
+  "ops_before": 1,
+  "reference_timeout": true,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\gear_04.json",
+  "status": "NO_REF",
+  "steps": [
+   "original kept: single gear op already minimal; FreeCAD 120 s timeout comes from tooth count, not dimensions"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "FreeCAD could not build the reference: FreeCAD timeout",
+   "family": "gear",
+   "fc": {
+    "error": "FreeCAD timeout"
+   },
+   "kern": {
+    "area": 4426.337815991083,
+    "bbox": {
+     "max": [
+      20.000000000000004,
+      19.98838448664533,
+      7.0
+     ],
+     "min": [
+      -20.0,
+      -19.98838448664533,
+      0.0
+     ]
+    },
+    "faces": 1228,
+    "measure_s": 5.8993,
+    "solids": 1,
+    "valid": true,
+    "volume": 7015.852140839237
+   },
+   "kern_s": 5.8993,
+   "name": "gear_04",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\gear_04.json",
+   "status": "NO_REF",
+   "wall_s": 133.985
+  },
+  "verify_detail": "FreeCAD could not build the reference: FreeCAD timeout",
+  "verify_status": "NO_REF"
+ },
+ "gear_05": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\gear_05.json",
+  "ops_after": 1,
+  "ops_before": 1,
+  "reference_timeout": true,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\gear_05.json",
+  "status": "NO_REF",
+  "steps": [
+   "original kept: single gear op already minimal; FreeCAD 120 s timeout comes from tooth count, not dimensions"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "FreeCAD could not build the reference: FreeCAD timeout",
+   "family": "gear",
+   "fc": {
+    "error": "FreeCAD timeout"
+   },
+   "kern": {
+    "area": 15677.033151037595,
+    "bbox": {
+     "max": [
+      40.00000000000001,
+      39.98938018288056,
+      10.0
+     ],
+     "min": [
+      -40.00000000000001,
+      -39.98938018288056,
+      0.0
+     ]
+    },
+    "faces": 2042,
+    "measure_s": 11.2261,
+    "solids": 1,
+    "valid": true,
+    "volume": 43807.50952702977
+   },
+   "kern_s": 11.2261,
+   "name": "gear_05",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\gear_05.json",
+   "status": "NO_REF",
+   "wall_s": 144.243
+  },
+  "verify_detail": "FreeCAD could not build the reference: FreeCAD timeout",
+  "verify_status": "NO_REF"
+ },
+ "gear_06": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\gear_06.json",
+  "ops_after": 1,
+  "ops_before": 1,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\gear_06.json",
+  "status": "WRONG",
+  "steps": [
+   "reduce teeth 8 -> 4 (minimum accepted)",
+   "drop bore",
+   "reduce module 3 -> 1, thickness 6 -> 1"
+  ],
+  "still_fails": true,
+  "verify": {
+   "bbox_rel": 0.0,
+   "detail": "volume kern 18.0643222 vs FC 11.9795066 (rel 5.08e-01); area kern 76.7233586 vs FC 48.2708347 (rel 5.89e-01)",
+   "fc": {
+    "area": 48.270834687678075,
+    "bbox": [
+     -2.9999999999999996,
+     -2.9999999999999996,
+     0.0,
+     3.0,
+     3.0,
+     1.0
+    ],
+    "build_s": 27.011165699994308,
+    "faces": 1618,
+    "solids": 1,
+    "valid": true,
+    "volume": 11.979506643823381
+   },
+   "kern": {
+    "area": 76.723358568049,
+    "bbox": {
+     "max": [
+      3.0,
+      3.0,
+      1.0
+     ],
+     "min": [
+      -3.0,
+      -3.0,
+      0.0
+     ]
+    },
+    "faces": 242,
+    "measure_s": 0.4854,
+    "solids": 1,
+    "valid": true,
+    "volume": 18.064322206052275
+   },
+   "kern_s": 0.4854,
+   "name": "gear_06",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\gear_06.json",
+   "status": "WRONG",
+   "step": {
+    "area": 76.72335856804894,
+    "bbox": [
+     -2.9999999999999996,
+     -3.0,
+     0.0,
+     3.0,
+     3.0,
+     1.0
+    ],
+    "faces": 242,
+    "solids": 1,
+    "valid": true,
+    "volume": 18.06432220605229
+   }
+  },
+  "verify_detail": "volume kern 18.0643222 vs FC 11.9795066 (rel 5.08e-01); area kern 76.7233586 vs FC 48.2708347 (rel 5.89e-01)",
+  "verify_status": "WRONG"
+ },
+ "gear_07": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\gear_07.json",
+  "ops_after": 1,
+  "ops_before": 1,
+  "reference_timeout": true,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\gear_07.json",
+  "status": "NO_REF",
+  "steps": [
+   "original kept: single gear op already minimal; FreeCAD 120 s timeout comes from tooth count, not dimensions"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "FreeCAD could not build the reference: FreeCAD timeout",
+   "family": "gear",
+   "fc": {
+    "error": "FreeCAD timeout"
+   },
+   "kern": {
+    "area": 7276.506951307356,
+    "bbox": {
+     "max": [
+      27.0,
+      27.0,
+      8.0
+     ],
+     "min": [
+      -27.000000000000004,
+      -27.0,
+      0.0
+     ]
+    },
+    "faces": 1092,
+    "measure_s": 4.5856,
+    "solids": 1,
+    "valid": true,
+    "volume": 14390.929555359344
+   },
+   "kern_s": 4.5856,
+   "name": "gear_07",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\gear_07.json",
+   "status": "NO_REF",
+   "wall_s": 132.883
+  },
+  "verify_detail": "FreeCAD could not build the reference: FreeCAD timeout",
+  "verify_status": "NO_REF"
+ },
+ "gear_08": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\gear_08.json",
+  "ops_after": 3,
+  "ops_before": 3,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\gear_08.json",
+  "status": "HANG",
+  "steps": [],
+  "still_fails": true,
+  "verify": {
+   "detail": "kern measure still running after 120 s; FC: timeout",
+   "fc": {
+    "error": "FreeCAD timeout"
+   },
+   "kern_s": 122.4719,
+   "name": "gear_08",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\gear_08.json",
+   "status": "HANG"
+  },
+  "verify_detail": "kern measure still running after 120 s; FC: timeout",
+  "verify_status": "HANG"
+ },
+ "gear_09": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\gear_09.json",
+  "ops_after": 3,
+  "ops_before": 3,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\gear_09.json",
+  "status": "HANG",
+  "steps": [],
+  "still_fails": true,
+  "verify": {
+   "detail": "kern measure still running after 120 s; FC: timeout",
+   "fc": {
+    "error": "FreeCAD timeout"
+   },
+   "kern_s": 121.7623,
+   "name": "gear_09",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\gear_09.json",
+   "status": "HANG"
+  },
+  "verify_detail": "kern measure still running after 120 s; FC: timeout",
+  "verify_status": "HANG"
+ },
+ "gear_10": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\gear_10.json",
+  "ops_after": 3,
+  "ops_before": 4,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\gear_10.json",
+  "status": "HANG",
+  "steps": [
+   "drop op u"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "kern measure still running after 120 s; FC: timeout",
+   "fc": {
+    "error": "FreeCAD timeout"
+   },
+   "kern_s": 121.8378,
+   "name": "gear_10",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\gear_10.json",
+   "status": "HANG"
+  },
+  "verify_detail": "kern measure still running after 120 s; FC: timeout",
+  "verify_status": "HANG"
+ },
+ "gear_11": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\gear_11.json",
+  "ops_after": 3,
+  "ops_before": 4,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\gear_11.json",
+  "status": "HANG",
+  "steps": [
+   "drop op u"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "kern measure still running after 120 s; FC: timeout",
+   "fc": {
+    "error": "FreeCAD timeout"
+   },
+   "kern_s": 121.191,
+   "name": "gear_11",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\gear_11.json",
+   "status": "HANG"
+  },
+  "verify_detail": "kern measure still running after 120 s; FC: timeout",
+  "verify_status": "HANG"
+ },
+ "imp_01": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\imp_01.json",
+  "ops_after": 1,
+  "ops_before": 2,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\imp_01.json",
+  "status": "SLOWER",
+  "steps": [
+   "drop op u"
+  ],
+  "still_fails": true,
+  "verify": {
+   "bbox_rel": 0.0,
+   "detail": "kern 0.494 s > 3 x FC build 0.118 s",
+   "fc": {
+    "area": 683.2964021557801,
+    "bbox": [
+     -10.0,
+     -10.0,
+     0.0,
+     10.0,
+     10.0,
+     2.0
+    ],
+    "build_s": 0.11795450000499841,
+    "faces": 4,
+    "solids": 1,
+    "valid": true,
+    "volume": 501.08402824757184
+   },
+   "kern": {
+    "area": 683.2964021557801,
+    "bbox": {
+     "max": [
+      10.0,
+      10.0,
+      2.0
+     ],
+     "min": [
+      -10.0,
+      -10.0,
+      0.0
+     ]
+    },
+    "faces": 4,
+    "measure_s": 0.4939,
+    "solids": 1,
+    "valid": true,
+    "volume": 501.084028247572
+   },
+   "kern_s": 0.4939,
+   "name": "imp_01",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\imp_01.json",
+   "status": "SLOWER",
+   "step": {
+    "area": 683.2964021557801,
+    "bbox": [
+     -10.0,
+     -10.0,
+     0.0,
+     10.0,
+     10.0,
+     2.0
+    ],
+    "faces": 4,
+    "solids": 1,
+    "valid": true,
+    "volume": 501.08402824757184
+   }
+  },
+  "verify_detail": "kern 0.494 s > 3 x FC build 0.118 s",
+  "verify_status": "SLOWER"
+ },
+ "imp_04": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\imp_04.json",
+  "ops_after": 2,
+  "ops_before": 2,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\imp_04.json",
+  "status": "SLOWER",
+  "steps": [],
+  "still_fails": true,
+  "verify": {
+   "bbox_rel": 0.0,
+   "detail": "kern 1.928 s > 3 x FC build 0.603 s",
+   "fc": {
+    "area": 10123.037095197591,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     60.0,
+     40.0,
+     40.0
+    ],
+    "build_s": 0.60293300000194,
+    "faces": 12,
+    "solids": 1,
+    "valid": true,
+    "volume": 23796.91694009333
+   },
+   "kern": {
+    "area": 10123.037095197595,
+    "bbox": {
+     "max": [
+      60.0,
+      40.0,
+      40.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "faces": 12,
+    "measure_s": 1.9278,
+    "solids": 1,
+    "valid": true,
+    "volume": 23796.916940093335
+   },
+   "kern_s": 1.9278,
+   "name": "imp_04",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\imp_04.json",
+   "status": "SLOWER",
+   "step": {
+    "area": 10123.037095197591,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     60.0,
+     40.0,
+     40.0
+    ],
+    "faces": 12,
+    "solids": 1,
+    "valid": true,
+    "volume": 23796.916940093328
+   }
+  },
+  "verify_detail": "kern 1.928 s > 3 x FC build 0.603 s",
+  "verify_status": "SLOWER"
+ },
+ "imp_06": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\imp_06.json",
+  "ops_after": 3,
+  "ops_before": 4,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\imp_06.json",
+  "status": "REFUSED",
+  "steps": [
+   "scale x0.5",
+   "scale x0.5",
+   "round 3 sig",
+   "drop box n from tool list"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "NOT_IMPLEMENTED: 'u' (cut) cannot be built by this kernel yet: the torus and cylinder pair has a tangency or an open ; FC: built volume 6309.74082",
+   "fc": {
+    "area": 4188.112925437987,
+    "bbox": [
+     -47.5,
+     -7.5,
+     -8.548717289614e-16,
+     47.5,
+     7.500000000000001,
+     6.500000000000001
+    ],
+    "build_s": 2.9605641000089236,
+    "faces": 32,
+    "solids": 1,
+    "valid": true,
+    "volume": 6309.740817993858
+   },
+   "kern": {
+    "error": {
+     "code": "NOT_IMPLEMENTED",
+     "line": 4,
+     "message": "'u' (cut) cannot be built by this kernel yet: the torus and cylinder pair has a tangency or an open intersection this build cannot follow.",
+     "op": "u"
+    },
+    "exit": 1,
+    "refused": true
+   },
+   "kern_s": 1.2017,
+   "name": "imp_06",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\imp_06.json",
+   "status": "REFUSED"
+  },
+  "verify_detail": "NOT_IMPLEMENTED: 'u' (cut) cannot be built by this kernel yet: the torus and cylinder pair has a tangency or an open ; FC: built volume 6309.74082",
+  "verify_status": "REFUSED"
+ },
+ "lid_01": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\lid_01.json",
+  "ops_after": 3,
+  "ops_before": 5,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\lid_01.json",
+  "status": "REFUSED",
+  "steps": [
+   "drop op u",
+   "drop op plate",
+   "scale x0.5",
+   "scale x0.5",
+   "round 6 sig",
+   "round 4 sig",
+   "round 3 sig"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "NOT_IMPLEMENTED: 'lip' (cut) cannot be built by this kernel yet: the boundary left on the plane face does not close i; FC: built volume 5.63618566",
+   "fc": {
+    "area": 66.00341689279779,
+    "bbox": [
+     0.499988736561642,
+     0.4999999999999998,
+     -0.5,
+     14.5,
+     9.500011263438358,
+     0.0
+    ],
+    "build_s": 0.5809811000071932,
+    "faces": 18,
+    "solids": 1,
+    "valid": true,
+    "volume": 5.636185664565009
+   },
+   "kern": {
+    "error": {
+     "code": "NOT_IMPLEMENTED",
+     "line": 4,
+     "message": "'lip' (cut) cannot be built by this kernel yet: the boundary left on the plane face does not close into a loop, so the result cannot be sewn; a pair of surfaces that leaves an open trace on a face is not built yet.",
+     "op": "lip"
+    },
+    "exit": 1,
+    "refused": true
+   },
+   "kern_s": 0.1953,
+   "name": "lid_01",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\lid_01.json",
+   "status": "REFUSED"
+  },
+  "verify_detail": "NOT_IMPLEMENTED: 'lip' (cut) cannot be built by this kernel yet: the boundary left on the plane face does not close i; FC: built volume 5.63618566",
+  "verify_status": "REFUSED"
+ },
+ "lid_02": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\lid_02.json",
+  "ops_after": 3,
+  "ops_before": 6,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\lid_02.json",
+  "status": "REFUSED",
+  "steps": [
+   "drop op u",
+   "drop op lid",
+   "drop op plate",
+   "scale x0.5",
+   "scale x0.5",
+   "scale x0.5",
+   "round 6 sig",
+   "round 4 sig",
+   "round 3 sig"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "NOT_IMPLEMENTED: 'lip' (cut) cannot be built by this kernel yet: the boundary left on the plane face does not close i; FC: built volume 1.00286187",
+   "fc": {
+    "area": 22.232126526732316,
+    "bbox": [
+     0.3749488375059894,
+     0.37499999999999944,
+     -0.312,
+     8.38,
+     5.88,
+     0.0
+    ],
+    "build_s": 0.4796246999903815,
+    "faces": 18,
+    "solids": 1,
+    "valid": true,
+    "volume": 1.0028618731056538
+   },
+   "kern": {
+    "error": {
+     "code": "NOT_IMPLEMENTED",
+     "line": 4,
+     "message": "'lip' (cut) cannot be built by this kernel yet: the boundary left on the plane face does not close into a loop, so the result cannot be sewn; a pair of surfaces that leaves an open trace on a face is not built yet.",
+     "op": "lip"
+    },
+    "exit": 1,
+    "refused": true
+   },
+   "kern_s": 0.2744,
+   "name": "lid_02",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\lid_02.json",
+   "status": "REFUSED"
+  },
+  "verify_detail": "NOT_IMPLEMENTED: 'lip' (cut) cannot be built by this kernel yet: the boundary left on the plane face does not close i; FC: built volume 1.00286187",
+  "verify_status": "REFUSED"
+ },
+ "lid_03": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\lid_03.json",
+  "ops_after": 3,
+  "ops_before": 6,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\lid_03.json",
+  "status": "REFUSED",
+  "steps": [
+   "drop op u",
+   "drop op lid",
+   "drop op plate",
+   "scale x0.5",
+   "scale x0.5",
+   "scale x0.5",
+   "round 6 sig",
+   "round 4 sig"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "NOT_IMPLEMENTED: 'lip' (cut) cannot be built by this kernel yet: the boundary left on the plane face does not close i; FC: built volume 0.941150612",
+   "fc": {
+    "area": 22.581678140206638,
+    "bbox": [
+     0.3749998847506274,
+     0.3749998847506274,
+     -0.25,
+     9.625000527267384,
+     7.1250005272673835,
+     0.0
+    ],
+    "build_s": 0.5056507000117563,
+    "faces": 18,
+    "solids": 1,
+    "valid": true,
+    "volume": 0.9411506121429731
+   },
+   "kern": {
+    "error": {
+     "code": "NOT_IMPLEMENTED",
+     "line": 4,
+     "message": "'lip' (cut) cannot be built by this kernel yet: the boundary left on the plane face does not close into a loop, so the result cannot be sewn; a pair of surfaces that leaves an open trace on a face is not built yet.",
+     "op": "lip"
+    },
+    "exit": 1,
+    "refused": true
+   },
+   "kern_s": 0.2178,
+   "name": "lid_03",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\lid_03.json",
+   "status": "REFUSED"
+  },
+  "verify_detail": "NOT_IMPLEMENTED: 'lip' (cut) cannot be built by this kernel yet: the boundary left on the plane face does not close i; FC: built volume 0.941150612",
+  "verify_status": "REFUSED"
+ },
+ "rr_02": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\rr_02.json",
+  "ops_after": 2,
+  "ops_before": 2,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\rr_02.json",
+  "status": "REFUSED",
+  "steps": [
+   "scale x0.5",
+   "scale x0.5",
+   "round 6 sig"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "NOT_IMPLEMENTED: 'u' (hole) cannot be built by this kernel yet: the boundary left on the plane face does not close in; FC: built volume 218.008708",
+   "fc": {
+    "area": 366.41828315035923,
+    "bbox": [
+     -5.579980921766037e-13,
+     -5.579980921766037e-13,
+     0.0,
+     15.0,
+     10.0,
+     1.5
+    ],
+    "build_s": 0.32250710000516847,
+    "faces": 11,
+    "solids": 1,
+    "valid": true,
+    "volume": 218.00870754062964
+   },
+   "kern": {
+    "error": {
+     "code": "NOT_IMPLEMENTED",
+     "line": 2,
+     "message": "'u' (hole) cannot be built by this kernel yet: the boundary left on the plane face does not close into a loop, so the result cannot be sewn; a pair of surfaces that leaves an open trace on a face is not built yet.",
+     "op": "u"
+    },
+    "exit": 1,
+    "refused": true
+   },
+   "kern_s": 0.1102,
+   "name": "rr_02",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\rr_02.json",
+   "status": "REFUSED"
+  },
+  "verify_detail": "NOT_IMPLEMENTED: 'u' (hole) cannot be built by this kernel yet: the boundary left on the plane face does not close in; FC: built volume 218.008708",
+  "verify_status": "REFUSED"
+ },
+ "rr_07": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\rr_07.json",
+  "ops_after": 3,
+  "ops_before": 3,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\rr_07.json",
+  "status": "REFUSED",
+  "steps": [
+   "scale x0.5",
+   "scale x0.5",
+   "scale x0.5",
+   "round 5 sig",
+   "round 4 sig",
+   "round 3 sig"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "NOT_IMPLEMENTED: 'u' (cut) cannot be built by this kernel yet: the boundary left on the plane face does not close int; FC: built volume 56.6423693",
+   "fc": {
+    "area": 127.98534402313952,
+    "bbox": [
+     -4.4823336686761195e-07,
+     -4.4823336686761195e-07,
+     0.0,
+     8.75,
+     5.0,
+     1.5
+    ],
+    "build_s": 0.32591989998763893,
+    "faces": 19,
+    "solids": 1,
+    "valid": true,
+    "volume": 56.642369285812066
+   },
+   "kern": {
+    "error": {
+     "code": "NOT_IMPLEMENTED",
+     "line": 3,
+     "message": "'u' (cut) cannot be built by this kernel yet: the boundary left on the plane face does not close into a loop, so the result cannot be sewn; a pair of surfaces that leaves an open trace on a face is not built yet.",
+     "op": "u"
+    },
+    "exit": 1,
+    "refused": true
+   },
+   "kern_s": 0.1716,
+   "name": "rr_07",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\rr_07.json",
+   "status": "REFUSED"
+  },
+  "verify_detail": "NOT_IMPLEMENTED: 'u' (cut) cannot be built by this kernel yet: the boundary left on the plane face does not close int; FC: built volume 56.6423693",
+  "verify_status": "REFUSED"
+ },
+ "rr_11": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\rr_11.json",
+  "ops_after": 3,
+  "ops_before": 3,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\rr_11.json",
+  "status": "REFUSED",
+  "steps": [
+   "scale x0.5",
+   "scale x0.5",
+   "scale x0.5",
+   "round 6 sig",
+   "round 5 sig",
+   "round 3 sig"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "NOT_IMPLEMENTED: 'u' (linear) cannot be built by this kernel yet: the boundary left on the plane face does not close ; FC: built volume 22.4152332",
+   "fc": {
+    "area": 91.77535884828066,
+    "bbox": [
+     -1.1263438357667077e-05,
+     -1.1263438358111166e-05,
+     0.0,
+     10.000048115937922,
+     3.7500481159379224,
+     0.625
+    ],
+    "build_s": 0.5825852000125451,
+    "faces": 14,
+    "solids": 1,
+    "valid": true,
+    "volume": 22.415233245345473
+   },
+   "kern": {
+    "error": {
+     "code": "NOT_IMPLEMENTED",
+     "line": 3,
+     "message": "'u' (linear) cannot be built by this kernel yet: the boundary left on the plane face does not close into a loop, so the result cannot be sewn; a pair of surfaces that leaves an open trace on a face is not built yet.",
+     "op": "u"
+    },
+    "exit": 1,
+    "refused": true
+   },
+   "kern_s": 0.1771,
+   "name": "rr_11",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\rr_11.json",
+   "status": "REFUSED"
+  },
+  "verify_detail": "NOT_IMPLEMENTED: 'u' (linear) cannot be built by this kernel yet: the boundary left on the plane face does not close ; FC: built volume 22.4152332",
+  "verify_status": "REFUSED"
+ },
+ "rr_14": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\rr_14.json",
+  "ops_after": 3,
+  "ops_before": 3,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\rr_14.json",
+  "status": "REFUSED",
+  "steps": [
+   "scale x0.5",
+   "scale x0.5",
+   "scale x0.5",
+   "round 6 sig",
+   "round 5 sig",
+   "round 3 sig"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "NOT_IMPLEMENTED: 'u' (mirror) cannot be built by this kernel yet: the boundary left on the plane face does not close ; FC: built volume 79.4305476",
+   "fc": {
+    "area": 155.41307226568404,
+    "bbox": [
+     -1.1263438357667077e-05,
+     -1.1263438358111166e-05,
+     0.0,
+     8.750048115937922,
+     6.250048115937922,
+     1.5
+    ],
+    "build_s": 0.34242399998765904,
+    "faces": 12,
+    "solids": 1,
+    "valid": true,
+    "volume": 79.43054763319208
+   },
+   "kern": {
+    "error": {
+     "code": "NOT_IMPLEMENTED",
+     "line": 3,
+     "message": "'u' (mirror) cannot be built by this kernel yet: the boundary left on the plane face does not close into a loop, so the result cannot be sewn; a pair of surfaces that leaves an open trace on a face is not built yet.",
+     "op": "u"
+    },
+    "exit": 1,
+    "refused": true
+   },
+   "kern_s": 0.1334,
+   "name": "rr_14",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\rr_14.json",
+   "status": "REFUSED"
+  },
+  "verify_detail": "NOT_IMPLEMENTED: 'u' (mirror) cannot be built by this kernel yet: the boundary left on the plane face does not close ; FC: built volume 79.4305476",
+  "verify_status": "REFUSED"
+ },
+ "sphere_03": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\sphere_03.json",
+  "ops_after": 3,
+  "ops_before": 3,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\sphere_03.json",
+  "status": "REFUSED",
+  "steps": [
+   "scale x0.5"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "INVALID_RESULT: the shape built by 'u' is not a valid closed solid: edge 10 is used 1 times; a closed solid needs ex; FC: built volume 467.275077",
+   "fc": {
+    "area": 419.63495408493617,
+    "bbox": [
+     -4.592425496802574e-16,
+     0.0,
+     0.0,
+     10.0,
+     10.0,
+     5.0
+    ],
+    "build_s": 0.31715400000393856,
+    "faces": 9,
+    "solids": 1,
+    "valid": true,
+    "volume": 467.2750765251063
+   },
+   "kern": {
+    "error": {
+     "code": "INVALID_RESULT",
+     "line": 3,
+     "message": "the shape built by 'u' is not a valid closed solid: edge 10 is used 1 times; a closed solid needs exactly 2",
+     "op": "u"
+    },
+    "exit": 1,
+    "refused": true
+   },
+   "kern_s": 0.1957,
+   "name": "sphere_03",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\sphere_03.json",
+   "status": "REFUSED"
+  },
+  "verify_detail": "INVALID_RESULT: the shape built by 'u' is not a valid closed solid: edge 10 is used 1 times; a closed solid needs ex; FC: built volume 467.275077",
+  "verify_status": "REFUSED"
+ },
+ "sphere_04": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\sphere_04.json",
+  "ops_after": 3,
+  "ops_before": 3,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\sphere_04.json",
+  "status": "WRONG",
+  "steps": [
+   "scale x0.5"
+  ],
+  "still_fails": true,
+  "verify": {
+   "bbox_rel": 2.0,
+   "detail": "bbox kern [-2.0, -2.0, 0.0, 10.0, 10.0, 5.0] vs FC [0.0, 0.0, 0.0, 10.0, 10.0, 5.0] (rel 2.00e+00)",
+   "fc": {
+    "area": 392.93547119712963,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     10.0,
+     10.0,
+     5.0
+    ],
+    "build_s": 0.4347000000125263,
+    "faces": 7,
+    "solids": 1,
+    "valid": true,
+    "volume": 455.785034964034
+   },
+   "kern": {
+    "area": 392.93546984259757,
+    "bbox": {
+     "max": [
+      10.0,
+      10.0,
+      5.0
+     ],
+     "min": [
+      -2.0,
+      -2.0,
+      0.0
+     ]
+    },
+    "faces": 7,
+    "measure_s": 0.3816,
+    "solids": 1,
+    "valid": true,
+    "volume": 455.7850357194113
+   },
+   "kern_s": 0.3816,
+   "name": "sphere_04",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\sphere_04.json",
+   "status": "WRONG",
+   "step": {
+    "area": 392.9354102872037,
+    "bbox": [
+     -1e-07,
+     -1e-07,
+     0.0,
+     10.0,
+     10.0,
+     5.000000002828427
+    ],
+    "faces": 7,
+    "solids": 1,
+    "valid": true,
+    "volume": 455.785131207768
+   }
+  },
+  "verify_detail": "bbox kern [-2.0, -2.0, 0.0, 10.0, 10.0, 5.0] vs FC [0.0, 0.0, 0.0, 10.0, 10.0, 5.0] (rel 2.00e+00)",
+  "verify_status": "WRONG"
+ },
+ "tan_03": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\tan_03.json",
+  "ops_after": 3,
+  "ops_before": 3,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\tan_03.json",
+  "status": "REFUSED",
+  "steps": [
+   "scale x0.5"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "NOT_IMPLEMENTED: 'u' (cut) cannot be built by this kernel yet: the boundary left on the plane face does not close int; FC: built volume 232.328541",
+   "fc": {
+    "area": 309.41253051402606,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     10.0,
+     10.0,
+     2.5
+    ],
+    "build_s": 0.31005260000529233,
+    "faces": 8,
+    "solids": 1,
+    "valid": true,
+    "volume": 232.32854132559666
+   },
+   "kern": {
+    "error": {
+     "code": "NOT_IMPLEMENTED",
+     "line": 3,
+     "message": "'u' (cut) cannot be built by this kernel yet: the boundary left on the plane face does not close into a loop, so the result cannot be sewn; a pair of surfaces that leaves an open trace on a face is not built yet.",
+     "op": "u"
+    },
+    "exit": 1,
+    "refused": true
+   },
+   "kern_s": 0.1201,
+   "name": "tan_03",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\tan_03.json",
+   "status": "REFUSED"
+  },
+  "verify_detail": "NOT_IMPLEMENTED: 'u' (cut) cannot be built by this kernel yet: the boundary left on the plane face does not close int; FC: built volume 232.328541",
+  "verify_status": "REFUSED"
+ },
+ "tan_05": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\tan_05.json",
+  "ops_after": 3,
+  "ops_before": 3,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\tan_05.json",
+  "status": "REFUSED",
+  "steps": [
+   "scale x0.5"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "NOT_IMPLEMENTED: 'u' (cut) cannot be built by this kernel yet: the boundary left on the plane face does not close int; FC: built volume 232.328606",
+   "fc": {
+    "area": 309.0375420219005,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     10.0,
+     10.0,
+     2.5
+    ],
+    "build_s": 0.4207718000106979,
+    "faces": 8,
+    "solids": 1,
+    "valid": true,
+    "volume": 232.32860587005212
+   },
+   "kern": {
+    "error": {
+     "code": "NOT_IMPLEMENTED",
+     "line": 3,
+     "message": "'u' (cut) cannot be built by this kernel yet: the boundary left on the plane face does not close into a loop, so the result cannot be sewn; a pair of surfaces that leaves an open trace on a face is not built yet.",
+     "op": "u"
+    },
+    "exit": 1,
+    "refused": true
+   },
+   "kern_s": 0.0923,
+   "name": "tan_05",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\tan_05.json",
+   "status": "REFUSED"
+  },
+  "verify_detail": "NOT_IMPLEMENTED: 'u' (cut) cannot be built by this kernel yet: the boundary left on the plane face does not close int; FC: built volume 232.328606",
+  "verify_status": "REFUSED"
+ },
+ "tan_08": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\tan_08.json",
+  "ops_after": 3,
+  "ops_before": 3,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\tan_08.json",
+  "status": "REFUSED",
+  "steps": [
+   "scale x0.5"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "INVALID_RESULT: the shape built by 'u' is not a valid closed solid: wires 0 and 1 of face 0 touch: they come within ; FC: built volume 244.109514",
+   "fc": {
+    "area": 285.86283305884587,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     10.0,
+     10.0,
+     2.5
+    ],
+    "build_s": 0.3765653000009479,
+    "faces": 12,
+    "solids": 2,
+    "valid": false,
+    "volume": 244.10951377451912
+   },
+   "kern": {
+    "error": {
+     "code": "INVALID_RESULT",
+     "line": 3,
+     "message": "the shape built by 'u' is not a valid closed solid: wires 0 and 1 of face 0 touch: they come within 0.000e0",
+     "op": "u"
+    },
+    "exit": 1,
+    "refused": true
+   },
+   "kern_s": 0.3313,
+   "name": "tan_08",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\tan_08.json",
+   "status": "REFUSED"
+  },
+  "verify_detail": "INVALID_RESULT: the shape built by 'u' is not a valid closed solid: wires 0 and 1 of face 0 touch: they come within ; FC: built volume 244.109514",
+  "verify_status": "REFUSED"
+ },
+ "torus_02": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\torus_02.json",
+  "ops_after": 3,
+  "ops_before": 3,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\torus_02.json",
+  "status": "REFUSED",
+  "steps": [
+   "scale x0.5"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "NOT_IMPLEMENTED: the shape built by 'u' cannot be measured exactly: its face integrals disagree with an independent c; FC: built volume 489.0291",
+   "fc": {
+    "area": 408.9737717822929,
+    "bbox": [
+     -1e-07,
+     -1e-07,
+     -1e-07,
+     10.0,
+     10.0000001,
+     5.0000001
+    ],
+    "build_s": 0.6349288000055822,
+    "faces": 8,
+    "solids": 1,
+    "valid": true,
+    "volume": 489.02910032310547
+   },
+   "kern": {
+    "error": {
+     "code": "NOT_IMPLEMENTED",
+     "line": 3,
+     "message": "the shape built by 'u' cannot be measured exactly: its face integrals disagree with an independent chart rule, so no volume is reported.",
+     "op": "u"
+    },
+    "exit": 1,
+    "refused": true
+   },
+   "kern_s": 0.3947,
+   "name": "torus_02",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\torus_02.json",
+   "status": "REFUSED"
+  },
+  "verify_detail": "NOT_IMPLEMENTED: the shape built by 'u' cannot be measured exactly: its face integrals disagree with an independent c; FC: built volume 489.0291",
+  "verify_status": "REFUSED"
+ },
+ "torus_04": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\torus_04.json",
+  "ops_after": 3,
+  "ops_before": 3,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\torus_04.json",
+  "status": "REFUSED",
+  "steps": [
+   "scale x0.5"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "NOT_IMPLEMENTED: 'u' (cut) cannot be built by this kernel yet: the kept region of the torus face is bounded by a loop; FC: built volume 494.067006",
+   "fc": {
+    "area": 417.1587708249887,
+    "bbox": [
+     -1e-07,
+     -1.0000000133226763e-07,
+     -1e-07,
+     10.0000001,
+     10.0000001,
+     5.0000001
+    ],
+    "build_s": 1.4744230000069365,
+    "faces": 9,
+    "solids": 1,
+    "valid": true,
+    "volume": 494.0670064382829
+   },
+   "kern": {
+    "error": {
+     "code": "NOT_IMPLEMENTED",
+     "line": 3,
+     "message": "'u' (cut) cannot be built by this kernel yet: the kept region of the torus face is bounded by a loop that winds around the torus, crosses a chart seam or spans a whole turn, without being a latitude circle or one side of a band between two such loops, which this build does not trim.",
+     "op": "u"
+    },
+    "exit": 1,
+    "refused": true
+   },
+   "kern_s": 0.579,
+   "name": "torus_04",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\torus_04.json",
+   "status": "REFUSED"
+  },
+  "verify_detail": "NOT_IMPLEMENTED: 'u' (cut) cannot be built by this kernel yet: the kept region of the torus face is bounded by a loop; FC: built volume 494.067006",
+  "verify_status": "REFUSED"
+ },
+ "torus_05": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\torus_05.json",
+  "ops_after": 3,
+  "ops_before": 3,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\torus_05.json",
+  "status": "REFUSED",
+  "steps": [
+   "scale x0.5"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "NOT_IMPLEMENTED: 'u' (cut) cannot be built by this kernel yet: the kept region of the torus face is bounded by a loop; FC: built volume 477.86432",
+   "fc": {
+    "area": 448.9772584947127,
+    "bbox": [
+     -1e-07,
+     -1e-07,
+     -1e-07,
+     10.0000001,
+     10.0000001,
+     5.0000001
+    ],
+    "build_s": 0.6890744999982417,
+    "faces": 7,
+    "solids": 1,
+    "valid": true,
+    "volume": 477.8643197923543
+   },
+   "kern": {
+    "error": {
+     "code": "NOT_IMPLEMENTED",
+     "line": 3,
+     "message": "'u' (cut) cannot be built by this kernel yet: the kept region of the torus face is bounded by a loop that winds around the torus, crosses a chart seam or spans a whole turn, without being a latitude circle or one side of a band between two such loops, which this build does not trim.",
+     "op": "u"
+    },
+    "exit": 1,
+    "refused": true
+   },
+   "kern_s": 0.6573,
+   "name": "torus_05",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\torus_05.json",
+   "status": "REFUSED"
+  },
+  "verify_detail": "NOT_IMPLEMENTED: 'u' (cut) cannot be built by this kernel yet: the kept region of the torus face is bounded by a loop; FC: built volume 477.86432",
+  "verify_status": "REFUSED"
+ },
+ "touch_01": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\touch_01.json",
+  "ops_after": 4,
+  "ops_before": 4,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\touch_01.json",
+  "status": "REFUSED",
+  "steps": [
+   "scale x0.5"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "NOT_IMPLEMENTED: 'u' (cut) cannot be built by this kernel yet: the kept region of the cylinder face is the complement; FC: built volume 488.730092",
+   "fc": {
+    "area": 491.19689898685965,
+    "bbox": [
+     0.0,
+     0.0,
+     -1e-07,
+     12.0,
+     11.0,
+     4.0000001
+    ],
+    "build_s": 0.3653799000021536,
+    "faces": 8,
+    "solids": 1,
+    "valid": true,
+    "volume": 488.73009183012766
+   },
+   "kern": {
+    "error": {
+     "code": "NOT_IMPLEMENTED",
+     "line": 4,
+     "message": "'u' (cut) cannot be built by this kernel yet: the kept region of the cylinder face is the complement of its boundary loop; it needs the surface's pole or seam edges, which this build does not emit.",
+     "op": "u"
+    },
+    "exit": 1,
+    "refused": true
+   },
+   "kern_s": 0.127,
+   "name": "touch_01",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\touch_01.json",
+   "status": "REFUSED"
+  },
+  "verify_detail": "NOT_IMPLEMENTED: 'u' (cut) cannot be built by this kernel yet: the kept region of the cylinder face is the complement; FC: built volume 488.730092",
+  "verify_status": "REFUSED"
+ },
+ "touch_02": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\touch_02.json",
+  "ops_after": 4,
+  "ops_before": 4,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\touch_02.json",
+  "status": "REFUSED",
+  "steps": [
+   "scale x0.5"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "NOT_IMPLEMENTED: 'u' (cut) cannot be built by this kernel yet: the kept region of the cylinder face is the complement; FC: built volume 624.336294",
+   "fc": {
+    "area": 625.398223686155,
+    "bbox": [
+     0.0,
+     0.0,
+     -1e-07,
+     15.0,
+     10.0,
+     5.000000100000001
+    ],
+    "build_s": 0.26881670000148006,
+    "faces": 8,
+    "solids": 1,
+    "valid": true,
+    "volume": 624.3362938564082
+   },
+   "kern": {
+    "error": {
+     "code": "NOT_IMPLEMENTED",
+     "line": 4,
+     "message": "'u' (cut) cannot be built by this kernel yet: the kept region of the cylinder face is the complement of its boundary loop; it needs the surface's pole or seam edges, which this build does not emit.",
+     "op": "u"
+    },
+    "exit": 1,
+    "refused": true
+   },
+   "kern_s": 0.1607,
+   "name": "touch_02",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\touch_02.json",
+   "status": "REFUSED"
+  },
+  "verify_detail": "NOT_IMPLEMENTED: 'u' (cut) cannot be built by this kernel yet: the kept region of the cylinder face is the complement; FC: built volume 624.336294",
+  "verify_status": "REFUSED"
+ },
+ "touch_03": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\touch_03.json",
+  "ops_after": 4,
+  "ops_before": 4,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\touch_03.json",
+  "status": "REFUSED",
+  "steps": [
+   "scale x0.5"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "INVALID_RESULT: the shape built by 'u' is not a valid closed solid: wires 1 and 2 of face 0 touch: they come within ; FC: built volume 964.54647",
+   "fc": {
+    "area": 777.4623814442964,
+    "bbox": [
+     0.0,
+     0.0,
+     -1e-07,
+     15.0,
+     12.0,
+     6.0000001
+    ],
+    "build_s": 0.33759789999749046,
+    "faces": 8,
+    "solids": 1,
+    "valid": true,
+    "volume": 964.5464699805752
+   },
+   "kern": {
+    "error": {
+     "code": "INVALID_RESULT",
+     "line": 4,
+     "message": "the shape built by 'u' is not a valid closed solid: wires 1 and 2 of face 0 touch: they come within 8.882e-16",
+     "op": "u"
+    },
+    "exit": 1,
+    "refused": true
+   },
+   "kern_s": 0.2292,
+   "name": "touch_03",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\touch_03.json",
+   "status": "REFUSED"
+  },
+  "verify_detail": "INVALID_RESULT: the shape built by 'u' is not a valid closed solid: wires 1 and 2 of face 0 touch: they come within ; FC: built volume 964.54647",
+  "verify_status": "REFUSED"
+ },
+ "touch_04": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\touch_04.json",
+  "ops_after": 4,
+  "ops_before": 4,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\touch_04.json",
+  "status": "REFUSED",
+  "steps": [
+   "scale x0.5"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "NOT_IMPLEMENTED: 'u' (cut) cannot be built by this kernel yet: the kept region of the cylinder face is the complement; FC: built volume 714.657083",
+   "fc": {
+    "area": 597.1238898038467,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     15.0,
+     10.0,
+     5.0000001
+    ],
+    "build_s": 0.3219270999979926,
+    "faces": 10,
+    "solids": 1,
+    "valid": true,
+    "volume": 714.6570826471147
+   },
+   "kern": {
+    "error": {
+     "code": "NOT_IMPLEMENTED",
+     "line": 4,
+     "message": "'u' (cut) cannot be built by this kernel yet: the kept region of the cylinder face is the complement of its boundary loop; it needs the surface's pole or seam edges, which this build does not emit.",
+     "op": "u"
+    },
+    "exit": 1,
+    "refused": true
+   },
+   "kern_s": 0.1629,
+   "name": "touch_04",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\touch_04.json",
+   "status": "REFUSED"
+  },
+  "verify_detail": "NOT_IMPLEMENTED: 'u' (cut) cannot be built by this kernel yet: the kept region of the cylinder face is the complement; FC: built volume 714.657083",
+  "verify_status": "REFUSED"
+ },
+ "touch_05": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\touch_05.json",
+  "ops_after": 4,
+  "ops_before": 4,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\touch_05.json",
+  "status": "REFUSED",
+  "steps": [
+   "scale x0.5"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "NOT_IMPLEMENTED: 'u' (cut) cannot be built by this kernel yet: the kept region of the cylinder face is the complement; FC: built volume 621.460184",
+   "fc": {
+    "area": 582.8318530717958,
+    "bbox": [
+     0.0,
+     0.0,
+     -1e-07,
+     14.0,
+     10.0,
+     5.000000100000001
+    ],
+    "build_s": 0.2651726000040071,
+    "faces": 8,
+    "solids": 1,
+    "valid": true,
+    "volume": 621.4601836602551
+   },
+   "kern": {
+    "error": {
+     "code": "NOT_IMPLEMENTED",
+     "line": 4,
+     "message": "'u' (cut) cannot be built by this kernel yet: the kept region of the cylinder face is the complement of its boundary loop; it needs the surface's pole or seam edges, which this build does not emit.",
+     "op": "u"
+    },
+    "exit": 1,
+    "refused": true
+   },
+   "kern_s": 0.1433,
+   "name": "touch_05",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\touch_05.json",
+   "status": "REFUSED"
+  },
+  "verify_detail": "NOT_IMPLEMENTED: 'u' (cut) cannot be built by this kernel yet: the kept region of the cylinder face is the complement; FC: built volume 621.460184",
+  "verify_status": "REFUSED"
+ },
+ "touch_06": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\touch_06.json",
+  "ops_after": 4,
+  "ops_before": 4,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\touch_06.json",
+  "status": "REFUSED",
+  "steps": [
+   "scale x0.5"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "INVALID_RESULT: the shape built by 'u' is not a valid closed solid: wires 1 and 2 of face 2 touch: they come within ; FC: built volume 397.898239",
+   "fc": {
+    "area": 536.6592804311559,
+    "bbox": [
+     -1e-07,
+     0.0,
+     0.0,
+     10.000000100000001,
+     10.0,
+     5.0
+    ],
+    "build_s": 0.31692409999959636,
+    "faces": 8,
+    "solids": 1,
+    "valid": true,
+    "volume": 397.8982387583317
+   },
+   "kern": {
+    "error": {
+     "code": "INVALID_RESULT",
+     "line": 4,
+     "message": "the shape built by 'u' is not a valid closed solid: wires 1 and 2 of face 2 touch: they come within 0.000e0",
+     "op": "u"
+    },
+    "exit": 1,
+    "refused": true
+   },
+   "kern_s": 0.1723,
+   "name": "touch_06",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\touch_06.json",
+   "status": "REFUSED"
+  },
+  "verify_detail": "INVALID_RESULT: the shape built by 'u' is not a valid closed solid: wires 1 and 2 of face 2 touch: they come within ; FC: built volume 397.898239",
+  "verify_status": "REFUSED"
+ },
+ "touch_07": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\touch_07.json",
+  "ops_after": 4,
+  "ops_before": 4,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\touch_07.json",
+  "status": "REFUSED",
+  "steps": [
+   "scale x0.5"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "INVALID_RESULT: the shape built by 'u' is not a valid closed solid: wires 1 and 2 of face 4 touch: they come within ; FC: built volume 397.898239",
+   "fc": {
+    "area": 536.6592804311559,
+    "bbox": [
+     0.0,
+     -1e-07,
+     0.0,
+     10.0,
+     10.000000100000001,
+     5.0
+    ],
+    "build_s": 0.2700351999956183,
+    "faces": 8,
+    "solids": 1,
+    "valid": true,
+    "volume": 397.8982387583317
+   },
+   "kern": {
+    "error": {
+     "code": "INVALID_RESULT",
+     "line": 4,
+     "message": "the shape built by 'u' is not a valid closed solid: wires 1 and 2 of face 4 touch: they come within 2.220e-16",
+     "op": "u"
+    },
+    "exit": 1,
+    "refused": true
+   },
+   "kern_s": 0.1595,
+   "name": "touch_07",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\touch_07.json",
+   "status": "REFUSED"
+  },
+  "verify_detail": "INVALID_RESULT: the shape built by 'u' is not a valid closed solid: wires 1 and 2 of face 4 touch: they come within ; FC: built volume 397.898239",
+  "verify_status": "REFUSED"
+ },
+ "vp_01": {
+  "flaky": true,
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\vp_01.json",
+  "ops_after": 1,
+  "ops_before": 1,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\vp_01.json",
+  "status": "SLOWER",
+  "steps": [
+   "original single revolve op kept: shrinking flipped timing to OK; repeated reruns flip SLOWER/OK (0.10-0.19 s vs 0.03-0.05 s FC)"
+  ],
+  "still_fails": false,
+  "verify": {
+   "bbox_rel": 0.0,
+   "detail": "",
+   "fc": {
+    "area": 882.817908550991,
+    "bbox": [
+     -9.0,
+     -9.0,
+     0.0,
+     9.0,
+     9.0,
+     5.0
+    ],
+    "build_s": 0.0614927999995416,
+    "faces": 7,
+    "solids": 1,
+    "valid": true,
+    "volume": 1027.5625971116615
+   },
+   "kern": {
+    "area": 882.8179085509908,
+    "bbox": {
+     "max": [
+      9.0,
+      9.0,
+      5.0
+     ],
+     "min": [
+      -9.0,
+      -9.0,
+      0.0
+     ]
+    },
+    "faces": 7,
+    "measure_s": 0.1806,
+    "solids": 1,
+    "valid": true,
+    "volume": 1027.5625971116617
+   },
+   "kern_s": 0.1806,
+   "name": "vp_01",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\vp_01.json",
+   "status": "OK",
+   "step": {
+    "area": 882.8179085509911,
+    "bbox": [
+     -9.0,
+     -9.0,
+     0.0,
+     9.0,
+     9.0,
+     5.0
+    ],
+    "faces": 7,
+    "solids": 1,
+    "valid": true,
+    "volume": 1027.5625971116617
+   }
+  },
+  "verify_detail": "borderline SLOWER: original run SLOWER, two reruns OK (tiny times, startup noise)",
+  "verify_status": "OK/SLOWER flaky"
+ },
+ "vp_02": {
+  "flaky": true,
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\vp_02.json",
+  "ops_after": 1,
+  "ops_before": 1,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\vp_02.json",
+  "status": "SLOWER",
+  "steps": [
+   "original single revolve op kept: shrinking flipped timing to OK; repeated reruns flip SLOWER/OK (0.10-0.19 s vs 0.03-0.05 s FC)"
+  ],
+  "still_fails": false,
+  "verify": {
+   "bbox_rel": 0.0,
+   "detail": "",
+   "fc": {
+    "area": 2599.538347551693,
+    "bbox": [
+     -15.400000000000002,
+     -15.400000000000002,
+     0.0,
+     15.400000000000002,
+     15.400000000000002,
+     8.4
+    ],
+    "build_s": 0.12619690000428818,
+    "faces": 7,
+    "solids": 1,
+    "valid": true,
+    "volume": 5065.639083132287
+   },
+   "kern": {
+    "area": 2599.5383475516933,
+    "bbox": {
+     "max": [
+      15.4,
+      15.4,
+      8.4
+     ],
+     "min": [
+      -15.4,
+      -15.4,
+      0.0
+     ]
+    },
+    "faces": 7,
+    "measure_s": 0.2355,
+    "solids": 1,
+    "valid": true,
+    "volume": 5065.639083132289
+   },
+   "kern_s": 0.2355,
+   "name": "vp_02",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\vp_02.json",
+   "status": "OK",
+   "step": {
+    "area": 2599.538347551693,
+    "bbox": [
+     -15.4,
+     -15.4,
+     0.0,
+     15.4,
+     15.4,
+     8.4
+    ],
+    "faces": 7,
+    "solids": 1,
+    "valid": true,
+    "volume": 5065.639083132288
+   }
+  },
+  "verify_detail": "borderline SLOWER: original run SLOWER, two reruns OK (tiny times, startup noise)",
+  "verify_status": "OK/SLOWER flaky"
+ },
+ "vp_05": {
+  "flaky": true,
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\vp_05.json",
+  "ops_after": 1,
+  "ops_before": 1,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\vp_05.json",
+  "status": "SLOWER",
+  "steps": [
+   "original single revolve op kept: shrinking flipped timing to OK; repeated reruns flip SLOWER/OK (0.10-0.19 s vs 0.03-0.05 s FC)"
+  ],
+  "still_fails": false,
+  "verify": {
+   "bbox_rel": 0.0,
+   "detail": "",
+   "fc": {
+    "area": 2856.204282096789,
+    "bbox": [
+     -16.0,
+     -16.0,
+     0.0,
+     16.0,
+     16.0,
+     9.0
+    ],
+    "build_s": 0.07759139999689069,
+    "faces": 7,
+    "solids": 1,
+    "valid": true,
+    "volume": 5771.36750403225
+   },
+   "kern": {
+    "area": 2856.2042820967895,
+    "bbox": {
+     "max": [
+      16.0,
+      16.0,
+      9.0
+     ],
+     "min": [
+      -16.0,
+      -16.0,
+      0.0
+     ]
+    },
+    "faces": 7,
+    "measure_s": 0.229,
+    "solids": 1,
+    "valid": true,
+    "volume": 5771.367504032246
+   },
+   "kern_s": 0.229,
+   "name": "vp_05",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\vp_05.json",
+   "status": "OK",
+   "step": {
+    "area": 2856.2042820967886,
+    "bbox": [
+     -16.0,
+     -16.0,
+     0.0,
+     16.0,
+     16.0,
+     9.0
+    ],
+    "faces": 7,
+    "solids": 1,
+    "valid": true,
+    "volume": 5771.36750403225
+   }
+  },
+  "verify_detail": "borderline SLOWER: original run SLOWER, two reruns OK (tiny times, startup noise)",
+  "verify_status": "OK/SLOWER flaky"
+ },
+ "vp_06": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\vp_06.json",
+  "ops_after": 2,
+  "ops_before": 2,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\vp_06.json",
+  "status": "REFUSED",
+  "steps": [
+   "scale x0.5"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "NOT_IMPLEMENTED: 'u' (hole) cannot be built by this kernel yet: this solid type is not supported yet.; FC: built volume 1023.15785",
+   "fc": {
+    "area": 891.1668281523822,
+    "bbox": [
+     -9.0000001,
+     -9.0000001,
+     -1.0000000005551115e-07,
+     9.0000001,
+     9.0,
+     5.0
+    ],
+    "build_s": 0.41431130000273697,
+    "faces": 9,
+    "solids": 1,
+    "valid": true,
+    "volume": 1023.1578535333593
+   },
+   "kern": {
+    "error": {
+     "code": "NOT_IMPLEMENTED",
+     "line": 2,
+     "message": "'u' (hole) cannot be built by this kernel yet: this solid type is not supported yet.",
+     "op": "u"
+    },
+    "exit": 1,
+    "refused": true
+   },
+   "kern_s": 1.2882,
+   "name": "vp_06",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\vp_06.json",
+   "status": "REFUSED"
+  },
+  "verify_detail": "NOT_IMPLEMENTED: 'u' (hole) cannot be built by this kernel yet: this solid type is not supported yet.; FC: built volume 1023.15785",
+  "verify_status": "REFUSED"
+ },
+ "vp_07": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\vp_07.json",
+  "ops_after": 2,
+  "ops_before": 2,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\vp_07.json",
+  "status": "REFUSED",
+  "steps": [
+   "scale x0.5"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "NOT_IMPLEMENTED: 'u' (hole) cannot be built by this kernel yet: this solid type is not supported yet.; FC: built volume 1021.19312",
+   "fc": {
+    "area": 891.6358522532585,
+    "bbox": [
+     -9.0000001,
+     -9.0000001,
+     0.0,
+     9.0000001,
+     9.0,
+     5.000000100000001
+    ],
+    "build_s": 0.4510234000044875,
+    "faces": 9,
+    "solids": 1,
+    "valid": true,
+    "volume": 1021.1931177316262
+   },
+   "kern": {
+    "error": {
+     "code": "NOT_IMPLEMENTED",
+     "line": 2,
+     "message": "'u' (hole) cannot be built by this kernel yet: this solid type is not supported yet.",
+     "op": "u"
+    },
+    "exit": 1,
+    "refused": true
+   },
+   "kern_s": 1.2725,
+   "name": "vp_07",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\vp_07.json",
+   "status": "REFUSED"
+  },
+  "verify_detail": "NOT_IMPLEMENTED: 'u' (hole) cannot be built by this kernel yet: this solid type is not supported yet.; FC: built volume 1021.19312",
+  "verify_status": "REFUSED"
+ },
+ "vp_08": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\vp_08.json",
+  "ops_after": 1,
+  "ops_before": 3,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\vp_08.json",
+  "status": "SLOWER",
+  "steps": [
+   "drop op u",
+   "drop op c",
+   "scale x0.7",
+   "round 6 sig"
+  ],
+  "still_fails": true,
+  "verify": {
+   "bbox_rel": 0.0,
+   "detail": "kern 0.210 s > 3 x FC build 0.064 s",
+   "fc": {
+    "area": 2599.538347551693,
+    "bbox": [
+     -15.400000000000002,
+     -15.400000000000002,
+     0.0,
+     15.400000000000002,
+     15.400000000000002,
+     8.4
+    ],
+    "build_s": 0.06417569999757688,
+    "faces": 7,
+    "solids": 1,
+    "valid": true,
+    "volume": 5065.639083132287
+   },
+   "kern": {
+    "area": 2599.5383475516933,
+    "bbox": {
+     "max": [
+      15.4,
+      15.4,
+      8.4
+     ],
+     "min": [
+      -15.4,
+      -15.4,
+      0.0
+     ]
+    },
+    "faces": 7,
+    "measure_s": 0.2095,
+    "solids": 1,
+    "valid": true,
+    "volume": 5065.639083132289
+   },
+   "kern_s": 0.2095,
+   "name": "vp_08",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\vp_08.json",
+   "status": "SLOWER",
+   "step": {
+    "area": 2599.538347551693,
+    "bbox": [
+     -15.4,
+     -15.4,
+     0.0,
+     15.4,
+     15.4,
+     8.4
+    ],
+    "faces": 7,
+    "solids": 1,
+    "valid": true,
+    "volume": 5065.639083132288
+   }
+  },
+  "verify_detail": "kern 0.210 s > 3 x FC build 0.064 s",
+  "verify_status": "SLOWER"
+ },
+ "vp_09": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\vp_09.json",
+  "ops_after": 2,
+  "ops_before": 2,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\recipes\\vp_09.json",
+  "status": "REFUSED",
+  "steps": [
+   "scale x0.5"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "NOT_IMPLEMENTED: 'u' (hole) cannot be built by this kernel yet: this solid type is not supported yet.; FC: built volume 1569.96409",
+   "fc": {
+    "area": 1319.315811160582,
+    "bbox": [
+     -10.0000001,
+     -10.0000001,
+     -1.00000001242115e-07,
+     10.0000001,
+     10.0,
+     6.0
+    ],
+    "build_s": 0.4681607999955304,
+    "faces": 12,
+    "solids": 1,
+    "valid": true,
+    "volume": 1569.9640871480938
+   },
+   "kern": {
+    "error": {
+     "code": "NOT_IMPLEMENTED",
+     "line": 2,
+     "message": "'u' (hole) cannot be built by this kernel yet: this solid type is not supported yet.",
+     "op": "u"
+    },
+    "exit": 1,
+    "refused": true
+   },
+   "kern_s": 2.4959,
+   "name": "vp_09",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round3\\min\\vp_09.json",
+   "status": "REFUSED"
+  },
+  "verify_detail": "NOT_IMPLEMENTED: 'u' (hole) cannot be built by this kernel yet: this solid type is not supported yet.; FC: built volume 1569.96409",
+  "verify_status": "REFUSED"
+ }
+}

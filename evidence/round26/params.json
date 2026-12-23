@@ -1,0 +1,4891 @@
+{
+ "version": 1,
+ "description": "Round 26 parameter sweep: 25 parts x 6 parameters x 8 explicit values = 1200 variants",
+ "edit_modes": {
+  "value": "field = v",
+  "delta": "field = base + (v - nominal)",
+  "lin": "field = base + k * (v - nominal)",
+  "scale": "field = base * v / nominal"
+ },
+ "parts": [
+  {
+   "round": 21,
+   "name": "w21_wall_hook_plate",
+   "recipe": "evidence/round21/recipes/w21_wall_hook_plate.json",
+   "recipe_sha256": "f5ba96fed918b64d9a892acb9294ec2fa117e4f6f04c8e868627923912ea1e25",
+   "params": [
+    {
+     "name": "plate_w",
+     "nominal": 40,
+     "values": [
+      4,
+      10,
+      20,
+      33,
+      40,
+      60,
+      100,
+      160
+     ],
+     "edits": [
+      [
+       "plate",
+       "size.0",
+       "value"
+      ],
+      [
+       "arm",
+       "at.0",
+       "lin",
+       0.5
+      ],
+      [
+       "ball",
+       "at.0",
+       "lin",
+       0.5
+      ],
+      [
+       "holes",
+       "positions.0.0",
+       "lin",
+       0.25
+      ],
+      [
+       "holes",
+       "positions.1.0",
+       "lin",
+       0.75
+      ]
+     ]
+    },
+    {
+     "name": "plate_h",
+     "nominal": 60,
+     "values": [
+      8,
+      20,
+      40,
+      55,
+      60,
+      80,
+      120,
+      200
+     ],
+     "edits": [
+      [
+       "plate",
+       "size.2",
+       "value"
+      ],
+      [
+       "arm",
+       "at.2",
+       "lin",
+       0.4166666666666667
+      ],
+      [
+       "ball",
+       "at.2",
+       "lin",
+       0.4166666666666667
+      ],
+      [
+       "holes",
+       "positions.0.2",
+       "delta"
+      ],
+      [
+       "holes",
+       "positions.1.2",
+       "delta"
+      ]
+     ]
+    },
+    {
+     "name": "plate_t",
+     "nominal": 5,
+     "values": [
+      0.2,
+      1.0,
+      2.5,
+      4.0,
+      5.0,
+      8.0,
+      14.0,
+      25.0
+     ],
+     "edits": [
+      [
+       "plate",
+       "size.1",
+       "value"
+      ],
+      [
+       "arm",
+       "at.1",
+       "delta"
+      ],
+      [
+       "ball",
+       "at.1",
+       "delta"
+      ],
+      [
+       "holes",
+       "depth",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "arm_r",
+     "nominal": 4,
+     "values": [
+      0.2,
+      0.5,
+      1.5,
+      2.5,
+      4,
+      6,
+      10,
+      14
+     ],
+     "edits": [
+      [
+       "arm",
+       "radius",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "arm_len",
+     "nominal": 29,
+     "values": [
+      0.5,
+      2,
+      8,
+      15,
+      29,
+      50,
+      90,
+      160
+     ],
+     "edits": [
+      [
+       "arm",
+       "height",
+       "value"
+      ],
+      [
+       "ball",
+       "at.1",
+       "delta"
+      ]
+     ]
+    },
+    {
+     "name": "ball_r",
+     "nominal": 6,
+     "values": [
+      0.2,
+      1,
+      3,
+      4,
+      6,
+      10,
+      16,
+      24
+     ],
+     "edits": [
+      [
+       "ball",
+       "radius",
+       "value"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "round": 21,
+   "name": "w21_l_bracket_slots",
+   "recipe": "evidence/round21/recipes/w21_l_bracket_slots.json",
+   "recipe_sha256": "7b46838dc01fc8c937184cbc1d50ada5cda6efbbb75637e718db4ddc26193961",
+   "params": [
+    {
+     "name": "bracket_len",
+     "nominal": 70,
+     "values": [
+      12,
+      30,
+      50,
+      65,
+      70,
+      90,
+      120,
+      180
+     ],
+     "edits": [
+      [
+       "bracket",
+       "vector.0",
+       "value"
+      ],
+      [
+       "slot1",
+       "from.0",
+       "lin",
+       0.21428571428571427
+      ],
+      [
+       "slot2",
+       "from.0",
+       "lin",
+       0.21428571428571427
+      ],
+      [
+       "slot1",
+       "to.0",
+       "lin",
+       0.7857142857142857
+      ],
+      [
+       "slot2",
+       "to.0",
+       "lin",
+       0.7857142857142857
+      ],
+      [
+       "holes",
+       "positions.0.0",
+       "lin",
+       0.2857142857142857
+      ],
+      [
+       "holes",
+       "positions.1.0",
+       "lin",
+       0.7142857142857143
+      ]
+     ]
+    },
+    {
+     "name": "bracket_depth",
+     "nominal": 50,
+     "values": [
+      10,
+      18,
+      28,
+      42,
+      50,
+      65,
+      90,
+      130
+     ],
+     "edits": [
+      [
+       "bracket",
+       "polygon.1.1",
+       "lin",
+       1.0
+      ],
+      [
+       "bracket",
+       "polygon.2.1",
+       "lin",
+       1.0
+      ],
+      [
+       "bracket",
+       "polygon.3.1",
+       "lin",
+       0.84
+      ],
+      [
+       "bracket",
+       "polygon.4.1",
+       "lin",
+       0.84
+      ],
+      [
+       "holes",
+       "positions.0.1",
+       "lin",
+       0.84
+      ],
+      [
+       "holes",
+       "positions.1.1",
+       "lin",
+       0.84
+      ],
+      [
+       "holes",
+       "depth",
+       "lin",
+       0.16
+      ],
+      [
+       "slot1",
+       "from.1",
+       "lin",
+       0.24
+      ],
+      [
+       "slot1",
+       "to.1",
+       "lin",
+       0.24
+      ],
+      [
+       "slot2",
+       "from.1",
+       "lin",
+       0.6
+      ],
+      [
+       "slot2",
+       "to.1",
+       "lin",
+       0.6
+      ]
+     ]
+    },
+    {
+     "name": "base_t",
+     "nominal": 8,
+     "values": [
+      0.5,
+      1.5,
+      3,
+      6,
+      8,
+      12,
+      18,
+      30
+     ],
+     "edits": [
+      [
+       "bracket",
+       "polygon.4.2",
+       "value"
+      ],
+      [
+       "bracket",
+       "polygon.5.2",
+       "value"
+      ],
+      [
+       "slot1",
+       "from.2",
+       "value"
+      ],
+      [
+       "slot1",
+       "to.2",
+       "value"
+      ],
+      [
+       "slot2",
+       "from.2",
+       "value"
+      ],
+      [
+       "slot2",
+       "to.2",
+       "value"
+      ],
+      [
+       "slot1",
+       "depth",
+       "value"
+      ],
+      [
+       "slot2",
+       "depth",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "slot_width",
+     "nominal": 6,
+     "values": [
+      0.2,
+      1,
+      3,
+      5.5,
+      6,
+      9,
+      14,
+      20
+     ],
+     "edits": [
+      [
+       "slot1",
+       "width",
+       "value"
+      ],
+      [
+       "slot2",
+       "width",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "side_hole_d",
+     "nominal": 5,
+     "values": [
+      0.2,
+      1,
+      2.5,
+      4,
+      5,
+      7,
+      10,
+      14
+     ],
+     "edits": [
+      [
+       "holes",
+       "diameter",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "cbore_d",
+     "nominal": 9,
+     "values": [
+      0.2,
+      2,
+      4,
+      5,
+      7,
+      9,
+      12,
+      18
+     ],
+     "edits": [
+      [
+       "holes",
+       "counterbore.diameter",
+       "value"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "round": 21,
+   "name": "w21_bearing_608_pillow",
+   "recipe": "evidence/round21/recipes/w21_bearing_608_pillow.json",
+   "recipe_sha256": "a183802b1fa47346e9c49c02d3f6080b0b4c44b0d90e8601253a510a31987aa6",
+   "params": [
+    {
+     "name": "base_len",
+     "nominal": 60,
+     "values": [
+      20,
+      35,
+      50,
+      58,
+      60,
+      75,
+      100,
+      140
+     ],
+     "edits": [
+      [
+       "base",
+       "size.0",
+       "value"
+      ],
+      [
+       "housing",
+       "at.0",
+       "lin",
+       0.5
+      ],
+      [
+       "bore",
+       "at.0",
+       "lin",
+       0.5
+      ],
+      [
+       "bolts",
+       "positions.1.0",
+       "delta"
+      ]
+     ]
+    },
+    {
+     "name": "base_w",
+     "nominal": 26,
+     "values": [
+      4,
+      8,
+      14,
+      22,
+      26,
+      34,
+      50,
+      80
+     ],
+     "edits": [
+      [
+       "base",
+       "size.1",
+       "value"
+      ],
+      [
+       "bolts",
+       "positions.0.1",
+       "lin",
+       0.5
+      ],
+      [
+       "bolts",
+       "positions.1.1",
+       "lin",
+       0.5
+      ]
+     ]
+    },
+    {
+     "name": "base_h",
+     "nominal": 10,
+     "values": [
+      0.5,
+      1.5,
+      4,
+      8,
+      10,
+      14,
+      20,
+      30
+     ],
+     "edits": [
+      [
+       "base",
+       "size.2",
+       "value"
+      ],
+      [
+       "housing",
+       "at.2",
+       "delta"
+      ],
+      [
+       "bore",
+       "at.2",
+       "delta"
+      ],
+      [
+       "bolts",
+       "positions.0.2",
+       "lin",
+       1.0
+      ],
+      [
+       "bolts",
+       "positions.1.2",
+       "lin",
+       1.0
+      ],
+      [
+       "bolts",
+       "depth",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "housing_r",
+     "nominal": 18,
+     "values": [
+      3,
+      10,
+      16,
+      17,
+      18,
+      24,
+      32,
+      45
+     ],
+     "edits": [
+      [
+       "housing",
+       "radius",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "bore_r",
+     "nominal": 11,
+     "values": [
+      0.5,
+      2,
+      5,
+      8,
+      11,
+      14,
+      17,
+      18
+     ],
+     "edits": [
+      [
+       "bore",
+       "radius",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "bolt_d",
+     "nominal": 6,
+     "values": [
+      0.2,
+      1,
+      3,
+      5,
+      6,
+      9,
+      14,
+      20
+     ],
+     "edits": [
+      [
+       "bolts",
+       "diameter",
+       "value"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "round": 21,
+   "name": "w21_hex_bolt_flange",
+   "recipe": "evidence/round21/recipes/w21_hex_bolt_flange.json",
+   "recipe_sha256": "11806cbb0f4fe4b180aa2bb763ab65ded0ebb023cfe8f4e15d72381d06160547",
+   "params": [
+    {
+     "name": "head_af",
+     "nominal": 16,
+     "values": [
+      2,
+      4,
+      8,
+      13,
+      16,
+      22,
+      30,
+      44
+     ],
+     "edits": [
+      [
+       "head0",
+       "polygon.0.0",
+       "scale"
+      ],
+      [
+       "head0",
+       "polygon.0.1",
+       "scale"
+      ],
+      [
+       "head0",
+       "polygon.1.0",
+       "scale"
+      ],
+      [
+       "head0",
+       "polygon.1.1",
+       "scale"
+      ],
+      [
+       "head0",
+       "polygon.2.0",
+       "scale"
+      ],
+      [
+       "head0",
+       "polygon.2.1",
+       "scale"
+      ],
+      [
+       "head0",
+       "polygon.3.0",
+       "scale"
+      ],
+      [
+       "head0",
+       "polygon.3.1",
+       "scale"
+      ],
+      [
+       "head0",
+       "polygon.4.0",
+       "scale"
+      ],
+      [
+       "head0",
+       "polygon.4.1",
+       "scale"
+      ],
+      [
+       "head0",
+       "polygon.5.0",
+       "scale"
+      ],
+      [
+       "head0",
+       "polygon.5.1",
+       "scale"
+      ]
+     ]
+    },
+    {
+     "name": "head_h",
+     "nominal": 7,
+     "values": [
+      0.5,
+      1.5,
+      3,
+      5.5,
+      7,
+      10,
+      15,
+      24
+     ],
+     "edits": [
+      [
+       "head0",
+       "vector.2",
+       "value"
+      ],
+      [
+       "head",
+       "edges.0.face.2",
+       "lin",
+       1.0
+      ],
+      [
+       "flange",
+       "at.2",
+       "delta"
+      ],
+      [
+       "shank",
+       "at.2",
+       "delta"
+      ]
+     ]
+    },
+    {
+     "name": "chamfer_d",
+     "nominal": 0.8,
+     "values": [
+      0.05,
+      0.2,
+      0.5,
+      0.8,
+      1.5,
+      3,
+      5,
+      9
+     ],
+     "edits": [
+      [
+       "head",
+       "distance",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "flange_r",
+     "nominal": 12,
+     "values": [
+      2,
+      5,
+      8,
+      9.2376,
+      12,
+      16,
+      22,
+      30
+     ],
+     "edits": [
+      [
+       "flange",
+       "radius",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "flange_h",
+     "nominal": 3,
+     "values": [
+      0.1,
+      0.5,
+      1.5,
+      2.5,
+      3,
+      5,
+      8,
+      12
+     ],
+     "edits": [
+      [
+       "flange",
+       "height",
+       "value"
+      ],
+      [
+       "shank",
+       "at.2",
+       "delta"
+      ]
+     ]
+    },
+    {
+     "name": "shank_r",
+     "nominal": 4,
+     "values": [
+      0.2,
+      1,
+      2.5,
+      4,
+      6,
+      9,
+      12,
+      18
+     ],
+     "edits": [
+      [
+       "shank",
+       "radius",
+       "value"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "round": 21,
+   "name": "w21_cable_block_closed",
+   "recipe": "evidence/round21/recipes/w21_cable_block_closed.json",
+   "recipe_sha256": "12bda46f123819d85c79af54e1b2a04d598ee2648a472abe7dae26ed263dd046",
+   "params": [
+    {
+     "name": "block_len",
+     "nominal": 110,
+     "values": [
+      10,
+      30,
+      60,
+      90,
+      110,
+      150,
+      220,
+      320
+     ],
+     "edits": [
+      [
+       "block",
+       "size.0",
+       "value"
+      ],
+      [
+       "c1",
+       "at.0",
+       "lin",
+       0.5
+      ],
+      [
+       "c2",
+       "at.0",
+       "lin",
+       0.5
+      ],
+      [
+       "c3",
+       "at.0",
+       "lin",
+       0.5
+      ],
+      [
+       "c4",
+       "at.0",
+       "lin",
+       0.5
+      ],
+      [
+       "mounts",
+       "positions.1.0",
+       "delta"
+      ]
+     ]
+    },
+    {
+     "name": "block_w",
+     "nominal": 24,
+     "values": [
+      2,
+      5,
+      10,
+      18,
+      24,
+      32,
+      48,
+      70
+     ],
+     "edits": [
+      [
+       "block",
+       "size.1",
+       "value"
+      ],
+      [
+       "c1",
+       "height",
+       "delta"
+      ],
+      [
+       "c2",
+       "height",
+       "delta"
+      ],
+      [
+       "c3",
+       "height",
+       "delta"
+      ],
+      [
+       "c4",
+       "height",
+       "delta"
+      ],
+      [
+       "mounts",
+       "positions.0.1",
+       "lin",
+       0.5
+      ],
+      [
+       "mounts",
+       "positions.1.1",
+       "lin",
+       0.5
+      ]
+     ]
+    },
+    {
+     "name": "block_h",
+     "nominal": 14,
+     "values": [
+      0.5,
+      1,
+      2,
+      5,
+      10,
+      14,
+      25,
+      40
+     ],
+     "edits": [
+      [
+       "block",
+       "size.2",
+       "value"
+      ],
+      [
+       "c1",
+       "at.2",
+       "lin",
+       0.5
+      ],
+      [
+       "c2",
+       "at.2",
+       "lin",
+       0.5
+      ],
+      [
+       "c3",
+       "at.2",
+       "lin",
+       0.5
+      ],
+      [
+       "c4",
+       "at.2",
+       "lin",
+       0.5
+      ],
+      [
+       "mounts",
+       "positions.0.2",
+       "lin",
+       1.0
+      ],
+      [
+       "mounts",
+       "positions.1.2",
+       "lin",
+       1.0
+      ],
+      [
+       "mounts",
+       "depth",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "channel_r",
+     "nominal": 4,
+     "values": [
+      0.1,
+      0.5,
+      1.5,
+      3,
+      4,
+      5.5,
+      7,
+      9
+     ],
+     "edits": [
+      [
+       "c1",
+       "radius",
+       "value"
+      ],
+      [
+       "c2",
+       "radius",
+       "value"
+      ],
+      [
+       "c3",
+       "radius",
+       "value"
+      ],
+      [
+       "c4",
+       "radius",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "channel_spacing",
+     "nominal": 26,
+     "values": [
+      0.5,
+      2,
+      6,
+      10,
+      20,
+      26,
+      36,
+      55
+     ],
+     "edits": [
+      [
+       "c1",
+       "at.0",
+       "lin",
+       -1.5
+      ],
+      [
+       "c2",
+       "at.0",
+       "lin",
+       -0.5
+      ],
+      [
+       "c3",
+       "at.0",
+       "lin",
+       0.5
+      ],
+      [
+       "c4",
+       "at.0",
+       "lin",
+       1.5
+      ]
+     ]
+    },
+    {
+     "name": "hole_d",
+     "nominal": 3.5,
+     "values": [
+      0.2,
+      1,
+      2,
+      3,
+      3.5,
+      5,
+      8,
+      12
+     ],
+     "edits": [
+      [
+       "mounts",
+       "diameter",
+       "value"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "round": 22,
+   "name": "w22_vent_grille_linear_holes",
+   "recipe": "evidence/round22/recipes/w22_vent_grille_linear_holes.json",
+   "recipe_sha256": "874f8eebe302fe952eb4748f5b8ca68ff4a958b6a91904971f1077a5bd18e5a0",
+   "params": [
+    {
+     "name": "plate_w",
+     "nominal": 90,
+     "values": [
+      20,
+      40,
+      60,
+      80,
+      90,
+      110,
+      150,
+      220
+     ],
+     "edits": [
+      [
+       "plate",
+       "size.0",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "plate_t",
+     "nominal": 6,
+     "values": [
+      0.2,
+      1,
+      2.5,
+      4,
+      6,
+      10,
+      16,
+      30
+     ],
+     "edits": [
+      [
+       "plate",
+       "size.2",
+       "value"
+      ],
+      [
+       "hole",
+       "height",
+       "lin",
+       1.0
+      ]
+     ]
+    },
+    {
+     "name": "hole_r",
+     "nominal": 2.5,
+     "values": [
+      0.1,
+      0.5,
+      1.2,
+      2.5,
+      4,
+      6,
+      10,
+      14
+     ],
+     "edits": [
+      [
+       "hole",
+       "radius",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "hole_x0",
+     "nominal": 10,
+     "values": [
+      0,
+      5,
+      10,
+      20,
+      40,
+      60,
+      90,
+      130
+     ],
+     "edits": [
+      [
+       "hole",
+       "at.0",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "hole_step",
+     "nominal": 10,
+     "values": [
+      0.2,
+      1,
+      2.5,
+      5,
+      8.3,
+      10,
+      15,
+      30
+     ],
+     "edits": [
+      [
+       "grille",
+       "step.0",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "hole_count",
+     "nominal": 8,
+     "values": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      8,
+      12,
+      20
+     ],
+     "edits": [
+      [
+       "grille",
+       "count",
+       "value"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "round": 22,
+   "name": "w22_linear_countersunk_strip",
+   "recipe": "evidence/round22/recipes/w22_linear_countersunk_strip.json",
+   "recipe_sha256": "1cac390a0a27fd2371f608cb10aaeca3b67a469fe2321e1e4669db64a5b80543",
+   "params": [
+    {
+     "name": "rail_w",
+     "nominal": 100,
+     "values": [
+      20,
+      40,
+      70,
+      90,
+      100,
+      130,
+      180,
+      260
+     ],
+     "edits": [
+      [
+       "rail",
+       "size.0",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "rail_t",
+     "nominal": 8,
+     "values": [
+      0.2,
+      1,
+      2,
+      4,
+      8,
+      12,
+      20,
+      35
+     ],
+     "edits": [
+      [
+       "rail",
+       "size.2",
+       "value"
+      ],
+      [
+       "pilot",
+       "height",
+       "lin",
+       1.0
+      ],
+      [
+       "sink",
+       "at.2",
+       "lin",
+       1.0
+      ]
+     ]
+    },
+    {
+     "name": "pilot_r",
+     "nominal": 2,
+     "values": [
+      0.1,
+      0.5,
+      1,
+      2,
+      3,
+      4,
+      6,
+      9
+     ],
+     "edits": [
+      [
+       "pilot",
+       "radius",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "csk_r",
+     "nominal": 4,
+     "values": [
+      0.1,
+      1,
+      2,
+      4,
+      7,
+      9,
+      14,
+      20
+     ],
+     "edits": [
+      [
+       "sink",
+       "radius2",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "csk_depth",
+     "nominal": 4,
+     "values": [
+      0.1,
+      0.5,
+      1.5,
+      3,
+      4,
+      6,
+      10,
+      18
+     ],
+     "edits": [
+      [
+       "sink",
+       "height",
+       "value"
+      ],
+      [
+       "sink",
+       "at.2",
+       "lin",
+       -1.0
+      ]
+     ]
+    },
+    {
+     "name": "count",
+     "nominal": 6,
+     "values": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      8,
+      12,
+      20
+     ],
+     "edits": [
+      [
+       "pilots",
+       "count",
+       "value"
+      ],
+      [
+       "strip",
+       "count",
+       "value"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "round": 22,
+   "name": "w22_dual_pattern_filter_plate",
+   "recipe": "evidence/round22/recipes/w22_dual_pattern_filter_plate.json",
+   "recipe_sha256": "d9f9ef859489bee74686cf4bf377d84accd82a5668e517dbf3f40ca416123729",
+   "params": [
+    {
+     "name": "disc_r",
+     "nominal": 40,
+     "values": [
+      4,
+      10,
+      20,
+      28,
+      40,
+      55,
+      80,
+      120
+     ],
+     "edits": [
+      [
+       "disc",
+       "radius",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "disc_t",
+     "nominal": 6,
+     "values": [
+      0.2,
+      1,
+      2.5,
+      4,
+      6,
+      10,
+      16,
+      30
+     ],
+     "edits": [
+      [
+       "disc",
+       "height",
+       "value"
+      ],
+      [
+       "centre_hole",
+       "height",
+       "lin",
+       1.0
+      ],
+      [
+       "ring_hole",
+       "height",
+       "lin",
+       1.0
+      ]
+     ]
+    },
+    {
+     "name": "centre_r",
+     "nominal": 4,
+     "values": [
+      0.2,
+      1,
+      2,
+      4,
+      5,
+      7,
+      10,
+      16
+     ],
+     "edits": [
+      [
+       "centre_hole",
+       "radius",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "row_step",
+     "nominal": 10,
+     "values": [
+      0.5,
+      2,
+      4,
+      8,
+      10,
+      14,
+      20,
+      30
+     ],
+     "edits": [
+      [
+       "centre_row",
+       "step.0",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "ring_r",
+     "nominal": 2,
+     "values": [
+      0.2,
+      0.5,
+      1,
+      1.5,
+      2,
+      3,
+      5,
+      8
+     ],
+     "edits": [
+      [
+       "ring_hole",
+       "radius",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "ring_bcr",
+     "nominal": 28,
+     "values": [
+      0.5,
+      5,
+      10,
+      16,
+      22,
+      28,
+      34,
+      44
+     ],
+     "edits": [
+      [
+       "ring_hole",
+       "at.0",
+       "value"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "round": 22,
+   "name": "w22_blend_stepped_shaft_fillet_chamfer",
+   "recipe": "evidence/round22/recipes/w22_blend_stepped_shaft_fillet_chamfer.json",
+   "recipe_sha256": "0a3b7249aa2ed021d5212eea9b943a6d2e76e38cacff5c1ed3d66945869d6094",
+   "params": [
+    {
+     "name": "lower_r",
+     "nominal": 10,
+     "values": [
+      1,
+      3,
+      6,
+      8,
+      10,
+      14,
+      20,
+      30
+     ],
+     "edits": [
+      [
+       "lower",
+       "radius",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "lower_h",
+     "nominal": 20,
+     "values": [
+      0.5,
+      2,
+      6,
+      12,
+      20,
+      30,
+      45,
+      70
+     ],
+     "edits": [
+      [
+       "lower",
+       "height",
+       "value"
+      ],
+      [
+       "upper",
+       "at.2",
+       "delta"
+      ],
+      [
+       "neck",
+       "edges.0.near.2",
+       "delta"
+      ],
+      [
+       "shaft",
+       "edges.0.near.2",
+       "delta"
+      ]
+     ]
+    },
+    {
+     "name": "upper_r",
+     "nominal": 6,
+     "values": [
+      0.2,
+      1,
+      3,
+      5,
+      6,
+      8,
+      10,
+      14
+     ],
+     "edits": [
+      [
+       "upper",
+       "radius",
+       "value"
+      ],
+      [
+       "neck",
+       "edges.0.near.0",
+       "delta"
+      ],
+      [
+       "shaft",
+       "edges.0.near.0",
+       "delta"
+      ]
+     ]
+    },
+    {
+     "name": "upper_h",
+     "nominal": 30,
+     "values": [
+      0.5,
+      2,
+      8,
+      18,
+      30,
+      45,
+      70,
+      110
+     ],
+     "edits": [
+      [
+       "upper",
+       "height",
+       "value"
+      ],
+      [
+       "shaft",
+       "edges.0.near.2",
+       "delta"
+      ]
+     ]
+    },
+    {
+     "name": "fillet_r",
+     "nominal": 2,
+     "values": [
+      0.05,
+      0.2,
+      0.5,
+      1,
+      2,
+      3.5,
+      5,
+      8
+     ],
+     "edits": [
+      [
+       "neck",
+       "radius",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "chamfer_d",
+     "nominal": 1,
+     "values": [
+      0.05,
+      0.2,
+      0.5,
+      1,
+      2,
+      3.5,
+      5,
+      8
+     ],
+     "edits": [
+      [
+       "shaft",
+       "distance",
+       "value"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "round": 22,
+   "name": "w22_polar_radial_ribs_vase",
+   "recipe": "evidence/round22/recipes/w22_polar_radial_ribs_vase.json",
+   "recipe_sha256": "a307c25231ed70f4cf2a86e4e8f7a0aa3f950cc9bca8000d1da51ad09c129ba5",
+   "params": [
+    {
+     "name": "core_r",
+     "nominal": 28,
+     "values": [
+      2,
+      8,
+      16,
+      24,
+      28,
+      36,
+      50,
+      70
+     ],
+     "edits": [
+      [
+       "core",
+       "radius",
+       "value"
+      ],
+      [
+       "rib",
+       "at.0",
+       "delta"
+      ]
+     ]
+    },
+    {
+     "name": "core_h",
+     "nominal": 40,
+     "values": [
+      1,
+      5,
+      12,
+      25,
+      40,
+      60,
+      90,
+      140
+     ],
+     "edits": [
+      [
+       "core",
+       "height",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "rib_depth",
+     "nominal": 6,
+     "values": [
+      0.2,
+      1,
+      2,
+      4,
+      6,
+      10,
+      16,
+      24
+     ],
+     "edits": [
+      [
+       "rib",
+       "size.0",
+       "value"
+      ],
+      [
+       "rib",
+       "at.0",
+       "lin",
+       -0.5
+      ]
+     ]
+    },
+    {
+     "name": "rib_width",
+     "nominal": 3,
+     "values": [
+      0.1,
+      0.5,
+      1,
+      2,
+      3,
+      5,
+      8,
+      14
+     ],
+     "edits": [
+      [
+       "rib",
+       "size.1",
+       "value"
+      ],
+      [
+       "rib",
+       "at.1",
+       "lin",
+       -0.5
+      ]
+     ]
+    },
+    {
+     "name": "rib_count",
+     "nominal": 12,
+     "values": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      12,
+      18,
+      30
+     ],
+     "edits": [
+      [
+       "sleeve",
+       "count",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "rib_height",
+     "nominal": 40,
+     "values": [
+      0.1,
+      1,
+      5,
+      15,
+      30,
+      40,
+      55,
+      80
+     ],
+     "edits": [
+      [
+       "rib",
+       "size.2",
+       "value"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "round": 23,
+   "name": "w23_enclosure_posts_base",
+   "recipe": "evidence/round23/recipes/w23_enclosure_posts_base.json",
+   "recipe_sha256": "af3636311dc33c8c7da1fb448e1749c226ccfbd97061fa234d30842c3df5dfd5",
+   "params": [
+    {
+     "name": "body_w",
+     "nominal": 90,
+     "values": [
+      20,
+      30,
+      45,
+      70,
+      90,
+      130,
+      200,
+      320
+     ],
+     "edits": [
+      [
+       "body",
+       "size.0",
+       "value"
+      ],
+      [
+       "cavity",
+       "size.0",
+       "delta"
+      ],
+      [
+       "p2",
+       "at.0",
+       "delta"
+      ],
+      [
+       "p4",
+       "at.0",
+       "delta"
+      ],
+      [
+       "pilots",
+       "positions.1.0",
+       "delta"
+      ],
+      [
+       "pilots",
+       "positions.3.0",
+       "delta"
+      ]
+     ]
+    },
+    {
+     "name": "body_d",
+     "nominal": 65,
+     "values": [
+      16,
+      25,
+      40,
+      58,
+      65,
+      90,
+      140,
+      220
+     ],
+     "edits": [
+      [
+       "body",
+       "size.1",
+       "value"
+      ],
+      [
+       "cavity",
+       "size.1",
+       "delta"
+      ],
+      [
+       "p3",
+       "at.1",
+       "delta"
+      ],
+      [
+       "p4",
+       "at.1",
+       "delta"
+      ],
+      [
+       "pilots",
+       "positions.2.1",
+       "delta"
+      ],
+      [
+       "pilots",
+       "positions.3.1",
+       "delta"
+      ]
+     ]
+    },
+    {
+     "name": "body_h",
+     "nominal": 32,
+     "values": [
+      3,
+      5,
+      10,
+      20,
+      32,
+      50,
+      80,
+      120
+     ],
+     "edits": [
+      [
+       "body",
+       "size.2",
+       "value"
+      ],
+      [
+       "cavity",
+       "size.2",
+       "delta"
+      ],
+      [
+       "p1",
+       "height",
+       "delta"
+      ],
+      [
+       "p2",
+       "height",
+       "delta"
+      ],
+      [
+       "p3",
+       "height",
+       "delta"
+      ],
+      [
+       "p4",
+       "height",
+       "delta"
+      ],
+      [
+       "pilots",
+       "positions.0.2",
+       "delta"
+      ],
+      [
+       "pilots",
+       "positions.1.2",
+       "delta"
+      ],
+      [
+       "pilots",
+       "positions.2.2",
+       "delta"
+      ],
+      [
+       "pilots",
+       "positions.3.2",
+       "delta"
+      ]
+     ]
+    },
+    {
+     "name": "wall_t",
+     "nominal": 3,
+     "values": [
+      0.1,
+      0.5,
+      1,
+      2,
+      3,
+      5,
+      8,
+      12
+     ],
+     "edits": [
+      [
+       "cavity",
+       "size.0",
+       "lin",
+       -2.0
+      ],
+      [
+       "cavity",
+       "size.1",
+       "lin",
+       -2.0
+      ],
+      [
+       "cavity",
+       "at.0",
+       "delta"
+      ],
+      [
+       "cavity",
+       "at.1",
+       "delta"
+      ],
+      [
+       "cavity",
+       "at.2",
+       "delta"
+      ],
+      [
+       "cavity",
+       "size.2",
+       "lin",
+       -1.0
+      ]
+     ]
+    },
+    {
+     "name": "post_r",
+     "nominal": 4,
+     "values": [
+      0.2,
+      1,
+      2.5,
+      3.5,
+      4,
+      5.5,
+      8,
+      12
+     ],
+     "edits": [
+      [
+       "p1",
+       "radius",
+       "value"
+      ],
+      [
+       "p2",
+       "radius",
+       "value"
+      ],
+      [
+       "p3",
+       "radius",
+       "value"
+      ],
+      [
+       "p4",
+       "radius",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "pilot_d",
+     "nominal": 2.8,
+     "values": [
+      0.1,
+      0.5,
+      1.5,
+      2.5,
+      2.8,
+      4,
+      6,
+      8
+     ],
+     "edits": [
+      [
+       "pilots",
+       "diameter",
+       "value"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "round": 23,
+   "name": "w23_planter_pot_drain",
+   "recipe": "evidence/round23/recipes/w23_planter_pot_drain.json",
+   "recipe_sha256": "94593a5a0e0817c0a83fbfc49a3d9372fcfd49c7f1a18a6de777eca5db3a5ea7",
+   "params": [
+    {
+     "name": "outer_r1",
+     "nominal": 22,
+     "values": [
+      1,
+      8,
+      15,
+      18,
+      22,
+      30,
+      45,
+      70
+     ],
+     "edits": [
+      [
+       "outer",
+       "radius1",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "outer_r2",
+     "nominal": 30,
+     "values": [
+      1,
+      10,
+      18,
+      24,
+      26,
+      30,
+      45,
+      70
+     ],
+     "edits": [
+      [
+       "outer",
+       "radius2",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "height",
+     "nominal": 60,
+     "values": [
+      1,
+      4,
+      10,
+      25,
+      60,
+      100,
+      160,
+      250
+     ],
+     "edits": [
+      [
+       "outer",
+       "height",
+       "value"
+      ],
+      [
+       "inner",
+       "height",
+       "delta"
+      ]
+     ]
+    },
+    {
+     "name": "floor_t",
+     "nominal": 4,
+     "values": [
+      0.1,
+      0.5,
+      1,
+      2,
+      4,
+      6,
+      10,
+      18
+     ],
+     "edits": [
+      [
+       "inner",
+       "at.2",
+       "delta"
+      ],
+      [
+       "inner",
+       "height",
+       "lin",
+       -1.0
+      ]
+     ]
+    },
+    {
+     "name": "drain_d",
+     "nominal": 4,
+     "values": [
+      0.1,
+      0.5,
+      1.5,
+      3,
+      4,
+      6,
+      9,
+      14
+     ],
+     "edits": [
+      [
+       "drains",
+       "diameter",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "drain_ring",
+     "nominal": 12,
+     "values": [
+      0,
+      2,
+      6,
+      10,
+      12,
+      16,
+      22,
+      28
+     ],
+     "edits": [
+      [
+       "drains",
+       "positions.1.0",
+       "delta"
+      ],
+      [
+       "drains",
+       "positions.2.0",
+       "lin",
+       -1.0
+      ],
+      [
+       "drains",
+       "positions.3.1",
+       "delta"
+      ],
+      [
+       "drains",
+       "positions.4.1",
+       "lin",
+       -1.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "round": 23,
+   "name": "w23_knob_star_five",
+   "recipe": "evidence/round23/recipes/w23_knob_star_five.json",
+   "recipe_sha256": "c745cd28df7b85658584edcbeb8e755862a94eb9c6ebfcf9c693389e484db0b5",
+   "params": [
+    {
+     "name": "hub_r",
+     "nominal": 12,
+     "values": [
+      0.5,
+      2,
+      5,
+      9,
+      12,
+      18,
+      28,
+      45
+     ],
+     "edits": [
+      [
+       "hub",
+       "radius",
+       "value"
+      ],
+      [
+       "grip",
+       "at.0",
+       "delta"
+      ]
+     ]
+    },
+    {
+     "name": "hub_h",
+     "nominal": 16,
+     "values": [
+      0.5,
+      2,
+      5,
+      10,
+      16,
+      25,
+      40,
+      65
+     ],
+     "edits": [
+      [
+       "hub",
+       "height",
+       "value"
+      ],
+      [
+       "grip",
+       "height",
+       "value"
+      ],
+      [
+       "bore",
+       "depth",
+       "value"
+      ],
+      [
+       "bore",
+       "positions.0.2",
+       "delta"
+      ]
+     ]
+    },
+    {
+     "name": "grip_r",
+     "nominal": 5.5,
+     "values": [
+      0.2,
+      1,
+      2.5,
+      4,
+      5.5,
+      8,
+      12,
+      18
+     ],
+     "edits": [
+      [
+       "grip",
+       "radius",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "grip_offset",
+     "nominal": 12,
+     "values": [
+      0,
+      2,
+      5,
+      8,
+      12,
+      16,
+      22,
+      30
+     ],
+     "edits": [
+      [
+       "grip",
+       "at.0",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "bore_d",
+     "nominal": 8,
+     "values": [
+      0.1,
+      1,
+      3,
+      6,
+      8,
+      12,
+      18,
+      24
+     ],
+     "edits": [
+      [
+       "bore",
+       "diameter",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "lobe_count",
+     "nominal": 5,
+     "values": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      10,
+      16
+     ],
+     "edits": [
+      [
+       "star",
+       "count",
+       "value"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "round": 23,
+   "name": "w23_pulley_flanged",
+   "recipe": "evidence/round23/recipes/w23_pulley_flanged.json",
+   "recipe_sha256": "838de72ce5f02af70ead7769832087612072ec9b96f2a6951b46fec0bc2b82d8",
+   "params": [
+    {
+     "name": "drum_r",
+     "nominal": 18,
+     "values": [
+      1,
+      4,
+      10,
+      15,
+      18,
+      24,
+      34,
+      50
+     ],
+     "edits": [
+      [
+       "drum",
+       "radius",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "drum_h",
+     "nominal": 14,
+     "values": [
+      1,
+      2,
+      5,
+      10,
+      14,
+      20,
+      30,
+      48
+     ],
+     "edits": [
+      [
+       "drum",
+       "height",
+       "value"
+      ],
+      [
+       "flange2",
+       "at.2",
+       "delta"
+      ],
+      [
+       "bore",
+       "height",
+       "delta"
+      ],
+      [
+       "groove",
+       "at.2",
+       "lin",
+       0.5
+      ]
+     ]
+    },
+    {
+     "name": "flange_r",
+     "nominal": 22,
+     "values": [
+      0.5,
+      2,
+      8,
+      16,
+      18,
+      22,
+      30,
+      45
+     ],
+     "edits": [
+      [
+       "flange1",
+       "radius",
+       "value"
+      ],
+      [
+       "flange2",
+       "radius",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "flange_t",
+     "nominal": 2,
+     "values": [
+      0.1,
+      0.5,
+      1,
+      1.5,
+      2,
+      4,
+      7,
+      12
+     ],
+     "edits": [
+      [
+       "flange1",
+       "height",
+       "value"
+      ],
+      [
+       "flange2",
+       "height",
+       "value"
+      ],
+      [
+       "flange2",
+       "at.2",
+       "lin",
+       -1.0
+      ]
+     ]
+    },
+    {
+     "name": "bore_r",
+     "nominal": 4.5,
+     "values": [
+      0.1,
+      0.5,
+      2,
+      3.5,
+      4.5,
+      7,
+      11,
+      18
+     ],
+     "edits": [
+      [
+       "bore",
+       "radius",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "groove_major_r",
+     "nominal": 16.5,
+     "values": [
+      0.5,
+      5,
+      10,
+      13,
+      15.5,
+      16.5,
+      18,
+      20
+     ],
+     "edits": [
+      [
+       "groove",
+       "radius1",
+       "value"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "round": 23,
+   "name": "w23_card_holder_block",
+   "recipe": "evidence/round23/recipes/w23_card_holder_block.json",
+   "recipe_sha256": "ad25bbf747e805bedf7a7e5cf6b560f2d5094fb8cab5517036ecddf684b278fc",
+   "params": [
+    {
+     "name": "block_w",
+     "nominal": 60,
+     "values": [
+      20,
+      30,
+      45,
+      60,
+      80,
+      120,
+      180,
+      260
+     ],
+     "edits": [
+      [
+       "block",
+       "size.0",
+       "value"
+      ],
+      [
+       "s1",
+       "from.0",
+       "lin",
+       0.5
+      ],
+      [
+       "s2",
+       "from.0",
+       "lin",
+       0.5
+      ],
+      [
+       "s3",
+       "from.0",
+       "lin",
+       0.5
+      ],
+      [
+       "s4",
+       "from.0",
+       "lin",
+       0.5
+      ],
+      [
+       "s1",
+       "to.0",
+       "lin",
+       0.5
+      ],
+      [
+       "s2",
+       "to.0",
+       "lin",
+       0.5
+      ],
+      [
+       "s3",
+       "to.0",
+       "lin",
+       0.5
+      ],
+      [
+       "s4",
+       "to.0",
+       "lin",
+       0.5
+      ]
+     ]
+    },
+    {
+     "name": "block_d",
+     "nominal": 40,
+     "values": [
+      4,
+      10,
+      20,
+      32,
+      40,
+      55,
+      80,
+      120
+     ],
+     "edits": [
+      [
+       "block",
+       "size.1",
+       "value"
+      ],
+      [
+       "s1",
+       "from.1",
+       "lin",
+       0.25
+      ],
+      [
+       "s2",
+       "from.1",
+       "lin",
+       0.25
+      ],
+      [
+       "s3",
+       "from.1",
+       "lin",
+       0.25
+      ],
+      [
+       "s4",
+       "from.1",
+       "lin",
+       0.25
+      ],
+      [
+       "s1",
+       "to.1",
+       "lin",
+       0.75
+      ],
+      [
+       "s2",
+       "to.1",
+       "lin",
+       0.75
+      ],
+      [
+       "s3",
+       "to.1",
+       "lin",
+       0.75
+      ],
+      [
+       "s4",
+       "to.1",
+       "lin",
+       0.75
+      ]
+     ]
+    },
+    {
+     "name": "block_h",
+     "nominal": 10,
+     "values": [
+      0.5,
+      1,
+      2,
+      5,
+      10,
+      15,
+      25,
+      40
+     ],
+     "edits": [
+      [
+       "block",
+       "size.2",
+       "value"
+      ],
+      [
+       "s1",
+       "from.2",
+       "delta"
+      ],
+      [
+       "s2",
+       "from.2",
+       "delta"
+      ],
+      [
+       "s3",
+       "from.2",
+       "delta"
+      ],
+      [
+       "s4",
+       "from.2",
+       "delta"
+      ],
+      [
+       "s1",
+       "to.2",
+       "delta"
+      ],
+      [
+       "s2",
+       "to.2",
+       "delta"
+      ],
+      [
+       "s3",
+       "to.2",
+       "delta"
+      ],
+      [
+       "s4",
+       "to.2",
+       "delta"
+      ]
+     ]
+    },
+    {
+     "name": "slot_w",
+     "nominal": 2,
+     "values": [
+      0.1,
+      0.5,
+      1,
+      2,
+      4,
+      8,
+      12,
+      16
+     ],
+     "edits": [
+      [
+       "s1",
+       "width",
+       "value"
+      ],
+      [
+       "s2",
+       "width",
+       "value"
+      ],
+      [
+       "s3",
+       "width",
+       "value"
+      ],
+      [
+       "s4",
+       "width",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "slot_d",
+     "nominal": 8,
+     "values": [
+      0.1,
+      0.5,
+      1,
+      3,
+      6,
+      8,
+      10,
+      14
+     ],
+     "edits": [
+      [
+       "s1",
+       "depth",
+       "value"
+      ],
+      [
+       "s2",
+       "depth",
+       "value"
+      ],
+      [
+       "s3",
+       "depth",
+       "value"
+      ],
+      [
+       "s4",
+       "depth",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "slot_spacing",
+     "nominal": 12,
+     "values": [
+      0.5,
+      2,
+      5,
+      9,
+      11,
+      12,
+      16,
+      30
+     ],
+     "edits": [
+      [
+       "s1",
+       "from.0",
+       "lin",
+       -1.5
+      ],
+      [
+       "s1",
+       "to.0",
+       "lin",
+       -1.5
+      ],
+      [
+       "s2",
+       "from.0",
+       "lin",
+       -0.5
+      ],
+      [
+       "s2",
+       "to.0",
+       "lin",
+       -0.5
+      ],
+      [
+       "s3",
+       "from.0",
+       "lin",
+       0.5
+      ],
+      [
+       "s3",
+       "to.0",
+       "lin",
+       0.5
+      ],
+      [
+       "s4",
+       "from.0",
+       "lin",
+       1.5
+      ],
+      [
+       "s4",
+       "to.0",
+       "lin",
+       1.5
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "round": 24,
+   "name": "w24_angled_wedge_cbore_normal",
+   "recipe": "evidence/round24/recipes/w24_angled_wedge_cbore_normal.json",
+   "recipe_sha256": "2379efe6be1791711a5a0a2f8111a6b83db90e13bf66415cee3ca3bed3cd6dd9",
+   "params": [
+    {
+     "name": "wedge_len",
+     "nominal": 60,
+     "values": [
+      2,
+      10,
+      25,
+      45,
+      60,
+      90,
+      140,
+      220
+     ],
+     "edits": [
+      [
+       "wedge",
+       "polygon.1.0",
+       "delta"
+      ],
+      [
+       "wedge",
+       "polygon.2.0",
+       "delta"
+      ],
+      [
+       "part",
+       "at.0",
+       "lin",
+       0.5
+      ]
+     ]
+    },
+    {
+     "name": "wedge_h_left",
+     "nominal": 10,
+     "values": [
+      0.1,
+      1,
+      5,
+      8,
+      10,
+      15,
+      25,
+      40
+     ],
+     "edits": [
+      [
+       "wedge",
+       "polygon.3.2",
+       "delta"
+      ],
+      [
+       "part",
+       "at.2",
+       "lin",
+       0.5
+      ]
+     ]
+    },
+    {
+     "name": "wedge_h_right",
+     "nominal": 30,
+     "values": [
+      0.1,
+      2,
+      10,
+      20,
+      30,
+      45,
+      70,
+      110
+     ],
+     "edits": [
+      [
+       "wedge",
+       "polygon.2.2",
+       "delta"
+      ],
+      [
+       "part",
+       "at.2",
+       "lin",
+       0.5
+      ]
+     ]
+    },
+    {
+     "name": "hole_d",
+     "nominal": 6,
+     "values": [
+      0.2,
+      1,
+      2.5,
+      5,
+      6,
+      10,
+      14,
+      20
+     ],
+     "edits": [
+      [
+       "part",
+       "diameter",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "cbore_d",
+     "nominal": 10,
+     "values": [
+      0.2,
+      1,
+      4,
+      6,
+      8,
+      10,
+      14,
+      22
+     ],
+     "edits": [
+      [
+       "part",
+       "counterbore.diameter",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "cbore_depth",
+     "nominal": 3,
+     "values": [
+      0.05,
+      0.2,
+      0.5,
+      1.5,
+      3,
+      6,
+      12,
+      16
+     ],
+     "edits": [
+      [
+       "part",
+       "counterbore.depth",
+       "value"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "round": 24,
+   "name": "w24_curved_collar_cross_holes",
+   "recipe": "evidence/round24/recipes/w24_curved_collar_cross_holes.json",
+   "recipe_sha256": "fa1f4b9fb60a306e9fca16126ace2265975817d36546e2cc45fe663387ad54d0",
+   "params": [
+    {
+     "name": "outer_r",
+     "nominal": 15,
+     "values": [
+      1,
+      3,
+      6,
+      10,
+      14,
+      15,
+      20,
+      30
+     ],
+     "edits": [
+      [
+       "bar",
+       "radius",
+       "value"
+      ],
+      [
+       "part",
+       "positions.0.0",
+       "delta"
+      ],
+      [
+       "part",
+       "positions.1.0",
+       "lin",
+       -1.0
+      ]
+     ]
+    },
+    {
+     "name": "bore_r",
+     "nominal": 8,
+     "values": [
+      0.1,
+      1,
+      3,
+      6,
+      7.5,
+      8,
+      11,
+      15
+     ],
+     "edits": [
+      [
+       "bore",
+       "radius",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "height",
+     "nominal": 20,
+     "values": [
+      0.5,
+      1,
+      3,
+      8,
+      12,
+      20,
+      35,
+      60
+     ],
+     "edits": [
+      [
+       "bar",
+       "height",
+       "value"
+      ],
+      [
+       "bore",
+       "height",
+       "delta"
+      ],
+      [
+       "part",
+       "positions.0.2",
+       "lin",
+       0.5
+      ],
+      [
+       "part",
+       "positions.1.2",
+       "lin",
+       0.5
+      ]
+     ]
+    },
+    {
+     "name": "hole_d",
+     "nominal": 4,
+     "values": [
+      0.2,
+      0.5,
+      1,
+      2,
+      4,
+      8,
+      14,
+      20
+     ],
+     "edits": [
+      [
+       "part",
+       "diameter",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "hole_depth",
+     "nominal": 7.5,
+     "values": [
+      0.1,
+      0.5,
+      2,
+      4,
+      7,
+      7.5,
+      10,
+      16
+     ],
+     "edits": [
+      [
+       "part",
+       "depth",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "hole_z",
+     "nominal": 10,
+     "values": [
+      0.5,
+      2,
+      5,
+      8,
+      10,
+      14,
+      18,
+      20
+     ],
+     "edits": [
+      [
+       "part",
+       "positions.0.2",
+       "delta"
+      ],
+      [
+       "part",
+       "positions.1.2",
+       "delta"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "round": 24,
+   "name": "w24_slot_fillet_top_channel",
+   "recipe": "evidence/round24/recipes/w24_slot_fillet_top_channel.json",
+   "recipe_sha256": "c91c80506df027d862596f8032cb0e2409d401ba7584b057536d5849103ec3ac",
+   "params": [
+    {
+     "name": "plate_w",
+     "nominal": 60,
+     "values": [
+      4,
+      10,
+      20,
+      40,
+      60,
+      90,
+      140,
+      220
+     ],
+     "edits": [
+      [
+       "plate",
+       "size.0",
+       "value"
+      ],
+      [
+       "rounded",
+       "edges.0.near.0",
+       "lin",
+       0.5
+      ],
+      [
+       "rounded",
+       "edges.1.near.0",
+       "lin",
+       0.5
+      ],
+      [
+       "part",
+       "from.0",
+       "lin",
+       0.5
+      ],
+      [
+       "part",
+       "to.0",
+       "lin",
+       0.5
+      ]
+     ]
+    },
+    {
+     "name": "plate_y",
+     "nominal": 40,
+     "values": [
+      1,
+      3,
+      6,
+      12,
+      20,
+      40,
+      70,
+      120
+     ],
+     "edits": [
+      [
+       "plate",
+       "size.1",
+       "value"
+      ],
+      [
+       "rounded",
+       "edges.1.near.1",
+       "delta"
+      ]
+     ]
+    },
+    {
+     "name": "plate_t",
+     "nominal": 8,
+     "values": [
+      0.5,
+      1.5,
+      3,
+      6,
+      8,
+      12,
+      20,
+      35
+     ],
+     "edits": [
+      [
+       "plate",
+       "size.2",
+       "value"
+      ],
+      [
+       "rounded",
+       "edges.0.near.2",
+       "delta"
+      ],
+      [
+       "rounded",
+       "edges.1.near.2",
+       "delta"
+      ],
+      [
+       "part",
+       "from.2",
+       "delta"
+      ],
+      [
+       "part",
+       "to.2",
+       "delta"
+      ]
+     ]
+    },
+    {
+     "name": "fillet_r",
+     "nominal": 3,
+     "values": [
+      0.05,
+      0.2,
+      0.5,
+      1,
+      2,
+      3,
+      4,
+      8
+     ],
+     "edits": [
+      [
+       "rounded",
+       "radius",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "slot_w",
+     "nominal": 6,
+     "values": [
+      0.1,
+      0.5,
+      1,
+      3,
+      6,
+      6.4,
+      12,
+      20
+     ],
+     "edits": [
+      [
+       "part",
+       "width",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "slot_depth",
+     "nominal": 4,
+     "values": [
+      0.05,
+      0.2,
+      0.5,
+      1,
+      2,
+      4,
+      8,
+      12
+     ],
+     "edits": [
+      [
+       "part",
+       "depth",
+       "value"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "round": 24,
+   "name": "w24_chain_tab_tray",
+   "recipe": "evidence/round24/recipes/w24_chain_tab_tray.json",
+   "recipe_sha256": "a4474f2077813a6e657cc27d057c0af46510fcdb0c9a2e87df973f741c541a2c",
+   "params": [
+    {
+     "name": "body_l",
+     "nominal": 66,
+     "values": [
+      10,
+      25,
+      45,
+      60,
+      66,
+      85,
+      120,
+      180
+     ],
+     "edits": [
+      [
+       "body",
+       "size.0",
+       "value"
+      ],
+      [
+       "tab",
+       "at.0",
+       "delta"
+      ],
+      [
+       "rounded",
+       "edges.1.near.0",
+       "delta"
+      ],
+      [
+       "rounded",
+       "edges.2.near.0",
+       "delta"
+      ],
+      [
+       "rounded",
+       "edges.3.near.0",
+       "delta"
+      ],
+      [
+       "rounded",
+       "edges.4.near.0",
+       "delta"
+      ],
+      [
+       "hollowed",
+       "open_faces.0.near.0",
+       "lin",
+       0.5
+      ],
+      [
+       "rim",
+       "at.0",
+       "lin",
+       0.5
+      ]
+     ]
+    },
+    {
+     "name": "body_d",
+     "nominal": 44,
+     "values": [
+      4,
+      10,
+      20,
+      34,
+      44,
+      60,
+      90,
+      130
+     ],
+     "edits": [
+      [
+       "body",
+       "size.1",
+       "value"
+      ],
+      [
+       "tab",
+       "at.1",
+       "lin",
+       0.5
+      ],
+      [
+       "rounded",
+       "edges.0.near.1",
+       "lin",
+       0.0
+      ],
+      [
+       "rounded",
+       "edges.1.near.1",
+       "lin",
+       0.0
+      ],
+      [
+       "rounded",
+       "edges.2.near.1",
+       "lin",
+       0.5
+      ],
+      [
+       "rounded",
+       "edges.3.near.1",
+       "lin",
+       0.5
+      ],
+      [
+       "rounded",
+       "edges.4.near.1",
+       "delta"
+      ],
+      [
+       "rounded",
+       "edges.5.near.1",
+       "delta"
+      ],
+      [
+       "hole_tool",
+       "at.1",
+       "lin",
+       0.5
+      ],
+      [
+       "hollowed",
+       "open_faces.0.near.1",
+       "lin",
+       0.5
+      ],
+      [
+       "part",
+       "at.1",
+       "lin",
+       0.5
+      ]
+     ]
+    },
+    {
+     "name": "body_h",
+     "nominal": 16,
+     "values": [
+      1,
+      3,
+      6,
+      10,
+      16,
+      24,
+      40,
+      65
+     ],
+     "edits": [
+      [
+       "body",
+       "size.2",
+       "value"
+      ],
+      [
+       "tab",
+       "size.2",
+       "value"
+      ],
+      [
+       "hole_tool",
+       "height",
+       "delta"
+      ],
+      [
+       "rounded",
+       "edges.0.near.2",
+       "lin",
+       0.5
+      ],
+      [
+       "rounded",
+       "edges.1.near.2",
+       "lin",
+       0.5
+      ],
+      [
+       "rounded",
+       "edges.2.near.2",
+       "lin",
+       0.5
+      ],
+      [
+       "rounded",
+       "edges.3.near.2",
+       "lin",
+       0.5
+      ],
+      [
+       "rounded",
+       "edges.4.near.2",
+       "lin",
+       0.5
+      ],
+      [
+       "rounded",
+       "edges.5.near.2",
+       "lin",
+       0.5
+      ],
+      [
+       "hollowed",
+       "open_faces.0.near.2",
+       "delta"
+      ],
+      [
+       "rim",
+       "at.2",
+       "lin",
+       0.5
+      ],
+      [
+       "rim",
+       "size.2",
+       "lin",
+       0.5
+      ]
+     ]
+    },
+    {
+     "name": "fillet_r",
+     "nominal": 3,
+     "values": [
+      0.05,
+      0.2,
+      0.5,
+      1,
+      2,
+      3,
+      6,
+      10
+     ],
+     "edits": [
+      [
+       "rounded",
+       "radius",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "wall_t",
+     "nominal": 2,
+     "values": [
+      0.1,
+      0.3,
+      0.6,
+      1,
+      1.5,
+      2,
+      3,
+      5
+     ],
+     "edits": [
+      [
+       "hollowed",
+       "thickness",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "hole_r",
+     "nominal": 2.2,
+     "values": [
+      0.1,
+      0.5,
+      1,
+      1.8,
+      2.2,
+      3,
+      5,
+      8
+     ],
+     "edits": [
+      [
+       "hole_tool",
+       "radius",
+       "value"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "round": 24,
+   "name": "w24_label_power_toggle",
+   "recipe": "evidence/round24/recipes/w24_label_power_toggle.json",
+   "recipe_sha256": "7167e85c825b8f64fdfd6f1ff9fdfe01e90d5df05f54cd59cef6e48d0220b7c9",
+   "params": [
+    {
+     "name": "plate_t",
+     "nominal": 6,
+     "values": [
+      0.5,
+      1,
+      2,
+      4,
+      6,
+      10,
+      16,
+      28
+     ],
+     "edits": [
+      [
+       "plate",
+       "size.2",
+       "value"
+      ],
+      [
+       "ring_out",
+       "at.2",
+       "lin",
+       1.0
+      ],
+      [
+       "ring_in",
+       "at.2",
+       "lin",
+       1.0
+      ],
+      [
+       "bar",
+       "at.2",
+       "lin",
+       1.0
+      ]
+     ]
+    },
+    {
+     "name": "plate_y",
+     "nominal": 30,
+     "values": [
+      2,
+      6,
+      12,
+      20,
+      30,
+      45,
+      70,
+      110
+     ],
+     "edits": [
+      [
+       "plate",
+       "size.1",
+       "value"
+      ],
+      [
+       "ring_out",
+       "at.1",
+       "lin",
+       0.5
+      ],
+      [
+       "ring_in",
+       "at.1",
+       "lin",
+       0.5
+      ],
+      [
+       "bar",
+       "at.1",
+       "lin",
+       0.5
+      ]
+     ]
+    },
+    {
+     "name": "icon_x",
+     "nominal": 20,
+     "values": [
+      -10,
+      0,
+      5,
+      12,
+      20,
+      30,
+      45,
+      70
+     ],
+     "edits": [
+      [
+       "ring_out",
+       "at.0",
+       "delta"
+      ],
+      [
+       "ring_in",
+       "at.0",
+       "delta"
+      ],
+      [
+       "bar",
+       "at.0",
+       "delta"
+      ]
+     ]
+    },
+    {
+     "name": "ring_out_r",
+     "nominal": 8,
+     "values": [
+      0.2,
+      2,
+      5,
+      6.5,
+      7.5,
+      8,
+      12,
+      18
+     ],
+     "edits": [
+      [
+       "ring_out",
+       "radius",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "ring_in_r",
+     "nominal": 6.5,
+     "values": [
+      0.1,
+      1,
+      3,
+      5,
+      6,
+      6.5,
+      8,
+      12
+     ],
+     "edits": [
+      [
+       "ring_in",
+       "radius",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "bar_w",
+     "nominal": 2.4,
+     "values": [
+      0.1,
+      0.5,
+      1,
+      2.4,
+      4,
+      8,
+      12,
+      20
+     ],
+     "edits": [
+      [
+       "bar",
+       "size.0",
+       "value"
+      ],
+      [
+       "bar",
+       "at.0",
+       "lin",
+       -0.5
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "round": 25,
+   "name": "w25_rpi_case_base",
+   "recipe": "evidence/round25/recipes/w25_rpi_case_base.json",
+   "recipe_sha256": "5f1bd3dea9a726bc0258f85713837400d2f80c9d46354fadc4317de5c0d11b4c",
+   "params": [
+    {
+     "name": "body_w",
+     "nominal": 92,
+     "values": [
+      8,
+      20,
+      45,
+      70,
+      92,
+      120,
+      170,
+      260
+     ],
+     "edits": [
+      [
+       "body",
+       "size.0",
+       "value"
+      ],
+      [
+       "tray",
+       "open_faces.0.near.0",
+       "lin",
+       0.5
+      ],
+      [
+       "b2",
+       "at.0",
+       "delta"
+      ],
+      [
+       "b4",
+       "at.0",
+       "delta"
+      ],
+      [
+       "part",
+       "positions.1.0",
+       "delta"
+      ],
+      [
+       "part",
+       "positions.3.0",
+       "delta"
+      ]
+     ]
+    },
+    {
+     "name": "body_d",
+     "nominal": 64,
+     "values": [
+      8,
+      16,
+      30,
+      50,
+      64,
+      90,
+      130,
+      200
+     ],
+     "edits": [
+      [
+       "body",
+       "size.1",
+       "value"
+      ],
+      [
+       "tray",
+       "open_faces.0.near.1",
+       "lin",
+       0.5
+      ],
+      [
+       "b3",
+       "at.1",
+       "delta"
+      ],
+      [
+       "b4",
+       "at.1",
+       "delta"
+      ],
+      [
+       "part",
+       "positions.2.1",
+       "delta"
+      ],
+      [
+       "part",
+       "positions.3.1",
+       "delta"
+      ],
+      [
+       "usb",
+       "at.1",
+       "delta"
+      ],
+      [
+       "eth",
+       "at.1",
+       "delta"
+      ]
+     ]
+    },
+    {
+     "name": "body_h",
+     "nominal": 25,
+     "values": [
+      1,
+      2,
+      4,
+      8,
+      15,
+      25,
+      40,
+      70
+     ],
+     "edits": [
+      [
+       "body",
+       "size.2",
+       "value"
+      ],
+      [
+       "tray",
+       "open_faces.0.near.2",
+       "delta"
+      ]
+     ]
+    },
+    {
+     "name": "wall_t",
+     "nominal": 2.5,
+     "values": [
+      0.1,
+      0.3,
+      0.8,
+      1.5,
+      2.5,
+      4,
+      7,
+      12
+     ],
+     "edits": [
+      [
+       "tray",
+       "thickness",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "boss_r",
+     "nominal": 3,
+     "values": [
+      0.1,
+      0.5,
+      1.5,
+      2.5,
+      3,
+      3.5,
+      6,
+      10
+     ],
+     "edits": [
+      [
+       "b1",
+       "radius",
+       "value"
+      ],
+      [
+       "b2",
+       "radius",
+       "value"
+      ],
+      [
+       "b3",
+       "radius",
+       "value"
+      ],
+      [
+       "b4",
+       "radius",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "pilot_d",
+     "nominal": 2.5,
+     "values": [
+      0.1,
+      0.5,
+      1.5,
+      2.5,
+      4,
+      6,
+      8,
+      12
+     ],
+     "edits": [
+      [
+       "part",
+       "diameter",
+       "value"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "round": 25,
+   "name": "w25_bike_handlebar_mount",
+   "recipe": "evidence/round25/recipes/w25_bike_handlebar_mount.json",
+   "recipe_sha256": "4109a1716e84e12867d8cd800c058aba2bd6f639cb447e4e5b614e036c773c04",
+   "params": [
+    {
+     "name": "ring_r",
+     "nominal": 14,
+     "values": [
+      1,
+      4,
+      8,
+      12,
+      14,
+      18,
+      26,
+      40
+     ],
+     "edits": [
+      [
+       "ring",
+       "radius",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "ring_h",
+     "nominal": 20,
+     "values": [
+      1,
+      4,
+      10,
+      16,
+      20,
+      28,
+      40,
+      65
+     ],
+     "edits": [
+      [
+       "ring",
+       "height",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "bore_r",
+     "nominal": 11.2,
+     "values": [
+      0.1,
+      1,
+      4,
+      8,
+      11.2,
+      13,
+      14,
+      18
+     ],
+     "edits": [
+      [
+       "bore",
+       "radius",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "split_w",
+     "nominal": 4,
+     "values": [
+      0.1,
+      0.5,
+      1,
+      2.5,
+      4,
+      6,
+      10,
+      18
+     ],
+     "edits": [
+      [
+       "split",
+       "size.1",
+       "value"
+      ],
+      [
+       "split",
+       "at.1",
+       "lin",
+       -0.5
+      ]
+     ]
+    },
+    {
+     "name": "bolt_d",
+     "nominal": 5,
+     "values": [
+      0.1,
+      0.5,
+      1.5,
+      3,
+      5,
+      8,
+      12,
+      20
+     ],
+     "edits": [
+      [
+       "bolt",
+       "diameter",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "hole_d",
+     "nominal": 3.2,
+     "values": [
+      0.1,
+      0.5,
+      1,
+      2,
+      3.2,
+      5,
+      8,
+      12
+     ],
+     "edits": [
+      [
+       "part",
+       "diameter",
+       "value"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "round": 25,
+   "name": "w25_planter_pot_round",
+   "recipe": "evidence/round25/recipes/w25_planter_pot_round.json",
+   "recipe_sha256": "9aba0e36e7727b60c1e16090df7b27e1debf58e31b87f54f5444af1d88156672",
+   "params": [
+    {
+     "name": "bottom_r",
+     "nominal": 28,
+     "values": [
+      0.5,
+      3,
+      10,
+      20,
+      25,
+      28,
+      40,
+      70
+     ],
+     "edits": [
+      [
+       "pot",
+       "polygon.1.0",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "top_r",
+     "nominal": 36,
+     "values": [
+      1,
+      5,
+      15,
+      25,
+      31.5,
+      36,
+      50,
+      80
+     ],
+     "edits": [
+      [
+       "pot",
+       "polygon.2.0",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "rim_r",
+     "nominal": 40,
+     "values": [
+      1,
+      5,
+      15,
+      31.5,
+      36,
+      40,
+      60,
+      90
+     ],
+     "edits": [
+      [
+       "pot",
+       "polygon.3.0",
+       "value"
+      ],
+      [
+       "pot",
+       "polygon.4.0",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "pot_h",
+     "nominal": 60,
+     "values": [
+      1,
+      4,
+      10,
+      25,
+      60,
+      100,
+      160,
+      260
+     ],
+     "edits": [
+      [
+       "pot",
+       "polygon.2.2",
+       "value"
+      ],
+      [
+       "pot",
+       "polygon.3.2",
+       "value"
+      ],
+      [
+       "pot",
+       "polygon.4.2",
+       "delta"
+      ],
+      [
+       "pot",
+       "polygon.5.2",
+       "delta"
+      ],
+      [
+       "cavity",
+       "polygon.2.2",
+       "delta"
+      ],
+      [
+       "cavity",
+       "polygon.3.2",
+       "delta"
+      ]
+     ]
+    },
+    {
+     "name": "floor_t",
+     "nominal": 6,
+     "values": [
+      0.1,
+      0.5,
+      1,
+      3,
+      6,
+      10,
+      20,
+      40
+     ],
+     "edits": [
+      [
+       "cavity",
+       "polygon.0.2",
+       "delta"
+      ],
+      [
+       "cavity",
+       "polygon.1.2",
+       "delta"
+      ],
+      [
+       "part",
+       "depth",
+       "value"
+      ],
+      [
+       "part",
+       "positions.0.2",
+       "delta"
+      ],
+      [
+       "part",
+       "positions.1.2",
+       "delta"
+      ],
+      [
+       "part",
+       "positions.2.2",
+       "delta"
+      ],
+      [
+       "part",
+       "positions.3.2",
+       "delta"
+      ],
+      [
+       "part",
+       "positions.4.2",
+       "delta"
+      ]
+     ]
+    },
+    {
+     "name": "drain_d",
+     "nominal": 4,
+     "values": [
+      0.1,
+      0.5,
+      1,
+      2.5,
+      4,
+      7,
+      14,
+      20
+     ],
+     "edits": [
+      [
+       "part",
+       "diameter",
+       "value"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "round": 25,
+   "name": "w25_drawer_knob_round",
+   "recipe": "evidence/round25/recipes/w25_drawer_knob_round.json",
+   "recipe_sha256": "ca99df851c477288202987fdb95e0d3ec7d08719d7e17850f2fca7adaf1fd9e7",
+   "params": [
+    {
+     "name": "base_r",
+     "nominal": 14,
+     "values": [
+      0.5,
+      2,
+      6,
+      10,
+      13,
+      14,
+      20,
+      32
+     ],
+     "edits": [
+      [
+       "knob",
+       "polygon.1.0",
+       "value"
+      ],
+      [
+       "knob",
+       "polygon.2.0",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "stem_r",
+     "nominal": 6,
+     "values": [
+      0.1,
+      0.5,
+      1.5,
+      4,
+      6,
+      9,
+      13,
+      20
+     ],
+     "edits": [
+      [
+       "knob",
+       "polygon.3.0",
+       "value"
+      ],
+      [
+       "knob",
+       "polygon.4.0",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "head_r",
+     "nominal": 16,
+     "values": [
+      4,
+      6,
+      8,
+      10,
+      13,
+      16,
+      22,
+      34
+     ],
+     "edits": [
+      [
+       "knob",
+       "polygon.5.0",
+       "delta"
+      ],
+      [
+       "knob",
+       "polygon.6.0",
+       "delta"
+      ],
+      [
+       "knob",
+       "polygon.7.0",
+       "delta"
+      ],
+      [
+       "knob",
+       "polygon.8.0",
+       "delta"
+      ]
+     ]
+    },
+    {
+     "name": "knob_h",
+     "nominal": 22,
+     "values": [
+      0.5,
+      2,
+      5,
+      10,
+      16,
+      22,
+      35,
+      55
+     ],
+     "edits": [
+      [
+       "knob",
+       "polygon.0.2",
+       "scale"
+      ],
+      [
+       "knob",
+       "polygon.1.2",
+       "scale"
+      ],
+      [
+       "knob",
+       "polygon.2.2",
+       "scale"
+      ],
+      [
+       "knob",
+       "polygon.3.2",
+       "scale"
+      ],
+      [
+       "knob",
+       "polygon.4.2",
+       "scale"
+      ],
+      [
+       "knob",
+       "polygon.5.2",
+       "scale"
+      ],
+      [
+       "knob",
+       "polygon.6.2",
+       "scale"
+      ],
+      [
+       "knob",
+       "polygon.7.2",
+       "scale"
+      ],
+      [
+       "knob",
+       "polygon.8.2",
+       "scale"
+      ],
+      [
+       "knob",
+       "polygon.9.2",
+       "scale"
+      ],
+      [
+       "groove",
+       "at.2",
+       "scale"
+      ]
+     ]
+    },
+    {
+     "name": "groove_major_r",
+     "nominal": 16,
+     "values": [
+      1,
+      3,
+      8,
+      13,
+      15,
+      16,
+      17,
+      22
+     ],
+     "edits": [
+      [
+       "groove",
+       "radius1",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "bore_d",
+     "nominal": 4.2,
+     "values": [
+      0.1,
+      0.5,
+      1.5,
+      3,
+      4.2,
+      6,
+      8,
+      12
+     ],
+     "edits": [
+      [
+       "part",
+       "diameter",
+       "value"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "round": 25,
+   "name": "w25_spur_gear_20t",
+   "recipe": "evidence/round25/recipes/w25_spur_gear_20t.json",
+   "recipe_sha256": "0183545188c9d48e650343f90942d6e3cf01aa7be30d67b88433e3cac1cea7f2",
+   "params": [
+    {
+     "name": "module",
+     "nominal": 1.5,
+     "values": [
+      0.1,
+      0.3,
+      0.6,
+      1.0,
+      1.5,
+      2.5,
+      4.0,
+      7.0
+     ],
+     "edits": [
+      [
+       "gear",
+       "module",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "teeth",
+     "nominal": 20,
+     "values": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      12,
+      20,
+      35
+     ],
+     "edits": [
+      [
+       "gear",
+       "teeth",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "thickness",
+     "nominal": 12,
+     "values": [
+      0.1,
+      0.5,
+      2,
+      6,
+      12,
+      20,
+      36,
+      60
+     ],
+     "edits": [
+      [
+       "gear",
+       "thickness",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "pressure_angle",
+     "nominal": 20,
+     "values": [
+      5,
+      8,
+      12,
+      14.5,
+      20,
+      25,
+      32,
+      45
+     ],
+     "edits": [
+      [
+       "gear",
+       "pressure_angle_deg",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "hub_r",
+     "nominal": 10,
+     "values": [
+      0.1,
+      1,
+      4,
+      8,
+      10,
+      14,
+      16.5,
+      25
+     ],
+     "edits": [
+      [
+       "hub",
+       "radius",
+       "value"
+      ]
+     ]
+    },
+    {
+     "name": "bore_r",
+     "nominal": 3,
+     "values": [
+      0.1,
+      0.5,
+      1.5,
+      3,
+      5,
+      8,
+      10,
+      15
+     ],
+     "edits": [
+      [
+       "bore",
+       "radius",
+       "value"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

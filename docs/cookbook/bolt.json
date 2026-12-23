@@ -1,0 +1,32 @@
+{
+  "ops": [
+    {
+      "id": "shaft",
+      "op": "cylinder",
+      "radius": 4,
+      "height": 30,
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "dir": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "bolt",
+      "op": "thread",
+      "base": "shaft",
+      "pitch": 1.25,
+      "depth": 0.6765823467065926,
+      "length": 22,
+      "internal": false,
+      "hand": "right",
+      "profile": "iso"
+    }
+  ],
+  "result": "bolt"
+}

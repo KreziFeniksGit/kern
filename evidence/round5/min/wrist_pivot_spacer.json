@@ -1,0 +1,1 @@
+{"ops":[{"id":"blank","op":"cylinder","at":[0,0,0],"radius":3.5,"height":3.0,"dir":[0,0,1]},{"id":"bore","op":"cylinder","at":[0,0,-1],"radius":2.1,"height":5.0,"dir":[0,0,1]},{"id":"spacer","op":"cut","base":"blank","tools":["bore"]}],"result":"spacer"}

@@ -1,0 +1,83 @@
+{
+ "ops": [
+  {
+   "id": "wedge",
+   "op": "prism",
+   "polygon": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     60,
+     0,
+     0
+    ],
+    [
+     60,
+     0,
+     30
+    ],
+    [
+     0,
+     0,
+     10
+    ]
+   ],
+   "vector": [
+    0,
+    40,
+    0
+   ]
+  },
+  {
+   "id": "h1",
+   "op": "hole",
+   "base": "wedge",
+   "diameter": 6.0,
+   "at": [
+    30,
+    20,
+    20
+   ],
+   "face": [
+    30,
+    20,
+    20
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "counterbore": {
+    "diameter": 12,
+    "depth": 4
+   }
+  },
+  {
+   "id": "pocket",
+   "op": "box",
+   "size": [
+    14,
+    10,
+    8
+   ],
+   "at": [
+    10,
+    15,
+    -1
+   ]
+  },
+  {
+   "id": "body",
+   "op": "cut",
+   "base": "h1",
+   "tools": [
+    "pocket"
+   ]
+  }
+ ],
+ "result": "body"
+}

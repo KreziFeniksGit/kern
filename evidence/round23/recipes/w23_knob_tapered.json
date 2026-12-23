@@ -1,0 +1,78 @@
+{
+ "ops": [
+  {
+   "id": "base",
+   "op": "cylinder",
+   "radius": 12,
+   "height": 8,
+   "line": 1
+  },
+  {
+   "id": "skirt",
+   "op": "cone",
+   "radius1": 14,
+   "radius2": 8,
+   "height": 10,
+   "at": [
+    0,
+    0,
+    8
+   ],
+   "line": 2
+  },
+  {
+   "id": "body",
+   "op": "fuse",
+   "base": "base",
+   "tools": [
+    "skirt"
+   ],
+   "line": 3
+  },
+  {
+   "id": "pointer",
+   "op": "box",
+   "size": [
+    3,
+    16,
+    4
+   ],
+   "at": [
+    -1.5,
+    -16,
+    8
+   ],
+   "line": 4
+  },
+  {
+   "id": "knob",
+   "op": "fuse",
+   "base": "body",
+   "tools": [
+    "pointer"
+   ],
+   "line": 5
+  },
+  {
+   "id": "bore",
+   "op": "hole",
+   "base": "knob",
+   "diameter": 8,
+   "depth": 10,
+   "positions": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "line": 6
+  }
+ ],
+ "result": "bore"
+}

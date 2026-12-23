@@ -1,0 +1,85 @@
+{
+ "ops": [
+  {
+   "id": "block",
+   "op": "box",
+   "size": [
+    80,
+    50,
+    35
+   ],
+   "line": 1
+  },
+  {
+   "id": "groove",
+   "op": "prism",
+   "vector": [
+    0,
+    60,
+    0
+   ],
+   "polygon": [
+    [
+     20,
+     -5,
+     10
+    ],
+    [
+     60,
+     -5,
+     10
+    ],
+    [
+     40,
+     -5,
+     40
+    ]
+   ],
+   "line": 2
+  },
+  {
+   "id": "cut_block",
+   "op": "cut",
+   "base": "block",
+   "tools": [
+    "groove"
+   ],
+   "line": 3
+  },
+  {
+   "id": "hole_a",
+   "op": "cylinder",
+   "radius": 3,
+   "height": 40,
+   "at": [
+    10,
+    25,
+    -1
+   ],
+   "line": 4
+  },
+  {
+   "id": "hole_b",
+   "op": "cylinder",
+   "radius": 3,
+   "height": 40,
+   "at": [
+    70,
+    25,
+    -1
+   ],
+   "line": 5
+  },
+  {
+   "id": "vblock",
+   "op": "cut",
+   "base": "cut_block",
+   "tools": [
+    "hole_a",
+    "hole_b"
+   ],
+   "line": 6
+  }
+ ],
+ "result": "vblock"
+}

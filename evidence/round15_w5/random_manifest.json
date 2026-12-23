@@ -1,0 +1,644 @@
+{
+ "seed": 20261220,
+ "count": 30,
+ "recipes": [
+  {
+   "index": 1,
+   "file": "random_01_cylinder_chamfer.json",
+   "base": "cylinder",
+   "base_dims": {
+    "radius": 32.0,
+    "height": 16.0
+   },
+   "pattern": "polar",
+   "pattern_mode": "fuse",
+   "tool": "sphere",
+   "count": 7,
+   "sphere_template": null,
+   "blend": "chamfer",
+   "blend_intent": "face_top",
+   "blend_size": 0.835,
+   "asymmetric": false,
+   "distance2": null,
+   "gap": 3.6323
+  },
+  {
+   "index": 2,
+   "file": "random_02_box_fillet.json",
+   "base": "box",
+   "base_dims": {
+    "size": [
+     32.0,
+     46.0,
+     18.0
+    ]
+   },
+   "pattern": "polar",
+   "pattern_mode": "cut",
+   "tool": "cylinder",
+   "count": 6,
+   "sphere_template": null,
+   "blend": "fillet",
+   "blend_intent": "near_outer_top",
+   "blend_size": 1.309,
+   "asymmetric": false,
+   "distance2": null,
+   "gap": 4.1369
+  },
+  {
+   "index": 3,
+   "file": "random_03_sphere_chamfer.json",
+   "base": "sphere",
+   "base_dims": {
+    "template": "tower",
+    "sphere_radius": 26.0,
+    "tower_radius": 17.2545
+   },
+   "pattern": "linear",
+   "pattern_mode": "cut",
+   "tool": "cylinder",
+   "count": 2,
+   "sphere_template": "tower",
+   "blend": "chamfer",
+   "blend_intent": "near_vertical",
+   "blend_size": 0.98,
+   "asymmetric": false,
+   "distance2": null,
+   "gap": 3.6073
+  },
+  {
+   "index": 4,
+   "file": "random_04_sphere_fillet.json",
+   "base": "sphere",
+   "base_dims": {
+    "template": "tower",
+    "sphere_radius": 20.0,
+    "tower_radius": 13.5958
+   },
+   "pattern": "linear",
+   "pattern_mode": "fuse",
+   "tool": "sphere",
+   "count": 3,
+   "sphere_template": "tower",
+   "blend": "fillet",
+   "blend_intent": "near_mix",
+   "blend_size": 0.78,
+   "asymmetric": false,
+   "distance2": null,
+   "gap": 4.4595
+  },
+  {
+   "index": 5,
+   "file": "random_05_box_chamfer.json",
+   "base": "box",
+   "base_dims": {
+    "size": [
+     38.0,
+     26.0,
+     10.0
+    ]
+   },
+   "pattern": "polar",
+   "pattern_mode": "cut",
+   "tool": "sphere",
+   "count": 3,
+   "sphere_template": null,
+   "blend": "chamfer",
+   "blend_intent": "all_edges",
+   "blend_size": 0.718,
+   "asymmetric": false,
+   "distance2": null,
+   "gap": 3.4847
+  },
+  {
+   "index": 6,
+   "file": "random_06_cone_fillet.json",
+   "base": "cone",
+   "base_dims": {
+    "radius1": 22.0,
+    "radius2": 14.0,
+    "height": 18.0
+   },
+   "pattern": "linear",
+   "pattern_mode": "cut",
+   "tool": "cylinder",
+   "count": 2,
+   "sphere_template": null,
+   "blend": "fillet",
+   "blend_intent": "face_top",
+   "blend_size": 0.535,
+   "asymmetric": false,
+   "distance2": null,
+   "gap": 4.2403
+  },
+  {
+   "index": 7,
+   "file": "random_07_cylinder_chamfer.json",
+   "base": "cylinder",
+   "base_dims": {
+    "radius": 18.0,
+    "height": 12.0
+   },
+   "pattern": "linear",
+   "pattern_mode": "fuse",
+   "tool": "cylinder",
+   "count": 2,
+   "sphere_template": null,
+   "blend": "chamfer",
+   "blend_intent": "near_outer_top",
+   "blend_size": 1.149,
+   "asymmetric": false,
+   "distance2": null,
+   "gap": 3.4976
+  },
+  {
+   "index": 8,
+   "file": "random_08_cylinder_fillet.json",
+   "base": "cylinder",
+   "base_dims": {
+    "radius": 30.0,
+    "height": 14.0
+   },
+   "pattern": "linear",
+   "pattern_mode": "fuse",
+   "tool": "cylinder",
+   "count": 4,
+   "sphere_template": null,
+   "blend": "fillet",
+   "blend_intent": "face_top",
+   "blend_size": 0.87,
+   "asymmetric": false,
+   "distance2": null,
+   "gap": 4.1027
+  },
+  {
+   "index": 9,
+   "file": "random_09_cylinder_chamfer.json",
+   "base": "cylinder",
+   "base_dims": {
+    "radius": 28.0,
+    "height": 20.0
+   },
+   "pattern": "linear",
+   "pattern_mode": "cut",
+   "tool": "sphere",
+   "count": 2,
+   "sphere_template": null,
+   "blend": "chamfer",
+   "blend_intent": "near_outer_bottom",
+   "blend_size": 1.414,
+   "asymmetric": false,
+   "distance2": null,
+   "gap": 4.0287
+  },
+  {
+   "index": 10,
+   "file": "random_10_box_fillet.json",
+   "base": "box",
+   "base_dims": {
+    "size": [
+     38.0,
+     42.0,
+     12.0
+    ]
+   },
+   "pattern": "linear",
+   "pattern_mode": "fuse",
+   "tool": "cylinder",
+   "count": 2,
+   "sphere_template": null,
+   "blend": "fillet",
+   "blend_intent": "near_outer_bottom",
+   "blend_size": 1.101,
+   "asymmetric": false,
+   "distance2": null,
+   "gap": 4.0765
+  },
+  {
+   "index": 11,
+   "file": "random_11_cylinder_fillet.json",
+   "base": "cylinder",
+   "base_dims": {
+    "radius": 18.0,
+    "height": 24.0
+   },
+   "pattern": "polar",
+   "pattern_mode": "fuse",
+   "tool": "cylinder",
+   "count": 3,
+   "sphere_template": null,
+   "blend": "fillet",
+   "blend_intent": "near_tool_one",
+   "blend_size": 0.686,
+   "asymmetric": false,
+   "distance2": null,
+   "gap": 3.2796
+  },
+  {
+   "index": 12,
+   "file": "random_12_cone_chamfer.json",
+   "base": "cone",
+   "base_dims": {
+    "radius1": 20.0,
+    "radius2": 12.0,
+    "height": 24.0
+   },
+   "pattern": "linear",
+   "pattern_mode": "fuse",
+   "tool": "cylinder",
+   "count": 2,
+   "sphere_template": null,
+   "blend": "chamfer",
+   "blend_intent": "face_top",
+   "blend_size": 0.508,
+   "asymmetric": false,
+   "distance2": null,
+   "gap": 4.3813
+  },
+  {
+   "index": 13,
+   "file": "random_13_sphere_fillet.json",
+   "base": "sphere",
+   "base_dims": {
+    "template": "capsule",
+    "sphere_radius": 24.0,
+    "tower_radius": 16.1802
+   },
+   "pattern": "linear",
+   "pattern_mode": "cut",
+   "tool": "cylinder",
+   "count": 4,
+   "sphere_template": "capsule",
+   "blend": "fillet",
+   "blend_intent": "near_outer_top",
+   "blend_size": 1.122,
+   "asymmetric": false,
+   "distance2": null,
+   "gap": 3.4538
+  },
+  {
+   "index": 14,
+   "file": "random_14_sphere_chamfer.json",
+   "base": "sphere",
+   "base_dims": {
+    "template": "capsule",
+    "sphere_radius": 26.0,
+    "tower_radius": 17.6528
+   },
+   "pattern": "polar",
+   "pattern_mode": "cut",
+   "tool": "cylinder",
+   "count": 4,
+   "sphere_template": "capsule",
+   "blend": "chamfer",
+   "blend_intent": "all_edges",
+   "blend_size": 0.758,
+   "asymmetric": false,
+   "distance2": null,
+   "gap": 4.1391
+  },
+  {
+   "index": 15,
+   "file": "random_15_sphere_chamfer.json",
+   "base": "sphere",
+   "base_dims": {
+    "template": "tower",
+    "sphere_radius": 20.0,
+    "tower_radius": 12.9516
+   },
+   "pattern": "polar",
+   "pattern_mode": "fuse",
+   "tool": "cylinder",
+   "count": 6,
+   "sphere_template": "tower",
+   "blend": "chamfer",
+   "blend_intent": "near_tool_all",
+   "blend_size": 0.418,
+   "asymmetric": false,
+   "distance2": null,
+   "gap": 3.4669
+  },
+  {
+   "index": 16,
+   "file": "random_16_cone_fillet.json",
+   "base": "cone",
+   "base_dims": {
+    "radius1": 22.0,
+    "radius2": 16.0,
+    "height": 16.0
+   },
+   "pattern": "polar",
+   "pattern_mode": "cut",
+   "tool": "sphere",
+   "count": 5,
+   "sphere_template": null,
+   "blend": "fillet",
+   "blend_intent": "near_outer_top",
+   "blend_size": 1.047,
+   "asymmetric": false,
+   "distance2": null,
+   "gap": 3.924
+  },
+  {
+   "index": 17,
+   "file": "random_17_cone_chamfer.json",
+   "base": "cone",
+   "base_dims": {
+    "radius1": 26.0,
+    "radius2": 14.0,
+    "height": 14.0
+   },
+   "pattern": "linear",
+   "pattern_mode": "fuse",
+   "tool": "cylinder",
+   "count": 2,
+   "sphere_template": null,
+   "blend": "chamfer",
+   "blend_intent": "all_edges",
+   "blend_size": 0.601,
+   "asymmetric": false,
+   "distance2": null,
+   "gap": 4.2098
+  },
+  {
+   "index": 18,
+   "file": "random_18_box_chamfer.json",
+   "base": "box",
+   "base_dims": {
+    "size": [
+     28.0,
+     26.0,
+     16.0
+    ]
+   },
+   "pattern": "linear",
+   "pattern_mode": "cut",
+   "tool": "box",
+   "count": 3,
+   "sphere_template": null,
+   "blend": "chamfer",
+   "blend_intent": "near_outer_top",
+   "blend_size": 1.211,
+   "asymmetric": false,
+   "distance2": null,
+   "gap": 3.97
+  },
+  {
+   "index": 19,
+   "file": "random_19_box_chamfer.json",
+   "base": "box",
+   "base_dims": {
+    "size": [
+     32.0,
+     44.0,
+     10.0
+    ]
+   },
+   "pattern": "linear",
+   "pattern_mode": "fuse",
+   "tool": "cylinder",
+   "count": 4,
+   "sphere_template": null,
+   "blend": "chamfer",
+   "blend_intent": "near_tool_all",
+   "blend_size": 0.645,
+   "asymmetric": false,
+   "distance2": null,
+   "gap": 3.2323
+  },
+  {
+   "index": 20,
+   "file": "random_20_cylinder_chamfer.json",
+   "base": "cylinder",
+   "base_dims": {
+    "radius": 34.0,
+    "height": 20.0
+   },
+   "pattern": "linear",
+   "pattern_mode": "fuse",
+   "tool": "cylinder",
+   "count": 2,
+   "sphere_template": null,
+   "blend": "chamfer",
+   "blend_intent": "face_top",
+   "blend_size": 0.891,
+   "asymmetric": false,
+   "distance2": null,
+   "gap": 3.4894
+  },
+  {
+   "index": 21,
+   "file": "random_21_cone_fillet.json",
+   "base": "cone",
+   "base_dims": {
+    "radius1": 28.0,
+    "radius2": 16.0,
+    "height": 18.0
+   },
+   "pattern": "polar",
+   "pattern_mode": "cut",
+   "tool": "sphere",
+   "count": 8,
+   "sphere_template": null,
+   "blend": "fillet",
+   "blend_intent": "face_top",
+   "blend_size": 0.839,
+   "asymmetric": false,
+   "distance2": null,
+   "gap": 3.3152
+  },
+  {
+   "index": 22,
+   "file": "random_22_box_chamfer.json",
+   "base": "box",
+   "base_dims": {
+    "size": [
+     44.0,
+     28.0,
+     10.0
+    ]
+   },
+   "pattern": "linear",
+   "pattern_mode": "fuse",
+   "tool": "cylinder",
+   "count": 2,
+   "sphere_template": null,
+   "blend": "chamfer",
+   "blend_intent": "near_tool_all",
+   "blend_size": 0.404,
+   "asymmetric": false,
+   "distance2": null,
+   "gap": 4.4557
+  },
+  {
+   "index": 23,
+   "file": "random_23_sphere_fillet.json",
+   "base": "sphere",
+   "base_dims": {
+    "template": "capsule",
+    "sphere_radius": 18.0,
+    "tower_radius": 11.2358
+   },
+   "pattern": "polar",
+   "pattern_mode": "fuse",
+   "tool": "cylinder",
+   "count": 3,
+   "sphere_template": "capsule",
+   "blend": "fillet",
+   "blend_intent": "near_tool_one",
+   "blend_size": 0.849,
+   "asymmetric": false,
+   "distance2": null,
+   "gap": 3.6166
+  },
+  {
+   "index": 24,
+   "file": "random_24_sphere_chamfer.json",
+   "base": "sphere",
+   "base_dims": {
+    "template": "tower",
+    "sphere_radius": 26.0,
+    "tower_radius": 16.7232
+   },
+   "pattern": "linear",
+   "pattern_mode": "fuse",
+   "tool": "sphere",
+   "count": 3,
+   "sphere_template": "tower",
+   "blend": "chamfer",
+   "blend_intent": "near_mix",
+   "blend_size": 0.784,
+   "asymmetric": false,
+   "distance2": null,
+   "gap": 3.7483
+  },
+  {
+   "index": 25,
+   "file": "random_25_cylinder_fillet.json",
+   "base": "cylinder",
+   "base_dims": {
+    "radius": 30.0,
+    "height": 14.0
+   },
+   "pattern": "polar",
+   "pattern_mode": "fuse",
+   "tool": "cylinder",
+   "count": 3,
+   "sphere_template": null,
+   "blend": "fillet",
+   "blend_intent": "near_tool_one",
+   "blend_size": 0.524,
+   "asymmetric": false,
+   "distance2": null,
+   "gap": 4.4824
+  },
+  {
+   "index": 26,
+   "file": "random_26_cylinder_fillet.json",
+   "base": "cylinder",
+   "base_dims": {
+    "radius": 24.0,
+    "height": 22.0
+   },
+   "pattern": "linear",
+   "pattern_mode": "cut",
+   "tool": "cylinder",
+   "count": 4,
+   "sphere_template": null,
+   "blend": "fillet",
+   "blend_intent": "face_top",
+   "blend_size": 0.646,
+   "asymmetric": false,
+   "distance2": null,
+   "gap": 3.5325
+  },
+  {
+   "index": 27,
+   "file": "random_27_box_chamfer.json",
+   "base": "box",
+   "base_dims": {
+    "size": [
+     54.0,
+     38.0,
+     10.0
+    ]
+   },
+   "pattern": "linear",
+   "pattern_mode": "cut",
+   "tool": "cylinder",
+   "count": 3,
+   "sphere_template": null,
+   "blend": "chamfer",
+   "blend_intent": "all_edges",
+   "blend_size": 0.783,
+   "asymmetric": false,
+   "distance2": null,
+   "gap": 3.8371
+  },
+  {
+   "index": 28,
+   "file": "random_28_cone_fillet.json",
+   "base": "cone",
+   "base_dims": {
+    "radius1": 24.0,
+    "radius2": 18.0,
+    "height": 18.0
+   },
+   "pattern": "polar",
+   "pattern_mode": "fuse",
+   "tool": "sphere",
+   "count": 5,
+   "sphere_template": null,
+   "blend": "fillet",
+   "blend_intent": "near_tool_one",
+   "blend_size": 0.62,
+   "asymmetric": false,
+   "distance2": null,
+   "gap": 3.633
+  },
+  {
+   "index": 29,
+   "file": "random_29_box_fillet.json",
+   "base": "box",
+   "base_dims": {
+    "size": [
+     56.0,
+     24.0,
+     14.0
+    ]
+   },
+   "pattern": "polar",
+   "pattern_mode": "fuse",
+   "tool": "cylinder",
+   "count": 4,
+   "sphere_template": null,
+   "blend": "fillet",
+   "blend_intent": "near_vertical",
+   "blend_size": 1.013,
+   "asymmetric": false,
+   "distance2": null,
+   "gap": 3.2268
+  },
+  {
+   "index": 30,
+   "file": "random_30_cone_fillet.json",
+   "base": "cone",
+   "base_dims": {
+    "radius1": 26.0,
+    "radius2": 16.0,
+    "height": 22.0
+   },
+   "pattern": "linear",
+   "pattern_mode": "fuse",
+   "tool": "cylinder",
+   "count": 2,
+   "sphere_template": null,
+   "blend": "fillet",
+   "blend_intent": "all_edges",
+   "blend_size": 0.698,
+   "asymmetric": false,
+   "distance2": null,
+   "gap": 4.5373
+  }
+ ]
+}

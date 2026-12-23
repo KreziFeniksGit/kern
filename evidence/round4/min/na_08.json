@@ -1,0 +1,1 @@
+{"ops":[{"id":"b","op":"box","size":[15.0,15.0,5.0],"line":1},{"id":"t0","op":"cone","radius1":5.0,"radius2":0.5,"height":10.0,"at":[7.5,7.5,-2.5],"line":2},{"id":"t","op":"rotate","base":"t0","angle_deg":25,"at":[7.5,7.5,2.5],"dir":[0.25,0.0,0.0],"line":3},{"id":"u","op":"cut","base":"b","tools":["t"],"line":4}],"result":"u"}

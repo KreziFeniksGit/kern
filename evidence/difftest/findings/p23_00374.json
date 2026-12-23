@@ -1,0 +1,226 @@
+{
+ "name": "p23_00374",
+ "seed": 23,
+ "case": 374,
+ "family": "feature_after_boolean",
+ "recipe": {
+  "ops": [
+   {
+    "id": "plate",
+    "op": "box",
+    "size": [
+     120,
+     90,
+     7.0
+    ],
+    "at": [
+     -60.0,
+     -45.0,
+     0
+    ],
+    "line": 1
+   },
+   {
+    "id": "h0",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 9.0,
+    "at": [
+     -6.5,
+     -6.5,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 2
+   },
+   {
+    "id": "h1",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 9.0,
+    "at": [
+     -6.5,
+     -0.0,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 3
+   },
+   {
+    "id": "h2",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 9.0,
+    "at": [
+     -6.5,
+     6.5,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 4
+   },
+   {
+    "id": "h3",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 9.0,
+    "at": [
+     0.0,
+     -6.5,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 5
+   },
+   {
+    "id": "h4",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 9.0,
+    "at": [
+     0.0,
+     0.0,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 6
+   },
+   {
+    "id": "h5",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 9.0,
+    "at": [
+     -0.0,
+     6.5,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 7
+   },
+   {
+    "id": "h6",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 9.0,
+    "at": [
+     6.5,
+     -6.5,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 8
+   },
+   {
+    "id": "h7",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 9.0,
+    "at": [
+     6.5,
+     0.0,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 9
+   },
+   {
+    "id": "h8",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 9.0,
+    "at": [
+     6.5,
+     6.5,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 10
+   },
+   {
+    "id": "part",
+    "op": "cut",
+    "base": "plate",
+    "tools": [
+     "h0",
+     "h1",
+     "h2",
+     "h3",
+     "h4",
+     "h5",
+     "h6",
+     "h7",
+     "h8"
+    ],
+    "line": 11
+   },
+   {
+    "id": "featured",
+    "op": "chamfer",
+    "base": "part",
+    "distance": 1.5,
+    "edges": [
+     {
+      "near": [
+       -2.5,
+       -6.5,
+       0.0
+      ]
+     }
+    ],
+    "line": 12
+   }
+  ],
+  "result": "featured"
+ },
+ "expected_volume": null,
+ "occt": "error",
+ "kern": "step",
+ "kern_volume": 74341.79214223727,
+ "class": "WRONG",
+ "problems": [
+  "OpenCASCADE says the shape is not valid",
+  "self-check failed: Intersecting wires\nNo error\nNo error\n",
+  "OCCT: {'op': 'featured', 'message': 'OpenCASCADE produced an invalid shape'}"
+ ],
+ "note": "kern wrote a shape that disagrees with OpenCASCADE. A STEP file was written, so a user would print the wrong part; the volume and point checks above say where the material went.",
+ "status": "validate.rs fixed 2026-12-18 (now BOTH_FAIL)",
+ "owner_file": "crates/kern-topo/src/features.rs",
+ "diagnosis": "chamfer 1.5 on the bottom rim of a 2.5 mm hole whose neighbour is 6.5 mm away (gap 1.5). The opening grows to 4.0, exactly the distance to the neighbour's wall, so the bottom face is pinched at a point. This is the same class as p24_00018 (blend opening tangent to the next wall); the minimal recipe is p24_00018_min.json. FIXED: validate.rs now measures wire clearance on the exact curves and refuses coincident wires (BOTH_FAIL: both kernels refuse), regression kern-topo/tests/wire_clearance.rs."
+}

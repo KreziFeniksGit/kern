@@ -1,0 +1,95 @@
+{
+ "ops": [
+  {
+   "id": "plate",
+   "op": "box",
+   "size": [
+    70,
+    40,
+    8
+   ],
+   "line": 1
+  },
+  {
+   "id": "wall",
+   "op": "box",
+   "size": [
+    8,
+    40,
+    30
+   ],
+   "at": [
+    0,
+    0,
+    8
+   ],
+   "line": 2
+  },
+  {
+   "id": "body",
+   "op": "fuse",
+   "base": "plate",
+   "tools": [
+    "wall"
+   ],
+   "line": 3
+  },
+  {
+   "id": "bolts",
+   "op": "hole",
+   "base": "body",
+   "diameter": 4.5,
+   "face": [
+    35,
+    20,
+    8
+   ],
+   "positions": [
+    [
+     16,
+     10,
+     8
+    ],
+    [
+     60,
+     10,
+     8
+    ],
+    [
+     16,
+     30,
+     8
+    ],
+    [
+     60,
+     30,
+     8
+    ]
+   ],
+   "counterbore": {
+    "diameter": 9,
+    "depth": 4
+   },
+   "line": 4
+  },
+  {
+   "id": "cable",
+   "op": "slot",
+   "base": "bolts",
+   "from": [
+    4,
+    12,
+    38
+   ],
+   "to": [
+    4,
+    28,
+    38
+   ],
+   "width": 6,
+   "depth": 20,
+   "line": 5
+  }
+ ],
+ "result": "cable"
+}

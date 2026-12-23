@@ -1,0 +1,57 @@
+{
+ "ops": [
+  {
+   "id": "plate",
+   "op": "box",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    40.0,
+    20.0,
+    8.0
+   ]
+  },
+  {
+   "id": "holed",
+   "op": "hole",
+   "base": "plate",
+   "diameter": 6.0,
+   "at": [
+    10.0,
+    10.0,
+    8.0
+   ]
+  },
+  {
+   "id": "holed2",
+   "op": "hole",
+   "base": "holed",
+   "diameter": 6.0,
+   "at": [
+    30.0,
+    10.0,
+    8.0
+   ]
+  },
+  {
+   "id": "body",
+   "op": "slot",
+   "base": "holed2",
+   "width": 4.0,
+   "from": [
+    5.0,
+    10.0,
+    8.0
+   ],
+   "to": [
+    35.0,
+    10.0,
+    8.0
+   ]
+  }
+ ],
+ "result": "body"
+}

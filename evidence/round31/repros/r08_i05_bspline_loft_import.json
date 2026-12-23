@@ -1,0 +1,29 @@
+{
+ "ops": [
+  {
+   "id": "body",
+   "op": "import",
+   "path": "evidence/round31/step/bspline_loft_5ell.step"
+  },
+  {
+   "id": "drill",
+   "op": "cylinder",
+   "radius": 4,
+   "height": 40,
+   "at": [
+    0,
+    0,
+    -4
+   ]
+  },
+  {
+   "id": "part",
+   "op": "cut",
+   "base": "body",
+   "tools": [
+    "drill"
+   ]
+  }
+ ],
+ "result": "part"
+}

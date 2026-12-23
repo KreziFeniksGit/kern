@@ -1,0 +1,32 @@
+{
+ "ops": [
+  {
+   "id": "body",
+   "op": "import",
+   "path": "evidence/round31/step/bspline_extrude_lobe.step"
+  },
+  {
+   "id": "cutter",
+   "op": "box",
+   "size": [
+    10,
+    30,
+    20
+   ],
+   "at": [
+    6,
+    -15,
+    -2
+   ]
+  },
+  {
+   "id": "part",
+   "op": "cut",
+   "base": "body",
+   "tools": [
+    "cutter"
+   ]
+  }
+ ],
+ "result": "part"
+}

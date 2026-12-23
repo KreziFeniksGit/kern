@@ -1,0 +1,48 @@
+{
+ "ops": [
+  {
+   "id": "block",
+   "line": 1,
+   "op": "box",
+   "size": [
+    80,
+    40,
+    10
+   ]
+  },
+  {
+   "id": "pocket",
+   "line": 2,
+   "op": "box",
+   "size": [
+    10,
+    10,
+    12
+   ],
+   "at": [
+    10,
+    15,
+    -1
+   ]
+  },
+  {
+   "id": "part",
+   "line": 3,
+   "op": "mirror",
+   "base": "block",
+   "tool": "pocket",
+   "at": [
+    40,
+    0,
+    0
+   ],
+   "normal": [
+    1,
+    0,
+    0
+   ],
+   "mode": "cut"
+  }
+ ],
+ "result": "part"
+}

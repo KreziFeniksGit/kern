@@ -1,0 +1,74 @@
+{
+ "ops": [
+  {
+   "id": "flange",
+   "op": "cylinder",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "radius": 8.0,
+   "height": 2.0,
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "line": 1
+  },
+  {
+   "id": "o2",
+   "op": "cylinder",
+   "at": [
+    0,
+    0,
+    1.99
+   ],
+   "radius": 3.25,
+   "height": 0.81,
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "line": 2
+  },
+  {
+   "id": "spacer_body",
+   "op": "fuse",
+   "base": "flange",
+   "tools": [
+    "o2"
+   ],
+   "line": 3
+  },
+  {
+   "id": "o4",
+   "op": "cylinder",
+   "at": [
+    0,
+    0,
+    -1
+   ],
+   "radius": 2.5,
+   "height": 4.8,
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "line": 4
+  },
+  {
+   "id": "spacer",
+   "op": "cut",
+   "base": "spacer_body",
+   "tools": [
+    "o4"
+   ],
+   "line": 5
+  }
+ ],
+ "result": "spacer"
+}

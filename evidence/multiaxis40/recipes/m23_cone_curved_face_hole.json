@@ -1,0 +1,61 @@
+{
+ "ops": [
+  {
+   "id": "cone",
+   "op": "cone",
+   "radius1": 20,
+   "radius2": 10,
+   "height": 30,
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "h1",
+   "op": "hole",
+   "base": "cone",
+   "diameter": 5.0,
+   "at": [
+    15,
+    0,
+    15
+   ],
+   "face": [
+    15,
+    0,
+    15
+   ],
+   "depth": 12
+  },
+  {
+   "id": "pocket",
+   "op": "box",
+   "size": [
+    24,
+    16,
+    14
+   ],
+   "at": [
+    -12,
+    -8,
+    8
+   ]
+  },
+  {
+   "id": "body",
+   "op": "cut",
+   "base": "h1",
+   "tools": [
+    "pocket"
+   ]
+  }
+ ],
+ "result": "body"
+}

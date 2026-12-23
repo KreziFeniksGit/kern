@@ -1,0 +1,64 @@
+{
+ "ops": [
+  {
+   "id": "plate",
+   "op": "box",
+   "size": [
+    60,
+    40,
+    6
+   ],
+   "line": 1
+  },
+  {
+   "id": "boss",
+   "op": "cylinder",
+   "radius": 6,
+   "height": 18,
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "line": 2
+  },
+  {
+   "id": "placed",
+   "op": "translate",
+   "base": "boss",
+   "offset": [
+    30,
+    20,
+    6
+   ],
+   "line": 3
+  },
+  {
+   "id": "tilted",
+   "op": "rotate",
+   "base": "placed",
+   "angle_deg": 30,
+   "at": [
+    30,
+    20,
+    6
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "line": 4
+  },
+  {
+   "id": "part",
+   "op": "fuse",
+   "base": "plate",
+   "tools": [
+    "tilted"
+   ],
+   "line": 5
+  }
+ ],
+ "result": "part"
+}

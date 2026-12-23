@@ -1,0 +1,1 @@
+{"ops":[{"id":"b","op":"box","size":[10.0,5.0,1.5],"line":1},{"id":"h","op":"box","size":[1.5,2.0,1.5],"at":[9.0,1.5,1.0],"line":2},{"id":"u","op":"mirror","base":"b","at":[5.0,0.0,0.0],"normal":[0.25,0.0,0.0],"tool":"h","mode":"fuse","line":3}],"result":"u"}

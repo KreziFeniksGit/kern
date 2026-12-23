@@ -1,0 +1,772 @@
+{
+ "meta": {
+  "builder": "FreeCAD Part API (tools/fc_props.py -> tools/fc2.py)",
+  "heat_limit_c": 85.0,
+  "heat_wait_s": 120,
+  "recipes": 20,
+  "recipes_dir": "evidence/tiny_features/recipes",
+  "updated": "2026-12-20T01:03:16"
+ },
+ "results": {
+  "t01_micro_orifice_plate": {
+   "expect_two_solids": false,
+   "family": "tiny_hole",
+   "fc": {
+    "area": 271.5016793542494,
+    "bbox": [
+     -6.661338147750939e-16,
+     -4.440892098500626e-16,
+     0.0,
+     12.0,
+     8.0,
+     2.0
+    ],
+    "build_s": 0.11220789997605607,
+    "center": [
+     6.000000000000002,
+     4.000000000000001,
+     0.9989986674058058
+    ],
+    "faces": 16,
+    "inertia": [
+     1085.4180396013007,
+     2363.3141599686214,
+     3321.119756111664,
+     2.7284841053187847e-12,
+     2.2737367544323206e-13,
+     6.821210263296962e-13
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 191.77777138843138
+   },
+   "heat_before": 71.0,
+   "recipe": "evidence/tiny_features/recipes/t01_micro_orifice_plate.json",
+   "sha256": "266f385ec60a5877119fb27cb29e692c043160769adc56965b2fb71029a8247a",
+   "wall_s": 1.138
+  },
+  "t02_fuel_injector_nozzle": {
+   "expect_two_solids": false,
+   "family": "tiny_feature",
+   "fc": {
+    "area": 364.40049010314345,
+    "bbox": [
+     -4.0,
+     -4.0,
+     0.0,
+     4.0,
+     4.0,
+     13.0
+    ],
+    "build_s": 0.02553119999356568,
+    "center": [
+     3.3158641267830557e-16,
+     -1.4720273883950165e-16,
+     5.104568373753611
+    ],
+    "faces": 7,
+    "inertia": [
+     6519.329112715855,
+     6519.329112715819,
+     4025.4967319679654,
+     1.5036179294618452e-13,
+     7.236216904521669e-14,
+     -2.7245082983021964e-13
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 511.6074473392406
+   },
+   "heat_before": 81.0,
+   "recipe": "evidence/tiny_features/recipes/t02_fuel_injector_nozzle.json",
+   "sha256": "a242d6669ba41a1945377a338de458176d7d5391c84a6ddcbc19f1120e5ff916",
+   "wall_s": 1.006
+  },
+  "t03_watch_gear_blank": {
+   "expect_two_solids": false,
+   "family": "tiny_feature",
+   "fc": {
+    "area": 83.25298642772229,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     6.000000000000001,
+     6.000000000000001,
+     0.5000000000000001
+    ],
+    "build_s": 0.07637410002644174,
+    "center": [
+     3.0000000000000004,
+     3.0,
+     0.24855097261176592
+    ],
+    "faces": 15,
+    "inertia": [
+     53.65400144484039,
+     53.654001444840276,
+     106.57539548053131,
+     -2.842170943040401e-14,
+     -3.552713678800501e-15,
+     -3.552713678800501e-15
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 17.73603467310481
+   },
+   "heat_before": 71.0,
+   "recipe": "evidence/tiny_features/recipes/t03_watch_gear_blank.json",
+   "sha256": "a65f9a21cca61947a793a367baf05d70c6cbb4c1b8db1906ae97f7dbd05dba40",
+   "wall_s": 1.12
+  },
+  "t04_inkjet_nozzle_block": {
+   "expect_two_solids": false,
+   "family": "tiny_feature",
+   "fc": {
+    "area": 237.73108324449436,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     10.0,
+     6.0,
+     3.0
+    ],
+    "build_s": 0.12632020001183264,
+    "center": [
+     5.0,
+     2.9999999999999982,
+     1.461436945224152
+    ],
+    "faces": 18,
+    "inertia": [
+     649.6060155626108,
+     1626.8087318045582,
+     2020.479973745174,
+     -9.094947017729282e-13,
+     0.0,
+     -5.684341886080801e-13
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 170.96216829765004
+   },
+   "heat_before": 62.0,
+   "recipe": "evidence/tiny_features/recipes/t04_inkjet_nozzle_block.json",
+   "sha256": "708f139f4a5fe458b964a0fc6b9d1e593238de40c80777bc3664ea127b5d4337",
+   "wall_s": 0.947
+  },
+  "t05_microfluidic_chip": {
+   "expect_two_solids": false,
+   "family": "tiny_feature",
+   "fc": {
+    "area": 327.3624112596688,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     15.0,
+     8.0,
+     1.5
+    ],
+    "build_s": 0.21438479999778792,
+    "center": [
+     7.499950466336628,
+     3.9999999999999996,
+     0.745403221084041
+    ],
+    "faces": 29,
+    "inertia": [
+     991.6102263358539,
+     3396.245412702685,
+     4321.279595004533,
+     -5.4569682106375694e-12,
+     4.0615894704387756e-05,
+     4.547473508864641e-13
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 178.37827323499033
+   },
+   "heat_before": 62.0,
+   "recipe": "evidence/tiny_features/recipes/t05_microfluidic_chip.json",
+   "sha256": "7d9f03776583ad38eadf28e7976fa54867665f8df24eeaa6200304b53baf1040",
+   "wall_s": 1.227
+  },
+  "t06_alignment_pin_plate": {
+   "expect_two_solids": false,
+   "family": "tiny_feature",
+   "fc": {
+    "area": 820.3185446373615,
+    "bbox": [
+     -8.881784197001252e-16,
+     -2.3592239273284576e-16,
+     0.0,
+     20.000000000000004,
+     15.0,
+     3.0000000000000013
+    ],
+    "build_s": 0.06888310000067577,
+    "center": [
+     9.999999999999998,
+     7.500000000000001,
+     1.499425561730928
+    ],
+    "faces": 15,
+    "inertia": [
+     17524.922998311617,
+     30641.463972946716,
+     46832.06043261403,
+     1.4551915228366852e-11,
+     -5.4569682106375694e-12,
+     0.0
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 890.2029934276617
+   },
+   "heat_before": 71.0,
+   "recipe": "evidence/tiny_features/recipes/t06_alignment_pin_plate.json",
+   "sha256": "f61fbca05afac9c96da9ba9df431bd4baa1ee19c5132f5ecbb711c48ddd8a091",
+   "wall_s": 0.979
+  },
+  "t07_nozzle_cone_micro_bore": {
+   "expect_two_solids": false,
+   "family": "tiny_feature",
+   "fc": {
+    "area": 98.96635837193516,
+    "bbox": [
+     -3.0,
+     -3.0,
+     0.0,
+     3.0,
+     3.0,
+     5.5
+    ],
+    "build_s": 0.029230199987068772,
+    "center": [
+     1.1412243481746632e-17,
+     -1.1942054463688232e-16,
+     1.051626604320721
+    ],
+    "faces": 7,
+    "inertia": [
+     136.3975380628287,
+     136.39753806282695,
+     193.32152439101705,
+     6.927511332745932e-15,
+     -5.396840047395413e-15,
+     -1.3203390955438958e-15
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 49.85779536078646
+   },
+   "heat_before": 83.0,
+   "recipe": "evidence/tiny_features/recipes/t07_nozzle_cone_micro_bore.json",
+   "sha256": "c5090f302c0d60c2a75ffc2a7eaaf9f3d9cb649ffc77f17fe304f6dc99a7b970",
+   "wall_s": 0.971
+  },
+  "t08_tiny_vent_block": {
+   "expect_two_solids": false,
+   "family": "tiny_feature",
+   "fc": {
+    "area": 188.70430211868484,
+    "bbox": [
+     -2.3592239273284576e-16,
+     -6.661338147750939e-16,
+     0.0,
+     8.0,
+     5.0,
+     4.0
+    ],
+    "build_s": 0.10862959999940358,
+    "center": [
+     3.999999999999999,
+     2.4999999999999996,
+     1.9984161795726245
+    ],
+    "faces": 17,
+    "inertia": [
+     545.4756615948377,
+     1064.3817719973185,
+     1184.3126746901758,
+     -6.821210263296962e-13,
+     -6.821210263296962e-13,
+     -3.410605131648481e-13
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 159.7613775904577
+   },
+   "heat_before": 71.0,
+   "recipe": "evidence/tiny_features/recipes/t08_tiny_vent_block.json",
+   "sha256": "67ae78229c8f90df9c9b557f2209f85023ef7d72c2dfed19f6b8fc34e515368e",
+   "wall_s": 1.147
+  },
+  "t09_chamfered_micro_shim": {
+   "expect_two_solids": false,
+   "family": "tiny_feature",
+   "fc": {
+    "area": 84.7666920034001,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     10.0,
+     3.0000000000000004,
+     1.0
+    ],
+    "build_s": 0.035489500005496666,
+    "center": [
+     4.999999999999999,
+     1.4999999999999993,
+     0.4979900051365397
+    ],
+    "faces": 12,
+    "inertia": [
+     24.736655470481352,
+     250.89557921979508,
+     270.6892945221291,
+     -1.1368683772161603e-13,
+     -1.4210854715202004e-14,
+     -1.0658141036401503e-14
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 29.86740634251634
+   },
+   "heat_before": 71.0,
+   "recipe": "evidence/tiny_features/recipes/t09_chamfered_micro_shim.json",
+   "sha256": "81ccb17ebdc144048a6c667676590eb22bd9af156468c01c83a817d8820c2750",
+   "wall_s": 0.963
+  },
+  "t10_mini_flange_tiny_bolts": {
+   "expect_two_solids": false,
+   "family": "tiny_feature",
+   "fc": {
+    "area": 304.7593503998556,
+    "bbox": [
+     -6.0,
+     -6.0,
+     0.0,
+     6.0,
+     6.0,
+     4.0
+    ],
+    "build_s": 0.05942599999252707,
+    "center": [
+     -1.7160182048614733e-16,
+     -8.517371738195989e-17,
+     0.9967190154430053
+    ],
+    "faces": 11,
+    "inertia": [
+     1201.7894701313128,
+     1201.7894701312896,
+     2104.34086182292,
+     4.550696264652272e-14,
+     -4.356383207812756e-15,
+     -1.3755527590068339e-14
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 150.09849020443752
+   },
+   "heat_before": 83.0,
+   "recipe": "evidence/tiny_features/recipes/t10_mini_flange_tiny_bolts.json",
+   "sha256": "a5c38a0d2911771fa121b743af633c13233a09f3621fa879894a38da3d1c37c9",
+   "wall_s": 0.998
+  },
+  "t11_micro_manifold": {
+   "expect_two_solids": false,
+   "family": "tiny_feature",
+   "fc": {
+    "area": 499.42990549283275,
+    "bbox": [
+     -1.1102230246251565e-15,
+     -8.881784197001252e-16,
+     0.0,
+     12.0,
+     10.0,
+     5.0
+    ],
+    "build_s": 0.11703579997993074,
+    "center": [
+     6.000049611137082,
+     5.0108956734248435,
+     2.499091464004849
+    ],
+    "faces": 18,
+    "inertia": [
+     6207.723037050546,
+     8402.363488153747,
+     12113.186925795082,
+     0.04449955038217013,
+     -2.6758574676932767e-05,
+     -0.005876762973457517
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 593.665709971788
+   },
+   "heat_before": 71.0,
+   "recipe": "evidence/tiny_features/recipes/t11_micro_manifold.json",
+   "sha256": "0e47dd73694b42cf74dbf56405fcccd6e1322df0bff7c12b2227737539f1365a",
+   "wall_s": 1.315
+  },
+  "t12_tiny_spout": {
+   "expect_two_solids": false,
+   "family": "tiny_feature",
+   "fc": {
+    "area": 90.36763588205048,
+    "bbox": [
+     -2.944529980377477,
+     -2.944529980377477,
+     0.0,
+     2.944529980377477,
+     2.944529980377477,
+     6.0
+    ],
+    "build_s": 0.034733899985440075,
+    "center": [
+     -2.7045440101874235e-16,
+     -6.966367694594294e-17,
+     1.5523477522044218
+    ],
+    "faces": 7,
+    "inertia": [
+     153.5112075682532,
+     153.51120756824992,
+     116.95919107250913,
+     -6.26434983818687e-15,
+     1.244881106763936e-14,
+     -1.0538484771165603e-14
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 48.49064917777335
+   },
+   "heat_before": 83.0,
+   "recipe": "evidence/tiny_features/recipes/t12_tiny_spout.json",
+   "sha256": "ecccb363c269d40dabb945b7d2330f7d23a0d029098f3c541615351c5a11fe14",
+   "wall_s": 1.132
+  },
+  "t13_micro_hinge_leaf": {
+   "expect_two_solids": false,
+   "family": "tiny_feature",
+   "fc": {
+    "area": 82.5079642991601,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     8.0,
+     4.0,
+     0.8
+    ],
+    "build_s": 0.06961179999052547,
+    "center": [
+     4.0000000000000036,
+     2.000000000000001,
+     0.39829223633143024
+    ],
+    "faces": 16,
+    "inertia": [
+     35.11699809283843,
+     136.80767567666402,
+     169.22718498792415,
+     1.7053025658242404e-13,
+     2.1316282072803006e-14,
+     3.552713678800501e-15
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 25.47190855537256
+   },
+   "heat_before": 71.0,
+   "recipe": "evidence/tiny_features/recipes/t13_micro_hinge_leaf.json",
+   "sha256": "7d1791f010098c6bff298c0d09a5b0154f8c492ef0f9c2e72d0980791d86889a",
+   "wall_s": 1.078
+  },
+  "t14_spray_plate": {
+   "expect_two_solids": false,
+   "family": "tiny_feature",
+   "fc": {
+    "area": 172.85480357882955,
+    "bbox": [
+     -5.0,
+     -5.0,
+     0.0,
+     5.0,
+     5.0,
+     0.6000000000000227
+    ],
+    "build_s": 0.0761171999911312,
+    "center": [
+     -1.4944630638669975e-16,
+     2.070945808812189e-17,
+     0.3
+    ],
+    "faces": 12,
+    "inertia": [
+     292.0343818230474,
+     292.03438182303296,
+     581.2865362053384,
+     2.890786568454651e-14,
+     3.756543687227775e-16,
+     4.77048955893622e-16
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 46.80357825287466
+   },
+   "heat_before": 83.0,
+   "recipe": "evidence/tiny_features/recipes/t14_spray_plate.json",
+   "sha256": "2b755902aaef6645aa66d7905861edab85e9f26e164cd7d971bb167fa48387ed",
+   "wall_s": 0.982
+  },
+  "t15_micro_filter_screen": {
+   "expect_two_solids": false,
+   "family": "tiny_feature",
+   "fc": {
+    "area": 214.1704294672908,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     10.0,
+     10.0,
+     0.4
+    ],
+    "build_s": 0.09388250001939014,
+    "center": [
+     5.0,
+     5.000000000000001,
+     0.19916822184784513
+    ],
+    "faces": 19,
+    "inertia": [
+     330.55117628173866,
+     330.5511762817398,
+     660.0471801227525,
+     0.0,
+     2.1316282072803006e-14,
+     4.973799150320701e-14
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 39.79426474986264
+   },
+   "heat_before": 71.0,
+   "recipe": "evidence/tiny_features/recipes/t15_micro_filter_screen.json",
+   "sha256": "b7378d2ed660c60d3df7dc139968547cb6d04aa76a4b5170f104048342ce53af",
+   "wall_s": 1.004
+  },
+  "t16_tiny_boss_on_plate": {
+   "expect_two_solids": false,
+   "family": "tiny_feature",
+   "fc": {
+    "area": 232.83030403154788,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     10.0,
+     8.0,
+     3.5
+    ],
+    "build_s": 0.028620799974305555,
+    "center": [
+     5.0,
+     4.0,
+     0.933526473063634
+    ],
+    "faces": 10,
+    "inertia": [
+     713.5398769034373,
+     1073.5398769034373,
+     1655.8051180147804,
+     0.0,
+     0.0,
+     1.1368683772161603e-13
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 134.0842180149717
+   },
+   "heat_before": 83.0,
+   "recipe": "evidence/tiny_features/recipes/t16_tiny_boss_on_plate.json",
+   "sha256": "f64814f74bf62e56eb0610f38ea8b8d44816818c17365b8d3167d47c514b44d4",
+   "wall_s": 1.148
+  },
+  "t17_micro_valve_body": {
+   "expect_two_solids": false,
+   "family": "tiny_feature",
+   "fc": {
+    "area": 341.7287710331585,
+    "bbox": [
+     -2.220446049250313e-16,
+     -1e-07,
+     -1e-07,
+     9.0,
+     7.0000001,
+     6.0000001
+    ],
+    "build_s": 0.12980339999194257,
+    "center": [
+     4.499999999043311,
+     3.5000000000000253,
+     2.9987275136744187
+    ],
+    "faces": 15,
+    "inertia": [
+     2641.599397570998,
+     3680.6302213863473,
+     4058.589015598778,
+     -1.8189894035458565e-12,
+     -1.5544173948001117e-08,
+     1.3642420526593924e-12
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 369.9056680660521
+   },
+   "heat_before": 71.0,
+   "recipe": "evidence/tiny_features/recipes/t17_micro_valve_body.json",
+   "sha256": "1d407bd6ea6b98917a05ae2cbb6a1f0dda6968f3adb74768200688a6e7d20157",
+   "wall_s": 1.364
+  },
+  "t18_tiny_nozzle_ring": {
+   "expect_two_solids": false,
+   "family": "tiny_feature",
+   "fc": {
+    "area": 187.5282037727308,
+    "bbox": [
+     -4.0000001,
+     -4.0000001,
+     -1e-07,
+     4.0000001,
+     4.0000001,
+     3.0
+    ],
+    "build_s": 0.11891759998979978,
+    "center": [
+     -7.844828360795895e-08,
+     2.1880836711949163e-09,
+     1.497551152932358
+    ],
+    "faces": 10,
+    "inertia": [
+     648.7177504865527,
+     648.7177446271036,
+     1128.6020096231919,
+     2.6588939613989644e-08,
+     -2.744214606712412e-07,
+     -1.2081994963410053e-08
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 112.89317153716378
+   },
+   "heat_before": 83.0,
+   "recipe": "evidence/tiny_features/recipes/t18_tiny_nozzle_ring.json",
+   "sha256": "e12984e1d1f619cf9bd4e5f0ea75c1abe9d14e0199526b09abd58e0ec9f9a5ca",
+   "wall_s": 1.159
+  },
+  "t19_chamfered_micro_cube": {
+   "expect_two_solids": false,
+   "family": "tiny_feature",
+   "fc": {
+    "area": 23.825034581945552,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     2.0000000000000004,
+     2.0000000000000004,
+     2.000000000000001
+    ],
+    "build_s": 0.019165100005920976,
+    "center": [
+     1.0,
+     1.0,
+     0.9953041650685831
+    ],
+    "faces": 11,
+    "inertia": [
+     5.27158558843675,
+     5.2715855884367535,
+     5.28507077281537,
+     1.7763568394002505e-15,
+     0.0,
+     8.881784197001252e-16
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 7.957406342516347
+   },
+   "heat_before": 71.0,
+   "recipe": "evidence/tiny_features/recipes/t19_chamfered_micro_cube.json",
+   "sha256": "9905eed20b2a07750b5eff69474d6d18f7ea4f2b87a9092b4b9eaf491a6b48b5",
+   "wall_s": 0.755
+  },
+  "t20_tiny_syringe_tip": {
+   "expect_two_solids": false,
+   "family": "tiny_feature",
+   "fc": {
+    "area": 136.82925262551137,
+    "bbox": [
+     -2.0000001,
+     -2.0000001,
+     -1e-07,
+     2.0000001000001784,
+     2.0000001,
+     11.0
+    ],
+    "build_s": 0.0589007000089623,
+    "center": [
+     -2.7836792575154647e-08,
+     1.1358053739450661e-14,
+     4.457291066735223
+    ],
+    "faces": 8,
+    "inertia": [
+     862.7828650592437,
+     862.7828554309781,
+     213.51073552680643,
+     -1.6871760800779003e-12,
+     1.0694900276695945e-05,
+     -4.388584767801011e-12
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 111.34985826445039
+   },
+   "heat_before": 83.0,
+   "recipe": "evidence/tiny_features/recipes/t20_tiny_syringe_tip.json",
+   "sha256": "7eb5e8c20ccee422d4a0289f9a6770b2db1406c33848cb9c3aa1e637277edd29",
+   "wall_s": 1.087
+  }
+ }
+}

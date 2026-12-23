@@ -1,0 +1,362 @@
+{
+ "box_minus_sphere_cavity": {
+  "family": "sphere",
+  "description": "20 cube minus an r6 sphere fully inside (enclosed spherical cavity, 1 solid)",
+  "recipe": "evidence/round7/recipes/box_minus_sphere_cavity.json",
+  "expect_two_solids": false
+ },
+ "box_minus_sphere_corner": {
+  "family": "sphere",
+  "description": "20 cube minus an r6 sphere centred on a corner (octant notch)",
+  "recipe": "evidence/round7/recipes/box_minus_sphere_corner.json",
+  "expect_two_solids": false
+ },
+ "box_minus_sphere_side": {
+  "family": "sphere",
+  "description": "20 cube minus an r5 sphere centred on a side face centre (hemispherical notch)",
+  "recipe": "evidence/round7/recipes/box_minus_sphere_side.json",
+  "expect_two_solids": false
+ },
+ "box_minus_sphere_top": {
+  "family": "sphere",
+  "description": "20x20x12 box minus an r6 sphere centred on the top face centre (spherical dimple)",
+  "recipe": "evidence/round7/recipes/box_minus_sphere_top.json",
+  "expect_two_solids": false
+ },
+ "cbore_edge_breakout_x": {
+  "family": "edge_fasteners",
+  "description": "20x20x8 plate, counterbored hole dia4/cb10x3 at x=4: counterbore crosses x=0 side",
+  "recipe": "evidence/round7/recipes/cbore_edge_breakout_x.json",
+  "expect_two_solids": false
+ },
+ "cbore_side_edge_breakout": {
+  "family": "edge_fasteners",
+  "description": "30x20x12 plate, side-face counterbored hole dia4/cb10x3 at y=3: cb crosses y=0 edge",
+  "recipe": "evidence/round7/recipes/cbore_side_edge_breakout.json",
+  "expect_two_solids": false
+ },
+ "chamfer_cylthru_outer_vert": {
+  "family": "cylbox_blend",
+  "description": "20x20x10 box with r3 Z through hole, one outer vertical edge chamfered 1.5",
+  "recipe": "evidence/round7/recipes/chamfer_cylthru_outer_vert.json",
+  "expect_two_solids": false
+ },
+ "chamfer_cylthru_rim_bottom": {
+  "family": "cylbox_blend",
+  "description": "20x20x10 box with r3 Z through hole, bottom hole rim chamfered 0.8",
+  "recipe": "evidence/round7/recipes/chamfer_cylthru_rim_bottom.json",
+  "expect_two_solids": false
+ },
+ "chamfer_cylthru_rim_top": {
+  "family": "cylbox_blend",
+  "description": "20x20x10 box with r3 Z through hole, top hole rim chamfered 0.8",
+  "recipe": "evidence/round7/recipes/chamfer_cylthru_rim_top.json",
+  "expect_two_solids": false
+ },
+ "chamfer_sidehole_outer_edge": {
+  "family": "cylbox_blend",
+  "description": "20x20x12 box with r3 X through hole, top-front outer edge chamfered 1.0",
+  "recipe": "evidence/round7/recipes/chamfer_sidehole_outer_edge.json",
+  "expect_two_solids": false
+ },
+ "common_cyl_equal_cross": {
+  "family": "cyl_intersect",
+  "description": "common of two equal r4 perpendicular cylinders crossing at the origin (Steinmetz solid)",
+  "recipe": "evidence/round7/recipes/common_cyl_equal_cross.json",
+  "expect_two_solids": false
+ },
+ "common_cyl_oblique45": {
+  "family": "cyl_intersect",
+  "description": "common of two r4 cylinders crossing at 45 degrees at the origin",
+  "recipe": "evidence/round7/recipes/common_cyl_oblique45.json",
+  "expect_two_solids": false
+ },
+ "common_cyl_offset_cross": {
+  "family": "cyl_intersect",
+  "description": "common of r5 X and r4 Y cylinders whose axes are offset 2 mm in z",
+  "recipe": "evidence/round7/recipes/common_cyl_offset_cross.json",
+  "expect_two_solids": false
+ },
+ "common_cyl_unequal_cross": {
+  "family": "cyl_intersect",
+  "description": "common of an r6 X cylinder and an r3 Y cylinder crossing at the origin",
+  "recipe": "evidence/round7/recipes/common_cyl_unequal_cross.json",
+  "expect_two_solids": false
+ },
+ "csink_corner_breakout": {
+  "family": "edge_fasteners",
+  "description": "20x20x6 plate, countersunk hole dia3 x 8 x 90 at (3,3): rim crosses both x=0 and y=0",
+  "recipe": "evidence/round7/recipes/csink_corner_breakout.json",
+  "expect_two_solids": false
+ },
+ "csink_edge_breakout_x": {
+  "family": "edge_fasteners",
+  "description": "20x20x5 plate, countersunk hole dia3.2 x 8 x 90 at x=2.5: cone breaks out of x=0 side",
+  "recipe": "evidence/round7/recipes/csink_edge_breakout_x.json",
+  "expect_two_solids": false
+ },
+ "csink_edge_breakout_x2": {
+  "family": "edge_fasteners",
+  "description": "30x20x8 plate, countersunk hole dia4 x 10 x 90 at x=4.5: 5 mm rim crosses x=0 side",
+  "recipe": "evidence/round7/recipes/csink_edge_breakout_x2.json",
+  "expect_two_solids": false
+ },
+ "csink_side_edge_breakout": {
+  "family": "edge_fasteners",
+  "description": "30x20x12 plate, side-face countersunk hole dia4 x 10 x 90 at y=3: cone crosses y=0 edge",
+  "recipe": "evidence/round7/recipes/csink_side_edge_breakout.json",
+  "expect_two_solids": false
+ },
+ "cut_box_split_two": {
+  "family": "two_solids",
+  "description": "30x20x10 box cut by a 2 mm full-height slab: two separate 14x20x10 and 14x20x10 solids",
+  "recipe": "evidence/round7/recipes/cut_box_split_two.json",
+  "expect_two_solids": true
+ },
+ "cut_cyl_cross_notch": {
+  "family": "cyl_intersect",
+  "description": "vertical r5 cylinder with an r3 X cross hole through its middle",
+  "recipe": "evidence/round7/recipes/cut_cyl_cross_notch.json",
+  "expect_two_solids": false
+ },
+ "cut_cyl_from_side_blind": {
+  "family": "cyl_intersect",
+  "description": "vertical r6 cylinder cut by an r3 X blind hole reaching past its axis",
+  "recipe": "evidence/round7/recipes/cut_cyl_from_side_blind.json",
+  "expect_two_solids": false
+ },
+ "cut_cyl_split_two": {
+  "family": "two_solids",
+  "description": "r5 x 30 X cylinder cut by a 2 mm slab across its middle: two separate cylinder pieces",
+  "recipe": "evidence/round7/recipes/cut_cyl_split_two.json",
+  "expect_two_solids": true
+ },
+ "fillet_cylthru_outer_vert": {
+  "family": "cylbox_blend",
+  "description": "20x20x10 box with r3 Z through hole, one outer vertical edge filleted r2",
+  "recipe": "evidence/round7/recipes/fillet_cylthru_outer_vert.json",
+  "expect_two_solids": false
+ },
+ "fillet_cylthru_rim_both": {
+  "family": "cylbox_blend",
+  "description": "20x20x10 box with r3 Z through hole, both hole rims filleted r1",
+  "recipe": "evidence/round7/recipes/fillet_cylthru_rim_both.json",
+  "expect_two_solids": false
+ },
+ "fillet_cylthru_rim_top": {
+  "family": "cylbox_blend",
+  "description": "20x20x10 box with r3 Z through hole, top hole rim filleted r1",
+  "recipe": "evidence/round7/recipes/fillet_cylthru_rim_top.json",
+  "expect_two_solids": false
+ },
+ "fillet_sidehole_outer_edge": {
+  "family": "cylbox_blend",
+  "description": "20x20x12 box with r3 X through hole, top-front outer edge filleted r1.5",
+  "recipe": "evidence/round7/recipes/fillet_sidehole_outer_edge.json",
+  "expect_two_solids": false
+ },
+ "fuse_L_box_box": {
+  "family": "fuse_tl",
+  "description": "L junction: 8x12x24 post fused with 24x12x8 foot at the top overlapping 8 mm",
+  "recipe": "evidence/round7/recipes/fuse_L_box_box.json",
+  "expect_two_solids": false
+ },
+ "fuse_L_cyl_box": {
+  "family": "fuse_tl",
+  "description": "L junction: vertical r4 cylinder fused with a box foot extending in +X",
+  "recipe": "evidence/round7/recipes/fuse_L_cyl_box.json",
+  "expect_two_solids": false
+ },
+ "fuse_L_cyl_cyl": {
+  "family": "fuse_tl",
+  "description": "L junction: r4 X cylinder x0..24 fused with r4 Z riser at x=20..24",
+  "recipe": "evidence/round7/recipes/fuse_L_cyl_cyl.json",
+  "expect_two_solids": false
+ },
+ "fuse_T_box_box": {
+  "family": "fuse_tl",
+  "description": "T junction: 30x12x8 base box fused with an 8x12x18 stem overlapping 2 mm",
+  "recipe": "evidence/round7/recipes/fuse_T_box_box.json",
+  "expect_two_solids": false
+ },
+ "fuse_T_cyl_box": {
+  "family": "fuse_tl",
+  "description": "T junction: r5 X cylinder crossbar fused with a box stem underneath",
+  "recipe": "evidence/round7/recipes/fuse_T_cyl_box.json",
+  "expect_two_solids": false
+ },
+ "fuse_T_cyl_cyl": {
+  "family": "fuse_tl",
+  "description": "T junction: r4 X cylinder x0..24 fused with r4 Z stem from the middle going up",
+  "recipe": "evidence/round7/recipes/fuse_T_cyl_cyl.json",
+  "expect_two_solids": false
+ },
+ "fuse_T_three_cyl": {
+  "family": "fuse_tl",
+  "description": "T node: three r4 cylinders along X, Y and Z meeting at (15,10,10), fused",
+  "recipe": "evidence/round7/recipes/fuse_T_three_cyl.json",
+  "expect_two_solids": false
+ },
+ "fuse_cross_cyl_box_protrude": {
+  "family": "fuse_tl",
+  "description": "20x20x10 box fused with an r3 X cylinder protruding 5 mm at both sides",
+  "recipe": "evidence/round7/recipes/fuse_cross_cyl_box_protrude.json",
+  "expect_two_solids": false
+ },
+ "hole_side_meets_blind_floor_rim": {
+  "family": "hole_on_hole",
+  "description": "blind dia8 x 5 top hole, side dia4 X hole at z=6 crosses the blind floor rim at z=5",
+  "recipe": "evidence/round7/recipes/hole_side_meets_blind_floor_rim.json",
+  "expect_two_solids": false
+ },
+ "hole_side_tangent_top": {
+  "family": "hole_tangent",
+  "description": "20x20x10 plate, side dia6 Y through hole at z=7: wall tangent to top z=10 face",
+  "recipe": "evidence/round7/recipes/hole_side_tangent_top.json",
+  "expect_two_solids": false
+ },
+ "hole_tangent_side_x": {
+  "family": "hole_tangent",
+  "description": "20x20x10 plate, vertical dia6 through hole at x=3: wall tangent to x=0 face",
+  "recipe": "evidence/round7/recipes/hole_tangent_side_x.json",
+  "expect_two_solids": false
+ },
+ "hole_tangent_side_y": {
+  "family": "hole_tangent",
+  "description": "20x20x10 plate, vertical dia6 through hole at y=3: wall tangent to y=0 face",
+  "recipe": "evidence/round7/recipes/hole_tangent_side_y.json",
+  "expect_two_solids": false
+ },
+ "hole_tangent_two_sides": {
+  "family": "hole_tangent",
+  "description": "20x20x10 plate, vertical dia6 through hole at (3,3): wall tangent to x=0 and y=0 together (FreeCAD gives 2 solids: the corner sliver separates)",
+  "recipe": "evidence/round7/recipes/hole_tangent_two_sides.json",
+  "expect_two_solids": true
+ },
+ "holes_rims_cross": {
+  "family": "hole_on_hole",
+  "description": "dia8 and dia6 vertical through holes 5 apart: rims cross at two points on both faces",
+  "recipe": "evidence/round7/recipes/holes_rims_cross.json",
+  "expect_two_solids": false
+ },
+ "holes_rims_tangent": {
+  "family": "hole_on_hole",
+  "description": "dia8 and dia6 vertical through holes 7 apart: rims touch at one point on both faces",
+  "recipe": "evidence/round7/recipes/holes_rims_tangent.json",
+  "expect_two_solids": false
+ },
+ "slot_blind_cross_hole": {
+  "family": "slot_hole",
+  "description": "40x30x10 plate, dia6 through hole first, then a 6-wide x 4-deep blind slot across it",
+  "recipe": "evidence/round7/recipes/slot_blind_cross_hole.json",
+  "expect_two_solids": false
+ },
+ "slot_diagonal_cross_hole": {
+  "family": "slot_hole",
+  "description": "40x40x8 plate, dia6 through hole first, then a 5-wide diagonal through slot across it",
+  "recipe": "evidence/round7/recipes/slot_diagonal_cross_hole.json",
+  "expect_two_solids": false
+ },
+ "slot_thru_cross_hole": {
+  "family": "slot_hole",
+  "description": "40x20x8 plate, dia6 through hole first, then a 4-wide through slot across its middle",
+  "recipe": "evidence/round7/recipes/slot_thru_cross_hole.json",
+  "expect_two_solids": false
+ },
+ "slot_thru_ends_holes": {
+  "family": "slot_hole",
+  "description": "40x20x8 plate with dia6 holes at x=10 and x=30, 4-wide through slot from x=5 to x=35 across both",
+  "recipe": "evidence/round7/recipes/slot_thru_ends_holes.json",
+  "expect_two_solids": false
+ },
+ "slot_top_cross_side_hole": {
+  "family": "slot_hole",
+  "description": "30x20x12 plate, blind top slot 6 wide x 6 deep crossed by a side dia6 Y hole at z=6",
+  "recipe": "evidence/round7/recipes/slot_top_cross_side_hole.json",
+  "expect_two_solids": false
+ },
+ "sphere_common_cyl_through": {
+  "family": "sphere",
+  "description": "common of an r8 sphere and an r4 Z cylinder through its centre (spherically capped peg)",
+  "recipe": "evidence/round7/recipes/sphere_common_cyl_through.json",
+  "expect_two_solids": false
+ },
+ "sphere_minus_cyl_through": {
+  "family": "sphere",
+  "description": "r8 sphere minus an r3 Z cylinder through it (bead with a through hole)",
+  "recipe": "evidence/round7/recipes/sphere_minus_cyl_through.json",
+  "expect_two_solids": false
+ },
+ "xholes_2axis_30deg_thru": {
+  "family": "crossing_holes",
+  "description": "24x24x16 box, X through hole and a 30-degree XY through hole crossing at (12,12,8)",
+  "recipe": "evidence/round7/recipes/xholes_2axis_30deg_thru.json",
+  "expect_two_solids": false
+ },
+ "xholes_2axis_45deg_thru": {
+  "family": "crossing_holes",
+  "description": "24x24x16 box, X through hole and a 45-degree XZ through hole crossing at (12,12,8)",
+  "recipe": "evidence/round7/recipes/xholes_2axis_45deg_thru.json",
+  "expect_two_solids": false
+ },
+ "xholes_2axis_60deg_thru": {
+  "family": "crossing_holes",
+  "description": "24x24x18 box, Y through hole and a 60-degree YZ through hole crossing at (12,12,9)",
+  "recipe": "evidence/round7/recipes/xholes_2axis_60deg_thru.json",
+  "expect_two_solids": false
+ },
+ "xholes_2axis_center_xy_thru": {
+  "family": "crossing_holes",
+  "description": "20 cube, two r3 through holes along X and Y crossing at the centre",
+  "recipe": "evidence/round7/recipes/xholes_2axis_center_xy_thru.json",
+  "expect_two_solids": false
+ },
+ "xholes_2axis_center_xz_thru": {
+  "family": "crossing_holes",
+  "description": "20 cube, two r3 through holes along X and Z crossing at the centre",
+  "recipe": "evidence/round7/recipes/xholes_2axis_center_xz_thru.json",
+  "expect_two_solids": false
+ },
+ "xholes_2axis_center_yz_thru": {
+  "family": "crossing_holes",
+  "description": "20 cube, two r3 through holes along Y and Z crossing at the centre",
+  "recipe": "evidence/round7/recipes/xholes_2axis_center_yz_thru.json",
+  "expect_two_solids": false
+ },
+ "xholes_2axis_offcenter_xy_thru": {
+  "family": "crossing_holes",
+  "description": "24x20x16 box, r2.5 X and Y through holes crossing off-centre at (16,10,6)",
+  "recipe": "evidence/round7/recipes/xholes_2axis_offcenter_xy_thru.json",
+  "expect_two_solids": false
+ },
+ "xholes_2axis_offcenter_xz_thru": {
+  "family": "crossing_holes",
+  "description": "24x20x16 box, r2 X and r3 Z through holes crossing off-centre at (6,14,4)",
+  "recipe": "evidence/round7/recipes/xholes_2axis_offcenter_xz_thru.json",
+  "expect_two_solids": false
+ },
+ "xholes_3axis_center_thru": {
+  "family": "crossing_holes",
+  "description": "22 cube, three r3 through holes along X, Y and Z all meeting at the centre",
+  "recipe": "evidence/round7/recipes/xholes_3axis_center_thru.json",
+  "expect_two_solids": false
+ },
+ "xholes_blind_two_ends": {
+  "family": "crossing_holes",
+  "description": "20 cube, blind X hole from the left and blind Y hole from the front crossing inside",
+  "recipe": "evidence/round7/recipes/xholes_blind_two_ends.json",
+  "expect_two_solids": false
+ },
+ "xholes_blind_x_z": {
+  "family": "crossing_holes",
+  "description": "20x20x16 box, blind X hole from the left and blind Z hole from the top crossing inside",
+  "recipe": "evidence/round7/recipes/xholes_blind_x_z.json",
+  "expect_two_solids": false
+ },
+ "xholes_unequal_oblique_30": {
+  "family": "crossing_holes",
+  "description": "26x22x18 box, r4 X hole and r2 30-degree XY through hole crossing off-centre at (13,11,9)",
+  "recipe": "evidence/round7/recipes/xholes_unequal_oblique_30.json",
+  "expect_two_solids": false
+ }
+}

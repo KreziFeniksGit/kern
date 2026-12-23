@@ -1,0 +1,141 @@
+{
+ "name": "p74_00094",
+ "case": 94,
+ "family": "h6_import_feature",
+ "recipe": {
+  "ops": [
+   {
+    "id": "raw",
+    "op": "import",
+    "path": "@SOURCE@",
+    "line": 1
+   },
+   {
+    "id": "blend0",
+    "op": "fillet",
+    "base": "raw",
+    "edges": [
+     {
+      "near": [
+       1.025126266,
+       1.025126266,
+       0.0
+      ]
+     }
+    ],
+    "radius": 1.5,
+    "line": 2
+   },
+   {
+    "id": "tool1",
+    "op": "cylinder",
+    "radius": 5.0,
+    "height": 21.0,
+    "at": [
+     50.5,
+     20.0,
+     -2
+    ],
+    "line": 3
+   },
+   {
+    "id": "cut1",
+    "op": "cut",
+    "base": "blend0",
+    "tools": [
+     "tool1"
+    ],
+    "line": 4
+   }
+  ],
+  "result": "cut1",
+  "import_source": {
+   "ops": [
+    {
+     "id": "body",
+     "op": "box",
+     "size": [
+      65,
+      45,
+      17.0
+     ],
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "line": 1
+    },
+    {
+     "id": "blended",
+     "op": "fillet",
+     "base": "body",
+     "edges": [
+      {
+       "near": [
+        0.0,
+        45,
+        8.5
+       ]
+      },
+      {
+       "near": [
+        0.0,
+        0.0,
+        8.5
+       ]
+      },
+      {
+       "near": [
+        65,
+        0.0,
+        8.5
+       ]
+      },
+      {
+       "near": [
+        65,
+        45,
+        8.5
+       ]
+      }
+     ],
+     "radius": 3.5,
+     "line": 2
+    },
+    {
+     "id": "hole",
+     "op": "cylinder",
+     "radius": 3.0,
+     "height": 19.0,
+     "at": [
+      28.5,
+      30.5,
+      -1
+     ],
+     "line": 3
+    },
+    {
+     "id": "drilled",
+     "op": "cut",
+     "base": "blended",
+     "tools": [
+      "hole"
+     ],
+     "line": 4
+    }
+   ],
+   "result": "drilled"
+  }
+ },
+ "expected_volume": null,
+ "occt": "ok",
+ "kern": "error",
+ "kern_seconds": 0.078,
+ "class": "REFUSED",
+ "problems": [
+  "NOT_IMPLEMENTED: 'cut1' (cut) cannot be built by this kernel yet: the plane and torus pair has a tangency or an open intersection this build cannot follow."
+ ],
+ "seed": 74,
+ "note": "A cut/fuse between a plane and an imported torus face has a tangent or open intersection that the boolean tracer does not follow. Direct build without import refuses identically. 5 REFUSED cases in h6_import."
+}

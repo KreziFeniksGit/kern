@@ -1,0 +1,1 @@
+{"ops":[{"id":"p","op":"import","path":"evidence/round4/parts/post_cap.step","line":1},{"id":"c","op":"box","size":[30,30,2],"at":[-15,-15,9],"line":2},{"id":"u","op":"cut","base":"p","tools":["c"],"line":3}],"result":"u"}

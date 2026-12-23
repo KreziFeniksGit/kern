@@ -1,0 +1,34 @@
+{
+ "ops": [
+  {
+   "id": "plate",
+   "op": "box",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    20.0,
+    20.0,
+    8.0
+   ]
+  },
+  {
+   "id": "body",
+   "op": "hole",
+   "base": "plate",
+   "diameter": 4.0,
+   "at": [
+    4.0,
+    10.0,
+    8.0
+   ],
+   "counterbore": {
+    "diameter": 10.0,
+    "depth": 3.0
+   }
+  }
+ ],
+ "result": "body"
+}

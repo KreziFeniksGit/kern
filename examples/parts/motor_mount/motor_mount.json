@@ -1,0 +1,109 @@
+{
+ "ops": [
+  {
+   "id": "plate",
+   "op": "box",
+   "size": [
+    70,
+    50,
+    6
+   ],
+   "line": 1
+  },
+  {
+   "id": "boss",
+   "op": "cylinder",
+   "radius": 15,
+   "height": 24,
+   "at": [
+    35,
+    25,
+    6
+   ],
+   "line": 2
+  },
+  {
+   "id": "body",
+   "op": "fuse",
+   "base": "plate",
+   "tools": [
+    "boss"
+   ],
+   "line": 3
+  },
+  {
+   "id": "bore",
+   "op": "cylinder",
+   "radius": 5,
+   "height": 32,
+   "at": [
+    35,
+    25,
+    -1
+   ],
+   "line": 4
+  },
+  {
+   "id": "hole_a",
+   "op": "cylinder",
+   "radius": 2.5,
+   "height": 10,
+   "at": [
+    10,
+    10,
+    -1
+   ],
+   "line": 5
+  },
+  {
+   "id": "hole_b",
+   "op": "cylinder",
+   "radius": 2.5,
+   "height": 10,
+   "at": [
+    60,
+    10,
+    -1
+   ],
+   "line": 6
+  },
+  {
+   "id": "hole_c",
+   "op": "cylinder",
+   "radius": 2.5,
+   "height": 10,
+   "at": [
+    60,
+    40,
+    -1
+   ],
+   "line": 7
+  },
+  {
+   "id": "hole_d",
+   "op": "cylinder",
+   "radius": 2.5,
+   "height": 10,
+   "at": [
+    10,
+    40,
+    -1
+   ],
+   "line": 8
+  },
+  {
+   "id": "mount",
+   "op": "cut",
+   "base": "body",
+   "tools": [
+    "bore",
+    "hole_a",
+    "hole_b",
+    "hole_c",
+    "hole_d"
+   ],
+   "line": 9
+  }
+ ],
+ "result": "mount"
+}

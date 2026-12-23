@@ -1,0 +1,66 @@
+{
+  "ops": [
+    {
+      "id": "block",
+      "op": "box",
+      "size": [
+        120,
+        80,
+        24
+      ]
+    },
+    {
+      "id": "shell",
+      "op": "shell",
+      "base": "block",
+      "thickness": 2,
+      "open_faces": [
+        {
+          "near": [
+            60,
+            40,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "divider_a",
+      "op": "box",
+      "size": [
+        2,
+        76,
+        20
+      ],
+      "at": [
+        39,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "divider_b",
+      "op": "box",
+      "size": [
+        2,
+        76,
+        20
+      ],
+      "at": [
+        79,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "tray",
+      "op": "fuse",
+      "base": "shell",
+      "tools": [
+        "divider_a",
+        "divider_b"
+      ]
+    }
+  ],
+  "result": "tray"
+}

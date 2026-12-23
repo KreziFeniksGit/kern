@@ -1,0 +1,87 @@
+{
+ "ops": [
+  {
+   "id": "base",
+   "op": "box",
+   "size": [
+    60,
+    26,
+    10
+   ],
+   "line": 1
+  },
+  {
+   "id": "housing",
+   "op": "cylinder",
+   "radius": 17,
+   "height": 28,
+   "at": [
+    30,
+    -1,
+    27
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "line": 2
+  },
+  {
+   "id": "blank",
+   "op": "fuse",
+   "base": "base",
+   "tools": [
+    "housing"
+   ],
+   "line": 3
+  },
+  {
+   "id": "bore",
+   "op": "cylinder",
+   "radius": 11,
+   "height": 30,
+   "at": [
+    30,
+    -2,
+    27
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "line": 4
+  },
+  {
+   "id": "seated",
+   "op": "cut",
+   "base": "blank",
+   "tools": [
+    "bore"
+   ],
+   "line": 5
+  },
+  {
+   "id": "bolts",
+   "op": "hole",
+   "base": "seated",
+   "diameter": 6,
+   "positions": [
+    [
+     10,
+     13,
+     10
+    ],
+    [
+     50,
+     13,
+     10
+    ]
+   ],
+   "depth": 10,
+   "line": 6
+  }
+ ],
+ "result": "bolts"
+}

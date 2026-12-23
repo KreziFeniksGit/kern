@@ -1,0 +1,32 @@
+{
+ "ops": [
+  {
+   "id": "body",
+   "op": "import",
+   "path": "evidence/round31/step/bspline_loft_wavy.step"
+  },
+  {
+   "id": "cutter",
+   "op": "box",
+   "size": [
+    12,
+    12,
+    30
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "part",
+   "op": "common",
+   "base": "body",
+   "tools": [
+    "cutter"
+   ]
+  }
+ ],
+ "result": "part"
+}

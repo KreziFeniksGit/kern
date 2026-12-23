@@ -1,0 +1,1542 @@
+{
+ "count": 30,
+ "counts": {
+  "ok": 29,
+  "refused": 1
+ },
+ "entries": [
+  {
+   "index": 1,
+   "file": "random_01_cylinder_chamfer.json",
+   "base": "cylinder",
+   "sphere_template": null,
+   "pattern": "polar",
+   "pattern_mode": "fuse",
+   "tool": "sphere",
+   "count": 7,
+   "blend": "chamfer",
+   "blend_intent": "face_top",
+   "blend_size": 0.835,
+   "asymmetric": false,
+   "seconds": 0.538,
+   "exit": 0,
+   "reply": {
+    "ok": true,
+    "result": "finish",
+    "volume": 51621.6050135534,
+    "area": 9611.570851297802,
+    "center": [
+     -2.128533753049581e-15,
+     -9.910400298730589e-17,
+     8.026233524818073
+    ],
+    "inertia": [
+     14285323.70640313,
+     14285323.70640313,
+     26350166.897290207,
+     -9.62245394475758e-10,
+     -9.763565263385961e-11,
+     4.1266433852989254e-11
+    ],
+    "bbox": {
+     "min": [
+      -32.0,
+      -32.0,
+      0.0
+     ],
+     "max": [
+      32.0,
+      32.0,
+      17.962839977
+     ],
+     "size": [
+      64.0,
+      64.0,
+      17.962839977
+     ]
+    }
+   }
+  },
+  {
+   "index": 2,
+   "file": "random_02_box_fillet.json",
+   "base": "box",
+   "sphere_template": null,
+   "pattern": "polar",
+   "pattern_mode": "cut",
+   "tool": "cylinder",
+   "count": 6,
+   "blend": "fillet",
+   "blend_intent": "near_outer_top",
+   "blend_size": 1.309,
+   "asymmetric": false,
+   "seconds": 0.043,
+   "exit": 0,
+   "reply": {
+    "ok": true,
+    "result": "finish",
+    "volume": 24600.51689778575,
+    "area": 7038.864812461379,
+    "center": [
+     16.0,
+     23.0,
+     8.980004197258909
+    ],
+    "inertia": [
+     5232378.254447462,
+     2828756.504114018,
+     6738247.019157811,
+     -6.053796353100437e-11,
+     3.670713745063006e-11,
+     -1.375042944881752e-11
+    ],
+    "bbox": {
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "max": [
+      32.0,
+      46.0,
+      18.0
+     ],
+     "size": [
+      32.0,
+      46.0,
+      18.0
+     ]
+    }
+   }
+  },
+  {
+   "index": 3,
+   "file": "random_03_sphere_chamfer.json",
+   "base": "sphere",
+   "sphere_template": "tower",
+   "pattern": "linear",
+   "pattern_mode": "cut",
+   "tool": "cylinder",
+   "count": 2,
+   "blend": "chamfer",
+   "blend_intent": "near_vertical",
+   "blend_size": 0.98,
+   "asymmetric": false,
+   "seconds": 0.246,
+   "exit": 0,
+   "reply": {
+    "ok": true,
+    "result": "finish",
+    "volume": 80616.4111323657,
+    "area": 11059.983241026506,
+    "center": [
+     -4.459330656526431e-14,
+     3.084054225253001e-12,
+     2.771816243685098
+    ],
+    "inertia": [
+     25839253.33372676,
+     25819258.19932642,
+     21292391.150569204,
+     -1.8698712817699325e-08,
+     -8.627881912589183e-08,
+     5.60961356547604e-06
+    ],
+    "bbox": {
+     "min": [
+      -26.0,
+      -26.0,
+      -26.0
+     ],
+     "max": [
+      26.0,
+      26.0,
+      31.8208
+     ],
+     "size": [
+      52.0,
+      52.0,
+      57.8208
+     ]
+    }
+   }
+  },
+  {
+   "index": 4,
+   "file": "random_04_sphere_fillet.json",
+   "base": "sphere",
+   "sphere_template": "tower",
+   "pattern": "linear",
+   "pattern_mode": "fuse",
+   "tool": "sphere",
+   "count": 3,
+   "blend": "fillet",
+   "blend_intent": "near_mix",
+   "blend_size": 0.78,
+   "asymmetric": false,
+   "seconds": 0.099,
+   "exit": 0,
+   "reply": {
+    "ok": true,
+    "result": "finish",
+    "volume": 36738.761519073814,
+    "area": 5635.408161686043,
+    "center": [
+     -0.00010842344591554674,
+     3.918921253248079e-16,
+     1.7613466001473919
+    ],
+    "inertia": [
+     6728025.678408133,
+     6729235.580034528,
+     5705256.373958842,
+     6.7555221629855e-11,
+     84.93529223409554,
+     -4.02188680144724e-11
+    ],
+    "bbox": {
+     "min": [
+      -20.0,
+      -20.0,
+      -20.0
+     ],
+     "max": [
+      20.0,
+      20.0,
+      24.368948115000002
+     ],
+     "size": [
+      40.0,
+      40.0,
+      44.368948115
+     ]
+    }
+   }
+  },
+  {
+   "index": 5,
+   "file": "random_05_box_chamfer.json",
+   "base": "box",
+   "sphere_template": null,
+   "pattern": "polar",
+   "pattern_mode": "cut",
+   "tool": "sphere",
+   "count": 3,
+   "blend": "chamfer",
+   "blend_intent": "all_edges",
+   "blend_size": 0.718,
+   "asymmetric": false,
+   "seconds": 0.026,
+   "exit": 0,
+   "reply": {
+    "ok": true,
+    "result": "finish",
+    "volume": 9769.08665185789,
+    "area": 3142.467752426068,
+    "center": [
+     19.0,
+     13.0,
+     4.982892695999688
+    ],
+    "inertia": [
+     626866.2796711631,
+     1251350.5332553778,
+     1718167.0850789184,
+     -6.275513442233205e-11,
+     1.2980809057810522e-11,
+     4.159581246200415e-12
+    ],
+    "bbox": {
+     "min": [
+      -1.1102230246251565e-16,
+      0.0,
+      0.0
+     ],
+     "max": [
+      38.0,
+      26.0,
+      10.0
+     ],
+     "size": [
+      38.0,
+      26.0,
+      10.0
+     ]
+    }
+   }
+  },
+  {
+   "index": 6,
+   "file": "random_06_cone_fillet.json",
+   "base": "cone",
+   "sphere_template": null,
+   "pattern": "linear",
+   "pattern_mode": "cut",
+   "tool": "cylinder",
+   "count": 2,
+   "blend": "fillet",
+   "blend_intent": "face_top",
+   "blend_size": 0.535,
+   "asymmetric": false,
+   "seconds": 0.043,
+   "exit": 0,
+   "reply": {
+    "ok": true,
+    "result": "finish",
+    "volume": 18223.97988917496,
+    "area": 4731.173392378679,
+    "center": [
+     -5.302563581118419e-17,
+     1.5311857741434534e-15,
+     7.657857801536975
+    ],
+    "inertia": [
+     2096388.4975218554,
+     2090055.268038227,
+     3255329.9956466192,
+     6.281398219612881e-11,
+     9.937162836528808e-12,
+     6.286918594008448e-11
+    ],
+    "bbox": {
+     "min": [
+      -22.0,
+      -22.0,
+      0.0
+     ],
+     "max": [
+      22.0,
+      22.0,
+      18.0
+     ],
+     "size": [
+      44.0,
+      44.0,
+      18.0
+     ]
+    }
+   }
+  },
+  {
+   "index": 7,
+   "file": "random_07_cylinder_chamfer.json",
+   "base": "cylinder",
+   "sphere_template": null,
+   "pattern": "linear",
+   "pattern_mode": "fuse",
+   "tool": "cylinder",
+   "count": 2,
+   "blend": "chamfer",
+   "blend_intent": "near_outer_top",
+   "blend_size": 1.149,
+   "asymmetric": false,
+   "seconds": 0.015,
+   "exit": 0,
+   "reply": {
+    "ok": true,
+    "result": "finish",
+    "volume": 12392.627917564187,
+    "area": 3489.210012603122,
+    "center": [
+     -1.3762054447636464e-15,
+     -6.019064185333177e-17,
+     6.137182716261719
+    ],
+    "inertia": [
+     1140796.3804092598,
+     1146189.8028507177,
+     1962496.6895832499,
+     -7.665615520886068e-11,
+     5.853397217925024e-13,
+     -2.7173332126511778e-11
+    ],
+    "bbox": {
+     "min": [
+      -18.0,
+      -18.0,
+      0.0
+     ],
+     "max": [
+      18.0,
+      18.0,
+      16.803063895
+     ],
+     "size": [
+      36.0,
+      36.0,
+      16.803063895
+     ]
+    }
+   }
+  },
+  {
+   "index": 8,
+   "file": "random_08_cylinder_fillet.json",
+   "base": "cylinder",
+   "sphere_template": null,
+   "pattern": "linear",
+   "pattern_mode": "fuse",
+   "tool": "cylinder",
+   "count": 4,
+   "blend": "fillet",
+   "blend_intent": "face_top",
+   "blend_size": 0.87,
+   "asymmetric": false,
+   "seconds": 0.022,
+   "exit": 0,
+   "reply": {
+    "ok": true,
+    "result": "finish",
+    "volume": 39891.86402988641,
+    "area": 8487.926181715076,
+    "center": [
+     -2.140256345629e-15,
+     -7.805442810891296e-16,
+     7.07447404374609
+    ],
+    "inertia": [
+     9568853.164267302,
+     9600890.153009046,
+     17818773.800226677,
+     -2.369939204982463e-10,
+     3.4680643442093884e-11,
+     -1.1503374427940664e-10
+    ],
+    "bbox": {
+     "min": [
+      -30.0,
+      -30.0,
+      0.0
+     ],
+     "max": [
+      30.0,
+      30.0,
+      18.929385279999998
+     ],
+     "size": [
+      60.0,
+      60.0,
+      18.929385279999998
+     ]
+    }
+   }
+  },
+  {
+   "index": 9,
+   "file": "random_09_cylinder_chamfer.json",
+   "base": "cylinder",
+   "sphere_template": null,
+   "pattern": "linear",
+   "pattern_mode": "cut",
+   "tool": "sphere",
+   "count": 2,
+   "blend": "chamfer",
+   "blend_intent": "near_outer_bottom",
+   "blend_size": 1.414,
+   "asymmetric": false,
+   "seconds": 0.127,
+   "exit": 0,
+   "reply": {
+    "ok": true,
+    "result": "finish",
+    "volume": 49050.78992108851,
+    "area": 8315.37488662116,
+    "center": [
+     -1.2867424757535825e-15,
+     2.2289956028756575e-16,
+     10.026613971740163
+    ],
+    "inertia": [
+     11212454.40181541,
+     11211751.502193905,
+     19178111.723490324,
+     -8.399939267959911e-10,
+     8.43101214977442e-11,
+     -1.0090818272915757e-10
+    ],
+    "bbox": {
+     "min": [
+      -28.0,
+      -28.0,
+      0.0
+     ],
+     "max": [
+      28.0,
+      28.0,
+      20.0
+     ],
+     "size": [
+      56.0,
+      56.0,
+      20.0
+     ]
+    }
+   }
+  },
+  {
+   "index": 10,
+   "file": "random_10_box_fillet.json",
+   "base": "box",
+   "sphere_template": null,
+   "pattern": "linear",
+   "pattern_mode": "fuse",
+   "tool": "cylinder",
+   "count": 2,
+   "blend": "fillet",
+   "blend_intent": "near_outer_bottom",
+   "blend_size": 1.101,
+   "asymmetric": false,
+   "seconds": 0.034,
+   "exit": 0,
+   "reply": {
+    "ok": true,
+    "result": "finish",
+    "volume": 19273.51129978767,
+    "area": 5186.469291122599,
+    "center": [
+     19.0,
+     21.0,
+     6.086358442154804
+    ],
+    "inertia": [
+     3048161.0799145363,
+     2536201.5687024295,
+     5101812.142924255,
+     -2.2914944307659e-12,
+     1.477814084010494e-11,
+     1.6983040174761824e-11
+    ],
+    "bbox": {
+     "min": [
+      0.0,
+      -2.220446049250313e-16,
+      -2.220446049250313e-16
+     ],
+     "max": [
+      38.0,
+      42.0,
+      17.56132526
+     ],
+     "size": [
+      38.0,
+      42.0,
+      17.56132526
+     ]
+    }
+   }
+  },
+  {
+   "index": 11,
+   "file": "random_11_cylinder_fillet.json",
+   "base": "cylinder",
+   "sphere_template": null,
+   "pattern": "polar",
+   "pattern_mode": "fuse",
+   "tool": "cylinder",
+   "count": 3,
+   "blend": "fillet",
+   "blend_intent": "near_tool_one",
+   "blend_size": 0.686,
+   "asymmetric": false,
+   "seconds": 0.019,
+   "exit": 0,
+   "reply": {
+    "ok": true,
+    "result": "finish",
+    "volume": 24641.65770600413,
+    "area": 4960.265349540151,
+    "center": [
+     -0.00023657270947682725,
+     -0.0001936959483390631,
+     12.127953355964367
+    ],
+    "inertia": [
+     3202884.7080761082,
+     3202875.1348182485,
+     3966738.7060159286,
+     23.778434230622143,
+     101.43187369611702,
+     83.04822230300314
+    ],
+    "bbox": {
+     "min": [
+      -18.0,
+      -18.0,
+      0.0
+     ],
+     "max": [
+      18.0,
+      18.0,
+      29.686086547000002
+     ],
+     "size": [
+      36.0,
+      36.0,
+      29.686086547000002
+     ]
+    }
+   }
+  },
+  {
+   "index": 12,
+   "file": "random_12_cone_chamfer.json",
+   "base": "cone",
+   "sphere_template": null,
+   "pattern": "linear",
+   "pattern_mode": "fuse",
+   "tool": "cylinder",
+   "count": 2,
+   "blend": "chamfer",
+   "blend_intent": "face_top",
+   "blend_size": 0.508,
+   "asymmetric": false,
+   "seconds": 0.05,
+   "exit": 0,
+   "reply": {
+    "ok": true,
+    "result": "finish",
+    "volume": 19874.26741765588,
+    "area": 4398.6228743716265,
+    "center": [
+     2.3810762533859574e-16,
+     9.710510544046589e-17,
+     10.18881194056803
+    ],
+    "inertia": [
+     2326790.310298322,
+     2330073.2074088026,
+     2783803.4297584835,
+     -1.482566428606568e-11,
+     4.037254714179503e-11,
+     7.957738037978244e-11
+    ],
+    "bbox": {
+     "min": [
+      -20.0,
+      -20.0,
+      0.0
+     ],
+     "max": [
+      20.0,
+      20.0,
+      30.413867475
+     ],
+     "size": [
+      40.0,
+      40.0,
+      30.413867475
+     ]
+    }
+   }
+  },
+  {
+   "index": 13,
+   "file": "random_13_sphere_fillet.json",
+   "base": "sphere",
+   "sphere_template": "capsule",
+   "pattern": "linear",
+   "pattern_mode": "cut",
+   "tool": "cylinder",
+   "count": 4,
+   "blend": "fillet",
+   "blend_intent": "near_outer_top",
+   "blend_size": 1.122,
+   "asymmetric": false,
+   "seconds": 1.25,
+   "exit": 0,
+   "reply": {
+    "ok": true,
+    "result": "finish",
+    "volume": 33169.81907169418,
+    "area": 7216.235340656602,
+    "center": [
+     -5.094931487698444e-13,
+     2.5852288669318236e-11,
+     -0.001840233678723907
+    ],
+    "inertia": [
+     7108877.384535635,
+     7035563.926444024,
+     4225988.125733992,
+     6.199918144152575e-10,
+     -7.897497692354339e-08,
+     1.1792817161884362e-05
+    ],
+    "bbox": {
+     "min": [
+      -16.1802,
+      -16.1802,
+      -24.0
+     ],
+     "max": [
+      16.1802,
+      16.1802,
+      24.0
+     ],
+     "size": [
+      32.3604,
+      32.3604,
+      48.0
+     ]
+    }
+   }
+  },
+  {
+   "index": 14,
+   "file": "random_14_sphere_chamfer.json",
+   "base": "sphere",
+   "sphere_template": "capsule",
+   "pattern": "polar",
+   "pattern_mode": "cut",
+   "tool": "cylinder",
+   "count": 4,
+   "blend": "chamfer",
+   "blend_intent": "all_edges",
+   "blend_size": 0.758,
+   "asymmetric": false,
+   "seconds": 0.083,
+   "exit": 1,
+   "reply": {
+    "ok": false,
+    "error": {
+     "op": "finish",
+     "line": 6,
+     "code": "NOT_IMPLEMENTED",
+     "message": "'finish' (chamfer) cannot be built by this kernel yet: the blend of the edge through (6.672, 4.670, -24.692) is not built: the edge is not a straight line, and the only curved edge that is blended is a whole circle around a face."
+    }
+   }
+  },
+  {
+   "index": 15,
+   "file": "random_15_sphere_chamfer.json",
+   "base": "sphere",
+   "sphere_template": "tower",
+   "pattern": "polar",
+   "pattern_mode": "fuse",
+   "tool": "cylinder",
+   "count": 6,
+   "blend": "chamfer",
+   "blend_intent": "near_tool_all",
+   "blend_size": 0.418,
+   "asymmetric": false,
+   "seconds": 0.023,
+   "exit": 0,
+   "reply": {
+    "ok": true,
+    "result": "finish",
+    "volume": 36697.11250447073,
+    "area": 5934.933975728384,
+    "center": [
+     1.838843413277155e-15,
+     -6.304384704254413e-16,
+     1.8068923808755257
+    ],
+    "inertia": [
+     6788232.751240257,
+     6788232.751240254,
+     5656945.347239417,
+     8.691358743817542e-11,
+     1.7642629783319838e-10,
+     1.031527222795694e-10
+    ],
+    "bbox": {
+     "min": [
+      -20.0,
+      -20.0,
+      -20.0
+     ],
+     "max": [
+      20.0,
+      20.0,
+      29.386177299
+     ],
+     "size": [
+      40.0,
+      40.0,
+      49.386177298999996
+     ]
+    }
+   }
+  },
+  {
+   "index": 16,
+   "file": "random_16_cone_fillet.json",
+   "base": "cone",
+   "sphere_template": null,
+   "pattern": "polar",
+   "pattern_mode": "cut",
+   "tool": "sphere",
+   "count": 5,
+   "blend": "fillet",
+   "blend_intent": "near_outer_top",
+   "blend_size": 1.047,
+   "asymmetric": false,
+   "seconds": 0.246,
+   "exit": 0,
+   "reply": {
+    "ok": true,
+    "result": "finish",
+    "volume": 18234.61463684495,
+    "area": 4379.244589823644,
+    "center": [
+     3.8597123987392436e-16,
+     -2.7266072236455933e-16,
+     7.1363583146179055
+    ],
+    "inertia": [
+     2091584.6741015299,
+     2091584.6741015299,
+     3431629.5111850523,
+     -1.4496748246273228e-10,
+     2.2739495024578825e-11,
+     -1.0696623860851927e-12
+    ],
+    "bbox": {
+     "min": [
+      -22.0,
+      -22.0,
+      0.0
+     ],
+     "max": [
+      22.0,
+      22.0,
+      16.0
+     ],
+     "size": [
+      44.0,
+      44.0,
+      16.0
+     ]
+    }
+   }
+  },
+  {
+   "index": 17,
+   "file": "random_17_cone_chamfer.json",
+   "base": "cone",
+   "sphere_template": null,
+   "pattern": "linear",
+   "pattern_mode": "fuse",
+   "tool": "cylinder",
+   "count": 2,
+   "blend": "chamfer",
+   "blend_intent": "all_edges",
+   "blend_size": 0.601,
+   "asymmetric": false,
+   "seconds": 0.03,
+   "exit": 0,
+   "reply": {
+    "ok": true,
+    "result": "finish",
+    "volume": 18412.543515546062,
+    "area": 5152.4578005819285,
+    "center": [
+     1.0033437864879754e-15,
+     7.742468745401759e-16,
+     5.851983531965085
+    ],
+    "inertia": [
+     2385329.735404432,
+     2392761.0777496104,
+     4149334.6389038344,
+     2.8214590970319996e-11,
+     -2.069847418019181e-12,
+     1.4156759810299462e-11
+    ],
+    "bbox": {
+     "min": [
+      -25.608874384552962,
+      -25.608874384552962,
+      0.0
+     ],
+     "max": [
+      25.608874384552962,
+      25.608874384552962,
+      21.2572787
+     ],
+     "size": [
+      51.217748769105924,
+      51.217748769105924,
+      21.2572787
+     ]
+    }
+   }
+  },
+  {
+   "index": 18,
+   "file": "random_18_box_chamfer.json",
+   "base": "box",
+   "sphere_template": null,
+   "pattern": "linear",
+   "pattern_mode": "cut",
+   "tool": "box",
+   "count": 3,
+   "blend": "chamfer",
+   "blend_intent": "near_outer_top",
+   "blend_size": 1.211,
+   "asymmetric": false,
+   "seconds": 0.019,
+   "exit": 0,
+   "reply": {
+    "ok": true,
+    "result": "finish",
+    "volume": 10828.31752505467,
+    "area": 3770.364666404833,
+    "center": [
+     14.0,
+     13.0,
+     7.946127992653577
+    ],
+    "inertia": [
+     874909.8995651292,
+     950683.262650698,
+     1369241.4711039905,
+     7.536979899145352e-13,
+     -1.0864940116019696e-11,
+     -4.75687759292934e-12
+    ],
+    "bbox": {
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "max": [
+      28.0,
+      26.0,
+      16.0
+     ],
+     "size": [
+      28.0,
+      26.0,
+      16.0
+     ]
+    }
+   }
+  },
+  {
+   "index": 19,
+   "file": "random_19_box_chamfer.json",
+   "base": "box",
+   "sphere_template": null,
+   "pattern": "linear",
+   "pattern_mode": "fuse",
+   "tool": "cylinder",
+   "count": 4,
+   "blend": "chamfer",
+   "blend_intent": "near_tool_all",
+   "blend_size": 0.645,
+   "asymmetric": false,
+   "seconds": 0.023,
+   "exit": 0,
+   "reply": {
+    "ok": true,
+    "result": "finish",
+    "volume": 14518.324468358287,
+    "area": 4718.960828485321,
+    "center": [
+     16.0,
+     22.0,
+     5.2588610569201855
+    ],
+    "inertia": [
+     2454641.034951605,
+     1352476.9466312598,
+     3506204.4118446573,
+     2.6072382294635687e-11,
+     -8.713918121069807e-12,
+     -3.1057386691676e-11
+    ],
+    "bbox": {
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "max": [
+      32.0,
+      44.0,
+      17.311628096
+     ],
+     "size": [
+      32.0,
+      44.0,
+      17.311628096
+     ]
+    }
+   }
+  },
+  {
+   "index": 20,
+   "file": "random_20_cylinder_chamfer.json",
+   "base": "cylinder",
+   "sphere_template": null,
+   "pattern": "linear",
+   "pattern_mode": "fuse",
+   "tool": "cylinder",
+   "count": 2,
+   "blend": "chamfer",
+   "blend_intent": "face_top",
+   "blend_size": 0.891,
+   "asymmetric": false,
+   "seconds": 0.023,
+   "exit": 0,
+   "reply": {
+    "ok": true,
+    "result": "finish",
+    "volume": 72704.10701377195,
+    "area": 11576.741918056661,
+    "center": [
+     -3.746801731353449e-15,
+     -5.585578967746907e-16,
+     10.017340372153
+    ],
+    "inertia": [
+     23385338.290210932,
+     23387248.232843585,
+     41888924.37804427,
+     -1.4138329803647278e-09,
+     6.134891257586783e-11,
+     -1.1769320463323912e-10
+    ],
+    "bbox": {
+     "min": [
+      -34.0,
+      -34.0,
+      0.0
+     ],
+     "max": [
+      34.0,
+      34.0,
+      27.320302939999998
+     ],
+     "size": [
+      68.0,
+      68.0,
+      27.320302939999998
+     ]
+    }
+   }
+  },
+  {
+   "index": 21,
+   "file": "random_21_cone_fillet.json",
+   "base": "cone",
+   "sphere_template": null,
+   "pattern": "polar",
+   "pattern_mode": "cut",
+   "tool": "sphere",
+   "count": 8,
+   "blend": "fillet",
+   "blend_intent": "face_top",
+   "blend_size": 0.839,
+   "asymmetric": false,
+   "seconds": 0.362,
+   "exit": 0,
+   "reply": {
+    "ok": true,
+    "result": "finish",
+    "volume": 27923.583551097407,
+    "area": 6302.669449967216,
+    "center": [
+     2.764959358687263e-15,
+     -3.8372526347325536e-16,
+     7.358390794264792
+    ],
+    "inertia": [
+     4488995.517146328,
+     4488995.51714633,
+     7602423.898317561,
+     -1.7666934581939134e-10,
+     -9.161543082938389e-11,
+     9.239575634189161e-11
+    ],
+    "bbox": {
+     "min": [
+      -28.0,
+      -28.0,
+      0.0
+     ],
+     "max": [
+      28.0,
+      28.0,
+      18.0
+     ],
+     "size": [
+      56.0,
+      56.0,
+      18.0
+     ]
+    }
+   }
+  },
+  {
+   "index": 22,
+   "file": "random_22_box_chamfer.json",
+   "base": "box",
+   "sphere_template": null,
+   "pattern": "linear",
+   "pattern_mode": "fuse",
+   "tool": "cylinder",
+   "count": 2,
+   "blend": "chamfer",
+   "blend_intent": "near_tool_all",
+   "blend_size": 0.404,
+   "asymmetric": false,
+   "seconds": 0.018,
+   "exit": 0,
+   "reply": {
+    "ok": true,
+    "result": "finish",
+    "volume": 12569.246382541085,
+    "area": 4084.8757179036847,
+    "center": [
+     22.0,
+     14.0,
+     5.15467937579585
+    ],
+    "inertia": [
+     923528.3436711938,
+     2112207.7387033277,
+     2799368.3313725544,
+     -2.3504302534699072e-11,
+     -1.4888517825231607e-11,
+     1.9709160439139475e-11
+    ],
+    "bbox": {
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "max": [
+      44.0,
+      28.0,
+      15.656634217
+     ],
+     "size": [
+      44.0,
+      28.0,
+      15.656634217
+     ]
+    }
+   }
+  },
+  {
+   "index": 23,
+   "file": "random_23_sphere_fillet.json",
+   "base": "sphere",
+   "sphere_template": "capsule",
+   "pattern": "polar",
+   "pattern_mode": "fuse",
+   "tool": "cylinder",
+   "count": 3,
+   "blend": "fillet",
+   "blend_intent": "near_tool_one",
+   "blend_size": 0.849,
+   "asymmetric": false,
+   "seconds": 0.646,
+   "exit": 0,
+   "reply": {
+    "ok": true,
+    "result": "finish",
+    "volume": 12907.582826128402,
+    "area": 3031.328836487438,
+    "center": [
+     -0.000332461118336388,
+     -0.0003527389577406167,
+     0.1971164356592725
+    ],
+    "inertia": [
+     1561193.0765048233,
+     1561194.7391658155,
+     776721.6981023597,
+     14.033273017660926,
+     95.22083581142475,
+     101.02865082256432
+    ],
+    "bbox": {
+     "min": [
+      -11.2358,
+      -11.2358,
+      -18.0
+     ],
+     "max": [
+      11.2358,
+      11.2358,
+      22.586595058
+     ],
+     "size": [
+      22.4716,
+      22.4716,
+      40.586595058
+     ]
+    }
+   }
+  },
+  {
+   "index": 24,
+   "file": "random_24_sphere_chamfer.json",
+   "base": "sphere",
+   "sphere_template": "tower",
+   "pattern": "linear",
+   "pattern_mode": "fuse",
+   "tool": "sphere",
+   "count": 3,
+   "blend": "chamfer",
+   "blend_intent": "near_mix",
+   "blend_size": 0.784,
+   "asymmetric": false,
+   "seconds": 0.101,
+   "exit": 0,
+   "reply": {
+    "ok": true,
+    "result": "finish",
+    "volume": 80813.16905040015,
+    "area": 9537.473350683742,
+    "center": [
+     -0.0003046151828195266,
+     5.092141108267123e-16,
+     2.402242146233127
+    ],
+    "inertia": [
+     25293733.12905669,
+     25295013.550569523,
+     21029539.078463674,
+     3.448015621075945e-10,
+     715.7005645643967,
+     -5.439604790730984e-10
+    ],
+    "bbox": {
+     "min": [
+      -26.0,
+      -26.0,
+      -26.0
+     ],
+     "max": [
+      26.0,
+      26.0,
+      32.674045265
+     ],
+     "size": [
+      52.0,
+      52.0,
+      58.674045265
+     ]
+    }
+   }
+  },
+  {
+   "index": 25,
+   "file": "random_25_cylinder_fillet.json",
+   "base": "cylinder",
+   "sphere_template": null,
+   "pattern": "polar",
+   "pattern_mode": "fuse",
+   "tool": "cylinder",
+   "count": 3,
+   "blend": "fillet",
+   "blend_intent": "near_tool_one",
+   "blend_size": 0.524,
+   "asymmetric": false,
+   "seconds": 0.019,
+   "exit": 0,
+   "reply": {
+    "ok": true,
+    "result": "finish",
+    "volume": 39874.28795542534,
+    "area": 8529.549161259292,
+    "center": [
+     3.137030144899863e-05,
+     0.00028721035265139125,
+     7.06988697781549
+    ],
+    "inertia": [
+     9606728.056358675,
+     9606879.215139989,
+     17866091.100795396,
+     16.709529877983993,
+     -15.047070183218546,
+     -137.76323891706488
+    ],
+    "bbox": {
+     "min": [
+      -30.0,
+      -30.0,
+      0.0
+     ],
+     "max": [
+      30.0,
+      30.0,
+      19.218683108
+     ],
+     "size": [
+      60.0,
+      60.0,
+      19.218683108
+     ]
+    }
+   }
+  },
+  {
+   "index": 26,
+   "file": "random_26_cylinder_fillet.json",
+   "base": "cylinder",
+   "sphere_template": null,
+   "pattern": "linear",
+   "pattern_mode": "cut",
+   "tool": "cylinder",
+   "count": 4,
+   "blend": "fillet",
+   "blend_intent": "face_top",
+   "blend_size": 0.646,
+   "asymmetric": false,
+   "seconds": 0.022,
+   "exit": 0,
+   "reply": {
+    "ok": true,
+    "result": "finish",
+    "volume": 37365.486974178,
+    "area": 8291.713578034418,
+    "center": [
+     -1.846835571679018e-15,
+     -1.3958240888764356e-16,
+     10.994068853780087
+    ],
+    "inertia": [
+     7228999.315488541,
+     6957304.828818845,
+     11175323.380992342,
+     -4.584722587205429e-10,
+     -1.1414135115559518e-11,
+     -6.416658912202956e-11
+    ],
+    "bbox": {
+     "min": [
+      -24.0,
+      -24.0,
+      0.0
+     ],
+     "max": [
+      24.0,
+      24.0,
+      22.0
+     ],
+     "size": [
+      48.0,
+      48.0,
+      22.0
+     ]
+    }
+   }
+  },
+  {
+   "index": 27,
+   "file": "random_27_box_chamfer.json",
+   "base": "box",
+   "sphere_template": null,
+   "pattern": "linear",
+   "pattern_mode": "cut",
+   "tool": "cylinder",
+   "count": 3,
+   "blend": "chamfer",
+   "blend_intent": "all_edges",
+   "blend_size": 0.783,
+   "asymmetric": false,
+   "seconds": 0.035,
+   "exit": 0,
+   "reply": {
+    "ok": true,
+    "result": "finish",
+    "volume": 20178.61993795397,
+    "area": 5968.801072483398,
+    "center": [
+     27.0,
+     19.0,
+     5.0
+    ],
+    "inertia": [
+     2603151.435533176,
+     5089561.2119011935,
+     7360088.202913067,
+     4.069988790433855e-11,
+     -1.2391865311656144e-11,
+     -2.8052227207808752e-11
+    ],
+    "bbox": {
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "max": [
+      54.0,
+      38.0,
+      10.0
+     ],
+     "size": [
+      54.0,
+      38.0,
+      10.0
+     ]
+    }
+   }
+  },
+  {
+   "index": 28,
+   "file": "random_28_cone_fillet.json",
+   "base": "cone",
+   "sphere_template": null,
+   "pattern": "polar",
+   "pattern_mode": "fuse",
+   "tool": "sphere",
+   "count": 5,
+   "blend": "fillet",
+   "blend_intent": "near_tool_one",
+   "blend_size": 0.62,
+   "asymmetric": false,
+   "seconds": 0.277,
+   "exit": 0,
+   "reply": {
+    "ok": true,
+    "result": "finish",
+    "volume": 25209.20882572725,
+    "area": 5380.612567474705,
+    "center": [
+     -5.717604326506598e-05,
+     0.00014716639312468667,
+     8.190950903542117
+    ],
+    "inertia": [
+     3540239.955341775,
+     3540214.849370071,
+     5731376.495877646,
+     11.488022334906333,
+     14.24495398823342,
+     -36.665330074759794
+    ],
+    "bbox": {
+     "min": [
+      -24.0,
+      -24.0,
+      0.0
+     ],
+     "max": [
+      24.0,
+      24.0,
+      19.804779589000002
+     ],
+     "size": [
+      48.0,
+      48.0,
+      19.804779589000002
+     ]
+    }
+   }
+  },
+  {
+   "index": 29,
+   "file": "random_29_box_fillet.json",
+   "base": "box",
+   "sphere_template": null,
+   "pattern": "polar",
+   "pattern_mode": "fuse",
+   "tool": "cylinder",
+   "count": 4,
+   "blend": "fillet",
+   "blend_intent": "near_vertical",
+   "blend_size": 1.013,
+   "asymmetric": false,
+   "seconds": 0.025,
+   "exit": 0,
+   "reply": {
+    "ok": true,
+    "result": "finish",
+    "volume": 19338.29404238715,
+    "area": 5348.678154422385,
+    "center": [
+     28.000000000000004,
+     12.0,
+     7.2962015979721935
+    ],
+    "inertia": [
+     1280327.2506050505,
+     5286603.940028672,
+     5828413.424753818,
+     -5.093170329928397e-11,
+     -3.6168408742558874e-11,
+     -4.203345671015153e-11
+    ],
+    "bbox": {
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "max": [
+      56.0,
+      24.0,
+      21.428179937
+     ],
+     "size": [
+      56.0,
+      24.0,
+      21.428179937
+     ]
+    }
+   }
+  },
+  {
+   "index": 30,
+   "file": "random_30_cone_fillet.json",
+   "base": "cone",
+   "sphere_template": null,
+   "pattern": "linear",
+   "pattern_mode": "fuse",
+   "tool": "cylinder",
+   "count": 2,
+   "blend": "fillet",
+   "blend_intent": "all_edges",
+   "blend_size": 0.698,
+   "asymmetric": false,
+   "seconds": 0.057,
+   "exit": 0,
+   "reply": {
+    "ok": true,
+    "result": "finish",
+    "volume": 31250.89942843557,
+    "area": 6158.690574192032,
+    "center": [
+     8.52172008593665e-16,
+     2.9362878142262734e-16,
+     9.420205039471476
+    ],
+    "inertia": [
+     4965973.877726736,
+     4971375.108058346,
+     7463761.828432203,
+     -4.788754133200206e-11,
+     1.4243365611286361e-11,
+     2.558441499164545e-12
+    ],
+    "bbox": {
+     "min": [
+      -25.614003082766455,
+      -25.614003082766455,
+      0.0
+     ],
+     "max": [
+      25.614003082766455,
+      25.614003082766455,
+      28.39186392
+     ],
+     "size": [
+      51.22800616553291,
+      51.22800616553291,
+      28.39186392
+     ]
+    }
+   }
+  }
+ ]
+}

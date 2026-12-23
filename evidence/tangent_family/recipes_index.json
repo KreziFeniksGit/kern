@@ -1,0 +1,74 @@
+{
+ "box_cut_cone_tangent_side": {
+  "description": "20x20x10 box cut by a tangent-side frustum (r6->r5, 1 mm proud of the side)",
+  "expect_two_solids": false,
+  "family": "tangent_family",
+  "recipe": "evidence/tangent_family/recipes/box_cut_cone_tangent_side.json"
+ },
+ "box_cut_cyl_near_tangent_break": {
+  "description": "20x20x10 box cut by an r3 cylinder breaking 1 um through a side",
+  "expect_two_solids": false,
+  "family": "tangent_family",
+  "recipe": "evidence/tangent_family/recipes/box_cut_cyl_near_tangent_break.json"
+ },
+ "box_cut_cyl_near_tangent_wall": {
+  "description": "20x20x10 box cut by an r3 cylinder clearing a side by 1 um",
+  "expect_two_solids": false,
+  "family": "tangent_family",
+  "recipe": "evidence/tangent_family/recipes/box_cut_cyl_near_tangent_wall.json"
+ },
+ "box_cut_cyl_tangent_side_through": {
+  "description": "20x20x10 box cut by an r5 cylinder tangent to a side",
+  "expect_two_solids": false,
+  "family": "tangent_family",
+  "recipe": "evidence/tangent_family/recipes/box_cut_cyl_tangent_side_through.json"
+ },
+ "box_cut_sphere_near_tangent_wall": {
+  "description": "20x20x10 box cut by an r4 sphere clearing a side by 1 um",
+  "expect_two_solids": false,
+  "family": "tangent_family",
+  "recipe": "evidence/tangent_family/recipes/box_cut_sphere_near_tangent_wall.json"
+ },
+ "box_cut_sphere_tangent_side_inside": {
+  "description": "20x20x10 box cut by an r4 sphere tangent from inside to a side",
+  "expect_two_solids": false,
+  "family": "tangent_family",
+  "recipe": "evidence/tangent_family/recipes/box_cut_sphere_tangent_side_inside.json"
+ },
+ "box_fuse_cone_tangent_side": {
+  "description": "10x20x10 box fused with a full cone whose base is tangent to a side",
+  "expect_two_solids": false,
+  "family": "tangent_family",
+  "recipe": "evidence/tangent_family/recipes/box_fuse_cone_tangent_side.json"
+ },
+ "box_fuse_cyl_tangent_side": {
+  "description": "10x20x10 box fused with an r5 cylinder tangent to a side",
+  "expect_two_solids": false,
+  "family": "tangent_family",
+  "recipe": "evidence/tangent_family/recipes/box_fuse_cyl_tangent_side.json"
+ },
+ "box_fuse_sphere_tangent_top": {
+  "description": "20x20x10 box fused with an r5 sphere tangent at one top point (2 solids)",
+  "expect_two_solids": true,
+  "family": "tangent_family",
+  "recipe": "evidence/tangent_family/recipes/box_fuse_sphere_tangent_top.json"
+ },
+ "fuse_two_equal_cyl_gap_near": {
+  "description": "two r5 cylinders with a 1 um axial gap (2 solids)",
+  "expect_two_solids": true,
+  "family": "tangent_family",
+  "recipe": "evidence/tangent_family/recipes/fuse_two_equal_cyl_gap_near.json"
+ },
+ "fuse_two_equal_cyl_overlap_near": {
+  "description": "two r5 cylinders overlapping by 1 um",
+  "expect_two_solids": false,
+  "family": "tangent_family",
+  "recipe": "evidence/tangent_family/recipes/fuse_two_equal_cyl_overlap_near.json"
+ },
+ "fuse_two_equal_cyl_tangent": {
+  "description": "two r5 cylinders touching on a line (2 solids)",
+  "expect_two_solids": true,
+  "family": "tangent_family",
+  "recipe": "evidence/tangent_family/recipes/fuse_two_equal_cyl_tangent.json"
+ }
+}

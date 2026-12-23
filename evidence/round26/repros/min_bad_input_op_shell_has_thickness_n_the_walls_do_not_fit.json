@@ -1,0 +1,156 @@
+{
+ "ops": [
+  {
+   "id": "body",
+   "op": "box",
+   "size": [
+    66,
+    44,
+    1
+   ]
+  },
+  {
+   "id": "tab",
+   "op": "box",
+   "size": [
+    10,
+    18,
+    1
+   ],
+   "at": [
+    66,
+    13,
+    0
+   ]
+  },
+  {
+   "id": "blank",
+   "op": "fuse",
+   "base": "body",
+   "tools": [
+    "tab"
+   ]
+  },
+  {
+   "id": "rounded",
+   "op": "fillet",
+   "base": "blank",
+   "radius": 3,
+   "edges": [
+    {
+     "near": [
+      0,
+      0,
+      0.5
+     ]
+    },
+    {
+     "near": [
+      66,
+      0,
+      0.5
+     ]
+    },
+    {
+     "near": [
+      76,
+      13,
+      0.5
+     ]
+    },
+    {
+     "near": [
+      76,
+      31,
+      0.5
+     ]
+    },
+    {
+     "near": [
+      66,
+      44,
+      0.5
+     ]
+    },
+    {
+     "near": [
+      0,
+      44,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hole_tool",
+   "op": "cylinder",
+   "radius": 2.2,
+   "height": 3,
+   "at": [
+    20,
+    12,
+    -1
+   ]
+  },
+  {
+   "id": "patterned",
+   "op": "linear",
+   "base": "rounded",
+   "tool": "hole_tool",
+   "count": 3,
+   "step": [
+    0,
+    10,
+    0
+   ],
+   "mode": "cut"
+  },
+  {
+   "id": "hollowed",
+   "op": "shell",
+   "base": "patterned",
+   "thickness": 2,
+   "open_faces": [
+    {
+     "near": [
+      30,
+      22,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rim",
+   "op": "box",
+   "size": [
+    8,
+    6,
+    1.5
+   ],
+   "at": [
+    24,
+    -4,
+    0.5
+   ]
+  },
+  {
+   "id": "part",
+   "op": "mirror",
+   "base": "hollowed",
+   "tool": "rim",
+   "at": [
+    0,
+    22,
+    0
+   ],
+   "normal": [
+    0,
+    1,
+    0
+   ],
+   "mode": "cut"
+  }
+ ],
+ "result": "part"
+}

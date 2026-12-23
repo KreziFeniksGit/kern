@@ -1,0 +1,245 @@
+{
+ "ops": [
+  {
+   "id": "body",
+   "op": "box",
+   "size": [
+    92,
+    64,
+    1
+   ],
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "tray",
+   "op": "shell",
+   "base": "body",
+   "thickness": 2.5,
+   "open_faces": [
+    {
+     "near": [
+      46,
+      32,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1",
+   "op": "cylinder",
+   "radius": 3,
+   "height": 8,
+   "at": [
+    6,
+    6,
+    0
+   ]
+  },
+  {
+   "id": "b2",
+   "op": "cylinder",
+   "radius": 3,
+   "height": 8,
+   "at": [
+    86,
+    6,
+    0
+   ]
+  },
+  {
+   "id": "b3",
+   "op": "cylinder",
+   "radius": 3,
+   "height": 8,
+   "at": [
+    6,
+    58,
+    0
+   ]
+  },
+  {
+   "id": "b4",
+   "op": "cylinder",
+   "radius": 3,
+   "height": 8,
+   "at": [
+    86,
+    58,
+    0
+   ]
+  },
+  {
+   "id": "bossed",
+   "op": "fuse",
+   "base": "tray",
+   "tools": [
+    "b1",
+    "b2",
+    "b3",
+    "b4"
+   ]
+  },
+  {
+   "id": "usb",
+   "op": "box",
+   "size": [
+    15,
+    6,
+    13
+   ],
+   "at": [
+    14,
+    59,
+    8
+   ]
+  },
+  {
+   "id": "eth",
+   "op": "box",
+   "size": [
+    17,
+    6,
+    13
+   ],
+   "at": [
+    44,
+    59,
+    8
+   ]
+  },
+  {
+   "id": "hdmi",
+   "op": "box",
+   "size": [
+    12,
+    6,
+    8
+   ],
+   "at": [
+    26,
+    -3,
+    8
+   ]
+  },
+  {
+   "id": "usbc",
+   "op": "box",
+   "size": [
+    10,
+    6,
+    5
+   ],
+   "at": [
+    10,
+    -3,
+    9
+   ]
+  },
+  {
+   "id": "vent1",
+   "op": "box",
+   "size": [
+    6,
+    3,
+    10
+   ],
+   "at": [
+    -3,
+    12,
+    10
+   ]
+  },
+  {
+   "id": "vent2",
+   "op": "box",
+   "size": [
+    6,
+    3,
+    10
+   ],
+   "at": [
+    -3,
+    20,
+    10
+   ]
+  },
+  {
+   "id": "vent3",
+   "op": "box",
+   "size": [
+    6,
+    3,
+    10
+   ],
+   "at": [
+    -3,
+    28,
+    10
+   ]
+  },
+  {
+   "id": "vent4",
+   "op": "box",
+   "size": [
+    6,
+    3,
+    10
+   ],
+   "at": [
+    -3,
+    36,
+    10
+   ]
+  },
+  {
+   "id": "cutouts",
+   "op": "cut",
+   "base": "bossed",
+   "tools": [
+    "usb",
+    "eth",
+    "hdmi",
+    "usbc",
+    "vent1",
+    "vent2",
+    "vent3",
+    "vent4"
+   ]
+  },
+  {
+   "id": "part",
+   "op": "hole",
+   "base": "cutouts",
+   "diameter": 2.5,
+   "depth": 5,
+   "positions": [
+    [
+     6,
+     6,
+     8
+    ],
+    [
+     86,
+     6,
+     8
+    ],
+    [
+     6,
+     58,
+     8
+    ],
+    [
+     86,
+     58,
+     8
+    ]
+   ]
+  }
+ ],
+ "result": "part"
+}

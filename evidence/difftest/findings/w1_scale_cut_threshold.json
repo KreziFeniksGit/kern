@@ -1,0 +1,44 @@
+{
+ "name": "w1_scale_cut_threshold",
+ "family": "scale",
+ "recipe": {
+  "ops": [
+   {
+    "id": "a",
+    "op": "box",
+    "size": [
+     3000.0,
+     3000.0,
+     10.0
+    ],
+    "at": [
+     -1500.0,
+     -1500.0,
+     0
+    ]
+   },
+   {
+    "id": "h",
+    "op": "cylinder",
+    "radius": 150.0,
+    "height": 10.0,
+    "at": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "p",
+    "op": "cut",
+    "base": "a",
+    "tools": [
+     "h"
+    ]
+   }
+  ],
+  "result": "p"
+ },
+ "expected_volume": 89293141.6529423,
+ "note": "A plain plate with one through hole is refused by `cut` once the part is large enough, although the geometry is unchanged: a 1000 x 1000 x 10 plate with an r50 hole builds and measures exactly, the same plate at 3000 x 3000 x 10 with an r150 hole is refused with NOT_IMPLEMENTED: \"the kept region of the cylinder face is the complement of its boundary loop\". Scaling the whole part by 62 is the same cliff for a 600 mm-thick plate: 100 x 80 x 10 with an r5 hole builds up to scale 60 (6000 x 4800 x 600, r300) and is refused from scale 62. The trigger is absolute size, not placement: the 100 x 80 x 10 part translated to y = 10000 still builds. Thickness matters too: a 3000 x 3000 x 300 plate with the same r150 hole builds, so the thin plate is the one that fails. Meanwhile a 10000x shelled box builds, so the shell path has no such limit; only the boolean region classification does. Seed 50 (group scale) refuses every 100x and 10000x member of every family that contains a cut or a fuse (82 cases), while all 0.01x/0.1x/1x members and all shell-only 100x/10000x members build. The message comes from `csg.rs` (the `outers.is_empty()` / `Complement` path); the tolerance there is not relative to the part or to the feature. A 3 m plate is a real part and the answer is available, so this is a csg.rs defect, not a limit."
+}

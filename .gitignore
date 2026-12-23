@@ -1,0 +1,24 @@
+target/
+dist/
+oracle/failures/
+__pycache__/
+evidence/difftest/runs/
+tutorial_out/
+evidence/csgstress/runs/
+
+# Internal development files: kept on disk, not part of the release.
+# Test inputs that are already tracked under evidence/ stay tracked.
+/MORNING.md
+/PROGRESS.md
+/findings/
+/docs/V0.1-SCORECARD.md
+/docs/findings.md
+/docs/portfolio.md
+/evidence/
+/tools/*
+!/tools/blend_fuzz.py
+!/tools/fc2.py
+!/tools/make_release_zip.py
+!/tools/release_smoke.py
+!/tools/step_edge_cases_make.py
+!/tools/step_import_winding_make.py

@@ -1,0 +1,1 @@
+{"ops":[{"id":"b","op":"revolve","angle_deg":360,"polygon":[[11,0,5],{"arc_through":[15,0,9]},[19,0,5],{"arc_through":[15,0,1]}],"line":1}],"result":"b"}

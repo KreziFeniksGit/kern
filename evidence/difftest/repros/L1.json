@@ -1,0 +1,1 @@
+{"ops":[{"id":"a","op":"prism","polygon":[[0,0,0],[30,0,0],[30,10,0],[10,10,0],[10,30,0],[0,30,0]],"vector":[0,0,10],"line":1},{"id":"b","op":"sphere","radius":3,"at":[5,10,5],"line":2},{"id":"u","op":"cut","base":"a","tools":["b"],"line":3}],"result":"u"}

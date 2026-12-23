@@ -1,0 +1,130 @@
+{
+ "name": "p74_00139",
+ "case": 139,
+ "family": "h6_import_feature",
+ "recipe": {
+  "ops": [
+   {
+    "id": "raw",
+    "op": "import",
+    "path": "@SOURCE@",
+    "line": 1
+   },
+   {
+    "id": "tool1",
+    "op": "box",
+    "size": [
+     19.0,
+     12.5,
+     13.0
+    ],
+    "at": [
+     58.6,
+     27.5,
+     9.85
+    ],
+    "line": 2
+   },
+   {
+    "id": "cut1",
+    "op": "cut",
+    "base": "raw",
+    "tools": [
+     "tool1"
+    ],
+    "line": 3
+   },
+   {
+    "id": "blended",
+    "op": "chamfer",
+    "base": "cut1",
+    "edges": [
+     {
+      "near": [
+       70.0,
+       31.5,
+       4.925
+      ]
+     },
+     {
+      "near": [
+       68.25,
+       33.25,
+       0.0
+      ]
+     }
+    ],
+    "distance": 0.5,
+    "line": 4
+   }
+  ],
+  "result": "blended",
+  "import_source": {
+   "ops": [
+    {
+     "id": "body",
+     "op": "box",
+     "size": [
+      70,
+      35,
+      17.0
+     ],
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "line": 1
+    },
+    {
+     "id": "blended",
+     "op": "chamfer",
+     "base": "body",
+     "edges": [
+      {
+       "near": [
+        0.0,
+        0.0,
+        8.5
+       ]
+      },
+      {
+       "near": [
+        70,
+        35,
+        8.5
+       ]
+      },
+      {
+       "near": [
+        70,
+        0.0,
+        8.5
+       ]
+      },
+      {
+       "near": [
+        0.0,
+        35,
+        8.5
+       ]
+      }
+     ],
+     "distance": 3.5,
+     "line": 2
+    }
+   ],
+   "result": "blended"
+  }
+ },
+ "expected_volume": null,
+ "occt": "ok",
+ "kern": "error",
+ "kern_seconds": 0.047,
+ "class": "REFUSED",
+ "problems": [
+  "NOT_IMPLEMENTED: 'blended' (chamfer) cannot be built by this kernel yet: the blend of the edge from (69.646, 31.854, 0.000) to (66.500, 35.000, 0.000) is not built: the faces around it would have to be trimmed in a way this kernel does not do yet."
+ ],
+ "seed": 74,
+ "note": "A chamfer on an imported blended part whose adjacent faces would need a trimming pattern kern does not implement yet; direct build without import refuses identically. 1 REFUSED case in h6_import."
+}

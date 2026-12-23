@@ -1,0 +1,64 @@
+{
+ "ops": [
+  {
+   "id": "body",
+   "op": "box",
+   "size": [
+    80,
+    26,
+    40
+   ],
+   "line": 1
+  },
+  {
+   "id": "cavity",
+   "op": "box",
+   "size": [
+    74,
+    20,
+    38
+   ],
+   "at": [
+    3,
+    3,
+    2
+   ],
+   "line": 2
+  },
+  {
+   "id": "hollow",
+   "op": "cut",
+   "base": "body",
+   "tools": [
+    "cavity"
+   ],
+   "line": 3
+  },
+  {
+   "id": "hangers",
+   "op": "hole",
+   "base": "hollow",
+   "diameter": 5,
+   "depth": 4,
+   "positions": [
+    [
+     15,
+     0,
+     32
+    ],
+    [
+     65,
+     0,
+     32
+    ]
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "line": 4
+  }
+ ],
+ "result": "hangers"
+}

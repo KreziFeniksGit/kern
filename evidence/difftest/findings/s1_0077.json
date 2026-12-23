@@ -1,0 +1,76 @@
+{
+ "name": "s1_0077",
+ "recipe": {
+  "ops": [
+   {
+    "id": "a",
+    "op": "sphere",
+    "radius": 8.337,
+    "at": [
+     0,
+     0.0,
+     0.0
+    ],
+    "line": 1
+   },
+   {
+    "id": "b",
+    "op": "box",
+    "size": [
+     9.0,
+     10.0,
+     7.0
+    ],
+    "at": [
+     -9.0,
+     -11.791,
+     2.5
+    ],
+    "line": 2
+   },
+   {
+    "id": "u",
+    "op": "cut",
+    "base": "a",
+    "tools": [
+     "b"
+    ],
+    "line": 3
+   },
+   {
+    "id": "c",
+    "op": "sphere",
+    "radius": 11.189,
+    "at": [
+     -4.5,
+     8.0,
+     -3.0
+    ],
+    "line": 4
+   },
+   {
+    "id": "v",
+    "op": "common",
+    "base": "u",
+    "tools": [
+     "c"
+    ],
+    "line": 5
+   }
+  ],
+  "result": "v"
+ },
+ "occt": "ok",
+ "kern": "step",
+ "class": "WRONG",
+ "problems": [
+  "volume 1177.56874, expected 1177.58224 (off by 1.1e-05, allowed 1e-06)",
+  "area 579.225183, expected 579.689843 (off by 8.0e-04, allowed 1e-06)",
+  "centre of mass is off by 0.000431",
+  "moments of inertia differ by 4.7e-05 (relative): material is in the wrong place",
+  "bounding box [-8.337, -3.189, -8.337, 6.266598148730134, 8.337, 7.101472722829866], expected [-8.337, -3.189, -8.337, 6.266598048729784, 8.337, 7.099019437481831]",
+  "1 of 140 test points are on the wrong side of the surface"
+ ],
+ "kern_volume": 1177.568741509949,
+ "occt_volume": 1177.5822423667512
+}

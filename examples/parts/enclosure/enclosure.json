@@ -1,0 +1,151 @@
+{
+ "ops": [
+  {
+   "id": "box",
+   "op": "box",
+   "size": [
+    80,
+    60,
+    30
+   ],
+   "line": 1
+  },
+  {
+   "id": "shell",
+   "op": "shell",
+   "base": "box",
+   "thickness": 2,
+   "open_faces": [
+    {
+     "near": [
+      40,
+      30,
+      30
+     ]
+    }
+   ],
+   "line": 2
+  },
+  {
+   "id": "post_a",
+   "op": "cylinder",
+   "radius": 4,
+   "height": 26,
+   "at": [
+    8,
+    8,
+    2
+   ],
+   "line": 3
+  },
+  {
+   "id": "post_b",
+   "op": "cylinder",
+   "radius": 4,
+   "height": 26,
+   "at": [
+    72,
+    8,
+    2
+   ],
+   "line": 4
+  },
+  {
+   "id": "post_c",
+   "op": "cylinder",
+   "radius": 4,
+   "height": 26,
+   "at": [
+    72,
+    52,
+    2
+   ],
+   "line": 5
+  },
+  {
+   "id": "post_d",
+   "op": "cylinder",
+   "radius": 4,
+   "height": 26,
+   "at": [
+    8,
+    52,
+    2
+   ],
+   "line": 6
+  },
+  {
+   "id": "body",
+   "op": "fuse",
+   "base": "shell",
+   "tools": [
+    "post_a",
+    "post_b",
+    "post_c",
+    "post_d"
+   ],
+   "line": 7
+  },
+  {
+   "id": "pilot_a",
+   "op": "cylinder",
+   "radius": 1.6,
+   "height": 32,
+   "at": [
+    8,
+    8,
+    -1
+   ],
+   "line": 8
+  },
+  {
+   "id": "pilot_b",
+   "op": "cylinder",
+   "radius": 1.6,
+   "height": 32,
+   "at": [
+    72,
+    8,
+    -1
+   ],
+   "line": 9
+  },
+  {
+   "id": "pilot_c",
+   "op": "cylinder",
+   "radius": 1.6,
+   "height": 32,
+   "at": [
+    72,
+    52,
+    -1
+   ],
+   "line": 10
+  },
+  {
+   "id": "pilot_d",
+   "op": "cylinder",
+   "radius": 1.6,
+   "height": 32,
+   "at": [
+    8,
+    52,
+    -1
+   ],
+   "line": 11
+  },
+  {
+   "id": "case",
+   "op": "cut",
+   "base": "body",
+   "tools": [
+    "pilot_a",
+    "pilot_b",
+    "pilot_c",
+    "pilot_d"
+   ],
+   "line": 12
+  }
+ ],
+ "result": "case"
+}

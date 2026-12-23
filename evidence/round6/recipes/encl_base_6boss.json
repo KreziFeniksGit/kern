@@ -1,0 +1,252 @@
+{
+ "ops": [
+  {
+   "id": "outer",
+   "op": "box",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    90.0,
+    50.0,
+    22.0
+   ]
+  },
+  {
+   "id": "shell",
+   "op": "shell",
+   "base": "outer",
+   "thickness": 2.0,
+   "open_faces": [
+    {
+     "face": [
+      45,
+      25,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "id": "boss0",
+   "op": "cylinder",
+   "at": [
+    7.0,
+    7.0,
+    1.5
+   ],
+   "radius": 3.0,
+   "height": 14.5,
+   "dir": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "id": "boss1",
+   "op": "cylinder",
+   "at": [
+    83.0,
+    7.0,
+    1.5
+   ],
+   "radius": 3.0,
+   "height": 14.5,
+   "dir": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "id": "boss2",
+   "op": "cylinder",
+   "at": [
+    7.0,
+    43.0,
+    1.5
+   ],
+   "radius": 3.0,
+   "height": 14.5,
+   "dir": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "id": "boss3",
+   "op": "cylinder",
+   "at": [
+    83.0,
+    43.0,
+    1.5
+   ],
+   "radius": 3.0,
+   "height": 14.5,
+   "dir": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "id": "boss4",
+   "op": "cylinder",
+   "at": [
+    45.0,
+    7.0,
+    1.5
+   ],
+   "radius": 3.0,
+   "height": 14.5,
+   "dir": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "id": "boss5",
+   "op": "cylinder",
+   "at": [
+    45.0,
+    43.0,
+    1.5
+   ],
+   "radius": 3.0,
+   "height": 14.5,
+   "dir": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "id": "base",
+   "op": "fuse",
+   "base": "shell",
+   "tools": [
+    "boss0",
+    "boss1",
+    "boss2",
+    "boss3",
+    "boss4",
+    "boss5"
+   ]
+  },
+  {
+   "id": "h0",
+   "op": "cylinder",
+   "at": [
+    7.0,
+    7.0,
+    -1.0
+   ],
+   "radius": 1.4,
+   "height": 19.0,
+   "dir": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "id": "h1",
+   "op": "cylinder",
+   "at": [
+    83.0,
+    7.0,
+    -1.0
+   ],
+   "radius": 1.4,
+   "height": 19.0,
+   "dir": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "id": "h2",
+   "op": "cylinder",
+   "at": [
+    7.0,
+    43.0,
+    -1.0
+   ],
+   "radius": 1.4,
+   "height": 19.0,
+   "dir": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "id": "h3",
+   "op": "cylinder",
+   "at": [
+    83.0,
+    43.0,
+    -1.0
+   ],
+   "radius": 1.4,
+   "height": 19.0,
+   "dir": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "id": "h4",
+   "op": "cylinder",
+   "at": [
+    45.0,
+    7.0,
+    -1.0
+   ],
+   "radius": 1.4,
+   "height": 19.0,
+   "dir": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "id": "h5",
+   "op": "cylinder",
+   "at": [
+    45.0,
+    43.0,
+    -1.0
+   ],
+   "radius": 1.4,
+   "height": 19.0,
+   "dir": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "id": "enclosure",
+   "op": "cut",
+   "base": "base",
+   "tools": [
+    "h0",
+    "h1",
+    "h2",
+    "h3",
+    "h4",
+    "h5"
+   ]
+  }
+ ],
+ "result": "enclosure"
+}

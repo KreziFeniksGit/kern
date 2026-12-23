@@ -1,0 +1,99 @@
+{
+ "ops": [
+  {
+   "id": "body",
+   "op": "box",
+   "size": [
+    60,
+    40,
+    26
+   ],
+   "line": 1
+  },
+  {
+   "id": "cavity",
+   "op": "box",
+   "size": [
+    54,
+    34,
+    25
+   ],
+   "at": [
+    3,
+    3,
+    3
+   ],
+   "line": 2
+  },
+  {
+   "id": "hollow",
+   "op": "cut",
+   "base": "body",
+   "tools": [
+    "cavity"
+   ],
+   "line": 3
+  },
+  {
+   "id": "ear1",
+   "op": "box",
+   "size": [
+    8,
+    30,
+    20
+   ],
+   "at": [
+    -8,
+    5,
+    3
+   ],
+   "line": 4
+  },
+  {
+   "id": "ear2",
+   "op": "box",
+   "size": [
+    8,
+    30,
+    20
+   ],
+   "at": [
+    60,
+    5,
+    3
+   ],
+   "line": 5
+  },
+  {
+   "id": "boxed",
+   "op": "fuse",
+   "base": "hollow",
+   "tools": [
+    "ear1",
+    "ear2"
+   ],
+   "line": 6
+  },
+  {
+   "id": "mounts",
+   "op": "hole",
+   "base": "boxed",
+   "diameter": 4.5,
+   "depth": 6,
+   "positions": [
+    [
+     -4,
+     20,
+     23
+    ],
+    [
+     64,
+     20,
+     23
+    ]
+   ],
+   "line": 7
+  }
+ ],
+ "result": "mounts"
+}

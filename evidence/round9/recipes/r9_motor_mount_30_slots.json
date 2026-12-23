@@ -1,0 +1,132 @@
+{
+ "ops": [
+  {
+   "id": "plate",
+   "op": "box",
+   "size": [
+    70,
+    70,
+    6
+   ],
+   "line": 1
+  },
+  {
+   "id": "corners",
+   "op": "fillet",
+   "base": "plate",
+   "radius": 6,
+   "edges": [
+    {
+     "near": [
+      0,
+      0,
+      3
+     ]
+    },
+    {
+     "near": [
+      70,
+      0,
+      3
+     ]
+    },
+    {
+     "near": [
+      0,
+      70,
+      3
+     ]
+    },
+    {
+     "near": [
+      70,
+      70,
+      3
+     ]
+    }
+   ],
+   "line": 2
+  },
+  {
+   "id": "pilot",
+   "op": "hole",
+   "base": "corners",
+   "diameter": 22.5,
+   "at": [
+    35,
+    35,
+    6
+   ],
+   "line": 3
+  },
+  {
+   "id": "slot_tl",
+   "op": "slot",
+   "base": "pilot",
+   "from": [
+    17.02,
+    48.02,
+    6
+   ],
+   "to": [
+    21.98,
+    52.98,
+    6
+   ],
+   "width": 5,
+   "line": 4
+  },
+  {
+   "id": "slot_tr",
+   "op": "slot",
+   "base": "slot_tl",
+   "from": [
+    53.0,
+    48.0,
+    6
+   ],
+   "to": [
+    48.0,
+    53.0,
+    6
+   ],
+   "width": 5,
+   "line": 5
+  },
+  {
+   "id": "slot_br",
+   "op": "slot",
+   "base": "slot_tr",
+   "from": [
+    48.0,
+    17.0,
+    6
+   ],
+   "to": [
+    53.0,
+    22.0,
+    6
+   ],
+   "width": 5,
+   "line": 6
+  },
+  {
+   "id": "slot_bl",
+   "op": "slot",
+   "base": "slot_br",
+   "from": [
+    21.98,
+    17.02,
+    6
+   ],
+   "to": [
+    17.02,
+    21.98,
+    6
+   ],
+   "width": 5,
+   "line": 7
+  }
+ ],
+ "result": "slot_bl"
+}

@@ -1,0 +1,11 @@
+{
+ "gear_m1_t10": "single gear op m1, 10 teeth, 4 thick, bore 3: minimal for gear_m1_t10_t4_b3",
+ "gear_m1_t14": "single gear op m1, 14 teeth, 5 thick, no bore: minimal for gear_m1_t14_t5",
+ "gear_m1_25_t12": "single gear op m1.25, 12 teeth, 6 thick, bore 4: minimal for gear_m1_25_t12_t6_b4",
+ "gear_m1_5_t9": "single gear op m1.5, 9 teeth, 8 thick, bore 5: minimal for gear_m1_5_t9_t8_b5",
+ "gear_m1_5_t18": "single gear op m1.5, 18 teeth, 6 thick, no bore: minimal for gear_m1_5_t18_t6",
+ "gear_m2_t10": "single gear op m2, 10 teeth, 7 thick, bore 6: minimal for gear_m2_t10_t7_b6",
+ "gear_m2_t16": "single gear op m2, 16 teeth, 10 thick: reduced from gear + hub + bore + keyway (the gear solid alone already has the error; no boolean needed)",
+ "hex_tangent_cyl_fuse": "hex prism across flats 16 fused with r8 cylinder overlapping 0.5 mm: the cylinder is tangent to all six hex flats; reduced from thread_hex_nut_m10_lock",
+ "sweep_oblique": "circle r12 at z=0 swept along [0,0,0] -> [30,0,60]: profile plane not perpendicular to the path direction (dot 0.8944); reduced from pipe_sweep_diagonal_round"
+}

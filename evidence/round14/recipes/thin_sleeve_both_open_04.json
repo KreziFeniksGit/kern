@@ -1,0 +1,36 @@
+{
+ "ops": [
+  {
+   "id": "outer",
+   "op": "box",
+   "size": [
+    50,
+    30,
+    100
+   ]
+  },
+  {
+   "id": "sleeve",
+   "op": "shell",
+   "base": "outer",
+   "thickness": 0.4,
+   "open_faces": [
+    {
+     "near": [
+      25,
+      15,
+      100
+     ]
+    },
+    {
+     "near": [
+      25,
+      15,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "result": "sleeve"
+}

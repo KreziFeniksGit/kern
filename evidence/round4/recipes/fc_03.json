@@ -1,0 +1,1 @@
+{"ops":[{"id":"b","op":"cylinder","radius":10,"height":20,"at":[0,0,0],"line":1},{"id":"h","op":"cylinder","radius":4,"height":22,"at":[0,0,-1],"line":2},{"id":"u","op":"cut","base":"b","tools":["h"],"line":3},{"id":"f","op":"fillet","base":"u","radius":1.0,"edges":[{"near":[2.8284271247461903,2.8284271247461903,20]}],"line":4}],"result":"f"}

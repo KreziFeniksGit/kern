@@ -1,0 +1,95 @@
+{
+ "name": "p64_00037",
+ "case": 37,
+ "family": "cylround_groove",
+ "recipe": {
+  "ops": [
+   {
+    "id": "plate",
+    "op": "box",
+    "size": [
+     35.0,
+     39.0,
+     9.5
+    ],
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "line": 1
+   },
+   {
+    "id": "groove",
+    "op": "cylinder",
+    "radius": 6.5,
+    "height": 41.0,
+    "at": [
+     17.5,
+     -1.0,
+     6.5
+    ],
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "line": 2
+   },
+   {
+    "id": "cut",
+    "op": "cut",
+    "base": "plate",
+    "tools": [
+     "groove"
+    ],
+    "line": 3
+   },
+   {
+    "id": "part",
+    "op": "fillet",
+    "base": "cut",
+    "radius": 1.5,
+    "edges": [
+     {
+      "near": [
+       11.733718702664602,
+       19.5,
+       9.5
+      ]
+     },
+     {
+      "near": [
+       23.266281297335397,
+       19.5,
+       9.5
+      ]
+     }
+    ],
+    "line": 4
+   }
+  ],
+  "result": "part"
+ },
+ "expected_volume": null,
+ "occt": "ok",
+ "kern": "step",
+ "kern_seconds": 0.39,
+ "kern_volume": 8843.716665373555,
+ "occt_volume": 8843.716665373495,
+ "occt_bbox": [
+  0.0,
+  0.0,
+  0.0,
+  35.0,
+  39.0,
+  9.5
+ ],
+ "occt_solids": 2,
+ "class": "WRONG",
+ "problems": [
+  "1 solid(s), expected 2"
+ ],
+ "seed": 64,
+ "note": "kern wrote a shape that disagrees with OpenCASCADE. A STEP file was written, so a user would print the wrong part; the volume and point checks above say where the material went."
+}

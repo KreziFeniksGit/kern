@@ -1,0 +1,42 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/kern-math",
+    "crates/kern-topo",
+    "crates/kern-step",
+    "crates/kern-mesh",
+    "crates/kern-render",
+    "crates/kern-draw",
+    "crates/kern-script",
+    "crates/kern-cli",
+    "crates/kern-mcp",
+]
+
+[workspace.package]
+version = "0.1.1"
+edition = "2024"
+rust-version = "1.85"
+license = "LGPL-2.1-only"
+
+[workspace.dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+kern-math = { path = "crates/kern-math" }
+kern-topo = { path = "crates/kern-topo" }
+kern-step = { path = "crates/kern-step" }
+kern-mesh = { path = "crates/kern-mesh" }
+kern-render = { path = "crates/kern-render" }
+kern-draw = { path = "crates/kern-draw" }
+mimalloc = { version = "0.1", default-features = false }
+rayon = "1"
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+[workspace.lints.clippy]
+unwrap_used = "deny"
+expect_used = "deny"
+panic = "deny"
+todo = "deny"
+unimplemented = "deny"
+dbg_macro = "deny"

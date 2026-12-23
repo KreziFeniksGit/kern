@@ -1,0 +1,184 @@
+{
+ "ops": [
+  {
+   "id": "outer",
+   "op": "box",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    60.0,
+    40.0,
+    25.0
+   ]
+  },
+  {
+   "id": "shell",
+   "op": "shell",
+   "base": "outer",
+   "thickness": 2.0,
+   "open_faces": [
+    {
+     "face": [
+      30,
+      20,
+      25
+     ]
+    }
+   ]
+  },
+  {
+   "id": "boss0",
+   "op": "cylinder",
+   "at": [
+    6.0,
+    6.0,
+    1.5
+   ],
+   "radius": 3.2,
+   "height": 18.5,
+   "dir": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "id": "boss1",
+   "op": "cylinder",
+   "at": [
+    54.0,
+    6.0,
+    1.5
+   ],
+   "radius": 3.2,
+   "height": 18.5,
+   "dir": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "id": "boss2",
+   "op": "cylinder",
+   "at": [
+    6.0,
+    34.0,
+    1.5
+   ],
+   "radius": 3.2,
+   "height": 18.5,
+   "dir": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "id": "boss3",
+   "op": "cylinder",
+   "at": [
+    54.0,
+    34.0,
+    1.5
+   ],
+   "radius": 3.2,
+   "height": 18.5,
+   "dir": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "id": "base",
+   "op": "fuse",
+   "base": "shell",
+   "tools": [
+    "boss0",
+    "boss1",
+    "boss2",
+    "boss3"
+   ]
+  },
+  {
+   "id": "h0",
+   "op": "cylinder",
+   "at": [
+    6.0,
+    6.0,
+    -1.0
+   ],
+   "radius": 1.2,
+   "height": 23.0,
+   "dir": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "id": "h1",
+   "op": "cylinder",
+   "at": [
+    54.0,
+    6.0,
+    -1.0
+   ],
+   "radius": 1.2,
+   "height": 23.0,
+   "dir": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "id": "h2",
+   "op": "cylinder",
+   "at": [
+    6.0,
+    34.0,
+    -1.0
+   ],
+   "radius": 1.2,
+   "height": 23.0,
+   "dir": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "id": "h3",
+   "op": "cylinder",
+   "at": [
+    54.0,
+    34.0,
+    -1.0
+   ],
+   "radius": 1.2,
+   "height": 23.0,
+   "dir": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "id": "enclosure",
+   "op": "cut",
+   "base": "base",
+   "tools": [
+    "h0",
+    "h1",
+    "h2",
+    "h3"
+   ]
+  }
+ ],
+ "result": "enclosure"
+}

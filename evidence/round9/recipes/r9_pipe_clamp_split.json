@@ -1,0 +1,92 @@
+{
+ "ops": [
+  {
+   "id": "ring",
+   "op": "cylinder",
+   "radius": 18,
+   "height": 14,
+   "line": 1
+  },
+  {
+   "id": "ear_a",
+   "op": "box",
+   "size": [
+    22,
+    12,
+    14
+   ],
+   "at": [
+    12,
+    -6,
+    0
+   ],
+   "line": 2
+  },
+  {
+   "id": "ear_b",
+   "op": "box",
+   "size": [
+    22,
+    12,
+    14
+   ],
+   "at": [
+    -34,
+    -6,
+    0
+   ],
+   "line": 3
+  },
+  {
+   "id": "blank",
+   "op": "fuse",
+   "base": "ring",
+   "tools": [
+    "ear_a",
+    "ear_b"
+   ],
+   "line": 4
+  },
+  {
+   "id": "bore_tool",
+   "op": "cylinder",
+   "radius": 14,
+   "height": 20,
+   "at": [
+    0,
+    0,
+    -3
+   ],
+   "line": 5
+  },
+  {
+   "id": "clamp",
+   "op": "cut",
+   "base": "blank",
+   "tools": [
+    "bore_tool"
+   ],
+   "line": 6
+  },
+  {
+   "id": "ear_bolts",
+   "op": "hole",
+   "base": "clamp",
+   "diameter": 6,
+   "positions": [
+    [
+     27,
+     0,
+     14
+    ],
+    [
+     -27,
+     0,
+     14
+    ]
+   ],
+   "line": 7
+  }
+ ],
+ "result": "ear_bolts"
+}

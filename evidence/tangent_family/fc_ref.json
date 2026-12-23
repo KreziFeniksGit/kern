@@ -1,0 +1,468 @@
+{
+ "meta": {
+  "builder": "FreeCAD Part API (tools/fc_props.py -> tools/fc2.py)",
+  "heat_limit_c": 85.0,
+  "heat_wait_s": 120,
+  "recipes": 12,
+  "recipes_dir": "evidence/tangent_family/recipes",
+  "updated": "2026-12-19T21:35:49"
+ },
+ "results": {
+  "box_cut_cone_tangent_side": {
+   "expect_two_solids": false,
+   "family": "tangent_family",
+   "fc": {
+    "area": 1669.1599452529235,
+    "bbox": [
+     -1.7763568394002505e-15,
+     0.0,
+     -1.1102230246251565e-16,
+     20.0,
+     20.0,
+     10.000000000000002
+    ],
+    "build_s": 0.015899599995464087,
+    "center": [
+     11.49651908966057,
+     9.999999999587954,
+     5.067761501624744
+    ],
+    "faces": 9,
+    "inertia": [
+     151612.64848854713,
+     122709.38759547728,
+     223273.19467076077,
+     -8.170492947101593e-06,
+     1176.0489317298925,
+     1.5808880561962724e-05
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 3064.819455042075
+   },
+   "heat_before": 81.0,
+   "recipe": "evidence/tangent_family/recipes/box_cut_cone_tangent_side.json",
+   "sha256": "fd3b4804b619c2966bf8001ab5e764aa341b9185aeb41f9ce3affed8b15dc616",
+   "wall_s": 0.595
+  },
+  "box_cut_cyl_near_tangent_break": {
+   "expect_two_solids": false,
+   "family": "tangent_family",
+   "fc": {
+    "area": 1728.848797391037,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     10.0
+    ],
+    "build_s": 0.0138440000009723,
+    "center": [
+     10.53250970210791,
+     10.000000000000002,
+     4.999999999999999
+    ],
+    "faces": 8,
+    "inertia": [
+     163674.3082715607,
+     148761.9391993605,
+     250481.9525722405,
+     0.0,
+     -5.820766091346741e-11,
+     0.0
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 3717.257693920834
+   },
+   "heat_before": 81.0,
+   "recipe": "evidence/tangent_family/recipes/box_cut_cyl_near_tangent_break.json",
+   "sha256": "602ae92e827344e09308e2675765c29868b48f7cf23b26dc6eb9f8d2f5e8b006",
+   "wall_s": 0.632
+  },
+  "box_cut_cyl_near_tangent_wall": {
+   "expect_two_solids": false,
+   "family": "tangent_family",
+   "fc": {
+    "area": 1731.946891450771,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     10.0
+    ],
+    "build_s": 0.009192400000756606,
+    "center": [
+     10.532360503672136,
+     10.0,
+     4.999999999999999
+    ],
+    "faces": 7,
+    "inertia": [
+     163674.29966412229,
+     148770.33500331728,
+     250490.3569811578,
+     0.0,
+     -5.820766091346741e-11,
+     -2.9103830456733704e-11
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 3717.256661176918
+   },
+   "heat_before": 81.0,
+   "recipe": "evidence/tangent_family/recipes/box_cut_cyl_near_tangent_wall.json",
+   "sha256": "6502bc47042090c9b623a9baaf9ee02878bc4f4d79e99b04fe688419087e7c54",
+   "wall_s": 0.551
+  },
+  "box_cut_cyl_tangent_side_through": {
+   "expect_two_solids": false,
+   "family": "tangent_family",
+   "fc": {
+    "area": 1757.0796326794896,
+    "bbox": [
+     -1e-07,
+     0.0,
+     -1e-07,
+     20.0,
+     20.0,
+     10.000000100000001
+    ],
+    "build_s": 0.017575100006069988,
+    "center": [
+     11.221610332039628,
+     9.999999999999998,
+     4.999999999999999
+    ],
+    "faces": 7,
+    "inertia": [
+     155212.94345045387,
+     130780.73680966126,
+     232416.98298340593,
+     -5.820766091346741e-11,
+     -2.9103830456733704e-11,
+     -5.820766091346741e-11
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 3214.601836602551
+   },
+   "heat_before": 81.0,
+   "recipe": "evidence/tangent_family/recipes/box_cut_cyl_tangent_side_through.json",
+   "sha256": "21693380f881f7d3503800fc621db927514a16e2bb7423cb09de11682ed5b594",
+   "wall_s": 0.549
+  },
+  "box_cut_sphere_near_tangent_wall": {
+   "expect_two_solids": false,
+   "family": "tangent_family",
+   "fc": {
+    "area": 1801.0619298297465,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     10.0
+    ],
+    "build_s": 0.007696400018176064,
+    "center": [
+     10.430938622723898,
+     10.0,
+     5.0
+    ],
+    "faces": 7,
+    "inertia": [
+     164950.93819878605,
+     154610.1350079035,
+     254610.13500790368,
+     0.0,
+     0.0,
+     2.9103830456733704e-11
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 3731.9174268936704
+   },
+   "heat_before": 81.0,
+   "recipe": "evidence/tangent_family/recipes/box_cut_sphere_near_tangent_wall.json",
+   "sha256": "d9d81082e8d3b60769d83520c8f65a82efdaa8023b64fead19395abfbe67261d",
+   "wall_s": 0.568
+  },
+  "box_cut_sphere_tangent_side_inside": {
+   "expect_two_solids": false,
+   "family": "tangent_family",
+   "fc": {
+    "area": 1801.0619298297465,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     10.0
+    ],
+    "build_s": 0.007684700016397983,
+    "center": [
+     10.431010457800198,
+     10.0,
+     4.999999999999999
+    ],
+    "faces": 7,
+    "inertia": [
+     164950.9381987861,
+     154606.6872115815,
+     254606.6872115815,
+     -5.820766091346741e-11,
+     -5.820766091346741e-11,
+     -2.9103830456733704e-11
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 3731.917426893671
+   },
+   "heat_before": 81.0,
+   "recipe": "evidence/tangent_family/recipes/box_cut_sphere_tangent_side_inside.json",
+   "sha256": "cacb2e7b17a95b440da854b216c316b51fd9bb417cd895d2600f966a84a09a80",
+   "wall_s": 0.548
+  },
+  "box_fuse_cone_tangent_side": {
+   "expect_two_solids": false,
+   "family": "tangent_family",
+   "fc": {
+    "area": 1097.0805519362732,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     10.0,
+     20.0,
+     20.0
+    ],
+    "build_s": 0.009705200005555525,
+    "center": [
+     5.0,
+     10.0,
+     5.8681120965392966
+    ],
+    "faces": 8,
+    "inertia": [
+     98318.51018991641,
+     48318.510189916444,
+     85296.82874182693,
+     1.4551915228366852e-11,
+     0.0,
+     -2.9103830456733704e-11
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 2261.7993877991494
+   },
+   "heat_before": 81.0,
+   "recipe": "evidence/tangent_family/recipes/box_fuse_cone_tangent_side.json",
+   "sha256": "f007292fae3773f0fda7957ec6d32e07943564e1df925a9a921878799787a684",
+   "wall_s": 0.528
+  },
+  "box_fuse_cyl_tangent_side": {
+   "expect_two_solids": false,
+   "family": "tangent_family",
+   "fc": {
+    "area": 1314.1592653589792,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     10.0,
+     20.0,
+     20.0
+    ],
+    "build_s": 0.0153301999962423,
+    "center": [
+     5.000000000000001,
+     10.0,
+     7.819698001234662
+    ],
+    "faces": 9,
+    "inertia": [
+     151181.01657423942,
+     101181.01657423933,
+     93150.81037580146,
+     0.0,
+     1.4551915228366852e-11,
+     0.0
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 2785.398163397448
+   },
+   "heat_before": 81.0,
+   "recipe": "evidence/tangent_family/recipes/box_fuse_cyl_tangent_side.json",
+   "sha256": "900bdbfb968fb7c807b1906f56009b60641108697e27b5f844e4adfa69f882ee",
+   "wall_s": 0.578
+  },
+  "box_fuse_sphere_tangent_top": {
+   "expect_two_solids": true,
+   "family": "tangent_family",
+   "fc": {
+    "area": 1914.1592653589792,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     20.0
+    ],
+    "build_s": 0.008303700014948845,
+    "center": [
+     10.0,
+     10.0,
+     6.157482795385732
+    ],
+    "faces": 7,
+    "inertia": [
+     218201.96623807886,
+     218201.9662380787,
+     271902.6544226494,
+     1.1641532182693481e-10,
+     9.553590129048737e-11,
+     0.0
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 2,
+    "valid": true,
+    "volume": 4523.598775598299
+   },
+   "heat_before": 81.0,
+   "recipe": "evidence/tangent_family/recipes/box_fuse_sphere_tangent_top.json",
+   "sha256": "45c3b5f4eb6e39ed570d07e46b5569866649dd63edb4813bf59a50142e5b23bc",
+   "wall_s": 0.593
+  },
+  "fuse_two_equal_cyl_gap_near": {
+   "expect_two_solids": true,
+   "family": "tangent_family",
+   "fc": {
+    "area": 942.4777960769379,
+    "bbox": [
+     -5.0,
+     -5.0,
+     0.0,
+     15.001,
+     5.0,
+     10.0
+    ],
+    "build_s": 0.007542499981354922,
+    "center": [
+     5.0005,
+     2.1078945633303785e-17,
+     4.999999999999999
+    ],
+    "faces": 6,
+    "inertia": [
+     22907.446432425742,
+     62185.208976630995,
+     58912.71662914174,
+     6.114218217584395e-13,
+     6.252776074688882e-13,
+     -1.5695408241038954e-14
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 2,
+    "valid": true,
+    "volume": 1570.7963267948965
+   },
+   "heat_before": 81.0,
+   "recipe": "evidence/tangent_family/recipes/fuse_two_equal_cyl_gap_near.json",
+   "sha256": "c1524a4c60d079c6809b5ad59ecbb3dc606ea0925f4bf2a5dd1cde37b40d92ab",
+   "wall_s": 0.584
+  },
+  "fuse_two_equal_cyl_overlap_near": {
+   "expect_two_solids": false,
+   "family": "tangent_family",
+   "fc": {
+    "area": 939.649156822456,
+    "bbox": [
+     -5.0,
+     -5.0,
+     0.0,
+     14.999,
+     5.0,
+     10.0
+    ],
+    "build_s": 0.017078799981391057,
+    "center": [
+     4.999499999999999,
+     9.994332164327998e-17,
+     5.0
+    ],
+    "faces": 4,
+    "inertia": [
+     22907.43857485873,
+     62169.4931567389,
+     58897.008664930996,
+     -5.251866711245501e-13,
+     -7.275957614183426e-12,
+     -8.712540247527184e-13
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 1,
+    "valid": true,
+    "volume": 1570.7953839999975
+   },
+   "heat_before": 81.0,
+   "recipe": "evidence/tangent_family/recipes/fuse_two_equal_cyl_overlap_near.json",
+   "sha256": "ccaa8694e7f41e1377c22cc231cd3308f383ee13dc9b8888400cc6a42dd9cee9",
+   "wall_s": 0.563
+  },
+  "fuse_two_equal_cyl_tangent": {
+   "expect_two_solids": true,
+   "family": "tangent_family",
+   "fc": {
+    "area": 942.477796076938,
+    "bbox": [
+     -5.0,
+     -5.0000001,
+     -1e-07,
+     15.0000001,
+     5.0000001,
+     10.0000001
+    ],
+    "build_s": 0.01425450001261197,
+    "center": [
+     4.999999999999999,
+     5.138203241908133e-17,
+     4.999999999999999
+    ],
+    "faces": 6,
+    "inertia": [
+     22907.446432425666,
+     62177.354602297986,
+     58904.862254808686,
+     4.269451566910857e-13,
+     -1.3926637620897964e-11,
+     -4.883015897212122e-14
+    ],
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)",
+    "solids": 2,
+    "valid": true,
+    "volume": 1570.7963267948965
+   },
+   "heat_before": 81.0,
+   "recipe": "evidence/tangent_family/recipes/fuse_two_equal_cyl_tangent.json",
+   "sha256": "74bc74491d50c654f6ace88736038ac414f4b6d4888233926f0aad565ed107b9",
+   "wall_s": 0.551
+  }
+ }
+}

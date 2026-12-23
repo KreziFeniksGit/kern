@@ -1,0 +1,37 @@
+{
+ "ops": [
+  {
+   "id": "plate",
+   "op": "box",
+   "size": [
+    100,
+    30,
+    8
+   ],
+   "at": [
+    -5,
+    -10,
+    0
+   ]
+  },
+  {
+   "id": "peg",
+   "op": "import",
+   "path": "evidence/round31/step/sewn_peg.step"
+  },
+  {
+   "id": "part",
+   "op": "linear",
+   "base": "plate",
+   "tool": "peg",
+   "count": 5,
+   "step": [
+    18,
+    0,
+    0
+   ],
+   "mode": "cut"
+  }
+ ],
+ "result": "part"
+}

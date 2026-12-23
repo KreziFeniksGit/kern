@@ -1,0 +1,550 @@
+{
+ "r01_o12_stadium_shell_mesh.json": {
+  "recipe": "evidence/round31/repros/r01_o12_stadium_shell_mesh.json",
+  "measure": {
+   "ok": true,
+   "volume": 6051.6812066397415,
+   "area": 6337.344933061922,
+   "solids": null,
+   "valid": null
+  },
+  "build": {
+   "ok": true,
+   "bytes": 19941
+  },
+  "mesh": {
+   "ok": false,
+   "error": {
+    "op": "part",
+    "code": "INVALID_RESULT",
+    "message": "the shape built by 'part' could not be meshed: face 13 could not be triangulated: two boundary segments of a face cross in its chart"
+   }
+  }
+ },
+ "r01b_o12_min_stadium_shell.json": {
+  "recipe": "evidence/round31/repros/r01b_o12_min_stadium_shell.json",
+  "measure": {
+   "ok": true,
+   "volume": 781.0088178768539,
+   "area": 1625.4335688176573,
+   "solids": null,
+   "valid": null
+  },
+  "build": {
+   "ok": true,
+   "bytes": 19843
+  },
+  "mesh": {
+   "ok": false,
+   "error": {
+    "op": "part",
+    "code": "INVALID_RESULT",
+    "message": "the shape built by 'part' could not be meshed: face 13 could not be triangulated: two boundary segments of a face cross in its chart"
+   }
+  }
+ },
+ "r02_tangent_seam_fuse_far_box.json": {
+  "recipe": "evidence/round31/repros/r02_tangent_seam_fuse_far_box.json",
+  "measure": {
+   "ok": false,
+   "error": {
+    "op": "part",
+    "code": "NOT_IMPLEMENTED",
+    "message": "'part' (fuse) cannot be built by this kernel yet: where the plane and cone faces meet, their intersection is tangent, open or crosses itself, so this build cannot split the faces along it; move or resize the feature so the two faces cross cleanly instead of touching or overlapping exactly."
+   }
+  },
+  "build": {
+   "ok": false,
+   "error": {
+    "op": "part",
+    "code": "NOT_IMPLEMENTED",
+    "message": "'part' (fuse) cannot be built by this kernel yet: where the plane and cone faces meet, their intersection is tangent, open or crosses itself, so this build cannot split the faces along it; move or resize the feature so the two faces cross cleanly instead of touching or overlapping exactly."
+   }
+  },
+  "mesh": {
+   "ok": false,
+   "error": {
+    "op": "part",
+    "code": "NOT_IMPLEMENTED",
+    "message": "'part' (fuse) cannot be built by this kernel yet: where the plane and cone faces meet, their intersection is tangent, open or crosses itself, so this build cannot split the faces along it; move or resize the feature so the two faces cross cleanly instead of touching or overlapping exactly."
+   }
+  }
+ },
+ "r02b_tangent_seam_cut_far_box.json": {
+  "recipe": "evidence/round31/repros/r02b_tangent_seam_cut_far_box.json",
+  "measure": {
+   "ok": false,
+   "error": {
+    "op": "part",
+    "code": "NOT_IMPLEMENTED",
+    "message": "'part' (cut) cannot be built by this kernel yet: where the plane and cone faces meet, their intersection is tangent, open or crosses itself, so this build cannot split the faces along it; move or resize the feature so the two faces cross cleanly instead of touching or overlapping exactly."
+   }
+  },
+  "build": {
+   "ok": false,
+   "error": {
+    "op": "part",
+    "code": "NOT_IMPLEMENTED",
+    "message": "'part' (cut) cannot be built by this kernel yet: where the plane and cone faces meet, their intersection is tangent, open or crosses itself, so this build cannot split the faces along it; move or resize the feature so the two faces cross cleanly instead of touching or overlapping exactly."
+   }
+  },
+  "mesh": {
+   "ok": false,
+   "error": {
+    "op": "part",
+    "code": "NOT_IMPLEMENTED",
+    "message": "'part' (cut) cannot be built by this kernel yet: where the plane and cone faces meet, their intersection is tangent, open or crosses itself, so this build cannot split the faces along it; move or resize the feature so the two faces cross cleanly instead of touching or overlapping exactly."
+   }
+  }
+ },
+ "r03_p13_polar_boss_fuse.json": {
+  "recipe": "evidence/round31/repros/r03_p13_polar_boss_fuse.json",
+  "measure": {
+   "ok": false,
+   "error": {
+    "op": "part",
+    "code": "NOT_IMPLEMENTED",
+    "message": "'part' (polar) cannot be built by this kernel yet: where the plane and cone faces meet, their intersection is tangent, open or crosses itself, so this build cannot split the faces along it; move or resize the feature so the two faces cross cleanly instead of touching or overlapping exactly."
+   }
+  },
+  "build": {
+   "ok": false,
+   "error": {
+    "op": "part",
+    "code": "NOT_IMPLEMENTED",
+    "message": "'part' (polar) cannot be built by this kernel yet: where the plane and cone faces meet, their intersection is tangent, open or crosses itself, so this build cannot split the faces along it; move or resize the feature so the two faces cross cleanly instead of touching or overlapping exactly."
+   }
+  },
+  "mesh": {
+   "ok": false,
+   "error": {
+    "op": "part",
+    "code": "NOT_IMPLEMENTED",
+    "message": "'part' (polar) cannot be built by this kernel yet: where the plane and cone faces meet, their intersection is tangent, open or crosses itself, so this build cannot split the faces along it; move or resize the feature so the two faces cross cleanly instead of touching or overlapping exactly."
+   }
+  }
+ },
+ "r04_i13_imported_block_hole.json": {
+  "recipe": "evidence/round31/repros/r04_i13_imported_block_hole.json",
+  "measure": {
+   "ok": false,
+   "error": {
+    "op": "part",
+    "code": "NOT_IMPLEMENTED",
+    "message": "'part' (hole) cannot be built by this kernel yet: where the plane and cone faces meet, their intersection is tangent, open or crosses itself, so this build cannot split the faces along it; move or resize the feature so the two faces cross cleanly instead of touching or overlapping exactly."
+   }
+  },
+  "build": {
+   "ok": false,
+   "error": {
+    "op": "part",
+    "code": "NOT_IMPLEMENTED",
+    "message": "'part' (hole) cannot be built by this kernel yet: where the plane and cone faces meet, their intersection is tangent, open or crosses itself, so this build cannot split the faces along it; move or resize the feature so the two faces cross cleanly instead of touching or overlapping exactly."
+   }
+  },
+  "mesh": {
+   "ok": false,
+   "error": {
+    "op": "part",
+    "code": "NOT_IMPLEMENTED",
+    "message": "'part' (hole) cannot be built by this kernel yet: where the plane and cone faces meet, their intersection is tangent, open or crosses itself, so this build cannot split the faces along it; move or resize the feature so the two faces cross cleanly instead of touching or overlapping exactly."
+   }
+  }
+ },
+ "r05_i08_vase_fuse_cyl.json": {
+  "recipe": "evidence/round31/repros/r05_i08_vase_fuse_cyl.json",
+  "measure": {
+   "ok": false,
+   "error": {
+    "op": "part",
+    "code": "NOT_IMPLEMENTED",
+    "message": "'part' (fuse) cannot be built by this kernel yet: where the cone and plane faces meet, their intersection is tangent, open or crosses itself, so this build cannot split the faces along it; move or resize the feature so the two faces cross cleanly instead of touching or overlapping exactly."
+   }
+  },
+  "build": {
+   "ok": false,
+   "error": {
+    "op": "part",
+    "code": "NOT_IMPLEMENTED",
+    "message": "'part' (fuse) cannot be built by this kernel yet: where the cone and plane faces meet, their intersection is tangent, open or crosses itself, so this build cannot split the faces along it; move or resize the feature so the two faces cross cleanly instead of touching or overlapping exactly."
+   }
+  },
+  "mesh": {
+   "ok": false,
+   "error": {
+    "op": "part",
+    "code": "NOT_IMPLEMENTED",
+    "message": "'part' (fuse) cannot be built by this kernel yet: where the cone and plane faces meet, their intersection is tangent, open or crosses itself, so this build cannot split the faces along it; move or resize the feature so the two faces cross cleanly instead of touching or overlapping exactly."
+   }
+  }
+ },
+ "r06_o06_knob_shell.json": {
+  "recipe": "evidence/round31/repros/r06_o06_knob_shell.json",
+  "measure": {
+   "ok": false,
+   "error": {
+    "op": "body",
+    "code": "NOT_IMPLEMENTED",
+    "message": "'body' (revolve) cannot be built by this kernel yet: segment 2 of the profile is an arc whose circle reaches the revolve axis without being centred on it (centre 6.000000 from the axis, radius 10.000000); only arcs centred on the axis (a sphere) or whose whole circle stays off the axis (a torus) are built."
+   }
+  },
+  "build": {
+   "ok": false,
+   "error": {
+    "op": "body",
+    "code": "NOT_IMPLEMENTED",
+    "message": "'body' (revolve) cannot be built by this kernel yet: segment 2 of the profile is an arc whose circle reaches the revolve axis without being centred on it (centre 6.000000 from the axis, radius 10.000000); only arcs centred on the axis (a sphere) or whose whole circle stays off the axis (a torus) are built."
+   }
+  },
+  "mesh": {
+   "ok": false,
+   "error": {
+    "op": "body",
+    "code": "NOT_IMPLEMENTED",
+    "message": "'body' (revolve) cannot be built by this kernel yet: segment 2 of the profile is an arc whose circle reaches the revolve axis without being centred on it (centre 6.000000 from the axis, radius 10.000000); only arcs centred on the axis (a sphere) or whose whole circle stays off the axis (a torus) are built."
+   }
+  }
+ },
+ "r07_r09_circle_touching_axis.json": {
+  "recipe": "evidence/round31/repros/r07_r09_circle_touching_axis.json",
+  "measure": {
+   "ok": false,
+   "error": {
+    "op": "part",
+    "code": "NOT_IMPLEMENTED",
+    "message": "'part' (revolve) cannot be built by this kernel yet: segment 0 of the profile is an arc whose circle reaches the revolve axis without being centred on it (centre 4.000000 from the axis, radius 4.000000); only arcs centred on the axis (a sphere) or whose whole circle stays off the axis (a torus) are built."
+   }
+  },
+  "build": {
+   "ok": false,
+   "error": {
+    "op": "part",
+    "code": "NOT_IMPLEMENTED",
+    "message": "'part' (revolve) cannot be built by this kernel yet: segment 0 of the profile is an arc whose circle reaches the revolve axis without being centred on it (centre 4.000000 from the axis, radius 4.000000); only arcs centred on the axis (a sphere) or whose whole circle stays off the axis (a torus) are built."
+   }
+  },
+  "mesh": {
+   "ok": false,
+   "error": {
+    "op": "part",
+    "code": "NOT_IMPLEMENTED",
+    "message": "'part' (revolve) cannot be built by this kernel yet: segment 0 of the profile is an arc whose circle reaches the revolve axis without being centred on it (centre 4.000000 from the axis, radius 4.000000); only arcs centred on the axis (a sphere) or whose whole circle stays off the axis (a torus) are built."
+   }
+  }
+ },
+ "r08_i05_bspline_loft_import.json": {
+  "recipe": "evidence/round31/repros/r08_i05_bspline_loft_import.json",
+  "measure": {
+   "ok": false,
+   "error": {
+    "op": "body",
+    "code": "BAD_INPUT",
+    "message": "the STEP file 'evidence/round31/step/bspline_loft_5ell.step' could not be read: the file does not describe a valid solid: face 1 does not lie on the boundary: the material is not behind it"
+   }
+  },
+  "build": {
+   "ok": false,
+   "error": {
+    "op": "body",
+    "code": "BAD_INPUT",
+    "message": "the STEP file 'evidence/round31/step/bspline_loft_5ell.step' could not be read: the file does not describe a valid solid: face 1 does not lie on the boundary: the material is not behind it"
+   }
+  },
+  "mesh": {
+   "ok": false,
+   "error": {
+    "op": "body",
+    "code": "BAD_INPUT",
+    "message": "the STEP file 'evidence/round31/step/bspline_loft_5ell.step' could not be read: the file does not describe a valid solid: face 1 does not lie on the boundary: the material is not behind it"
+   }
+  }
+ },
+ "r09_s02_fillet_rim_shell_bottom.json": {
+  "recipe": "evidence/round31/repros/r09_s02_fillet_rim_shell_bottom.json",
+  "measure": {
+   "ok": false,
+   "error": {
+    "op": "part",
+    "code": "NOT_IMPLEMENTED",
+    "message": "'part' (shell) cannot be built by this kernel yet: shelling this solid is only built when it is a prism: every side face must be a plane or a cylinder parallel to one axis, with two planar ends. A rounded rim (a fillet round an end) is not such a prism: its blend faces are not parallel to the ends, and offsetting the blend is not derived yet."
+   }
+  },
+  "build": {
+   "ok": false,
+   "error": {
+    "op": "part",
+    "code": "NOT_IMPLEMENTED",
+    "message": "'part' (shell) cannot be built by this kernel yet: shelling this solid is only built when it is a prism: every side face must be a plane or a cylinder parallel to one axis, with two planar ends. A rounded rim (a fillet round an end) is not such a prism: its blend faces are not parallel to the ends, and offsetting the blend is not derived yet."
+   }
+  },
+  "mesh": {
+   "ok": false,
+   "error": {
+    "op": "part",
+    "code": "NOT_IMPLEMENTED",
+    "message": "'part' (shell) cannot be built by this kernel yet: shelling this solid is only built when it is a prism: every side face must be a plane or a cylinder parallel to one axis, with two planar ends. A rounded rim (a fillet round an end) is not such a prism: its blend faces are not parallel to the ends, and offsetting the blend is not derived yet."
+   }
+  }
+ },
+ "r10_s05_shell_two_open.json": {
+  "recipe": "evidence/round31/repros/r10_s05_shell_two_open.json",
+  "measure": {
+   "ok": false,
+   "error": {
+    "op": "part",
+    "code": "NOT_IMPLEMENTED",
+    "message": "'part' (shell) cannot be built by this kernel yet: only an end face of a prism can be opened: a side opening would cut the wall along a profile."
+   }
+  },
+  "build": {
+   "ok": false,
+   "error": {
+    "op": "part",
+    "code": "NOT_IMPLEMENTED",
+    "message": "'part' (shell) cannot be built by this kernel yet: only an end face of a prism can be opened: a side opening would cut the wall along a profile."
+   }
+  },
+  "mesh": {
+   "ok": false,
+   "error": {
+    "op": "part",
+    "code": "NOT_IMPLEMENTED",
+    "message": "'part' (shell) cannot be built by this kernel yet: only an end face of a prism can be opened: a side opening would cut the wall along a profile."
+   }
+  }
+ },
+ "r11_s11_fillet_bottom_shell_top.json": {
+  "recipe": "evidence/round31/repros/r11_s11_fillet_bottom_shell_top.json",
+  "measure": {
+   "ok": false,
+   "error": {
+    "op": "part",
+    "code": "NOT_IMPLEMENTED",
+    "message": "'part' (shell) cannot be built by this kernel yet: shelling this solid is only built when it is a prism: every side face must be a plane or a cylinder parallel to one axis, with two planar ends. A rounded rim (a fillet round an end) is not such a prism: its blend faces are not parallel to the ends, and offsetting the blend is not derived yet."
+   }
+  },
+  "build": {
+   "ok": false,
+   "error": {
+    "op": "part",
+    "code": "NOT_IMPLEMENTED",
+    "message": "'part' (shell) cannot be built by this kernel yet: shelling this solid is only built when it is a prism: every side face must be a plane or a cylinder parallel to one axis, with two planar ends. A rounded rim (a fillet round an end) is not such a prism: its blend faces are not parallel to the ends, and offsetting the blend is not derived yet."
+   }
+  },
+  "mesh": {
+   "ok": false,
+   "error": {
+    "op": "part",
+    "code": "NOT_IMPLEMENTED",
+    "message": "'part' (shell) cannot be built by this kernel yet: shelling this solid is only built when it is a prism: every side face must be a plane or a cylinder parallel to one axis, with two planar ends. A rounded rim (a fillet round an end) is not such a prism: its blend faces are not parallel to the ends, and offsetting the blend is not derived yet."
+   }
+  }
+ },
+ "r12_o08_hemisphere_shell.json": {
+  "recipe": "evidence/round31/repros/r12_o08_hemisphere_shell.json",
+  "measure": {
+   "ok": false,
+   "error": {
+    "op": "part",
+    "code": "NOT_IMPLEMENTED",
+    "message": "'part' (shell) cannot be built by this kernel yet: shelling this solid is only built when it is a prism: every side face must be a plane or a cylinder parallel to one axis, with two planar ends. A rounded rim (a fillet round an end) is not such a prism: its blend faces are not parallel to the ends, and offsetting the blend is not derived yet."
+   }
+  },
+  "build": {
+   "ok": false,
+   "error": {
+    "op": "part",
+    "code": "NOT_IMPLEMENTED",
+    "message": "'part' (shell) cannot be built by this kernel yet: shelling this solid is only built when it is a prism: every side face must be a plane or a cylinder parallel to one axis, with two planar ends. A rounded rim (a fillet round an end) is not such a prism: its blend faces are not parallel to the ends, and offsetting the blend is not derived yet."
+   }
+  },
+  "mesh": {
+   "ok": false,
+   "error": {
+    "op": "part",
+    "code": "NOT_IMPLEMENTED",
+    "message": "'part' (shell) cannot be built by this kernel yet: shelling this solid is only built when it is a prism: every side face must be a plane or a cylinder parallel to one axis, with two planar ends. A rounded rim (a fillet round an end) is not such a prism: its blend faces are not parallel to the ends, and offsetting the blend is not derived yet."
+   }
+  }
+ },
+ "r13_o09_swept_rod_shell.json": {
+  "recipe": "evidence/round31/repros/r13_o09_swept_rod_shell.json",
+  "measure": {
+   "ok": false,
+   "error": {
+    "op": "part",
+    "code": "NOT_IMPLEMENTED",
+    "message": "'part' (shell) cannot be built by this kernel yet: shelling this solid is only built when it is a prism: every side face must be a plane or a cylinder parallel to one axis, with two planar ends. A rounded rim (a fillet round an end) is not such a prism: its blend faces are not parallel to the ends, and offsetting the blend is not derived yet."
+   }
+  },
+  "build": {
+   "ok": false,
+   "error": {
+    "op": "part",
+    "code": "NOT_IMPLEMENTED",
+    "message": "'part' (shell) cannot be built by this kernel yet: shelling this solid is only built when it is a prism: every side face must be a plane or a cylinder parallel to one axis, with two planar ends. A rounded rim (a fillet round an end) is not such a prism: its blend faces are not parallel to the ends, and offsetting the blend is not derived yet."
+   }
+  },
+  "mesh": {
+   "ok": false,
+   "error": {
+    "op": "part",
+    "code": "NOT_IMPLEMENTED",
+    "message": "'part' (shell) cannot be built by this kernel yet: shelling this solid is only built when it is a prism: every side face must be a plane or a cylinder parallel to one axis, with two planar ends. A rounded rim (a fillet round an end) is not such a prism: its blend faces are not parallel to the ends, and offsetting the blend is not derived yet."
+   }
+  }
+ },
+ "r14_o10_revolve_shoulder_shell.json": {
+  "recipe": "evidence/round31/repros/r14_o10_revolve_shoulder_shell.json",
+  "measure": {
+   "ok": false,
+   "error": {
+    "op": "part",
+    "code": "NOT_IMPLEMENTED",
+    "message": "'part' (shell) cannot be built by this kernel yet: a moved wall of this solid of revolution misses the rounded corner beside it."
+   }
+  },
+  "build": {
+   "ok": false,
+   "error": {
+    "op": "part",
+    "code": "NOT_IMPLEMENTED",
+    "message": "'part' (shell) cannot be built by this kernel yet: a moved wall of this solid of revolution misses the rounded corner beside it."
+   }
+  },
+  "mesh": {
+   "ok": false,
+   "error": {
+    "op": "part",
+    "code": "NOT_IMPLEMENTED",
+    "message": "'part' (shell) cannot be built by this kernel yet: a moved wall of this solid of revolution misses the rounded corner beside it."
+   }
+  }
+ },
+ "r15_o11_smooth_loft_shell.json": {
+  "recipe": "evidence/round31/repros/r15_o11_smooth_loft_shell.json",
+  "measure": {
+   "ok": false,
+   "error": {
+    "op": "part",
+    "code": "NOT_IMPLEMENTED",
+    "message": "'part' (shell) cannot be built by this kernel yet: shelling this solid is only built when it is a prism: every side face must be a plane or a cylinder parallel to one axis, with two planar ends. A rounded rim (a fillet round an end) is not such a prism: its blend faces are not parallel to the ends, and offsetting the blend is not derived yet."
+   }
+  },
+  "build": {
+   "ok": false,
+   "error": {
+    "op": "part",
+    "code": "NOT_IMPLEMENTED",
+    "message": "'part' (shell) cannot be built by this kernel yet: shelling this solid is only built when it is a prism: every side face must be a plane or a cylinder parallel to one axis, with two planar ends. A rounded rim (a fillet round an end) is not such a prism: its blend faces are not parallel to the ends, and offsetting the blend is not derived yet."
+   }
+  },
+  "mesh": {
+   "ok": false,
+   "error": {
+    "op": "part",
+    "code": "NOT_IMPLEMENTED",
+    "message": "'part' (shell) cannot be built by this kernel yet: shelling this solid is only built when it is a prism: every side face must be a plane or a cylinder parallel to one axis, with two planar ends. A rounded rim (a fillet round an end) is not such a prism: its blend faces are not parallel to the ends, and offsetting the blend is not derived yet."
+   }
+  }
+ },
+ "r16_o13_sphere_zone_shell.json": {
+  "recipe": "evidence/round31/repros/r16_o13_sphere_zone_shell.json",
+  "measure": {
+   "ok": false,
+   "error": {
+    "op": "part",
+    "code": "NOT_IMPLEMENTED",
+    "message": "'part' (shell) cannot be built by this kernel yet: shelling this solid is only built when it is a prism: every side face must be a plane or a cylinder parallel to one axis, with two planar ends. A rounded rim (a fillet round an end) is not such a prism: its blend faces are not parallel to the ends, and offsetting the blend is not derived yet."
+   }
+  },
+  "build": {
+   "ok": false,
+   "error": {
+    "op": "part",
+    "code": "NOT_IMPLEMENTED",
+    "message": "'part' (shell) cannot be built by this kernel yet: shelling this solid is only built when it is a prism: every side face must be a plane or a cylinder parallel to one axis, with two planar ends. A rounded rim (a fillet round an end) is not such a prism: its blend faces are not parallel to the ends, and offsetting the blend is not derived yet."
+   }
+  },
+  "mesh": {
+   "ok": false,
+   "error": {
+    "op": "part",
+    "code": "NOT_IMPLEMENTED",
+    "message": "'part' (shell) cannot be built by this kernel yet: shelling this solid is only built when it is a prism: every side face must be a plane or a cylinder parallel to one axis, with two planar ends. A rounded rim (a fillet round an end) is not such a prism: its blend faces are not parallel to the ends, and offsetting the blend is not derived yet."
+   }
+  }
+ },
+ "r17_i10_fuse_cut_wording.json": {
+  "recipe": "evidence/round31/repros/r17_i10_fuse_cut_wording.json",
+  "measure": {
+   "ok": false,
+   "error": {
+    "op": "part",
+    "code": "NOT_IMPLEMENTED",
+    "message": "'part' (fuse) cannot be built by this kernel yet: the part of the cone face left after the fuse is trimmed at a tilt: the tilted trim leaves boundary loops that do not bound one band between two graphs over the cone's turn, which this build does not trim yet."
+   }
+  },
+  "build": {
+   "ok": false,
+   "error": {
+    "op": "part",
+    "code": "NOT_IMPLEMENTED",
+    "message": "'part' (fuse) cannot be built by this kernel yet: the part of the cone face left after the fuse is trimmed at a tilt: the tilted trim leaves boundary loops that do not bound one band between two graphs over the cone's turn, which this build does not trim yet."
+   }
+  },
+  "mesh": {
+   "ok": false,
+   "error": {
+    "op": "part",
+    "code": "NOT_IMPLEMENTED",
+    "message": "'part' (fuse) cannot be built by this kernel yet: the part of the cone face left after the fuse is trimmed at a tilt: the tilted trim leaves boundary loops that do not bound one band between two graphs over the cone's turn, which this build does not trim yet."
+   }
+  }
+ },
+ "r18_i11_fuse_cut_wording.json": {
+  "recipe": "evidence/round31/repros/r18_i11_fuse_cut_wording.json",
+  "measure": {
+   "ok": false,
+   "error": {
+    "op": "part",
+    "code": "NOT_IMPLEMENTED",
+    "message": "'part' (fuse) cannot be built by this kernel yet: the fuse leaves an open chain of 6 edges on the sphere face (from [6.000000, -10.121978, 2.354900] to [-5.858614, 10.204464, -2.354900]) instead of closed loops, so the faces cannot be sewn into a solid; this usually means two faces meet tangentially or overlap exactly there. Move or resize the other body slightly so the faces cross cleanly."
+   }
+  },
+  "build": {
+   "ok": false,
+   "error": {
+    "op": "part",
+    "code": "NOT_IMPLEMENTED",
+    "message": "'part' (fuse) cannot be built by this kernel yet: the fuse leaves an open chain of 6 edges on the sphere face (from [6.000000, -10.121978, 2.354900] to [-5.858614, 10.204464, -2.354900]) instead of closed loops, so the faces cannot be sewn into a solid; this usually means two faces meet tangentially or overlap exactly there. Move or resize the other body slightly so the faces cross cleanly."
+   }
+  },
+  "mesh": {
+   "ok": false,
+   "error": {
+    "op": "part",
+    "code": "NOT_IMPLEMENTED",
+    "message": "'part' (fuse) cannot be built by this kernel yet: the fuse leaves an open chain of 6 edges on the sphere face (from [6.000000, -10.121978, 2.354900] to [-5.858614, 10.204464, -2.354900]) instead of closed loops, so the faces cannot be sewn into a solid; this usually means two faces meet tangentially or overlap exactly there. Move or resize the other body slightly so the faces cross cleanly."
+   }
+  }
+ },
+ "x01_l04_fc_reindex.json": {
+  "recipe": "evidence/round31/repros/x01_l04_fc_reindex.json",
+  "measure": {
+   "ok": true,
+   "volume": 11901.774553319503,
+   "area": 3209.0799416706145,
+   "solids": null,
+   "valid": null
+  },
+  "build": {
+   "ok": true,
+   "bytes": 9942
+  },
+  "mesh": {
+   "ok": true,
+   "triangles": 6312
+  }
+ }
+}

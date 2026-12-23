@@ -1,0 +1,57 @@
+{
+ "ops": [
+  {
+   "id": "plate",
+   "op": "box",
+   "size": [
+    100,
+    60,
+    5
+   ],
+   "at": [
+    0,
+    0,
+    -5
+   ]
+  },
+  {
+   "id": "ring",
+   "op": "torus",
+   "radius1": 25,
+   "radius2": 5,
+   "at": [
+    50,
+    30,
+    5
+   ]
+  },
+  {
+   "id": "body",
+   "op": "fuse",
+   "base": "plate",
+   "tools": [
+    "ring"
+   ]
+  },
+  {
+   "id": "drilled",
+   "op": "hole",
+   "base": "body",
+   "diameter": 6,
+   "positions": [
+    [
+     15,
+     15,
+     0
+    ],
+    [
+     85,
+     45,
+     0
+    ]
+   ],
+   "depth": 5
+  }
+ ],
+ "result": "drilled"
+}

@@ -1,0 +1,111 @@
+{
+ "name": "p74_00092",
+ "case": 92,
+ "family": "h6_import_feature",
+ "recipe": {
+  "ops": [
+   {
+    "id": "raw",
+    "op": "import",
+    "path": "@SOURCE@",
+    "line": 1
+   },
+   {
+    "id": "tool1",
+    "op": "box",
+    "size": [
+     13.0,
+     11.5,
+     10.5
+    ],
+    "at": [
+     6.6499999999999995,
+     6.6499999999999995,
+     10.7
+    ],
+    "line": 2
+   },
+   {
+    "id": "cut1",
+    "op": "cut",
+    "base": "raw",
+    "tools": [
+     "tool1"
+    ],
+    "line": 3
+   },
+   {
+    "id": "part",
+    "op": "fillet",
+    "base": "cut1",
+    "edges": [
+     {
+      "near": [
+       16.691877652,
+       6.65,
+       16.032215508
+      ]
+     }
+    ],
+    "radius": 1.0,
+    "line": 4
+   }
+  ],
+  "result": "part",
+  "import_source": {
+   "ops": [
+    {
+     "id": "body",
+     "op": "cylinder",
+     "radius": 19.0,
+     "height": 17.0,
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "dir": [
+      0,
+      0,
+      1
+     ],
+     "line": 1
+    },
+    {
+     "id": "blended",
+     "op": "chamfer",
+     "base": "body",
+     "edges": [
+      {
+       "near": [
+        0.0,
+        19.0,
+        17.0
+       ]
+      },
+      {
+       "near": [
+        0.0,
+        19.0,
+        0.0
+       ]
+      }
+     ],
+     "distance": 2.0,
+     "line": 2
+    }
+   ],
+   "result": "blended"
+  }
+ },
+ "expected_volume": null,
+ "occt": "ok",
+ "kern": "error",
+ "kern_seconds": 0.14,
+ "class": "REFUSED",
+ "problems": [
+  "NOT_IMPLEMENTED: 'part' (fillet) cannot be built by this kernel yet: the blend of the edge through (16.724, 6.650, 16.002) is not built: the edge is not a straight line, and the only curved edge that is blended is a whole circle around a face."
+ ],
+ "seed": 74,
+ "note": "Only straight edges and whole circular edges are blended; the selected curved edge on the imported blended part is not a whole circle, so kern refuses. Direct build without import refuses identically. 1 REFUSED case in h6_import."
+}

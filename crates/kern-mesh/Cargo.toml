@@ -1,0 +1,20 @@
+[package]
+name = "kern-mesh"
+description = "Triangulation of the boundary representation and STL output."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+kern-math.workspace = true
+kern-topo.workspace = true
+rayon.workspace = true
+
+[dev-dependencies]
+kern-script = { path = "../kern-script" }
+serde.workspace = true
+serde_json.workspace = true
+
+[lints]
+workspace = true

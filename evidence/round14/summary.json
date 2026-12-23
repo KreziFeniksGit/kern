@@ -1,0 +1,250 @@
+{
+ "count": 40,
+ "counts": {
+  "OK": 36,
+  "CLEAN_REFUSAL": 4
+ },
+ "ok": {
+  "count": 36,
+  "max_volume_rel": 2.3866048519583766e-13,
+  "min_volume_rel": 0.0,
+  "max_bbox_size_rel": 0.0,
+  "max_bbox_min_err_frac": 2.041077998578922e-17,
+  "max_bbox_max_err_frac": 0.0,
+  "min_elapsed_s": 0.021,
+  "median_elapsed_s": 0.043,
+  "max_elapsed_s": 2.359,
+  "slow_over_5s": 0
+ },
+ "categories": {
+  "thin wall 0.4 mm": {
+   "count": 3,
+   "ok": 3,
+   "clean_refusal": 0,
+   "wrong": 0,
+   "slow": 0,
+   "hang": 0,
+   "crash": 0,
+   "max_volume_rel": 1.6651102494580126e-14,
+   "max_elapsed_s": 0.079
+  },
+  "fillet radius = half wall": {
+   "count": 3,
+   "ok": 2,
+   "clean_refusal": 1,
+   "wrong": 0,
+   "slow": 0,
+   "hang": 0,
+   "crash": 0,
+   "max_volume_rel": 4.047623544244144e-15,
+   "max_elapsed_s": 0.077
+  },
+  "hole 0.1 mm from edge": {
+   "count": 2,
+   "ok": 2,
+   "clean_refusal": 0,
+   "wrong": 0,
+   "slow": 0,
+   "hang": 0,
+   "crash": 0,
+   "max_volume_rel": 5.729340017351878e-16,
+   "max_elapsed_s": 0.069
+  },
+  "pattern 200+ holes": {
+   "count": 3,
+   "ok": 3,
+   "clean_refusal": 0,
+   "wrong": 0,
+   "slow": 0,
+   "hang": 0,
+   "crash": 0,
+   "max_volume_rel": 1.5866862175239095e-14,
+   "max_elapsed_s": 2.359
+  },
+  "tiny 0.05 mm feature on 200 mm part": {
+   "count": 3,
+   "ok": 3,
+   "clean_refusal": 0,
+   "wrong": 0,
+   "slow": 0,
+   "hang": 0,
+   "crash": 0,
+   "max_volume_rel": 2.9103832018167654e-16,
+   "max_elapsed_s": 0.041
+  },
+  "far from origin 1e5 mm": {
+   "count": 3,
+   "ok": 3,
+   "clean_refusal": 0,
+   "wrong": 0,
+   "slow": 0,
+   "hang": 0,
+   "crash": 0,
+   "max_volume_rel": 2.3866048519583766e-13,
+   "max_elapsed_s": 0.073
+  },
+  "very flat 0.01 mm plate": {
+   "count": 4,
+   "ok": 4,
+   "clean_refusal": 0,
+   "wrong": 0,
+   "slow": 0,
+   "hang": 0,
+   "crash": 0,
+   "max_volume_rel": 2.842170943040401e-16,
+   "max_elapsed_s": 0.062
+  },
+  "sphere/cone/torus with holes": {
+   "count": 6,
+   "ok": 5,
+   "clean_refusal": 1,
+   "wrong": 0,
+   "slow": 0,
+   "hang": 0,
+   "crash": 0,
+   "max_volume_rel": 7.720030800162706e-16,
+   "max_elapsed_s": 0.101
+  },
+  "nested booleans 6+ tools": {
+   "count": 3,
+   "ok": 3,
+   "clean_refusal": 0,
+   "wrong": 0,
+   "slow": 0,
+   "hang": 0,
+   "crash": 0,
+   "max_volume_rel": 3.1427219687130835e-16,
+   "max_elapsed_s": 0.12
+  },
+  "revolve with arcs": {
+   "count": 4,
+   "ok": 4,
+   "clean_refusal": 0,
+   "wrong": 0,
+   "slow": 0,
+   "hang": 0,
+   "crash": 0,
+   "max_volume_rel": 6.057294494925574e-16,
+   "max_elapsed_s": 0.382
+  },
+  "sweep along curved path": {
+   "count": 4,
+   "ok": 2,
+   "clean_refusal": 2,
+   "wrong": 0,
+   "slow": 0,
+   "hang": 0,
+   "crash": 0,
+   "max_volume_rel": 3.3781114970736574e-16,
+   "max_elapsed_s": 0.029
+  },
+  "helical-looking stacked rings": {
+   "count": 2,
+   "ok": 2,
+   "clean_refusal": 0,
+   "wrong": 0,
+   "slow": 0,
+   "hang": 0,
+   "crash": 0,
+   "max_volume_rel": 1.9391830552377595e-16,
+   "max_elapsed_s": 0.126
+  }
+ },
+ "refused": [
+  {
+   "name": "torus_vertical_hole",
+   "code": "NOT_IMPLEMENTED",
+   "message": "'drilled' (hole) cannot cut this solid: this build trims a cone or torus only along circles about its own axis, and the hole meets the base in a different curve (for example, a vertical hole through the tube of a torus). Holes in boxes, cylinders, prisms and spheres build; put the hole in one of those bodies, or drill the stock before adding the cone or torus.",
+   "elapsed_s": 0.101
+  },
+  {
+   "name": "sweep_two_arcs_path",
+   "code": "NOT_IMPLEMENTED",
+   "message": "'rod' (sweep) cannot be built by this kernel yet: the sweep path has 2 circular arc segments; this build supports one arc with straight tangent runs before and after it. A path with several arcs would need joined free-form or surface-of-revolution pieces, which this kernel does not build.",
+   "elapsed_s": 0.029
+  },
+  {
+   "name": "sweep_polygon_curved",
+   "code": "NOT_IMPLEMENTED",
+   "message": "'bar' (sweep) cannot be built by this kernel yet: the sweep profile is a plain polygon, not a circle; a curved sweep needs a full circular profile written with arc_through entries, for example [[-r, 0, 0], {\"arc_through\": [0, -r, 0]}, [r, 0, 0], {\"arc_through\": [0, r, 0]}].",
+   "elapsed_s": 0.027
+  },
+  {
+   "name": "box_rim_fillet_then_shell",
+   "code": "NOT_IMPLEMENTED",
+   "message": "'hollow' (shell) cannot be built by this kernel yet: shelling this solid is only built when it is a prism: every side face must be a plane or a cylinder parallel to one axis, with two planar ends. A rounded rim (a fillet round an end) is not such a prism: its blend faces are not parallel to the ends, and offsetting the blend is not derived yet.",
+   "elapsed_s": 0.035
+  }
+ ],
+ "freecad": {
+  "compared": 36,
+  "status_counts": {
+   "FC_OK": 36
+  },
+  "all_valid": true,
+  "failures": 0,
+  "max_volume_rel": 2.1513969596767138e-13,
+  "max_area_rel": 1.6366263662799683e-13,
+  "worst_volume_name": "far_100k_fillet_shell",
+  "worst_area_name": "far_neg_100k_holes",
+  "max_bbox_err_frac": 1.6666666639390353e-08,
+  "max_bbox_err_name_axis": [
+   "sweep_arc_90_tube",
+   1
+  ],
+  "fc_build_min_s": 0.003780399973038584,
+  "fc_build_median_s": 0.03351275000022724,
+  "fc_build_max_s": 36.030193200014764,
+  "ratio_kern_over_fc_min": 0.002248114506362592,
+  "ratio_kern_over_fc_median": 1.3298430318517478,
+  "ratio_kern_over_fc_max": 13.20971986535474,
+  "kern_faster_count": 14,
+  "fc_faster_count": 22,
+  "sum_kern_s": 5.218,
+  "sum_fc_build_s": 63.34829599998193,
+  "sum_ratio_kern_over_fc": 0.08237001355176923,
+  "slowest_vs_fc": {
+   "name": "revolve_vgroove_pulley_bore",
+   "kern_s": 0.382,
+   "fc_build_s": 0.02891809999709949,
+   "ratio_kern_over_fc": 13.20971986535474
+  },
+  "fastest_vs_fc": {
+   "name": "linear_250_square_pockets",
+   "kern_s": 0.081,
+   "fc_build_s": 36.030193200014764,
+   "ratio_kern_over_fc": 0.002248114506362592
+  }
+ },
+ "fc_refused_checks": {
+  "torus_vertical_hole": {
+   "fc_status": "FC_OK",
+   "fc_valid": true,
+   "fc_volume": 58967.6938922008,
+   "expected_volume": 58967.56175976107,
+   "rel_vs_expected": 2.2407648507990278e-06
+  },
+  "sweep_two_arcs_path": {
+   "fc_status": "FC_OK",
+   "fc_valid": true,
+   "fc_volume": 745.7845084472846,
+   "expected_volume": 789.5683520871486,
+   "note": "fc2 does not mirror a two-arc path: it builds a different single-arc plus straight shape (745.784508), so this FreeCAD row is not a counterexample for the intended 180-degree bend (hand formula 789.568352)."
+  },
+  "sweep_polygon_curved": {
+   "fc_status": "FC_OK",
+   "fc_valid": true,
+   "fc_volume": 502.6548245743671,
+   "expected_volume": 502.6548245743669,
+   "rel_vs_expected": 4.523455546970335e-16
+  },
+  "box_rim_fillet_then_shell": {
+   "fc_status": "FC_OK",
+   "fc_valid": true,
+   "fc_volume": 5408.210145766616,
+   "expected_volume": null,
+   "independent_closed_form_volume": 5408.210145979814,
+   "rel_vs_independent": 3.9421229069635886e-11
+  }
+ }
+}

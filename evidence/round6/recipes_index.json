@@ -1,0 +1,242 @@
+{
+ "thread_hex_nut_m6": {
+  "family": "threaded_look",
+  "description": "M6 hex nut blank: AF10 hex prism, 0.5 mm face chamfers top+bottom, 6 mm bore; no thread"
+ },
+ "thread_hex_nut_m8_flanged": {
+  "family": "threaded_look",
+  "description": "M8 flanged hex nut blank: AF13 chamfered hex, r8.5 flange, 8.4 mm through bore"
+ },
+ "thread_hex_nut_m10_lock": {
+  "family": "threaded_look",
+  "description": "M10 lock-nut blank: AF16 hex prism plus r8 collar, top chamfer, 10 mm bore"
+ },
+ "thread_square_nut_m8": {
+  "family": "threaded_look",
+  "description": "M8 square nut blank: 13 mm square prism, 0.7 mm face chamfers, 8.4 mm bore"
+ },
+ "thread_hex_bolt_m8": {
+  "family": "threaded_look",
+  "description": "M8 hex bolt blank: r4 x 30 shank with tip chamfer, AF13 chamfered hex head, fused; no thread"
+ },
+ "thread_hex_bolt_flange_m10": {
+  "family": "threaded_look",
+  "description": "M10 flanged hex bolt blank: r5 x 30 shank, r11 flange, AF16 chamfered head"
+ },
+ "thread_socket_cap_m6": {
+  "family": "threaded_look",
+  "description": "M6 socket cap screw blank: r5.5 head, top chamfer, r3 shank, AF5 hex socket cut"
+ },
+ "thread_button_screw_m5": {
+  "family": "threaded_look",
+  "description": "M5 button-head screw blank: shank with tip chamfer, r5 head + cone dome, AF2.5 hex socket"
+ },
+ "thread_wing_nut_m8": {
+  "family": "threaded_look",
+  "description": "M8 wing nut blank: chamfered r5.5 boss, two trapezoid wing prisms, 8.4 mm bore"
+ },
+ "thread_stud_double_nut_m8": {
+  "family": "threaded_look",
+  "description": "Threaded-rod look: r4 x 50 chamfered rod with two AF13 hex nuts fused at z=8 and z=30"
+ },
+ "pipe_sweep_round_straight": {
+  "family": "pipes_tubes",
+  "description": "Straight round pipe: circle r12 swept 80 mm, r8 bore cut; 4 mm wall"
+ },
+ "pipe_sweep_square_straight": {
+  "family": "pipes_tubes",
+  "description": "Straight square tube: 30x30 profile swept 60 mm, 22x22 inner prism cut"
+ },
+ "pipe_sweep_hex_tube": {
+  "family": "pipes_tubes",
+  "description": "Hex tube: R14 hex profile swept 50 mm, R10 hex sweep cut (wall 4 across corners)"
+ },
+ "pipe_sweep_diagonal_round": {
+  "family": "pipes_tubes",
+  "description": "Oblique round tube: r12 circle swept along a 30x60 slope, r8 inner sweep cut"
+ },
+ "pipe_sweep_l_junction": {
+  "family": "pipes_tubes",
+  "description": "L pipe junction: vertical r12 sweep fused to horizontal r12 sweep, r8 inner sweeps cut"
+ },
+ "pipe_loft_round_taper_tube": {
+  "family": "pipes_tubes",
+  "description": "Tapered round tube: loft r14->r10 over 40 mm, offset inner loft r10.1->r5.9 cut"
+ },
+ "pipe_loft_square_taper_tube": {
+  "family": "pipes_tubes",
+  "description": "Tapered square tube: loft 36x36->24x24 over 45 mm, offset inner loft cut"
+ },
+ "pipe_loft_hex_taper_tube": {
+  "family": "pipes_tubes",
+  "description": "Tapered hex tube: R16->R10 hex loft over 30 mm, offset inner hex loft cut"
+ },
+ "pipe_sweep_t_branch": {
+  "family": "pipes_tubes",
+  "description": "T-branch square tube: vertical 24x24 sweep + side branch sweep, two inner bores cut"
+ },
+ "pipe_sweep_round_flange": {
+  "family": "pipes_tubes",
+  "description": "Flanged round pipe: r16 sweep 50 mm + r27x6 flange, r11 bore, 6 r2.2 bolt holes on R20 polar"
+ },
+ "taper_rect_hopper": {
+  "family": "tapered",
+  "description": "Rectangular transition hopper: 70x50 base lofted to 30x20 top over 45 mm"
+ },
+ "taper_rect_hopper_tube": {
+  "family": "tapered",
+  "description": "Hollow rectangular hopper: 70x50->30x20 over 45 mm, 4 mm wall, extended inner loft cut"
+ },
+ "taper_round_post": {
+  "family": "tapered",
+  "description": "Round tapered post: circle r12 at base lofted to r8 over 36 mm"
+ },
+ "taper_round_nozzle": {
+  "family": "tapered",
+  "description": "Hollow round nozzle: r15->r9 loft over 30 mm, wall 4, offset inner loft cut"
+ },
+ "taper_hex_cap": {
+  "family": "tapered",
+  "description": "Tapered hex cap: R18 hex section lofted to R10 over 28 mm"
+ },
+ "taper_oct_cap": {
+  "family": "tapered",
+  "description": "Tapered octagonal cap: R20 octagon lofted to R12 over 22 mm"
+ },
+ "taper_pyramid_square": {
+  "family": "tapered",
+  "description": "Truncated square pyramid: 60x60 base lofted to 12x12 top over 50 mm"
+ },
+ "taper_funnel_cone": {
+  "family": "tapered",
+  "description": "Cone funnel: primitive cone r20->r6 x 25 with r4 through bore cut"
+ },
+ "taper_two_stage_rect": {
+  "family": "tapered",
+  "description": "Two-stage rectangular taper: 60x40->40x28 (h20) fused to 40x28->20x16 (h40, overlap 0.5)"
+ },
+ "taper_tube_round_flange": {
+  "family": "tapered",
+  "description": "Tapered round tube with flange: r12->r8 loft over 35 mm, r18x5 flange, offset bore loft, 4 polar holes"
+ },
+ "gear_m1_t10_t4_b3": {
+  "family": "gears",
+  "description": "Spur gear m1, 10 teeth, 4 mm thick, 3 mm bore"
+ },
+ "gear_m1_t14_t5": {
+  "family": "gears",
+  "description": "Solid spur gear m1, 14 teeth, 5 mm thick, no bore"
+ },
+ "gear_m1_25_t12_t6_b4": {
+  "family": "gears",
+  "description": "Spur gear m1.25, 12 teeth, 6 mm thick, 4 mm bore"
+ },
+ "gear_m1_5_t9_t8_b5": {
+  "family": "gears",
+  "description": "Spur gear m1.5, 9 teeth, 8 mm thick, 5 mm bore"
+ },
+ "gear_m1_5_t18_t6": {
+  "family": "gears",
+  "description": "Solid spur gear m1.5, 18 teeth, 6 mm thick, no bore"
+ },
+ "gear_m2_t10_t7_b6": {
+  "family": "gears",
+  "description": "Spur gear m2, 10 teeth, 7 mm thick, 6 mm bore"
+ },
+ "gear_m2_t16_hub_keyway": {
+  "family": "gears",
+  "description": "Gear m2, 16 teeth, 10 thick + r10 hub to z16, 8 mm bore and 4 mm keyway cut"
+ },
+ "holes_grid_56_through": {
+  "family": "holes50",
+  "description": "100x80x4 plate with 7x8=56 d3.2 through holes via one hole op positions list"
+ },
+ "holes_grid_64_blind": {
+  "family": "holes50",
+  "description": "90x90x10 plate with 8x8=64 blind d3.6 x 6 deep holes from the top face"
+ },
+ "holes_staggered_55_cbore": {
+  "family": "holes50",
+  "description": "100x90x8 plate with 5x11=55 d2.4 through holes, each with d4.2 x 2.5 counterbore"
+ },
+ "holes_flange_60_polar": {
+  "family": "holes50",
+  "description": "R60x8 flange, r25 centre bore, 60 d4 bolt holes on R48 cut by a polar pattern count 60"
+ },
+ "holes_grid_60_countersink": {
+  "family": "holes50",
+  "description": "100x75x6 plate with 10x6=60 d3 through holes, each with d5.4 90-degree countersink"
+ },
+ "holes_two_faces_52": {
+  "family": "holes50",
+  "description": "80x60x30 block: 26 d3.5 x10 blind holes from top and 26 d3.2 x12 blind holes from y=0 (52 total)"
+ },
+ "holes_hex_packed_61": {
+  "family": "holes50",
+  "description": "100x100x4 plate with 61 hex-packed d3 through holes in 8 rows (7/8 alternating)"
+ },
+ "holes_plate_76_grid_corner": {
+  "family": "holes50",
+  "description": "120x70x4 plate: 12x6=72 d2.5 grid holes plus 4 d5 corner mounting holes (76 total)"
+ },
+ "encl_base_4boss": {
+  "family": "enclosures",
+  "description": "60x40x25 enclosure base: shell 2 mm open top, 4 r3.2 screw bosses z1.5..20, 4 d2.4 pilot holes"
+ },
+ "encl_base_4boss_cbore": {
+  "family": "enclosures",
+  "description": "70x50x24 enclosure base: shell 2.5 mm, 4 r3.8 bosses to z17, d2.8 through holes with d5.6x2 counterbores"
+ },
+ "encl_base_6boss": {
+  "family": "enclosures",
+  "description": "90x50x22 enclosure base: shell 2 mm, 6 r3 screw bosses (4 corners + 2 mid), 6 d2.8 pilot holes"
+ },
+ "encl_base_4boss_lid": {
+  "family": "enclosures",
+  "description": "Closed enclosure: 64x44x24 base shell 2 mm, 4 r3.2 bosses to rim, 70x50x3.5 overlapping lid, 4 d2.6 screws"
+ },
+ "encl_base_4boss_lid_recess": {
+  "family": "enclosures",
+  "description": "70x50x28 enclosure base shell 2 mm + 4 bosses + 76x56 lid, 4 screws, 30x16x2 top recess cut"
+ },
+ "encl_shell_lid_side_port": {
+  "family": "enclosures",
+  "description": "60x40x24 enclosure base + lid + 4 bosses/screws, 16x6 side port slot cut through y=0 wall"
+ },
+ "encl_shell_lid_vents": {
+  "family": "enclosures",
+  "description": "80x50x26 enclosure base + lid + 4 bosses/screws, five 14x3.2 through vent slots in lid"
+ },
+ "encl_round_4boss_lid": {
+  "family": "enclosures",
+  "description": "Round enclosure: r28x24 cylinder shell 2 mm, 4 cross-axis bosses, r31x3.5 lid, 4 d2.6 screws"
+ },
+ "brk_l_bracket_2gussets": {
+  "family": "brackets_ribs",
+  "description": "60x40x6 base + 60x6x42 wall, two 6 mm triangular gussets, 4 base holes, 2 wall holes"
+ },
+ "brk_shelf_bracket_rib": {
+  "family": "brackets_ribs",
+  "description": "Shelf bracket: 80x50x8 base + 80x8x60 wall, central 8 mm triangular rib, 2 base + 2 wall holes"
+ },
+ "brk_wall_mount_gusset": {
+  "family": "brackets_ribs",
+  "description": "Wall bracket: 70x8x50 back + 70x35x8 shelf, two side triangular gussets, 4 back + 2 shelf holes"
+ },
+ "brk_corner_gusset_2ribs": {
+  "family": "brackets_ribs",
+  "description": "Corner bracket: 50x50x6 base + two 50x6x40 walls, two crossing triangular gussets, 3 holes"
+ },
+ "brk_t_bracket_rib": {
+  "family": "brackets_ribs",
+  "description": "T bracket: 90x8x60 back plate + central 24x40x8 shelf, two side ribs, 4 back + 1 shelf holes"
+ },
+ "brk_gusset_slot_adjust": {
+  "family": "brackets_ribs",
+  "description": "70x44x6 base + 70x6x46 wall + central 10 mm gusset, one wall hole, two 16x5 through adjustment slots"
+ },
+ "brk_ribbed_linear_pattern": {
+  "family": "brackets_ribs",
+  "description": "Linear rib bracket: 90x40x8 base + 90x8x50 wall, 3 triangular ribs by linear fuse pattern (step 25), 3 wall + 2 base holes"
+ }
+}

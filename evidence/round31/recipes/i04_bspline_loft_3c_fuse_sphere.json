@@ -1,0 +1,28 @@
+{
+ "ops": [
+  {
+   "id": "body",
+   "op": "import",
+   "path": "evidence/round31/step/bspline_loft_3c.step"
+  },
+  {
+   "id": "ball",
+   "op": "sphere",
+   "radius": 5,
+   "at": [
+    12,
+    10,
+    12
+   ]
+  },
+  {
+   "id": "part",
+   "op": "fuse",
+   "base": "body",
+   "tools": [
+    "ball"
+   ]
+  }
+ ],
+ "result": "part"
+}

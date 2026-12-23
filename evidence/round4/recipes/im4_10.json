@@ -1,0 +1,1 @@
+{"ops":[{"id":"p","op":"import","path":"evidence/round4/parts/camera_mount.step","line":1},{"id":"c","op":"box","size":[80,40,80],"at":[-40,0,-2],"line":2},{"id":"u","op":"cut","base":"p","tools":["c"],"line":3}],"result":"u"}

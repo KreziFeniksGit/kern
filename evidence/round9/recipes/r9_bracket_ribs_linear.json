@@ -1,0 +1,143 @@
+{
+ "ops": [
+  {
+   "id": "plate",
+   "op": "box",
+   "size": [
+    90,
+    60,
+    8
+   ],
+   "line": 1
+  },
+  {
+   "id": "upright",
+   "op": "box",
+   "size": [
+    90,
+    6,
+    60
+   ],
+   "at": [
+    0,
+    54,
+    0
+   ],
+   "line": 2
+  },
+  {
+   "id": "base",
+   "op": "fuse",
+   "base": "plate",
+   "tools": [
+    "upright"
+   ],
+   "line": 3
+  },
+  {
+   "id": "rib_tool",
+   "op": "prism",
+   "vector": [
+    4,
+    0,
+    0
+   ],
+   "polygon": [
+    [
+     6,
+     12,
+     7
+    ],
+    [
+     6,
+     55,
+     7
+    ],
+    [
+     6,
+     55,
+     40
+    ]
+   ],
+   "line": 4
+  },
+  {
+   "id": "ribs",
+   "op": "linear",
+   "base": "base",
+   "tool": "rib_tool",
+   "count": 4,
+   "step": [
+    24,
+    0,
+    0
+   ],
+   "mode": "fuse",
+   "line": 5
+  },
+  {
+   "id": "base_holes",
+   "op": "hole",
+   "base": "ribs",
+   "diameter": 6,
+   "positions": [
+    [
+     14,
+     10,
+     8
+    ],
+    [
+     76,
+     10,
+     8
+    ],
+    [
+     14,
+     38,
+     8
+    ],
+    [
+     76,
+     38,
+     8
+    ]
+   ],
+   "line": 6
+  },
+  {
+   "id": "wall_holes",
+   "op": "hole",
+   "base": "base_holes",
+   "diameter": 5,
+   "positions": [
+    [
+     18,
+     60,
+     46
+    ],
+    [
+     72,
+     60,
+     46
+    ],
+    [
+     18,
+     60,
+     22
+    ],
+    [
+     72,
+     60,
+     22
+    ]
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "line": 7
+  }
+ ],
+ "result": "wall_holes"
+}

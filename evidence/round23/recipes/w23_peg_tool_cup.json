@@ -1,0 +1,87 @@
+{
+ "ops": [
+  {
+   "id": "cup",
+   "op": "cylinder",
+   "radius": 18,
+   "height": 45,
+   "at": [
+    20,
+    20,
+    0
+   ],
+   "line": 1
+  },
+  {
+   "id": "back",
+   "op": "box",
+   "size": [
+    40,
+    4,
+    30
+   ],
+   "at": [
+    0,
+    0,
+    8
+   ],
+   "line": 2
+  },
+  {
+   "id": "body",
+   "op": "fuse",
+   "base": "cup",
+   "tools": [
+    "back"
+   ],
+   "line": 3
+  },
+  {
+   "id": "hollow",
+   "op": "cylinder",
+   "radius": 15,
+   "height": 45,
+   "at": [
+    20,
+    20,
+    3
+   ],
+   "line": 4
+  },
+  {
+   "id": "cupped",
+   "op": "cut",
+   "base": "body",
+   "tools": [
+    "hollow"
+   ],
+   "line": 5
+  },
+  {
+   "id": "holes",
+   "op": "hole",
+   "base": "cupped",
+   "diameter": 4,
+   "depth": 4,
+   "positions": [
+    [
+     10,
+     0,
+     30
+    ],
+    [
+     30,
+     0,
+     30
+    ]
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "line": 6
+  }
+ ],
+ "result": "holes"
+}

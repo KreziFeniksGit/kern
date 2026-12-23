@@ -1,0 +1,738 @@
+{
+ "summary": {
+  "cases": 23,
+  "classes": {
+   "OK": 23
+  },
+  "tol": 1e-08,
+  "worst_volume": {
+   "name": "box_thin_wall",
+   "dv": 1.2438546881948232e-14
+  },
+  "worst_area": {
+   "name": "box_cube_top_open",
+   "da": 1.4069185830107175e-15
+  }
+ },
+ "results": [
+  {
+   "name": "box_top_open",
+   "kind": "box",
+   "size": [
+    40,
+    30,
+    20
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "thickness": 2.0,
+   "open": [
+    "+z"
+   ],
+   "kern": "BUILT",
+   "kern_elapsed": 0.030999999959021807,
+   "kern_volume": 7151.999999999993,
+   "kern_area": 7432.000000000002,
+   "occt_volume": 7152.0,
+   "occt_area": 7431.999999999999,
+   "occt_faces": 11,
+   "occt_valid": true,
+   "occt_ok": true,
+   "dv": 1.017331881177772e-15,
+   "da": 3.671264942571024e-16,
+   "class": "OK"
+  },
+  {
+   "name": "box_bottom_open",
+   "kind": "box",
+   "size": [
+    40,
+    30,
+    20
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "thickness": 2.0,
+   "open": [
+    "-z"
+   ],
+   "kern": "BUILT",
+   "kern_elapsed": 0.031000000017229468,
+   "kern_volume": 7151.999999999993,
+   "kern_area": 7432.000000000002,
+   "occt_volume": 7152.0,
+   "occt_area": 7431.999999999999,
+   "occt_faces": 11,
+   "occt_valid": true,
+   "occt_ok": true,
+   "dv": 1.017331881177772e-15,
+   "da": 3.671264942571024e-16,
+   "class": "OK"
+  },
+  {
+   "name": "box_side_open",
+   "kind": "box",
+   "size": [
+    40,
+    30,
+    20
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "thickness": 2.0,
+   "open": [
+    "+x"
+   ],
+   "kern": "BUILT",
+   "kern_elapsed": 0.046999999962281436,
+   "kern_volume": 8191.9999999999845,
+   "kern_area": 8392.000000000004,
+   "occt_volume": 8192.0,
+   "occt_area": 8392.0,
+   "occt_faces": 11,
+   "occt_valid": true,
+   "occt_ok": true,
+   "dv": 1.887379141862766e-15,
+   "da": 4.335055775848085e-16,
+   "class": "OK"
+  },
+  {
+   "name": "box_top_bottom_open",
+   "kind": "box",
+   "size": [
+    40,
+    30,
+    20
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "thickness": 2.0,
+   "open": [
+    "+z",
+    "-z"
+   ],
+   "kern": "BUILT",
+   "kern_elapsed": 0.03200000000651926,
+   "kern_volume": 5279.999999999982,
+   "kern_area": 5808.000000000002,
+   "occt_volume": 5280.0,
+   "occt_area": 5807.999999999999,
+   "occt_faces": 10,
+   "occt_valid": true,
+   "occt_ok": true,
+   "dv": 3.445055688533819e-15,
+   "da": 4.697803211637027e-16,
+   "class": "OK"
+  },
+  {
+   "name": "box_top_side_open",
+   "kind": "box",
+   "size": [
+    40,
+    30,
+    20
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "thickness": 2.0,
+   "open": [
+    "+z",
+    "+y"
+   ],
+   "kern": "BUILT",
+   "kern_elapsed": 0.030999999959021807,
+   "kern_volume": 5856.000000000004,
+   "kern_area": 6208.000000000002,
+   "occt_volume": 5856.0,
+   "occt_area": 6207.999999999999,
+   "occt_faces": 10,
+   "occt_valid": true,
+   "occt_ok": true,
+   "dv": 6.212395503913444e-16,
+   "da": 4.395109705732579e-16,
+   "class": "OK"
+  },
+  {
+   "name": "box_three_open",
+   "kind": "box",
+   "size": [
+    40,
+    30,
+    20
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "thickness": 2.0,
+   "open": [
+    "+z",
+    "-x",
+    "-y"
+   ],
+   "kern": "BUILT",
+   "kern_elapsed": 0.06300000002374873,
+   "kern_volume": 4848.000000000001,
+   "kern_area": 5200.000000000002,
+   "occt_volume": 4848.000000000002,
+   "occt_area": 5199.999999999999,
+   "occt_faces": 9,
+   "occt_valid": true,
+   "occt_ok": true,
+   "dv": 1.8760204244491087e-16,
+   "da": 5.24708481792074e-16,
+   "class": "OK"
+  },
+  {
+   "name": "box_thin_wall",
+   "kind": "box",
+   "size": [
+    36,
+    26,
+    18
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "thickness": 0.5,
+   "open": [
+    "+z"
+   ],
+   "kern": "BUILT",
+   "kern_elapsed": 0.0470000000204891,
+   "kern_volume": 1535.4999999999795,
+   "kern_area": 6204.000000000003,
+   "occt_volume": 1535.4999999999986,
+   "occt_area": 6204.0,
+   "occt_faces": 11,
+   "occt_valid": true,
+   "occt_ok": true,
+   "dv": 1.2438546881948232e-14,
+   "da": 4.397943432170833e-16,
+   "class": "OK"
+  },
+  {
+   "name": "box_thick_wall",
+   "kind": "box",
+   "size": [
+    40,
+    30,
+    20
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "thickness": 4.0,
+   "open": [
+    "+z"
+   ],
+   "kern": "BUILT",
+   "kern_elapsed": 0.031000000017229468,
+   "kern_volume": 12735.999999999989,
+   "kern_area": 6928.000000000001,
+   "occt_volume": 12736.000000000004,
+   "occt_area": 6927.999999999999,
+   "occt_faces": 11,
+   "occt_valid": true,
+   "occt_ok": true,
+   "dv": 1.1425812836343316e-15,
+   "da": 2.6255620720927494e-16,
+   "class": "OK"
+  },
+  {
+   "name": "box_cube_top_open",
+   "kind": "box",
+   "size": [
+    25,
+    25,
+    25
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "thickness": 1.5,
+   "open": [
+    "+z"
+   ],
+   "kern": "BUILT",
+   "kern_elapsed": 0.046999999962281436,
+   "kern_volume": 4251.000000000002,
+   "kern_area": 5818.000000000008,
+   "occt_volume": 4251.000000000001,
+   "occt_area": 5818.0,
+   "occt_faces": 11,
+   "occt_valid": true,
+   "occt_ok": true,
+   "dv": 2.139484125553818e-16,
+   "da": 1.4069185830107175e-15,
+   "class": "OK"
+  },
+  {
+   "name": "box_shifted_top_open",
+   "kind": "box",
+   "size": [
+    30,
+    22,
+    14
+   ],
+   "at": [
+    5,
+    -3,
+    2
+   ],
+   "thickness": 1.2,
+   "open": [
+    "+z"
+   ],
+   "kern": "BUILT",
+   "kern_elapsed": 0.0470000000204891,
+   "kern_volume": 2315.7119999999986,
+   "kern_area": 3984.3200000000006,
+   "occt_volume": 2315.712,
+   "occt_area": 3984.3199999999997,
+   "occt_faces": 11,
+   "occt_valid": true,
+   "occt_ok": true,
+   "dv": 5.891242316226683e-16,
+   "da": 2.2826848791586226e-16,
+   "class": "OK"
+  },
+  {
+   "name": "box_shifted_side_open",
+   "kind": "box",
+   "size": [
+    30,
+    22,
+    14
+   ],
+   "at": [
+    5,
+    -3,
+    2
+   ],
+   "thickness": 1.2,
+   "open": [
+    "-x"
+   ],
+   "kern": "BUILT",
+   "kern_elapsed": 0.046999999962281436,
+   "kern_volume": 2692.0320000000092,
+   "kern_area": 4573.119999999999,
+   "occt_volume": 2692.032000000001,
+   "occt_area": 4573.119999999999,
+   "occt_faces": 11,
+   "occt_valid": true,
+   "occt_ok": true,
+   "dv": 3.0406222199276797e-15,
+   "da": 0.0,
+   "class": "OK"
+  },
+  {
+   "name": "box_sleeve_two_axis",
+   "kind": "box",
+   "size": [
+    50,
+    40,
+    16
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "thickness": 1.0,
+   "open": [
+    "+z",
+    "+x"
+   ],
+   "kern": "BUILT",
+   "kern_elapsed": 0.03200000000651926,
+   "kern_volume": 4070.000000000001,
+   "kern_area": 8350.000000000002,
+   "occt_volume": 4069.999999999999,
+   "occt_area": 8350.0,
+   "occt_faces": 10,
+   "occt_valid": true,
+   "occt_ok": true,
+   "dv": 4.469261433773604e-16,
+   "da": 2.1784304234082113e-16,
+   "class": "OK"
+  },
+  {
+   "name": "cyl_top_open",
+   "kind": "cylinder",
+   "radius": 15,
+   "height": 30,
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "thickness": 2.0,
+   "open": [
+    "+d"
+   ],
+   "kern": "BUILT",
+   "kern_elapsed": 0.046999999962281436,
+   "kern_volume": 6339.733974944189,
+   "kern_area": 6528.22953415959,
+   "occt_volume": 6339.733974944202,
+   "occt_area": 6528.229534159592,
+   "occt_faces": 5,
+   "occt_valid": true,
+   "occt_ok": true,
+   "dv": 2.0084321952851442e-15,
+   "da": 2.786344129028887e-16,
+   "class": "OK"
+  },
+  {
+   "name": "cyl_bottom_open",
+   "kind": "cylinder",
+   "radius": 15,
+   "height": 30,
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "thickness": 2.0,
+   "open": [
+    "-d"
+   ],
+   "kern": "BUILT",
+   "kern_elapsed": 0.031000000017229468,
+   "kern_volume": 6339.733974944189,
+   "kern_area": 6528.22953415959,
+   "occt_volume": 6339.733974944202,
+   "occt_area": 6528.229534159592,
+   "occt_faces": 5,
+   "occt_valid": true,
+   "occt_ok": true,
+   "dv": 2.0084321952851442e-15,
+   "da": 2.786344129028887e-16,
+   "class": "OK"
+  },
+  {
+   "name": "cyl_both_open",
+   "kind": "cylinder",
+   "radius": 15,
+   "height": 30,
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "thickness": 2.0,
+   "open": [
+    "+d",
+    "-d"
+   ],
+   "kern": "BUILT",
+   "kern_elapsed": 0.031000000017229468,
+   "kern_volume": 5277.875658030827,
+   "kern_area": 5629.734035232909,
+   "occt_volume": 5277.8756580308545,
+   "occt_area": 5629.73403523291,
+   "occt_faces": 4,
+   "occt_valid": true,
+   "occt_ok": true,
+   "dv": 5.1696634822518096e-15,
+   "da": 1.6155198382036907e-16,
+   "class": "OK"
+  },
+  {
+   "name": "cyl_thin_wall",
+   "kind": "cylinder",
+   "radius": 20,
+   "height": 24,
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "thickness": 0.6,
+   "open": [
+    "+d"
+   ],
+   "kern": "BUILT",
+   "kern_elapsed": 0.03200000000651926,
+   "kern_volume": 2491.8358946037433,
+   "kern_area": 8381.517872365277,
+   "occt_volume": 2491.8358946037324,
+   "occt_area": 8381.51787236528,
+   "occt_faces": 5,
+   "occt_valid": true,
+   "occt_ok": true,
+   "dv": 4.379877681716573e-15,
+   "da": 4.3404773007601645e-16,
+   "class": "OK"
+  },
+  {
+   "name": "cyl_thick_wall",
+   "kind": "cylinder",
+   "radius": 18,
+   "height": 30,
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "thickness": 4.0,
+   "open": [
+    "+d"
+   ],
+   "kern": "BUILT",
+   "kern_elapsed": 0.03200000000651926,
+   "kern_volume": 14526.724430199236,
+   "kern_area": 7715.751557216531,
+   "occt_volume": 14526.7244301992,
+   "occt_area": 7715.751557216531,
+   "occt_faces": 5,
+   "occt_valid": true,
+   "occt_ok": true,
+   "dv": 2.504335250917833e-15,
+   "da": 0.0,
+   "class": "OK"
+  },
+  {
+   "name": "cyl_short_ring",
+   "kind": "cylinder",
+   "radius": 25,
+   "height": 12,
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "thickness": 1.5,
+   "open": [
+    "+d"
+   ],
+   "kern": "BUILT",
+   "kern_elapsed": 0.046999999962281436,
+   "kern_volume": 5345.02720100131,
+   "kern_area": 7362.322383687678,
+   "occt_volume": 5345.027201001334,
+   "occt_area": 7362.3223836876805,
+   "occt_faces": 5,
+   "occt_valid": true,
+   "occt_ok": true,
+   "dv": 4.594243588371017e-15,
+   "da": 3.706010091821226e-16,
+   "class": "OK"
+  },
+  {
+   "name": "cyl_tall_cup",
+   "kind": "cylinder",
+   "radius": 10,
+   "height": 50,
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "thickness": 1.25,
+   "open": [
+    "-d"
+   ],
+   "kern": "BUILT",
+   "kern_elapsed": 0.031000000017229468,
+   "kern_volume": 3982.21412535113,
+   "kern_area": 6450.082416901548,
+   "occt_volume": 3982.2141253511218,
+   "occt_area": 6450.082416901543,
+   "occt_faces": 5,
+   "occt_valid": true,
+   "occt_ok": true,
+   "dv": 2.055502807809116e-15,
+   "da": 7.050256438504755e-16,
+   "class": "OK"
+  },
+  {
+   "name": "cyl_shifted_top_open",
+   "kind": "cylinder",
+   "radius": 14,
+   "height": 22,
+   "at": [
+    3,
+    -4,
+    1
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "thickness": 1.5,
+   "open": [
+    "+d"
+   ],
+   "kern": "BUILT",
+   "kern_elapsed": 0.031000000017229468,
+   "kern_volume": 3483.633553749374,
+   "kern_area": 4776.791629783283,
+   "occt_volume": 3483.6335537493833,
+   "occt_area": 4776.791629783281,
+   "occt_faces": 5,
+   "occt_valid": true,
+   "occt_ok": true,
+   "dv": 2.6107645587293547e-15,
+   "da": 3.807973101033889e-16,
+   "class": "OK"
+  },
+  {
+   "name": "cyl_y_axis_top_open",
+   "kind": "cylinder",
+   "radius": 12,
+   "height": 26,
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "thickness": 1.8,
+   "open": [
+    "+d"
+   ],
+   "kern": "BUILT",
+   "kern_elapsed": 0.03200000000651926,
+   "kern_volume": 3852.3214427967246,
+   "kern_area": 4416.073961298101,
+   "occt_volume": 3852.321442796721,
+   "occt_area": 4416.0739612981,
+   "occt_faces": 5,
+   "occt_valid": true,
+   "occt_ok": true,
+   "dv": 9.443601374164149e-16,
+   "da": 2.0595096679621357e-16,
+   "class": "OK"
+  },
+  {
+   "name": "cyl_y_axis_both_open",
+   "kind": "cylinder",
+   "radius": 12,
+   "height": 26,
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "thickness": 1.8,
+   "open": [
+    "+d",
+    "-d"
+   ],
+   "kern": "BUILT",
+   "kern_elapsed": 0.0470000000204891,
+   "kern_volume": 3263.989103373656,
+   "kern_area": 3877.7306441789533,
+   "occt_volume": 3263.989103373653,
+   "occt_area": 3877.7306441789538,
+   "occt_faces": 4,
+   "occt_valid": true,
+   "occt_ok": true,
+   "dv": 8.359354210155385e-16,
+   "da": 1.1727151589786337e-16,
+   "class": "OK"
+  },
+  {
+   "name": "cyl_oblique_dir",
+   "kind": "cylinder",
+   "radius": 14,
+   "height": 30,
+   "at": [
+    1,
+    2,
+    3
+   ],
+   "dir": [
+    1,
+    1,
+    1
+   ],
+   "thickness": 1.6,
+   "open": [
+    "+d"
+   ],
+   "kern": "BUILT",
+   "kern_elapsed": 0.06299999996554106,
+   "kern_volume": 4753.908268894522,
+   "kern_area": 6083.128686998989,
+   "occt_volume": 4753.908268894539,
+   "occt_area": 6083.128686998989,
+   "occt_faces": 5,
+   "occt_valid": true,
+   "occt_ok": true,
+   "dv": 3.634987962799706e-15,
+   "da": 0.0,
+   "class": "OK"
+  }
+ ]
+}

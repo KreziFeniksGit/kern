@@ -1,0 +1,84 @@
+{
+  "ops": [
+    {
+      "id": "base",
+      "op": "box",
+      "size": [
+        60,
+        40,
+        6
+      ]
+    },
+    {
+      "id": "wall",
+      "op": "box",
+      "size": [
+        8,
+        40,
+        34
+      ],
+      "at": [
+        0,
+        0,
+        6
+      ]
+    },
+    {
+      "id": "body",
+      "op": "fuse",
+      "base": "base",
+      "tools": [
+        "wall"
+      ]
+    },
+    {
+      "id": "base_hole_a",
+      "op": "cylinder",
+      "radius": 2.2,
+      "height": 8,
+      "at": [
+        20,
+        20,
+        -1
+      ]
+    },
+    {
+      "id": "base_hole_b",
+      "op": "cylinder",
+      "radius": 2.2,
+      "height": 8,
+      "at": [
+        45,
+        20,
+        -1
+      ]
+    },
+    {
+      "id": "wall_hole",
+      "op": "cylinder",
+      "radius": 2.5,
+      "height": 12,
+      "at": [
+        -2,
+        20,
+        24
+      ],
+      "dir": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "bracket",
+      "op": "cut",
+      "base": "body",
+      "tools": [
+        "base_hole_a",
+        "base_hole_b",
+        "wall_hole"
+      ]
+    }
+  ],
+  "result": "bracket"
+}

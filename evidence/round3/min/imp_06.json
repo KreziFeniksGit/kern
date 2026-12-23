@@ -1,0 +1,1 @@
+{"ops":[{"id":"a","op":"import","path":"evidence/round3/parts/wrist_arm_bottom.step","line":1},{"id":"c","op":"cylinder","radius":0.5,"height":2.5,"at":[4.0,0.0,-0.25],"line":2},{"id":"u","op":"cut","base":"a","tools":["c"],"line":4}],"result":"u"}

@@ -1,0 +1,1 @@
+{"ops":[{"id":"b","op":"cone","radius1":12,"radius2":4,"height":15,"at":[0,0,0],"line":1},{"id":"f","op":"fillet","base":"b","radius":1.0,"edges":[{"near":[2.8284271247461903,2.8284271247461903,15]}],"line":2}],"result":"f"}

@@ -1,0 +1,48 @@
+{
+ "ops": [
+  {
+   "id": "plate",
+   "op": "box",
+   "size": [
+    90,
+    30,
+    6
+   ],
+   "at": [
+    -45,
+    -15,
+    0
+   ]
+  },
+  {
+   "id": "tool",
+   "op": "cone",
+   "radius1": 6,
+   "radius2": 3,
+   "height": 10,
+   "at": [
+    24,
+    0,
+    4
+   ]
+  },
+  {
+   "id": "part",
+   "op": "mirror",
+   "base": "plate",
+   "normal": [
+    1,
+    0,
+    0
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "tool": "tool",
+   "mode": "fuse"
+  }
+ ],
+ "result": "part"
+}

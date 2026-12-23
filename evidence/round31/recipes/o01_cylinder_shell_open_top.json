@@ -1,0 +1,31 @@
+{
+ "ops": [
+  {
+   "id": "body",
+   "op": "cylinder",
+   "radius": 20,
+   "height": 30,
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "part",
+   "op": "shell",
+   "base": "body",
+   "thickness": 3,
+   "open_faces": [
+    {
+     "near": [
+      0,
+      0,
+      30
+     ]
+    }
+   ]
+  }
+ ],
+ "result": "part"
+}

@@ -1,0 +1,77 @@
+{
+ "ops": [
+  {
+   "id": "flange",
+   "op": "cylinder",
+   "radius": 18,
+   "height": 6,
+   "line": 1
+  },
+  {
+   "id": "hub",
+   "op": "cylinder",
+   "radius": 13,
+   "height": 12,
+   "at": [
+    0,
+    0,
+    6
+   ],
+   "line": 2
+  },
+  {
+   "id": "body",
+   "op": "fuse",
+   "base": "flange",
+   "tools": [
+    "hub"
+   ],
+   "line": 3
+  },
+  {
+   "id": "marker",
+   "op": "box",
+   "size": [
+    2,
+    10,
+    3
+   ],
+   "at": [
+    -1,
+    0,
+    18
+   ],
+   "line": 4
+  },
+  {
+   "id": "marked",
+   "op": "cut",
+   "base": "body",
+   "tools": [
+    "marker"
+   ],
+   "line": 5
+  },
+  {
+   "id": "bore",
+   "op": "hole",
+   "base": "marked",
+   "diameter": 8,
+   "depth": 10,
+   "positions": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "line": 6
+  }
+ ],
+ "result": "bore"
+}

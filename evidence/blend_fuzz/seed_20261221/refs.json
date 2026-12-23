@@ -1,0 +1,5883 @@
+{
+ "blend_0001": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0002": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0003": {
+  "ok": false,
+  "error": "ValueError: FreeCAD result is not valid"
+ },
+ "blend_0004": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0005": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0006": {
+  "ok": true,
+  "volume": 14986.002570722087,
+  "area": 4161.522602077463,
+  "center": [
+   17.525461737054982,
+   12.45716024462837,
+   8.88260031969286
+  ],
+  "faces": 14,
+  "edges": 38,
+  "solids": 1,
+  "valid": true,
+  "max_near": 5.256182643266738e-08,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0007": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0008": {
+  "ok": false,
+  "error": "ValueError: FreeCAD result is not valid"
+ },
+ "blend_0009": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0010": {
+  "ok": true,
+  "volume": 17571.753380622624,
+  "area": 5424.015461365974,
+  "center": [
+   0.17355346031088886,
+   1.9955787067272512,
+   14.17834559836672
+  ],
+  "faces": 17,
+  "edges": 32,
+  "solids": 1,
+  "valid": true,
+  "max_near": 4.448214984120315e-06,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0011": {
+  "ok": false,
+  "error": "OCCError: class Standard_Failure There are no suitable edges for chamfer or fillet"
+ },
+ "blend_0012": {
+  "ok": false,
+  "error": "ValueError: FreeCAD result is not valid"
+ },
+ "blend_0013": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0014": {
+  "ok": true,
+  "volume": 21691.189278619397,
+  "area": 5423.13191570974,
+  "center": [
+   -0.2886527650229391,
+   0.41078154481739704,
+   13.193087448083393
+  ],
+  "faces": 11,
+  "edges": 23,
+  "solids": 1,
+  "valid": true,
+  "max_near": 2.220446049250313e-16,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0015": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0016": {
+  "ok": true,
+  "volume": 41165.0564987641,
+  "area": 8541.843247147759,
+  "center": [
+   27.353054195452327,
+   22.987849104062953,
+   8.165627174071753
+  ],
+  "faces": 10,
+  "edges": 21,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0017": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0018": {
+  "ok": false,
+  "error": "ValueError: FreeCAD result is not valid"
+ },
+ "blend_0019": {
+  "ok": true,
+  "volume": 57762.42409160755,
+  "area": 7808.0880344504385,
+  "center": [
+   -0.03671412962994191,
+   -0.191364036075063,
+   1.1584656180429085
+  ],
+  "faces": 6,
+  "edges": 12,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomPlane",
+   "Part::GeomSphere",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0020": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0021": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0022": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0023": {
+  "ok": true,
+  "volume": 73749.33185172995,
+  "area": 11357.845935065021,
+  "center": [
+   21.73637947642371,
+   25.936354892957624,
+   17.469086138646624
+  ],
+  "faces": 14,
+  "edges": 30,
+  "solids": 1,
+  "valid": true,
+  "max_near": 3.552713678800501e-15,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0024": {
+  "ok": true,
+  "volume": 39344.559587279706,
+  "area": 7085.199944202673,
+  "center": [
+   0.07906868866320803,
+   0.08422042827035474,
+   18.03304158955143
+  ],
+  "faces": 30,
+  "edges": 59,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0025": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0026": {
+  "ok": true,
+  "volume": 71162.40711639117,
+  "area": 12083.610161105864,
+  "center": [
+   24.540071506368214,
+   21.887986818305976,
+   17.221640024940818
+  ],
+  "faces": 20,
+  "edges": 51,
+  "solids": 1,
+  "valid": true,
+  "max_near": 5.0242958677880805e-15,
+  "surfaces": [
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0027": {
+  "ok": false,
+  "error": "OCCError: class Standard_Failure There are no suitable edges for chamfer or fillet"
+ },
+ "blend_0028": {
+  "ok": true,
+  "volume": 12164.233661145474,
+  "area": 4531.818238922696,
+  "center": [
+   -0.5447765129202423,
+   -0.5872544495243669,
+   11.362424587797271
+  ],
+  "faces": 13,
+  "edges": 32,
+  "solids": 1,
+  "valid": true,
+  "max_near": 3.3388055266749565e-07,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0029": {
+  "ok": true,
+  "volume": 14245.913190798972,
+  "area": 3499.0251880438545,
+  "center": [
+   0.004476513135790119,
+   -0.11864726140023249,
+   18.947355491432308
+  ],
+  "faces": 8,
+  "edges": 12,
+  "solids": 1,
+  "valid": true,
+  "max_near": 7.105427357601002e-15,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0030": {
+  "ok": true,
+  "volume": 51579.86520380192,
+  "area": 9681.80768383083,
+  "center": [
+   27.67790446619056,
+   19.911775469781535,
+   11.999940319642503
+  ],
+  "faces": 20,
+  "edges": 46,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0031": {
+  "ok": false,
+  "error": "OCCError: class Standard_Failure There are no suitable edges for chamfer or fillet"
+ },
+ "blend_0032": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0033": {
+  "ok": true,
+  "volume": 10374.836018648699,
+  "area": 4329.258556073619,
+  "center": [
+   0.6454783820792763,
+   -0.5774227037955554,
+   18.14113132581808
+  ],
+  "faces": 13,
+  "edges": 40,
+  "solids": 1,
+  "valid": true,
+  "max_near": 4.890025172686938e-15,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0034": {
+  "ok": true,
+  "volume": 18648.468298252876,
+  "area": 4024.646106668105,
+  "center": [
+   -0.055872600691952254,
+   -0.0734066567009322,
+   13.479530268237392
+  ],
+  "faces": 7,
+  "edges": 10,
+  "solids": 1,
+  "valid": true,
+  "max_near": 3.4939748690641925e-07,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0035": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0036": {
+  "ok": true,
+  "volume": 64176.48634904257,
+  "area": 10270.520871734321,
+  "center": [
+   25.239794918449757,
+   22.72678385337076,
+   13.944750870871514
+  ],
+  "faces": 40,
+  "edges": 85,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0037": {
+  "ok": true,
+  "volume": 23709.104413279492,
+  "area": 5710.436563108642,
+  "center": [
+   12.016441343381372,
+   22.55077251361347,
+   11.39790900000001
+  ],
+  "faces": 29,
+  "edges": 63,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0038": {
+  "ok": true,
+  "volume": 12746.318325946915,
+  "area": 3400.6098828671247,
+  "center": [
+   0.0198683565998829,
+   -0.19756953362246693,
+   13.233613502791398
+  ],
+  "faces": 65,
+  "edges": 139,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0039": {
+  "ok": true,
+  "volume": 48514.582086141236,
+  "area": 8533.67243002302,
+  "center": [
+   24.76160328276698,
+   15.67898257728791,
+   15.594842159124811
+  ],
+  "faces": 28,
+  "edges": 61,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0040": {
+  "ok": true,
+  "volume": 14393.615046794597,
+  "area": 5976.846505950459,
+  "center": [
+   0.6725342253264526,
+   -2.0337930624277103,
+   14.331779956543071
+  ],
+  "faces": 12,
+  "edges": 37,
+  "solids": 1,
+  "valid": true,
+  "max_near": 3.2423992014107426e-07,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0041": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0042": {
+  "ok": true,
+  "volume": 6141.684998108727,
+  "area": 2243.247689309236,
+  "center": [
+   0.03801461967863818,
+   -0.3081514522717876,
+   9.874652329802286
+  ],
+  "faces": 8,
+  "edges": 17,
+  "solids": 1,
+  "valid": true,
+  "max_near": 1.2889321749373017e-07,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0043": {
+  "ok": true,
+  "volume": 18920.932275112613,
+  "area": 4342.584002133714,
+  "center": [
+   -0.08037335117534325,
+   -0.013147220116222245,
+   16.085975903640623
+  ],
+  "faces": 11,
+  "edges": 26,
+  "solids": 1,
+  "valid": true,
+  "max_near": 4.227559209368792e-07,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomPlane",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0044": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0045": {
+  "ok": true,
+  "volume": 23566.095997844404,
+  "area": 5355.549539488786,
+  "center": [
+   -0.6180540136957066,
+   -0.5551769526773466,
+   14.717527014314577
+  ],
+  "faces": 11,
+  "edges": 32,
+  "solids": 1,
+  "valid": true,
+  "max_near": 3.597731830743703e-07,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomPlane",
+   "Part::GeomSphere",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0046": {
+  "ok": true,
+  "volume": 17423.845964740754,
+  "area": 5791.525997321123,
+  "center": [
+   -0.004874505627334149,
+   -0.2467964189741541,
+   -0.05410660821571485
+  ],
+  "faces": 20,
+  "edges": 42,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomPlane",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0047": {
+  "ok": true,
+  "volume": 18687.64269102553,
+  "area": 4436.545508147868,
+  "center": [
+   -0.028820752334584844,
+   -0.07007931690724371,
+   21.565305602758304
+  ],
+  "faces": 8,
+  "edges": 19,
+  "solids": 1,
+  "valid": true,
+  "max_near": 1.4210854715202004e-14,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0048": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0049": {
+  "ok": false,
+  "error": "ValueError: FreeCAD result is not valid"
+ },
+ "blend_0050": {
+  "ok": true,
+  "volume": 37943.76375255943,
+  "area": 7606.490284796644,
+  "center": [
+   0.34665322437243784,
+   -0.5238580816963866,
+   16.092235293164354
+  ],
+  "faces": 7,
+  "edges": 10,
+  "solids": 1,
+  "valid": true,
+  "max_near": 2.4341032018627626e-15,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0051": {
+  "ok": false,
+  "error": "ValueError: FreeCAD result is not valid"
+ },
+ "blend_0052": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0053": {
+  "ok": true,
+  "volume": 48422.56734200612,
+  "area": 8908.360237769351,
+  "center": [
+   17.828490208529846,
+   22.98296118846348,
+   14.580231018676905
+  ],
+  "faces": 14,
+  "edges": 35,
+  "solids": 1,
+  "valid": true,
+  "max_near": 5.464550748672163e-07,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0054": {
+  "ok": true,
+  "volume": 26501.950392416045,
+  "area": 5707.888777754699,
+  "center": [
+   -0.31514814844137296,
+   0.03902152410483597,
+   15.300942989622811
+  ],
+  "faces": 10,
+  "edges": 32,
+  "solids": 1,
+  "valid": true,
+  "max_near": 9.131542147072793e-08,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomPlane",
+   "Part::GeomSphere",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0055": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0056": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0057": {
+  "ok": true,
+  "volume": 28837.08794350121,
+  "area": 7752.327919435592,
+  "center": [
+   -0.39757805596312107,
+   -0.4624069277472849,
+   19.454548498299342
+  ],
+  "faces": 13,
+  "edges": 38,
+  "solids": 1,
+  "valid": true,
+  "max_near": 3.2949356075173175e-07,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0058": {
+  "ok": false,
+  "error": "OCCError: class Standard_Failure There are no suitable edges for chamfer or fillet"
+ },
+ "blend_0059": {
+  "ok": true,
+  "volume": 26801.324540225814,
+  "area": 6339.95333354212,
+  "center": [
+   0.16949160831427384,
+   -0.1324397177863471,
+   24.878102314672578
+  ],
+  "faces": 16,
+  "edges": 38,
+  "solids": 1,
+  "valid": true,
+  "max_near": 3.6317860214710263e-07,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0060": {
+  "ok": true,
+  "volume": 18184.714073590818,
+  "area": 4503.950740804262,
+  "center": [
+   -0.26409243114656716,
+   -0.6279000766879563,
+   14.091326399367034
+  ],
+  "faces": 10,
+  "edges": 26,
+  "solids": 1,
+  "valid": true,
+  "max_near": 1.5937334937531906e-07,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0061": {
+  "ok": true,
+  "volume": 38563.59267896188,
+  "area": 8347.830468501177,
+  "center": [
+   18.301279296187882,
+   18.005166766406564,
+   15.8539081445664
+  ],
+  "faces": 14,
+  "edges": 42,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0062": {
+  "ok": true,
+  "volume": 19790.187370902346,
+  "area": 4445.839385158616,
+  "center": [
+   0.6034998231346878,
+   0.8870772634170969,
+   14.453300808405706
+  ],
+  "faces": 5,
+  "edges": 13,
+  "solids": 1,
+  "valid": true,
+  "max_near": 3.7257038372930677e-07,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0063": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0064": {
+  "ok": true,
+  "volume": 69426.69498949872,
+  "area": 12070.113764769836,
+  "center": [
+   28.142468525405913,
+   19.839090204960648,
+   16.195279071079135
+  ],
+  "faces": 30,
+  "edges": 55,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0065": {
+  "ok": false,
+  "error": "ValueError: FreeCAD result is not valid"
+ },
+ "blend_0066": {
+  "ok": true,
+  "volume": 32731.847939728545,
+  "area": 7569.206780192762,
+  "center": [
+   -2.1600722802426073,
+   1.4100578944349424,
+   15.192118527746414
+  ],
+  "faces": 11,
+  "edges": 30,
+  "solids": 1,
+  "valid": true,
+  "max_near": 1.2773353606954615e-07,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0067": {
+  "ok": true,
+  "volume": 22440.753413778108,
+  "area": 4595.000655567893,
+  "center": [
+   -0.10672849563221228,
+   0.027371217712697998,
+   15.786677286210393
+  ],
+  "faces": 11,
+  "edges": 21,
+  "solids": 1,
+  "valid": true,
+  "max_near": 1.7666947368535662e-07,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0068": {
+  "ok": true,
+  "volume": 31738.428805494525,
+  "area": 6453.876506768508,
+  "center": [
+   0.5889798926382787,
+   0.45786716726540394,
+   13.140271776520652
+  ],
+  "faces": 7,
+  "edges": 19,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0069": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0070": {
+  "ok": true,
+  "volume": 34332.90515624035,
+  "area": 5495.631871174824,
+  "center": [
+   0.216659141240791,
+   -0.006336640149119318,
+   -1.161495384092081
+  ],
+  "faces": 11,
+  "edges": 27,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0071": {
+  "ok": true,
+  "volume": 28783.390064360694,
+  "area": 5011.518028087299,
+  "center": [
+   -0.5446565048342519,
+   0.15686618590131746,
+   1.407747487126518
+  ],
+  "faces": 8,
+  "edges": 21,
+  "solids": 1,
+  "valid": true,
+  "max_near": 3.552713678800501e-15,
+  "surfaces": [
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0072": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0073": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0074": {
+  "ok": true,
+  "volume": 15826.807742185418,
+  "area": 4545.7508893105305,
+  "center": [
+   0.04045326830757623,
+   0.2936202070304606,
+   16.18622835715613
+  ],
+  "faces": 10,
+  "edges": 26,
+  "solids": 1,
+  "valid": true,
+  "max_near": 4.440892098500626e-16,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0075": {
+  "ok": true,
+  "volume": 26726.12990362114,
+  "area": 4770.184507348098,
+  "center": [
+   0.3738856361119804,
+   0.06280608936480091,
+   -0.8217615691844297
+  ],
+  "faces": 13,
+  "edges": 30,
+  "solids": 1,
+  "valid": true,
+  "max_near": 2.220446049250313e-16,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0076": {
+  "ok": true,
+  "volume": 76981.65157224849,
+  "area": 11131.86938987933,
+  "center": [
+   0.0538481916305325,
+   0.22378021184288588,
+   22.273676138349142
+  ],
+  "faces": 9,
+  "edges": 17,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0077": {
+  "ok": true,
+  "volume": 32133.429718966676,
+  "area": 5025.712714961046,
+  "center": [
+   -0.09324093136899822,
+   0.25608122849323417,
+   0.7175368964978098
+  ],
+  "faces": 4,
+  "edges": 10,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0078": {
+  "ok": true,
+  "volume": 47096.28354757342,
+  "area": 8308.40677656999,
+  "center": [
+   23.99180458459316,
+   22.45194645679944,
+   10.98921663836586
+  ],
+  "faces": 13,
+  "edges": 25,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0079": {
+  "ok": true,
+  "volume": 10668.989848070047,
+  "area": 3630.1406587129027,
+  "center": [
+   0.6905647129639717,
+   -0.9327077714306594,
+   8.447695438287408
+  ],
+  "faces": 16,
+  "edges": 39,
+  "solids": 1,
+  "valid": true,
+  "max_near": 3.552713678800501e-15,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0080": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0081": {
+  "ok": false,
+  "error": "OCCError: class Standard_Failure There are no suitable edges for chamfer or fillet"
+ },
+ "blend_0082": {
+  "ok": true,
+  "volume": 25531.820472518677,
+  "area": 5124.6420969454275,
+  "center": [
+   -0.07876373747601872,
+   -0.018858862716457443,
+   16.510488304916418
+  ],
+  "faces": 8,
+  "edges": 17,
+  "solids": 1,
+  "valid": true,
+  "max_near": 7.221266963051597e-15,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomPlane",
+   "Part::GeomSphere",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0083": {
+  "ok": true,
+  "volume": 10079.735374912689,
+  "area": 2599.807414008799,
+  "center": [
+   -0.29644363891530523,
+   -0.3362803527399408,
+   -0.3812515550963075
+  ],
+  "faces": 4,
+  "edges": 8,
+  "solids": 1,
+  "valid": true,
+  "max_near": 3.9977746720929794e-07,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0084": {
+  "ok": true,
+  "volume": 43489.177411008364,
+  "area": 8103.847021144779,
+  "center": [
+   12.888556188327227,
+   26.01243613515479,
+   16.384188126488837
+  ],
+  "faces": 11,
+  "edges": 23,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0085": {
+  "ok": true,
+  "volume": 25787.187624263788,
+  "area": 6230.410694371872,
+  "center": [
+   15.017769640391803,
+   19.620263853465048,
+   11.70395310532184
+  ],
+  "faces": 22,
+  "edges": 58,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0086": {
+  "ok": false,
+  "error": "OCCError: class Standard_Failure There are no suitable edges for chamfer or fillet"
+ },
+ "blend_0087": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0088": {
+  "ok": true,
+  "volume": 8134.333694738376,
+  "area": 2181.9076071790278,
+  "center": [
+   0.027903554045103963,
+   0.15367874531025097,
+   -0.2782775313658804
+  ],
+  "faces": 6,
+  "edges": 12,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0089": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0090": {
+  "ok": true,
+  "volume": 80277.52045875971,
+  "area": 12813.459542207835,
+  "center": [
+   0.3862254478281664,
+   0.08703502432989436,
+   26.30102394458665
+  ],
+  "faces": 11,
+  "edges": 29,
+  "solids": 1,
+  "valid": true,
+  "max_near": 5.424527223145444e-07,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0091": {
+  "ok": true,
+  "volume": 50826.08005077235,
+  "area": 9531.853795280527,
+  "center": [
+   18.68852567141591,
+   25.273339402301733,
+   13.547239990587382
+  ],
+  "faces": 66,
+  "edges": 147,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0092": {
+  "ok": false,
+  "error": "ValueError: FreeCAD result is not valid"
+ },
+ "blend_0093": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0094": {
+  "ok": false,
+  "error": "OCCError: class Standard_Failure There are no suitable edges for chamfer or fillet"
+ },
+ "blend_0095": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0096": {
+  "ok": true,
+  "volume": 34146.70969659111,
+  "area": 5592.5667708964265,
+  "center": [
+   0.3910501643301634,
+   -0.487566688441096,
+   1.1286793467459317
+  ],
+  "faces": 6,
+  "edges": 19,
+  "solids": 1,
+  "valid": true,
+  "max_near": 4.5055729067260747e-07,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0097": {
+  "ok": true,
+  "volume": 24516.77635633503,
+  "area": 5985.40723032397,
+  "center": [
+   19.72110367804435,
+   16.729599906511726,
+   9.66328845740727
+  ],
+  "faces": 17,
+  "edges": 44,
+  "solids": 1,
+  "valid": true,
+  "max_near": 3.494581652177357e-07,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0098": {
+  "ok": false,
+  "error": "ValueError: FreeCAD result is not valid"
+ },
+ "blend_0099": {
+  "ok": true,
+  "volume": 52901.60177732017,
+  "area": 8700.494233194939,
+  "center": [
+   0.07139038955417681,
+   0.2747100953882148,
+   18.070712963692028
+  ],
+  "faces": 13,
+  "edges": 32,
+  "solids": 1,
+  "valid": true,
+  "max_near": 8.881784197001252e-16,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0100": {
+  "ok": true,
+  "volume": 61917.46980482052,
+  "area": 11854.146904150997,
+  "center": [
+   25.55337187075881,
+   24.412247029787373,
+   14.217764087375153
+  ],
+  "faces": 21,
+  "edges": 46,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0101": {
+  "ok": true,
+  "volume": 39345.687701372975,
+  "area": 7866.097770781736,
+  "center": [
+   23.90357880998894,
+   18.726830861868798,
+   11.164251107292118
+  ],
+  "faces": 12,
+  "edges": 27,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0102": {
+  "ok": true,
+  "volume": 48910.96589963008,
+  "area": 7803.322111173915,
+  "center": [
+   0.01769476154180992,
+   0.23198124917770274,
+   20.47529223251518
+  ],
+  "faces": 9,
+  "edges": 14,
+  "solids": 1,
+  "valid": true,
+  "max_near": 5.922544394059439e-07,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0103": {
+  "ok": true,
+  "volume": 31215.00076121607,
+  "area": 8190.131168499292,
+  "center": [
+   27.21713533749639,
+   18.988170180400235,
+   7.627816346644879
+  ],
+  "faces": 18,
+  "edges": 45,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0104": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0105": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0106": {
+  "ok": false,
+  "error": "OCCError: class Standard_Failure There are no suitable edges for chamfer or fillet"
+ },
+ "blend_0107": {
+  "ok": true,
+  "volume": 33633.60829364834,
+  "area": 5373.9991361576485,
+  "center": [
+   0.03771412364917979,
+   -0.1489330305709602,
+   1.3626274269846623
+  ],
+  "faces": 6,
+  "edges": 12,
+  "solids": 1,
+  "valid": true,
+  "max_near": 3.400058012914542e-16,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomPlane",
+   "Part::GeomSphere",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0108": {
+  "ok": true,
+  "volume": 14470.629848117323,
+  "area": 3908.697105181911,
+  "center": [
+   -0.15175133706400196,
+   0.3247784531384709,
+   -1.817608484644933
+  ],
+  "faces": 6,
+  "edges": 14,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0109": {
+  "ok": false,
+  "error": "ValueError: FreeCAD result is not valid"
+ },
+ "blend_0110": {
+  "ok": false,
+  "error": "OCCError: class Standard_Failure There are no suitable edges for chamfer or fillet"
+ },
+ "blend_0111": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0112": {
+  "ok": true,
+  "volume": 59608.39220979712,
+  "area": 9434.180079089103,
+  "center": [
+   -1.3271682668276086,
+   -0.5506419923610899,
+   11.802167227222043
+  ],
+  "faces": 12,
+  "edges": 33,
+  "solids": 1,
+  "valid": true,
+  "max_near": 8.881784197001252e-16,
+  "surfaces": [
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0113": {
+  "ok": true,
+  "volume": 59311.34687388126,
+  "area": 11021.46762675706,
+  "center": [
+   21.875408261245422,
+   24.73292234611649,
+   16.299480937015282
+  ],
+  "faces": 12,
+  "edges": 27,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0114": {
+  "ok": true,
+  "volume": 29912.212636334218,
+  "area": 5827.554121179757,
+  "center": [
+   0.11535403884305397,
+   0.02792678170280268,
+   10.01843491155835
+  ],
+  "faces": 9,
+  "edges": 20,
+  "solids": 1,
+  "valid": true,
+  "max_near": 1.7798229048217483e-15,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0115": {
+  "ok": true,
+  "volume": 24075.80221706161,
+  "area": 5783.418002142509,
+  "center": [
+   -0.8620539821904346,
+   -0.688294986582642,
+   11.108362413326345
+  ],
+  "faces": 7,
+  "edges": 17,
+  "solids": 1,
+  "valid": true,
+  "max_near": 1.8038901492059407e-07,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0116": {
+  "ok": true,
+  "volume": 56129.05812737102,
+  "area": 8749.541592140407,
+  "center": [
+   0.28077597177101826,
+   -0.3433301455861274,
+   17.480372315109516
+  ],
+  "faces": 8,
+  "edges": 12,
+  "solids": 1,
+  "valid": true,
+  "max_near": 2.798982551869599e-15,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0117": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0118": {
+  "ok": true,
+  "volume": 24070.623241185207,
+  "area": 6268.7324654319655,
+  "center": [
+   19.82479697613944,
+   15.661893864898612,
+   10.724158246179678
+  ],
+  "faces": 16,
+  "edges": 43,
+  "solids": 1,
+  "valid": true,
+  "max_near": 4.2628608554196035e-07,
+  "surfaces": [
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0119": {
+  "ok": true,
+  "volume": 14068.414157114861,
+  "area": 3994.5072228611866,
+  "center": [
+   -0.11229712977002519,
+   0.13078359994124672,
+   19.625712764643705
+  ],
+  "faces": 13,
+  "edges": 30,
+  "solids": 1,
+  "valid": true,
+  "max_near": 1.870050953263954e-07,
+  "surfaces": [
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0120": {
+  "ok": true,
+  "volume": 8891.526415530392,
+  "area": 2453.146640255201,
+  "center": [
+   0.460789430632428,
+   -0.09765875529687526,
+   -0.756248113104976
+  ],
+  "faces": 5,
+  "edges": 10,
+  "solids": 1,
+  "valid": true,
+  "max_near": 3.780607976288555e-07,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0121": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0122": {
+  "ok": true,
+  "volume": 11878.912492153757,
+  "area": 3508.1954383760235,
+  "center": [
+   -0.16101526464986807,
+   0.6433198980963727,
+   14.61872072676157
+  ],
+  "faces": 8,
+  "edges": 19,
+  "solids": 1,
+  "valid": true,
+  "max_near": 1.2932454444855923e-07,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0123": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0124": {
+  "ok": true,
+  "volume": 22264.99258646908,
+  "area": 5249.310444887982,
+  "center": [
+   18.433030556146996,
+   14.097725691926316,
+   11.226660280916468
+  ],
+  "faces": 22,
+  "edges": 48,
+  "solids": 1,
+  "valid": true,
+  "max_near": 3.3138034553941824e-07,
+  "surfaces": [
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0125": {
+  "ok": true,
+  "volume": 30607.032868274113,
+  "area": 6328.814063713545,
+  "center": [
+   -0.013881475032364449,
+   -0.17725770057642457,
+   24.202738171818165
+  ],
+  "faces": 16,
+  "edges": 36,
+  "solids": 1,
+  "valid": true,
+  "max_near": 3.3306690738754696e-16,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0126": {
+  "ok": true,
+  "volume": 50089.45911567242,
+  "area": 7716.936602437594,
+  "center": [
+   0.0994062724096008,
+   -0.09448824692346552,
+   18.55993531434818
+  ],
+  "faces": 9,
+  "edges": 14,
+  "solids": 1,
+  "valid": true,
+  "max_near": 2.5427127177506643e-15,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0127": {
+  "ok": true,
+  "volume": 37717.76868329152,
+  "area": 7847.673078880504,
+  "center": [
+   22.12211445094655,
+   21.222926390237784,
+   10.418502
+  ],
+  "faces": 29,
+  "edges": 63,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0128": {
+  "ok": true,
+  "volume": 15769.65879584665,
+  "area": 3456.183851038509,
+  "center": [
+   0.21586750017270984,
+   0.26663476895859634,
+   0.8450069817859867
+  ],
+  "faces": 7,
+  "edges": 23,
+  "solids": 1,
+  "valid": true,
+  "max_near": 2.536668398514164e-09,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomPlane",
+   "Part::GeomSphere",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0129": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0130": {
+  "ok": true,
+  "volume": 33896.92302735605,
+  "area": 6582.838776166724,
+  "center": [
+   16.1338201234306,
+   22.79638644508573,
+   11.490886599091343
+  ],
+  "faces": 18,
+  "edges": 39,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0131": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0132": {
+  "ok": true,
+  "volume": 26967.9016724553,
+  "area": 6040.065917627041,
+  "center": [
+   -0.8096481317645366,
+   -1.094220718263438,
+   13.646048487448189
+  ],
+  "faces": 8,
+  "edges": 19,
+  "solids": 1,
+  "valid": true,
+  "max_near": 1.2316759893536023e-07,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomPlane",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0133": {
+  "ok": true,
+  "volume": 100187.6359380559,
+  "area": 13548.208749217672,
+  "center": [
+   27.674993184941727,
+   26.469591565364627,
+   17.14912661943635
+  ],
+  "faces": 15,
+  "edges": 34,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0134": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0135": {
+  "ok": true,
+  "volume": 14898.572763312786,
+  "area": 3449.498179473042,
+  "center": [
+   0.11983464592762762,
+   0.07157949089534567,
+   14.13276215099807
+  ],
+  "faces": 6,
+  "edges": 8,
+  "solids": 1,
+  "valid": true,
+  "max_near": 1.5957024103563299e-15,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0136": {
+  "ok": true,
+  "volume": 36867.82766465844,
+  "area": 8468.649592021375,
+  "center": [
+   20.37978082033921,
+   26.326890755524197,
+   8.53754175220881
+  ],
+  "faces": 24,
+  "edges": 62,
+  "solids": 1,
+  "valid": true,
+  "max_near": 3.552713678800501e-15,
+  "surfaces": [
+   "Part::GeomPlane",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0137": {
+  "ok": true,
+  "volume": 34871.99179706402,
+  "area": 6399.445552251695,
+  "center": [
+   18.80650423853715,
+   15.53172788402306,
+   14.95387343571821
+  ],
+  "faces": 19,
+  "edges": 44,
+  "solids": 1,
+  "valid": true,
+  "max_near": 8.164965800447117e-07,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0138": {
+  "ok": true,
+  "volume": 71374.01282953621,
+  "area": 10769.756611396759,
+  "center": [
+   0.2062740816309219,
+   -0.23385048730883257,
+   24.596096752342874
+  ],
+  "faces": 24,
+  "edges": 49,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0139": {
+  "ok": true,
+  "volume": 4514.373984748326,
+  "area": 2486.2338124440466,
+  "center": [
+   0.12427910962219273,
+   0.06404290947224874,
+   0.3735120797928362
+  ],
+  "faces": 9,
+  "edges": 26,
+  "solids": 1,
+  "valid": true,
+  "max_near": 1.7763568394002505e-15,
+  "surfaces": [
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0140": {
+  "ok": true,
+  "volume": 11327.832471037906,
+  "area": 3426.195577832051,
+  "center": [
+   0.04821217494024763,
+   -0.3137337149614848,
+   16.04590557797429
+  ],
+  "faces": 8,
+  "edges": 12,
+  "solids": 1,
+  "valid": true,
+  "max_near": 3.878029088966173e-07,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0141": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0142": {
+  "ok": true,
+  "volume": 38586.58048909235,
+  "area": 6503.804792063698,
+  "center": [
+   -0.6297924997184504,
+   0.6425078254293846,
+   -1.0235969004910157
+  ],
+  "faces": 5,
+  "edges": 10,
+  "solids": 1,
+  "valid": true,
+  "max_near": 1.2166795288959936e-07,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0143": {
+  "ok": true,
+  "volume": 23477.991530346782,
+  "area": 5683.852391606396,
+  "center": [
+   -2.0726355461950408,
+   1.461403875471315,
+   9.956874607515372
+  ],
+  "faces": 12,
+  "edges": 26,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0144": {
+  "ok": true,
+  "volume": 44105.28403162659,
+  "area": 7184.403757221833,
+  "center": [
+   -0.07282174289345496,
+   -0.17596047769001494,
+   14.039935956011483
+  ],
+  "faces": 10,
+  "edges": 20,
+  "solids": 1,
+  "valid": true,
+  "max_near": 2.2361470772688122e-07,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0145": {
+  "ok": false,
+  "error": "ValueError: FreeCAD result is not valid"
+ },
+ "blend_0146": {
+  "ok": true,
+  "volume": 54406.437311136106,
+  "area": 8269.32735520913,
+  "center": [
+   0.05406918737065395,
+   -0.07260142192333038,
+   18.841413794963852
+  ],
+  "faces": 8,
+  "edges": 12,
+  "solids": 1,
+  "valid": true,
+  "max_near": 2.639649512672493e-15,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0147": {
+  "ok": true,
+  "volume": 66444.13749919331,
+  "area": 10334.16775593856,
+  "center": [
+   -0.35114633398733053,
+   0.3241209993814103,
+   22.54946451716805
+  ],
+  "faces": 8,
+  "edges": 20,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0148": {
+  "ok": true,
+  "volume": 12390.511941192332,
+  "area": 3049.1639035242556,
+  "center": [
+   0.05054846911619846,
+   -0.027956730748854314,
+   17.121958896644706
+  ],
+  "faces": 10,
+  "edges": 21,
+  "solids": 1,
+  "valid": true,
+  "max_near": 2.440777495213588e-07,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0149": {
+  "ok": true,
+  "volume": 19599.18557358711,
+  "area": 5546.339809886398,
+  "center": [
+   22.73413019569041,
+   16.992871600242726,
+   6.625896576853815
+  ],
+  "faces": 17,
+  "edges": 38,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0150": {
+  "ok": true,
+  "volume": 7741.476818244029,
+  "area": 4017.104441924063,
+  "center": [
+   -0.3691435947925747,
+   0.4758090290698339,
+   0.29658910296320584
+  ],
+  "faces": 9,
+  "edges": 23,
+  "solids": 1,
+  "valid": true,
+  "max_near": 1.2560739669470201e-15,
+  "surfaces": [
+   "Part::GeomPlane",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0151": {
+  "ok": false,
+  "error": "ValueError: FreeCAD result is not valid"
+ },
+ "blend_0152": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0153": {
+  "ok": true,
+  "volume": 24936.952357635844,
+  "area": 4677.014280076137,
+  "center": [
+   0.09412173734907253,
+   0.3464936098855958,
+   -0.9976096018137599
+  ],
+  "faces": 6,
+  "edges": 12,
+  "solids": 1,
+  "valid": true,
+  "max_near": 2.76668792565619e-07,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0154": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0155": {
+  "ok": true,
+  "volume": 34121.53173387638,
+  "area": 5972.431768396818,
+  "center": [
+   -0.07791975231245693,
+   0.08975513524147581,
+   14.672793812040918
+  ],
+  "faces": 9,
+  "edges": 14,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0156": {
+  "ok": false,
+  "error": "OCCError: class Standard_ProgramError TopOpeBRepDS_DataStructure::Point"
+ },
+ "blend_0157": {
+  "ok": true,
+  "volume": 29934.3408643796,
+  "area": 6230.876168134889,
+  "center": [
+   22.684216577422134,
+   17.62125850580527,
+   9.532667028167701
+  ],
+  "faces": 8,
+  "edges": 18,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0158": {
+  "ok": false,
+  "error": "ValueError: FreeCAD result is not valid"
+ },
+ "blend_0159": {
+  "ok": true,
+  "volume": 18205.823806019893,
+  "area": 5518.811762514154,
+  "center": [
+   0.7161168334040392,
+   -0.950509649684289,
+   19.23379143471354
+  ],
+  "faces": 11,
+  "edges": 30,
+  "solids": 1,
+  "valid": true,
+  "max_near": 3.643509330460799e-07,
+  "surfaces": [
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0160": {
+  "ok": true,
+  "volume": 12216.754448231377,
+  "area": 3651.7355211587396,
+  "center": [
+   0.977797386502812,
+   -0.4314324162021225,
+   15.21395020203276
+  ],
+  "faces": 10,
+  "edges": 24,
+  "solids": 1,
+  "valid": true,
+  "max_near": 1.870364413031781e-07,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0161": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0162": {
+  "ok": true,
+  "volume": 15229.497356305568,
+  "area": 3764.962904255753,
+  "center": [
+   0.11180388028525906,
+   0.21629783129968055,
+   6.989220650402697
+  ],
+  "faces": 6,
+  "edges": 12,
+  "solids": 1,
+  "valid": true,
+  "max_near": 5.380792483761524e-07,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomPlane",
+   "Part::GeomSphere",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0163": {
+  "ok": true,
+  "volume": 16305.466772144771,
+  "area": 5248.108128424898,
+  "center": [
+   0.02023663561130789,
+   0.958417365398517,
+   1.2757976960400272
+  ],
+  "faces": 32,
+  "edges": 72,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0164": {
+  "ok": true,
+  "volume": 26469.87305836701,
+  "area": 4698.589968717048,
+  "center": [
+   -0.34150847370579906,
+   -0.3951552599052053,
+   1.4161772333942801
+  ],
+  "faces": 11,
+  "edges": 24,
+  "solids": 1,
+  "valid": true,
+  "max_near": 4.070144838902081e-15,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomPlane",
+   "Part::GeomSphere",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0165": {
+  "ok": true,
+  "volume": 12429.684879860692,
+  "area": 3250.6070443749168,
+  "center": [
+   0.12208795354786012,
+   0.06711990307611293,
+   11.28844418031144
+  ],
+  "faces": 6,
+  "edges": 14,
+  "solids": 1,
+  "valid": true,
+  "max_near": 6.51437780011381e-08,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0166": {
+  "ok": false,
+  "error": "OCCError: class Standard_Failure There are no suitable edges for chamfer or fillet"
+ },
+ "blend_0167": {
+  "ok": true,
+  "volume": 46780.82442327353,
+  "area": 8542.03613792167,
+  "center": [
+   21.30295017255131,
+   27.39221975573017,
+   10.162188985543061
+  ],
+  "faces": 9,
+  "edges": 18,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomPlane",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0168": {
+  "ok": true,
+  "volume": 57404.63087613577,
+  "area": 7804.569199619235,
+  "center": [
+   -0.11951765502833288,
+   0.3619476088625848,
+   1.297581419551244
+  ],
+  "faces": 4,
+  "edges": 8,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0169": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0170": {
+  "ok": false,
+  "error": "ValueError: FreeCAD result is not valid"
+ },
+ "blend_0171": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0172": {
+  "ok": false,
+  "error": "OCCError: class Standard_Failure There are no suitable edges for chamfer or fillet"
+ },
+ "blend_0173": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0174": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0175": {
+  "ok": true,
+  "volume": 69071.51467382538,
+  "area": 10998.017722228404,
+  "center": [
+   26.627959364638546,
+   24.0086851148922,
+   13.230936605812282
+  ],
+  "faces": 30,
+  "edges": 55,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0176": {
+  "ok": true,
+  "volume": 16888.410197489116,
+  "area": 3551.9831638507194,
+  "center": [
+   0.13176395472865735,
+   0.5068021167403941,
+   1.9553305167679709
+  ],
+  "faces": 9,
+  "edges": 26,
+  "solids": 1,
+  "valid": true,
+  "max_near": 1.783595113558136e-07,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0177": {
+  "ok": true,
+  "volume": 42469.81714323476,
+  "area": 8314.708310360975,
+  "center": [
+   18.67937639808244,
+   25.95251762706434,
+   11.256558254591154
+  ],
+  "faces": 17,
+  "edges": 46,
+  "solids": 1,
+  "valid": true,
+  "max_near": 3.8395213286723055e-07,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0178": {
+  "ok": true,
+  "volume": 15698.488138704037,
+  "area": 4899.100705006272,
+  "center": [
+   11.57405826112799,
+   25.15096673705098,
+   6.976868502010769
+  ],
+  "faces": 26,
+  "edges": 62,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0179": {
+  "ok": true,
+  "volume": 34758.4532109624,
+  "area": 6520.895913573167,
+  "center": [
+   0.42689958165669445,
+   0.9594285088016152,
+   15.254108502746874
+  ],
+  "faces": 12,
+  "edges": 26,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomPlane",
+   "Part::GeomSphere",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0180": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0181": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0182": {
+  "ok": false,
+  "error": "OCCError: class Standard_Failure There are no suitable edges for chamfer or fillet"
+ },
+ "blend_0183": {
+  "ok": true,
+  "volume": 18854.807587912714,
+  "area": 4588.10196957131,
+  "center": [
+   12.363233826240789,
+   20.210222954291858,
+   9.436314912154213
+  ],
+  "faces": 18,
+  "edges": 41,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0184": {
+  "ok": true,
+  "volume": 61787.40193876547,
+  "area": 9180.72547307119,
+  "center": [
+   -0.7828694742688556,
+   0.345112283538922,
+   25.686405995988906
+  ],
+  "faces": 9,
+  "edges": 16,
+  "solids": 1,
+  "valid": true,
+  "max_near": 1.0740418223083069e-07,
+  "surfaces": [
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0185": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0186": {
+  "ok": false,
+  "error": "ValueError: FreeCAD result is not valid"
+ },
+ "blend_0187": {
+  "ok": true,
+  "volume": 25986.56337178862,
+  "area": 5899.640628596766,
+  "center": [
+   25.453725877089802,
+   14.069893435599857,
+   9.199527169790418
+  ],
+  "faces": 11,
+  "edges": 23,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0188": {
+  "ok": true,
+  "volume": 39183.5120403468,
+  "area": 7755.449211813045,
+  "center": [
+   25.541963482022613,
+   14.358303759490461,
+   13.885311500000002
+  ],
+  "faces": 29,
+  "edges": 63,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0189": {
+  "ok": true,
+  "volume": 29506.056743494904,
+  "area": 6945.782849236003,
+  "center": [
+   17.208498858424342,
+   20.520966852397745,
+   10.60822308872977
+  ],
+  "faces": 18,
+  "edges": 47,
+  "solids": 1,
+  "valid": true,
+  "max_near": 2.043924826268965e-07,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0190": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0191": {
+  "ok": true,
+  "volume": 21479.92340742768,
+  "area": 5097.318959306288,
+  "center": [
+   0.017348261324852274,
+   0.08471939818607195,
+   8.923469827016085
+  ],
+  "faces": 10,
+  "edges": 26,
+  "solids": 1,
+  "valid": true,
+  "max_near": 4.6282282634073456e-07,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0192": {
+  "ok": true,
+  "volume": 34817.135813982975,
+  "area": 6723.956345793648,
+  "center": [
+   12.76741969968394,
+   24.569513085026617,
+   13.878788567326595
+  ],
+  "faces": 9,
+  "edges": 17,
+  "solids": 1,
+  "valid": true,
+  "max_near": 1.5605942937924056e-07,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomPlane",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0193": {
+  "ok": true,
+  "volume": 27699.315029086934,
+  "area": 5962.773245668643,
+  "center": [
+   25.0758707046794,
+   15.637852997713019,
+   8.818507420928299
+  ],
+  "faces": 33,
+  "edges": 67,
+  "solids": 1,
+  "valid": true,
+  "max_near": 5.37812119101612e-07,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0194": {
+  "ok": true,
+  "volume": 17287.805927697464,
+  "area": 3675.4653731366243,
+  "center": [
+   0.8088866424175718,
+   0.13704003320769356,
+   2.258555497722532
+  ],
+  "faces": 33,
+  "edges": 75,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0195": {
+  "ok": true,
+  "volume": 45868.68266709386,
+  "area": 6516.042427595621,
+  "center": [
+   -0.9897980809082859,
+   -0.9372816762800301,
+   2.2876824702070526
+  ],
+  "faces": 4,
+  "edges": 10,
+  "solids": 1,
+  "valid": true,
+  "max_near": 4.122709816875383e-07,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0196": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0197": {
+  "ok": true,
+  "volume": 15365.13216200093,
+  "area": 3975.351768374263,
+  "center": [
+   -0.12935423929444598,
+   -0.191842365010868,
+   24.633709441368378
+  ],
+  "faces": 12,
+  "edges": 32,
+  "solids": 1,
+  "valid": true,
+  "max_near": 4.236704743275018e-16,
+  "surfaces": [
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0198": {
+  "ok": true,
+  "volume": 22709.396959036705,
+  "area": 4244.655449857007,
+  "center": [
+   -0.3099144787525912,
+   0.4098238099020131,
+   1.8284673590331615
+  ],
+  "faces": 12,
+  "edges": 26,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0199": {
+  "ok": true,
+  "volume": 17099.72703485142,
+  "area": 4752.556519649653,
+  "center": [
+   0.20465472495942036,
+   0.8465824035427703,
+   12.986383024271566
+  ],
+  "faces": 13,
+  "edges": 28,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0200": {
+  "ok": true,
+  "volume": 9323.904189729665,
+  "area": 2700.175566233664,
+  "center": [
+   0.3007728792381878,
+   -0.14476577211275496,
+   8.179813075699958
+  ],
+  "faces": 7,
+  "edges": 17,
+  "solids": 1,
+  "valid": true,
+  "max_near": 4.3858442471114235e-07,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0201": {
+  "ok": true,
+  "volume": 37764.75672233231,
+  "area": 6201.698563305413,
+  "center": [
+   -0.03992865431766273,
+   0.08152286029376941,
+   23.535046247855394
+  ],
+  "faces": 13,
+  "edges": 24,
+  "solids": 1,
+  "valid": true,
+  "max_near": 9.417196977778985e-08,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0202": {
+  "ok": true,
+  "volume": 9305.586042674106,
+  "area": 2829.5131329688634,
+  "center": [
+   -0.07759496145617051,
+   0.48014570858111727,
+   9.354321922890293
+  ],
+  "faces": 7,
+  "edges": 12,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0203": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0204": {
+  "ok": true,
+  "volume": 12729.641951948048,
+  "area": 3385.7426598656702,
+  "center": [
+   0.025402355492913864,
+   -0.02092210757711653,
+   14.931628621359527
+  ],
+  "faces": 14,
+  "edges": 29,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0205": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0206": {
+  "ok": true,
+  "volume": 15919.265412197607,
+  "area": 4587.1787680756415,
+  "center": [
+   -0.00563687237232053,
+   -0.05064228170571674,
+   18.17001732690649
+  ],
+  "faces": 11,
+  "edges": 24,
+  "solids": 1,
+  "valid": true,
+  "max_near": 2.8626442765484164e-07,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0207": {
+  "ok": false,
+  "error": "ValueError: FreeCAD result is not valid"
+ },
+ "blend_0208": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0209": {
+  "ok": true,
+  "volume": 11126.882461846497,
+  "area": 3760.875307057713,
+  "center": [
+   14.954208596283983,
+   15.575831446797094,
+   6.636235284774553
+  ],
+  "faces": 14,
+  "edges": 36,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0210": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0211": {
+  "ok": true,
+  "volume": 18697.903556894118,
+  "area": 4555.679951465419,
+  "center": [
+   -1.640528763738184,
+   -1.4823972395535787,
+   10.38593055261119
+  ],
+  "faces": 16,
+  "edges": 44,
+  "solids": 1,
+  "valid": true,
+  "max_near": 5.111078601861788e-15,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0212": {
+  "ok": true,
+  "volume": 38532.72097086944,
+  "area": 7338.594394103314,
+  "center": [
+   0.8804183022325958,
+   -1.3004863984241388,
+   11.346464966539974
+  ],
+  "faces": 10,
+  "edges": 25,
+  "solids": 1,
+  "valid": true,
+  "max_near": 1.281479669922532e-07,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0213": {
+  "ok": true,
+  "volume": 48689.00861554318,
+  "area": 8055.999629937631,
+  "center": [
+   -0.08934181184159769,
+   -0.07004769160057266,
+   24.22866275819339
+  ],
+  "faces": 10,
+  "edges": 23,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0214": {
+  "ok": true,
+  "volume": 24998.7730793142,
+  "area": 6274.6922453682455,
+  "center": [
+   26.28675735132602,
+   12.351266020887945,
+   10.114040224337788
+  ],
+  "faces": 8,
+  "edges": 18,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0215": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0216": {
+  "ok": true,
+  "volume": 38191.613222873835,
+  "area": 7657.757093901102,
+  "center": [
+   0.20320442164432745,
+   -0.4135137613396451,
+   22.071979728925157
+  ],
+  "faces": 9,
+  "edges": 20,
+  "solids": 1,
+  "valid": true,
+  "max_near": 3.374686447746817e-07,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0217": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0218": {
+  "ok": true,
+  "volume": 34265.15087708099,
+  "area": 7762.456036783408,
+  "center": [
+   -0.22872053618656796,
+   0.24344446146793147,
+   25.660048077918738
+  ],
+  "faces": 16,
+  "edges": 53,
+  "solids": 1,
+  "valid": true,
+  "max_near": 3.1939980882356167e-07,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0219": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0220": {
+  "ok": true,
+  "volume": 50500.522138767,
+  "area": 9318.638792273183,
+  "center": [
+   27.679691362226635,
+   23.973107922336794,
+   9.557319992426848
+  ],
+  "faces": 9,
+  "edges": 18,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0221": {
+  "ok": true,
+  "volume": 29136.204761822526,
+  "area": 6347.663989481307,
+  "center": [
+   -0.7110508644820301,
+   -1.2716293049762732,
+   17.106401573695848
+  ],
+  "faces": 8,
+  "edges": 21,
+  "solids": 1,
+  "valid": true,
+  "max_near": 3.442574059985066e-07,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0222": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0223": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0224": {
+  "ok": true,
+  "volume": 13770.912497594672,
+  "area": 5057.1038486127145,
+  "center": [
+   15.380792113857492,
+   19.494342694369937,
+   6.611761668122336
+  ],
+  "faces": 14,
+  "edges": 36,
+  "solids": 1,
+  "valid": true,
+  "max_near": 3.552713678800501e-15,
+  "surfaces": [
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0225": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0226": {
+  "ok": true,
+  "volume": 26174.250084542313,
+  "area": 5573.912584822507,
+  "center": [
+   -0.1951225127313731,
+   0.3725187872599161,
+   20.21015466263241
+  ],
+  "faces": 8,
+  "edges": 23,
+  "solids": 1,
+  "valid": true,
+  "max_near": 3.3430426787854923e-07,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0227": {
+  "ok": false,
+  "error": "ValueError: FreeCAD result is not valid"
+ },
+ "blend_0228": {
+  "ok": true,
+  "volume": 35650.852968236206,
+  "area": 6818.563358594525,
+  "center": [
+   -0.462967258535964,
+   0.35288366125835774,
+   -2.0639865124689276
+  ],
+  "faces": 15,
+  "edges": 37,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0229": {
+  "ok": true,
+  "volume": 17337.104728852955,
+  "area": 5500.897320993422,
+  "center": [
+   0.08837604288161555,
+   0.4051257770469238,
+   -0.10260918287558637
+  ],
+  "faces": 9,
+  "edges": 20,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0230": {
+  "ok": true,
+  "volume": 28008.206707764326,
+  "area": 7085.713594660426,
+  "center": [
+   0.24994681446670408,
+   -0.3113966853900982,
+   11.691707616889657
+  ],
+  "faces": 13,
+  "edges": 32,
+  "solids": 1,
+  "valid": true,
+  "max_near": 2.5721278766134247e-15,
+  "surfaces": [
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0231": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0232": {
+  "ok": true,
+  "volume": 46164.070845638205,
+  "area": 8055.531968301023,
+  "center": [
+   19.69656201319134,
+   19.13197991421433,
+   15.442436635707711
+  ],
+  "faces": 35,
+  "edges": 69,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomPlane",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0233": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0234": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0235": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0236": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0237": {
+  "ok": true,
+  "volume": 53035.592184744186,
+  "area": 7404.959803374856,
+  "center": [
+   -0.3797205550666099,
+   0.02524601315609868,
+   -0.667068503076726
+  ],
+  "faces": 6,
+  "edges": 12,
+  "solids": 1,
+  "valid": true,
+  "max_near": 6.03690173143775e-07,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0238": {
+  "ok": true,
+  "volume": 61247.53830690781,
+  "area": 9633.201932446522,
+  "center": [
+   0.2278371969503009,
+   0.04022385922738981,
+   17.30348729651561
+  ],
+  "faces": 11,
+  "edges": 24,
+  "solids": 1,
+  "valid": true,
+  "max_near": 2.220446049250313e-16,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0239": {
+  "ok": true,
+  "volume": 19427.296783456844,
+  "area": 4417.0557546037135,
+  "center": [
+   16.810036687260236,
+   14.034367515704606,
+   10.511794907191783
+  ],
+  "faces": 34,
+  "edges": 75,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0240": {
+  "ok": true,
+  "volume": 84895.20487113553,
+  "area": 13887.126460421105,
+  "center": [
+   25.17625195418392,
+   23.851580246956832,
+   19.361623576209478
+  ],
+  "faces": 46,
+  "edges": 98,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0241": {
+  "ok": true,
+  "volume": 4182.56879297697,
+  "area": 2413.010271384051,
+  "center": [
+   0.04796501984780571,
+   -0.1509355913136493,
+   -0.025196219167297577
+  ],
+  "faces": 6,
+  "edges": 14,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomPlane",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0242": {
+  "ok": true,
+  "volume": 12380.543924162139,
+  "area": 3225.497841622305,
+  "center": [
+   -0.18003546861989703,
+   -0.04604500245081853,
+   10.03919836806265
+  ],
+  "faces": 24,
+  "edges": 53,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0243": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0244": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0245": {
+  "ok": true,
+  "volume": 49126.634845971326,
+  "area": 10432.94254819853,
+  "center": [
+   18.780244621021787,
+   26.74520126099052,
+   14.253023897966838
+  ],
+  "faces": 25,
+  "edges": 62,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0246": {
+  "ok": true,
+  "volume": 49458.31858017286,
+  "area": 9086.821544960198,
+  "center": [
+   20.01331388960657,
+   25.965538295759394,
+   12.342595482419775
+  ],
+  "faces": 16,
+  "edges": 36,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0247": {
+  "ok": false,
+  "error": "ValueError: FreeCAD result is not valid"
+ },
+ "blend_0248": {
+  "ok": true,
+  "volume": 60905.361144317496,
+  "area": 9795.98126896419,
+  "center": [
+   0.255999930430458,
+   -0.1051800776739702,
+   21.34501358276754
+  ],
+  "faces": 8,
+  "edges": 12,
+  "solids": 1,
+  "valid": true,
+  "max_near": 2.6474712093139673e-15,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0249": {
+  "ok": true,
+  "volume": 22553.346031467183,
+  "area": 5543.934049369737,
+  "center": [
+   -0.022576571779709592,
+   0.009494781283483156,
+   21.90154319353874
+  ],
+  "faces": 6,
+  "edges": 10,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0250": {
+  "ok": true,
+  "volume": 30296.660866577095,
+  "area": 6086.240195967152,
+  "center": [
+   -1.507966724141795,
+   -1.2918385632888376,
+   14.687938912229786
+  ],
+  "faces": 8,
+  "edges": 19,
+  "solids": 1,
+  "valid": true,
+  "max_near": 7.334955648226603e-08,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0251": {
+  "ok": false,
+  "error": "OCCError: class Standard_Failure There are no suitable edges for chamfer or fillet"
+ },
+ "blend_0252": {
+  "ok": false,
+  "error": "ValueError: FreeCAD result is not valid"
+ },
+ "blend_0253": {
+  "ok": true,
+  "volume": 13132.906319527212,
+  "area": 3146.6518329238593,
+  "center": [
+   -0.5686569770044885,
+   0.10471545989495959,
+   -1.2505273926736524
+  ],
+  "faces": 17,
+  "edges": 37,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomPlane",
+   "Part::GeomSphere",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0254": {
+  "ok": true,
+  "volume": 46924.13777837667,
+  "area": 8068.336766581702,
+  "center": [
+   -0.245772988659315,
+   -0.15796153587225636,
+   16.1563607124954
+  ],
+  "faces": 10,
+  "edges": 19,
+  "solids": 1,
+  "valid": true,
+  "max_near": 5.047161596498014e-07,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0255": {
+  "ok": true,
+  "volume": 8670.31232951025,
+  "area": 2275.619119277933,
+  "center": [
+   -0.07365454720059664,
+   -0.2505969854382366,
+   11.678100843602948
+  ],
+  "faces": 7,
+  "edges": 15,
+  "solids": 1,
+  "valid": true,
+  "max_near": 1.3393151326093566e-15,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0256": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0257": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0258": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0259": {
+  "ok": true,
+  "volume": 45594.366915959436,
+  "area": 7098.481322146756,
+  "center": [
+   -0.22958368998360534,
+   0.5192574889668493,
+   19.298140180153084
+  ],
+  "faces": 6,
+  "edges": 14,
+  "solids": 1,
+  "valid": true,
+  "max_near": 4.528573870330288e-07,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0260": {
+  "ok": true,
+  "volume": 7493.135808051916,
+  "area": 2400.4067229042107,
+  "center": [
+   -0.08768960443634251,
+   0.08968513965587903,
+   6.359970763087035
+  ],
+  "faces": 23,
+  "edges": 49,
+  "solids": 1,
+  "valid": true,
+  "max_near": 1.0243289953819024e-15,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0261": {
+  "ok": true,
+  "volume": 27435.532890108174,
+  "area": 5732.597938658169,
+  "center": [
+   -0.8765071021551336,
+   -0.5413607829900525,
+   21.915352918131653
+  ],
+  "faces": 8,
+  "edges": 19,
+  "solids": 1,
+  "valid": true,
+  "max_near": 3.557295312726911e-07,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0262": {
+  "ok": true,
+  "volume": 11796.446349234997,
+  "area": 3439.498653940078,
+  "center": [
+   0.10880044529720198,
+   -0.059167298202269465,
+   6.746513839306221
+  ],
+  "faces": 12,
+  "edges": 26,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomPlane",
+   "Part::GeomSphere",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0263": {
+  "ok": true,
+  "volume": 24148.148102794443,
+  "area": 4694.6884414989145,
+  "center": [
+   0.13447299971358725,
+   -0.05779848911591947,
+   14.422491385303198
+  ],
+  "faces": 7,
+  "edges": 12,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0264": {
+  "ok": true,
+  "volume": 68990.61895589267,
+  "area": 10342.351200038618,
+  "center": [
+   20.80904335803316,
+   27.200476356582527,
+   15.286340961119837
+  ],
+  "faces": 11,
+  "edges": 23,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomPlane",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0265": {
+  "ok": false,
+  "error": "OCCError: class Standard_Failure There are no suitable edges for chamfer or fillet"
+ },
+ "blend_0266": {
+  "ok": false,
+  "error": "ValueError: FreeCAD result is not valid"
+ },
+ "blend_0267": {
+  "ok": true,
+  "volume": 9694.53695947302,
+  "area": 2428.919009683716,
+  "center": [
+   0.07305203258317693,
+   -0.24507801032520823,
+   -0.3079190361373996
+  ],
+  "faces": 6,
+  "edges": 12,
+  "solids": 1,
+  "valid": true,
+  "max_near": 3.145365274867728e-07,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomPlane",
+   "Part::GeomSphere",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0268": {
+  "ok": true,
+  "volume": 20676.91957900011,
+  "area": 4841.275520356381,
+  "center": [
+   -0.3291866291439775,
+   -0.31891192576194094,
+   21.789019086937813
+  ],
+  "faces": 8,
+  "edges": 17,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0269": {
+  "ok": true,
+  "volume": 29522.751668987785,
+  "area": 6491.8305103501925,
+  "center": [
+   1.0941016274591102,
+   -0.11807898273876512,
+   18.1154830833673
+  ],
+  "faces": 7,
+  "edges": 20,
+  "solids": 1,
+  "valid": true,
+  "max_near": 4.2251179340031066e-07,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0270": {
+  "ok": true,
+  "volume": 50321.69739388101,
+  "area": 7976.528790134625,
+  "center": [
+   -0.43324917868624413,
+   -0.882905657644991,
+   5.348864740114341
+  ],
+  "faces": 17,
+  "edges": 41,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0271": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0272": {
+  "ok": true,
+  "volume": 50398.699639521226,
+  "area": 8918.999666604575,
+  "center": [
+   19.536607589100605,
+   25.82267638814288,
+   13.768804822574157
+  ],
+  "faces": 48,
+  "edges": 105,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0273": {
+  "ok": true,
+  "volume": 28432.739741551002,
+  "area": 5764.146626587602,
+  "center": [
+   -0.036330422351254554,
+   -0.1053807099917309,
+   13.931695089280717
+  ],
+  "faces": 12,
+  "edges": 28,
+  "solids": 1,
+  "valid": true,
+  "max_near": 4.440892098500626e-16,
+  "surfaces": [
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0274": {
+  "ok": true,
+  "volume": 40316.81328887103,
+  "area": 7805.033483006562,
+  "center": [
+   27.07688842560218,
+   16.05259823318272,
+   11.884572385222238
+  ],
+  "faces": 55,
+  "edges": 107,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0275": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0276": {
+  "ok": true,
+  "volume": 30502.281812139787,
+  "area": 7349.629189421845,
+  "center": [
+   25.926131623542922,
+   23.04037270180331,
+   6.387226990681789
+  ],
+  "faces": 10,
+  "edges": 20,
+  "solids": 1,
+  "valid": true,
+  "max_near": 7.815422264911831e-08,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0277": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0278": {
+  "ok": true,
+  "volume": 54400.02271038963,
+  "area": 7210.738866259733,
+  "center": [
+   0.2290437867546649,
+   -0.192364154286424,
+   -0.5262353615299379
+  ],
+  "faces": 5,
+  "edges": 10,
+  "solids": 1,
+  "valid": true,
+  "max_near": 1.238292928792568e-07,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0279": {
+  "ok": true,
+  "volume": 7181.386933584964,
+  "area": 2515.3611409360624,
+  "center": [
+   -0.046910284825464915,
+   -0.14828003760700276,
+   8.889227784541823
+  ],
+  "faces": 8,
+  "edges": 14,
+  "solids": 1,
+  "valid": true,
+  "max_near": 8.881784197001252e-16,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0280": {
+  "ok": true,
+  "volume": 18053.718239413956,
+  "area": 4441.641698495258,
+  "center": [
+   0.27352658704531096,
+   -0.7220771441251845,
+   12.210171790193554
+  ],
+  "faces": 7,
+  "edges": 17,
+  "solids": 1,
+  "valid": true,
+  "max_near": 3.65435860011454e-07,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0281": {
+  "ok": true,
+  "volume": 21568.299669581455,
+  "area": 4384.633531127655,
+  "center": [
+   0.20227958384296188,
+   0.08260624042769064,
+   12.242133418095687
+  ],
+  "faces": 7,
+  "edges": 10,
+  "solids": 1,
+  "valid": true,
+  "max_near": 4.402283895614638e-15,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0282": {
+  "ok": true,
+  "volume": 7661.342817651113,
+  "area": 4029.1200875297327,
+  "center": [
+   -2.1078368728622277,
+   -1.7175092580826656,
+   1.1341507361114302
+  ],
+  "faces": 7,
+  "edges": 16,
+  "solids": 1,
+  "valid": true,
+  "max_near": 4.3549621445718e-07,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0283": {
+  "ok": true,
+  "volume": 33659.593780426956,
+  "area": 6878.531998207694,
+  "center": [
+   0.15339367992001876,
+   0.18196769442398758,
+   16.986943066952872
+  ],
+  "faces": 51,
+  "edges": 110,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0284": {
+  "ok": false,
+  "error": "OCCError: class Standard_Failure There are no suitable edges for chamfer or fillet"
+ },
+ "blend_0285": {
+  "ok": true,
+  "volume": 8871.176960132494,
+  "area": 2892.891919059257,
+  "center": [
+   -0.7546955628581368,
+   -0.36549478616329845,
+   -1.230365279068425
+  ],
+  "faces": 6,
+  "edges": 12,
+  "solids": 1,
+  "valid": true,
+  "max_near": 3.692393299080502e-07,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0286": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0287": {
+  "ok": true,
+  "volume": 8046.325696249516,
+  "area": 2635.724120659741,
+  "center": [
+   -0.29284403450233687,
+   0.13518423518286551,
+   9.07025792843689
+  ],
+  "faces": 13,
+  "edges": 30,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0288": {
+  "ok": true,
+  "volume": 31909.084376592713,
+  "area": 5863.140640953716,
+  "center": [
+   0.09891984871261421,
+   0.04702725052189662,
+   13.096613334546191
+  ],
+  "faces": 6,
+  "edges": 8,
+  "solids": 1,
+  "valid": true,
+  "max_near": 2.6108883943720684e-07,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0289": {
+  "ok": true,
+  "volume": 21621.731220681137,
+  "area": 5020.402422701667,
+  "center": [
+   -0.0999062420746578,
+   0.06380146587228268,
+   11.248467876058356
+  ],
+  "faces": 7,
+  "edges": 12,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0290": {
+  "ok": true,
+  "volume": 24301.74521833645,
+  "area": 6435.290154369408,
+  "center": [
+   -0.015972151324215648,
+   0.05923995513628211,
+   -0.010701670657020395
+  ],
+  "faces": 8,
+  "edges": 19,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomPlane",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0291": {
+  "ok": false,
+  "error": "OCCError: class Standard_Failure There are no suitable edges for chamfer or fillet"
+ },
+ "blend_0292": {
+  "ok": true,
+  "volume": 56912.43025918565,
+  "area": 8867.21661434228,
+  "center": [
+   0.266378983266583,
+   -0.36081150676378215,
+   22.422470294070152
+  ],
+  "faces": 8,
+  "edges": 18,
+  "solids": 1,
+  "valid": true,
+  "max_near": 1.9932836181624225e-07,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0293": {
+  "ok": true,
+  "volume": 33634.580443795596,
+  "area": 6028.378397142111,
+  "center": [
+   -0.21970854154565997,
+   0.2611363516657941,
+   16.11593084952438
+  ],
+  "faces": 18,
+  "edges": 35,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0294": {
+  "ok": true,
+  "volume": 20560.903809632913,
+  "area": 5592.001967459594,
+  "center": [
+   -0.7213965879657097,
+   0.0842680258403553,
+   9.696167716108164
+  ],
+  "faces": 14,
+  "edges": 32,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0295": {
+  "ok": true,
+  "volume": 16804.853859525676,
+  "area": 3818.463668224907,
+  "center": [
+   -0.2900030547185664,
+   0.27391223167428363,
+   1.0288687674677706
+  ],
+  "faces": 14,
+  "edges": 40,
+  "solids": 1,
+  "valid": true,
+  "max_near": 5.647321548370504e-07,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0296": {
+  "ok": true,
+  "volume": 81809.01916539551,
+  "area": 11844.402571850784,
+  "center": [
+   -0.4392976909362721,
+   -0.343889676146864,
+   23.868695657544972
+  ],
+  "faces": 16,
+  "edges": 37,
+  "solids": 1,
+  "valid": true,
+  "max_near": 2.220446049250313e-16,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0297": {
+  "ok": true,
+  "volume": 33212.88780832258,
+  "area": 6922.079648206599,
+  "center": [
+   17.70350931269127,
+   17.402750304737904,
+   13.719855806899027
+  ],
+  "faces": 15,
+  "edges": 39,
+  "solids": 1,
+  "valid": true,
+  "max_near": 3.552713678800501e-15,
+  "surfaces": [
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0298": {
+  "ok": true,
+  "volume": 55688.59450518054,
+  "area": 9608.559699189283,
+  "center": [
+   -0.40322805486927116,
+   0.4250641429332856,
+   24.260974585815088
+  ],
+  "faces": 16,
+  "edges": 39,
+  "solids": 1,
+  "valid": true,
+  "max_near": 1.7763568394002505e-15,
+  "surfaces": [
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0299": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0300": {
+  "ok": true,
+  "volume": 49394.89849273095,
+  "area": 8234.175240787854,
+  "center": [
+   0.8736821958244447,
+   0.5240353005984364,
+   23.177472918578086
+  ],
+  "faces": 13,
+  "edges": 29,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0301": {
+  "ok": false,
+  "error": "OCCError: class Standard_Failure There are no suitable edges for chamfer or fillet"
+ },
+ "blend_0302": {
+  "ok": false,
+  "error": "OCCError: class Standard_Failure There are no suitable edges for chamfer or fillet"
+ },
+ "blend_0303": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0304": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0305": {
+  "ok": true,
+  "volume": 44120.09176892847,
+  "area": 7741.330659438882,
+  "center": [
+   0.6398687736260824,
+   0.24150019111564444,
+   16.63537495674853
+  ],
+  "faces": 15,
+  "edges": 39,
+  "solids": 1,
+  "valid": true,
+  "max_near": 3.552713678800501e-15,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0306": {
+  "ok": true,
+  "volume": 28640.967066325597,
+  "area": 7514.323116772242,
+  "center": [
+   22.582582329738283,
+   20.96718280611317,
+   7.939598140371099
+  ],
+  "faces": 13,
+  "edges": 26,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0307": {
+  "ok": true,
+  "volume": 33889.07599474172,
+  "area": 7433.658993704695,
+  "center": [
+   22.126484437469315,
+   19.686539993014033,
+   10.06543142241853
+  ],
+  "faces": 13,
+  "edges": 33,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0308": {
+  "ok": true,
+  "volume": 20115.384436808643,
+  "area": 4648.205990340513,
+  "center": [
+   -0.2408364546541093,
+   -0.30928009670446877,
+   12.517030306047827
+  ],
+  "faces": 11,
+  "edges": 24,
+  "solids": 1,
+  "valid": true,
+  "max_near": 2.6645352591003757e-15,
+  "surfaces": [
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0309": {
+  "ok": true,
+  "volume": 40506.152596074724,
+  "area": 7540.381206456183,
+  "center": [
+   26.975735196541073,
+   12.313121443548617,
+   15.267606447134126
+  ],
+  "faces": 13,
+  "edges": 28,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomPlane",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0310": {
+  "ok": true,
+  "volume": 47908.18129225794,
+  "area": 9422.189866178962,
+  "center": [
+   21.179736181211762,
+   19.839497686735584,
+   14.652766994977007
+  ],
+  "faces": 20,
+  "edges": 54,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0311": {
+  "ok": false,
+  "error": "OCCError: class Standard_Failure There are no suitable edges for chamfer or fillet"
+ },
+ "blend_0312": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0313": {
+  "ok": true,
+  "volume": 22851.433343604098,
+  "area": 6430.201363998328,
+  "center": [
+   24.983358054585082,
+   13.371878494801816,
+   9.416743392849602
+  ],
+  "faces": 14,
+  "edges": 30,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0314": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0315": {
+  "ok": true,
+  "volume": 12430.35731164979,
+  "area": 3316.8775557682047,
+  "center": [
+   -0.22616690714546195,
+   -0.5721512729166379,
+   -1.074002087274075
+  ],
+  "faces": 5,
+  "edges": 10,
+  "solids": 1,
+  "valid": true,
+  "max_near": 4.831584510355967e-07,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0316": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0317": {
+  "ok": true,
+  "volume": 23964.7030484183,
+  "area": 4493.15704433299,
+  "center": [
+   0.5129838951207527,
+   0.3063443851416913,
+   -1.4015487783083471
+  ],
+  "faces": 4,
+  "edges": 10,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0318": {
+  "ok": true,
+  "volume": 17457.104450715873,
+  "area": 4476.9963001204105,
+  "center": [
+   14.10524249886839,
+   19.966082294403186,
+   7.7470760719834555
+  ],
+  "faces": 36,
+  "edges": 77,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0319": {
+  "ok": true,
+  "volume": 54137.048786906955,
+  "area": 8880.624507022821,
+  "center": [
+   0.6510930663960158,
+   -0.34474368256076937,
+   1.4721335541913871
+  ],
+  "faces": 8,
+  "edges": 29,
+  "solids": 1,
+  "valid": true,
+  "max_near": 4.827306688569754e-07,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0320": {
+  "ok": true,
+  "volume": 44788.23164103554,
+  "area": 8282.01733640597,
+  "center": [
+   19.023940846013993,
+   26.525799457179907,
+   11.505961904939346
+  ],
+  "faces": 11,
+  "edges": 27,
+  "solids": 1,
+  "valid": true,
+  "max_near": 1.1472002446261541e-07,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomPlane",
+   "Part::GeomSphere",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0321": {
+  "ok": true,
+  "volume": 46737.67968221913,
+  "area": 8621.77245859242,
+  "center": [
+   0.24993380228030967,
+   -0.12009987958524497,
+   21.12639677390646
+  ],
+  "faces": 17,
+  "edges": 44,
+  "solids": 1,
+  "valid": true,
+  "max_near": 8.881784197001252e-16,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0322": {
+  "ok": true,
+  "volume": 78285.95548132206,
+  "area": 10699.76599701751,
+  "center": [
+   0.7149339410825208,
+   -0.45853877298695805,
+   23.294069219165625
+  ],
+  "faces": 11,
+  "edges": 29,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0323": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0324": {
+  "ok": true,
+  "volume": 30217.13135261256,
+  "area": 6937.65256395729,
+  "center": [
+   16.71778623780332,
+   22.964285341121077,
+   9.758407434898325
+  ],
+  "faces": 25,
+  "edges": 58,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0325": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0326": {
+  "ok": true,
+  "volume": 32106.848930292446,
+  "area": 6438.141713533582,
+  "center": [
+   0.7567513984599417,
+   -0.07185077591456182,
+   -0.32167966127807335
+  ],
+  "faces": 9,
+  "edges": 27,
+  "solids": 1,
+  "valid": true,
+  "max_near": 4.440892098500626e-16,
+  "surfaces": [
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0327": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0328": {
+  "ok": false,
+  "error": "ValueError: FreeCAD result is not valid"
+ },
+ "blend_0329": {
+  "ok": true,
+  "volume": 14746.763562115002,
+  "area": 3953.3321979880384,
+  "center": [
+   0.15371689807734837,
+   -0.2041389721181408,
+   15.783637232621244
+  ],
+  "faces": 45,
+  "edges": 92,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0330": {
+  "ok": true,
+  "volume": 20553.229297281225,
+  "area": 4566.475961601056,
+  "center": [
+   0.3831695500194022,
+   0.08467957177009354,
+   20.709572796459273
+  ],
+  "faces": 8,
+  "edges": 12,
+  "solids": 1,
+  "valid": true,
+  "max_near": 1.580839484478478e-15,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0331": {
+  "ok": true,
+  "volume": 4332.420584946896,
+  "area": 2353.9672824108675,
+  "center": [
+   0.022931788907953075,
+   -0.6158727955018688,
+   0.39245829288076384
+  ],
+  "faces": 13,
+  "edges": 31,
+  "solids": 1,
+  "valid": true,
+  "max_near": 6.106226635438361e-16,
+  "surfaces": [
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0332": {
+  "ok": true,
+  "volume": 23275.14452770777,
+  "area": 4543.3747436970325,
+  "center": [
+   -0.121724983506215,
+   -0.11614094925457316,
+   15.032566987133613
+  ],
+  "faces": 9,
+  "edges": 14,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0333": {
+  "ok": true,
+  "volume": 34476.193622294915,
+  "area": 8804.763131035503,
+  "center": [
+   -1.804422028634429,
+   -0.2946994780504763,
+   24.441542512665226
+  ],
+  "faces": 6,
+  "edges": 17,
+  "solids": 1,
+  "valid": true,
+  "max_near": 2.8445234206567317e-07,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0334": {
+  "ok": true,
+  "volume": 43086.588917253575,
+  "area": 9338.714122245248,
+  "center": [
+   25.372255455908938,
+   16.995567305303904,
+   14.322021115156751
+  ],
+  "faces": 14,
+  "edges": 38,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0335": {
+  "ok": false,
+  "error": "OCCError: class Standard_Failure There are no suitable edges for chamfer or fillet"
+ },
+ "blend_0336": {
+  "ok": true,
+  "volume": 26160.954675902878,
+  "area": 5325.167064496952,
+  "center": [
+   0.3805685613897364,
+   -0.2095945701318423,
+   13.463664458947386
+  ],
+  "faces": 5,
+  "edges": 12,
+  "solids": 1,
+  "valid": true,
+  "max_near": 5.191461478605502e-15,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0337": {
+  "ok": true,
+  "volume": 26885.568869612125,
+  "area": 6608.475687413795,
+  "center": [
+   16.227304794636623,
+   24.914005362116132,
+   9.142494127874876
+  ],
+  "faces": 24,
+  "edges": 58,
+  "solids": 1,
+  "valid": true,
+  "max_near": 9.430034385601942e-08,
+  "surfaces": [
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0338": {
+  "ok": true,
+  "volume": 9839.011207127809,
+  "area": 2638.7120446159197,
+  "center": [
+   0.10309273553959972,
+   0.15042827310731854,
+   -0.46720154807864844
+  ],
+  "faces": 6,
+  "edges": 12,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0339": {
+  "ok": true,
+  "volume": 10415.722227115011,
+  "area": 3184.871827155658,
+  "center": [
+   -0.08147387752178725,
+   -0.07057534835315946,
+   8.747994008365753
+  ],
+  "faces": 9,
+  "edges": 18,
+  "solids": 1,
+  "valid": true,
+  "max_near": 1.7763568394002505e-15,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0340": {
+  "ok": false,
+  "error": "OCCError: class Standard_Failure There are no suitable edges for chamfer or fillet"
+ },
+ "blend_0341": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0342": {
+  "ok": true,
+  "volume": 24647.890653514558,
+  "area": 4678.959339708982,
+  "center": [
+   0.02454639659141171,
+   -0.056576594044969224,
+   12.705772211301689
+  ],
+  "faces": 7,
+  "edges": 10,
+  "solids": 1,
+  "valid": true,
+  "max_near": 1.8487229791475102e-07,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0343": {
+  "ok": true,
+  "volume": 48714.6362661286,
+  "area": 7536.391975132814,
+  "center": [
+   -0.0664097985758493,
+   -0.002602278729299605,
+   19.415899242930244
+  ],
+  "faces": 7,
+  "edges": 10,
+  "solids": 1,
+  "valid": true,
+  "max_near": 1.7711736699510539e-07,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0344": {
+  "ok": true,
+  "volume": 9354.015356175623,
+  "area": 2651.882647663971,
+  "center": [
+   0.3273864680680931,
+   -0.025600325160691977,
+   13.858090947983419
+  ],
+  "faces": 8,
+  "edges": 17,
+  "solids": 1,
+  "valid": true,
+  "max_near": 1.377040121698563e-07,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0345": {
+  "ok": true,
+  "volume": 26531.985406442895,
+  "area": 5875.3198399429875,
+  "center": [
+   0.05530321256407357,
+   0.4052092015981369,
+   9.954733077561443
+  ],
+  "faces": 6,
+  "edges": 8,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0346": {
+  "ok": true,
+  "volume": 53362.21075695551,
+  "area": 9998.460810818027,
+  "center": [
+   0.33043775135031295,
+   -2.0244303176449625,
+   18.21837408769489
+  ],
+  "faces": 19,
+  "edges": 45,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0347": {
+  "ok": true,
+  "volume": 61110.49830416594,
+  "area": 10207.228460869148,
+  "center": [
+   23.831963867587394,
+   25.185928272090855,
+   12.918398190121877
+  ],
+  "faces": 11,
+  "edges": 22,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0348": {
+  "ok": true,
+  "volume": 51500.049205689094,
+  "area": 8910.057237658744,
+  "center": [
+   21.12943055341165,
+   20.38057810119591,
+   15.676076392181889
+  ],
+  "faces": 14,
+  "edges": 29,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0349": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0350": {
+  "ok": false,
+  "error": "OCCError: class Standard_Failure There are no suitable edges for chamfer or fillet"
+ },
+ "blend_0351": {
+  "ok": true,
+  "volume": 18132.555681738264,
+  "area": 5332.464058136772,
+  "center": [
+   -2.2905185202844502,
+   3.4397818629425707,
+   -0.7292051525035543
+  ],
+  "faces": 10,
+  "edges": 21,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0352": {
+  "ok": true,
+  "volume": 32828.856752429485,
+  "area": 6536.414638480599,
+  "center": [
+   20.800355830745353,
+   17.645208959179243,
+   11.213555897197164
+  ],
+  "faces": 48,
+  "edges": 105,
+  "solids": 1,
+  "valid": true,
+  "max_near": 1.8041124150158794e-15,
+  "surfaces": [
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0353": {
+  "ok": true,
+  "volume": 15461.157210739675,
+  "area": 4164.920169768253,
+  "center": [
+   20.472630920585352,
+   12.904527055336832,
+   7.383558164478099
+  ],
+  "faces": 13,
+  "edges": 26,
+  "solids": 1,
+  "valid": true,
+  "max_near": 2.610280443820263e-07,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0354": {
+  "ok": true,
+  "volume": 52879.287856185474,
+  "area": 7402.43172984685,
+  "center": [
+   0.46887210969953225,
+   0.3411067997691665,
+   1.6709912025189575
+  ],
+  "faces": 10,
+  "edges": 32,
+  "solids": 1,
+  "valid": true,
+  "max_near": 1.5239998435428218e-07,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0355": {
+  "ok": true,
+  "volume": 4417.0240803030765,
+  "area": 1632.1009402459822,
+  "center": [
+   0.009013753073312912,
+   -9.900335333323661e-05,
+   7.1098580530127835
+  ],
+  "faces": 8,
+  "edges": 16,
+  "solids": 1,
+  "valid": true,
+  "max_near": 3.9401377760837645e-07,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0356": {
+  "ok": true,
+  "volume": 34936.9011596059,
+  "area": 5865.535585835765,
+  "center": [
+   0.5581331072402747,
+   0.6634054251490172,
+   2.924541031622781
+  ],
+  "faces": 15,
+  "edges": 36,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0357": {
+  "ok": true,
+  "volume": 23448.846602774487,
+  "area": 6678.5563185499595,
+  "center": [
+   -0.0543373799300476,
+   -1.5554776335713731,
+   17.925559819314422
+  ],
+  "faces": 15,
+  "edges": 42,
+  "solids": 1,
+  "valid": true,
+  "max_near": 2.739850420418962e-07,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0358": {
+  "ok": true,
+  "volume": 42309.44331303072,
+  "area": 8054.047987809638,
+  "center": [
+   27.776625179147626,
+   19.894814856136705,
+   9.702306017344032
+  ],
+  "faces": 12,
+  "edges": 28,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0359": {
+  "ok": true,
+  "volume": 26535.806677639466,
+  "area": 5396.363634441228,
+  "center": [
+   -0.17355402370364242,
+   -0.15860321649880238,
+   21.73774232500583
+  ],
+  "faces": 12,
+  "edges": 20,
+  "solids": 1,
+  "valid": true,
+  "max_near": 1.721996683276679e-15,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0360": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0361": {
+  "ok": false,
+  "error": "ValueError: FreeCAD result is not valid"
+ },
+ "blend_0362": {
+  "ok": true,
+  "volume": 11983.534569269836,
+  "area": 2920.7636734948533,
+  "center": [
+   -0.16922780710320542,
+   0.45823182796024664,
+   -1.8430924665798725
+  ],
+  "faces": 8,
+  "edges": 24,
+  "solids": 1,
+  "valid": true,
+  "max_near": 4.7038920894192224e-07,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0363": {
+  "ok": false,
+  "error": "ValueError: FreeCAD result is not valid"
+ },
+ "blend_0364": {
+  "ok": true,
+  "volume": 62621.19969230022,
+  "area": 9930.021451069275,
+  "center": [
+   -0.46690207339129314,
+   -0.07323731495462285,
+   20.597745228825364
+  ],
+  "faces": 19,
+  "edges": 47,
+  "solids": 1,
+  "valid": true,
+  "max_near": 3.3556333757866925e-07,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0365": {
+  "ok": true,
+  "volume": 23933.18114433372,
+  "area": 5384.150119500483,
+  "center": [
+   0.7416040020632431,
+   -0.06252511959220132,
+   11.35422276961741
+  ],
+  "faces": 8,
+  "edges": 11,
+  "solids": 1,
+  "valid": true,
+  "max_near": 9.155133597044475e-16,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0366": {
+  "ok": true,
+  "volume": 43595.88774555574,
+  "area": 7270.5142289887835,
+  "center": [
+   -0.026581696231747484,
+   0.22732424483694896,
+   20.059979615377557
+  ],
+  "faces": 9,
+  "edges": 18,
+  "solids": 1,
+  "valid": true,
+  "max_near": 4.440892098500626e-16,
+  "surfaces": [
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0367": {
+  "ok": true,
+  "volume": 29996.930045638666,
+  "area": 6452.426784215137,
+  "center": [
+   22.479253737781818,
+   12.202077099335442,
+   13.626943573033682
+  ],
+  "faces": 14,
+  "edges": 26,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0368": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0369": {
+  "ok": true,
+  "volume": 29046.322995104507,
+  "area": 6007.688462507175,
+  "center": [
+   0.406228195923787,
+   -0.4001336556057559,
+   16.298583786540703
+  ],
+  "faces": 21,
+  "edges": 45,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0370": {
+  "ok": true,
+  "volume": 11487.601169962252,
+  "area": 3301.5405287730136,
+  "center": [
+   -0.10336406169794012,
+   0.09997702842448876,
+   16.177579251537612
+  ],
+  "faces": 11,
+  "edges": 26,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0371": {
+  "ok": true,
+  "volume": 67648.08471441746,
+  "area": 11569.393413905682,
+  "center": [
+   22.997692114788343,
+   24.884778584629764,
+   15.942903092011182
+  ],
+  "faces": 17,
+  "edges": 44,
+  "solids": 1,
+  "valid": true,
+  "max_near": 4.993236970562975e-07,
+  "surfaces": [
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0372": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0373": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0374": {
+  "ok": true,
+  "volume": 32270.630978402063,
+  "area": 6479.2054450118685,
+  "center": [
+   0.4038927181525067,
+   -0.11424868908402908,
+   24.807300539241297
+  ],
+  "faces": 14,
+  "edges": 29,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0375": {
+  "ok": true,
+  "volume": 8206.02464548155,
+  "area": 2229.308670093002,
+  "center": [
+   -0.08550675133484513,
+   0.06319028497717971,
+   10.440448175661533
+  ],
+  "faces": 5,
+  "edges": 8,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0376": {
+  "ok": true,
+  "volume": 44009.12910749496,
+  "area": 8854.900400937908,
+  "center": [
+   21.407563437523773,
+   26.372159322764333,
+   9.951120443969035
+  ],
+  "faces": 17,
+  "edges": 37,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0377": {
+  "ok": true,
+  "volume": 12172.667754803873,
+  "area": 3302.669307322484,
+  "center": [
+   15.304924977530375,
+   13.449011497990904,
+   7.5319004522882755
+  ],
+  "faces": 13,
+  "edges": 32,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0378": {
+  "ok": true,
+  "volume": 26217.518828266147,
+  "area": 7730.671576271238,
+  "center": [
+   -1.2998785596663993,
+   2.2985895978837028,
+   1.9008356481612956
+  ],
+  "faces": 14,
+  "edges": 38,
+  "solids": 1,
+  "valid": true,
+  "max_near": 4.0672162927952713e-07,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0379": {
+  "ok": true,
+  "volume": 36268.8643363113,
+  "area": 5610.160306709464,
+  "center": [
+   -0.2618937415365734,
+   -0.046717611493615765,
+   -0.6348325944461125
+  ],
+  "faces": 6,
+  "edges": 12,
+  "solids": 1,
+  "valid": true,
+  "max_near": 1.3270357807585725e-07,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0380": {
+  "ok": true,
+  "volume": 21683.478019095553,
+  "area": 5341.515251247167,
+  "center": [
+   19.523565172587013,
+   17.900015422530863,
+   8.073506896447023
+  ],
+  "faces": 13,
+  "edges": 29,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0381": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0382": {
+  "ok": true,
+  "volume": 22301.222612119604,
+  "area": 5071.929269757218,
+  "center": [
+   16.825808076543673,
+   17.16049437156309,
+   9.607135909176272
+  ],
+  "faces": 13,
+  "edges": 29,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0383": {
+  "ok": true,
+  "volume": 35572.22521759821,
+  "area": 6327.846959763573,
+  "center": [
+   -0.2923037319495727,
+   0.12254068580917053,
+   14.417955867760618
+  ],
+  "faces": 7,
+  "edges": 10,
+  "solids": 1,
+  "valid": true,
+  "max_near": 4.161462194806467e-15,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0384": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0385": {
+  "ok": true,
+  "volume": 23929.629827806013,
+  "area": 4902.08419818428,
+  "center": [
+   0.31726639290866876,
+   0.36472429433012526,
+   17.024719753189885
+  ],
+  "faces": 10,
+  "edges": 24,
+  "solids": 1,
+  "valid": true,
+  "max_near": 1.7763568394002505e-15,
+  "surfaces": [
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0386": {
+  "ok": true,
+  "volume": 36076.61879752116,
+  "area": 7386.227969091322,
+  "center": [
+   -0.4344717229411683,
+   0.11505324219469187,
+   23.76320194148146
+  ],
+  "faces": 14,
+  "edges": 28,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCylinder",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0387": {
+  "ok": true,
+  "volume": 16170.071694444472,
+  "area": 4108.5436394046865,
+  "center": [
+   0.17702943013491307,
+   -0.40593627044267044,
+   21.399932912745506
+  ],
+  "faces": 11,
+  "edges": 23,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0388": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0389": {
+  "ok": true,
+  "volume": 14945.435661706684,
+  "area": 4812.245902902997,
+  "center": [
+   15.233340165621907,
+   21.645996169434074,
+   6.230956897439835
+  ],
+  "faces": 14,
+  "edges": 32,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0390": {
+  "ok": true,
+  "volume": 10908.616780261678,
+  "area": 2765.0491116263656,
+  "center": [
+   0.2893037644060826,
+   -0.41664733753301697,
+   0.6053810176492666
+  ],
+  "faces": 28,
+  "edges": 66,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0391": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0392": {
+  "ok": true,
+  "volume": 9943.326794347431,
+  "area": 3553.3783612082716,
+  "center": [
+   -0.371842285375925,
+   -0.5727092130136207,
+   13.968514534780718
+  ],
+  "faces": 10,
+  "edges": 23,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomToroid"
+  ]
+ },
+ "blend_0393": {
+  "ok": false,
+  "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+ },
+ "blend_0394": {
+  "ok": true,
+  "volume": 18678.153949299238,
+  "area": 4421.382027085737,
+  "center": [
+   0.028425097905798533,
+   -0.20405156379159092,
+   -1.5606632716919804
+  ],
+  "faces": 6,
+  "edges": 12,
+  "solids": 1,
+  "valid": true,
+  "max_near": 4.840926519257862e-07,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0395": {
+  "ok": true,
+  "volume": 13491.991220989756,
+  "area": 2780.308940730623,
+  "center": [
+   -0.003433097860904133,
+   0.11991348121431837,
+   0.41613592826801404
+  ],
+  "faces": 4,
+  "edges": 10,
+  "solids": 1,
+  "valid": true,
+  "max_near": 4.9452596077086e-07,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0396": {
+  "ok": true,
+  "volume": 39107.6642870848,
+  "area": 7870.441711242462,
+  "center": [
+   26.76221779095612,
+   20.785422977837214,
+   8.830512677353704
+  ],
+  "faces": 12,
+  "edges": 28,
+  "solids": 1,
+  "valid": true,
+  "max_near": 3.1844865384341763e-07,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0397": {
+  "ok": true,
+  "volume": 13742.384979375984,
+  "area": 3715.277480759549,
+  "center": [
+   -0.13474116633561428,
+   0.1007235577763275,
+   13.313874538713689
+  ],
+  "faces": 10,
+  "edges": 24,
+  "solids": 1,
+  "valid": true,
+  "max_near": 2.5933741172509376e-08,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomPlane"
+  ]
+ },
+ "blend_0398": {
+  "ok": true,
+  "volume": 26976.32905647722,
+  "area": 5328.3319913340965,
+  "center": [
+   -0.34539827968613934,
+   -0.021012496312917076,
+   17.850971902297776
+  ],
+  "faces": 5,
+  "edges": 11,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomCone",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0399": {
+  "ok": true,
+  "volume": 11738.475213985064,
+  "area": 3596.551184680309,
+  "center": [
+   14.533078023034331,
+   13.607873963964918,
+   7.635745156588748
+  ],
+  "faces": 8,
+  "edges": 18,
+  "solids": 1,
+  "valid": true,
+  "max_near": 0.0,
+  "surfaces": [
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere"
+  ]
+ },
+ "blend_0400": {
+  "ok": true,
+  "volume": 22835.55763458662,
+  "area": 5530.610040412242,
+  "center": [
+   0.34294964047461884,
+   -0.04442221157534343,
+   18.313116204849695
+  ],
+  "faces": 9,
+  "edges": 24,
+  "solids": 1,
+  "valid": true,
+  "max_near": 4.6397335509845555e-07,
+  "surfaces": [
+   "Part::GeomBSplineSurface",
+   "Part::GeomCone",
+   "Part::GeomCylinder",
+   "Part::GeomPlane",
+   "Part::GeomSphere",
+   "Part::GeomToroid"
+  ]
+ }
+}

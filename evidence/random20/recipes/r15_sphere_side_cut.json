@@ -1,0 +1,39 @@
+{
+ "ops": [
+  {
+   "id": "a",
+   "op": "sphere",
+   "at": [
+    0,
+    0,
+    10
+   ],
+   "radius": 10
+  },
+  {
+   "id": "h",
+   "op": "cylinder",
+   "at": [
+    -15,
+    0,
+    10
+   ],
+   "radius": 5,
+   "height": 30,
+   "dir": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "body",
+   "op": "cut",
+   "base": "a",
+   "tools": [
+    "h"
+   ]
+  }
+ ],
+ "result": "body"
+}

@@ -1,0 +1,44 @@
+{
+ "ops": [
+  {
+   "id": "disc",
+   "line": 1,
+   "op": "cylinder",
+   "radius": 35,
+   "height": 8
+  },
+  {
+   "id": "boss",
+   "line": 2,
+   "op": "cylinder",
+   "radius": 4,
+   "height": 10,
+   "at": [
+    25,
+    0,
+    8
+   ]
+  },
+  {
+   "id": "hub",
+   "line": 3,
+   "op": "polar",
+   "base": "disc",
+   "tool": "boss",
+   "count": 8,
+   "angle_deg": 360,
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "mode": "fuse"
+  }
+ ],
+ "result": "hub"
+}

@@ -1,0 +1,225 @@
+{
+ "name": "p23_00077",
+ "seed": 23,
+ "case": 77,
+ "family": "feature_after_boolean",
+ "recipe": {
+  "ops": [
+   {
+    "id": "plate",
+    "op": "box",
+    "size": [
+     80,
+     50,
+     4.5
+    ],
+    "at": [
+     -40.0,
+     -25.0,
+     0
+    ],
+    "line": 1
+   },
+   {
+    "id": "h0",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 6.5,
+    "at": [
+     -9.899495,
+     0.0,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 2
+   },
+   {
+    "id": "h1",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 6.5,
+    "at": [
+     -4.949747,
+     -4.949747,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 3
+   },
+   {
+    "id": "h2",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 6.5,
+    "at": [
+     -4.949747,
+     4.949747,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 4
+   },
+   {
+    "id": "h3",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 6.5,
+    "at": [
+     0.0,
+     -9.899495,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 5
+   },
+   {
+    "id": "h4",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 6.5,
+    "at": [
+     0.0,
+     0.0,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 6
+   },
+   {
+    "id": "h5",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 6.5,
+    "at": [
+     0.0,
+     9.899495,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 7
+   },
+   {
+    "id": "h6",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 6.5,
+    "at": [
+     4.949747,
+     -4.949747,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 8
+   },
+   {
+    "id": "h7",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 6.5,
+    "at": [
+     4.949747,
+     4.949747,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 9
+   },
+   {
+    "id": "h8",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 6.5,
+    "at": [
+     9.899495,
+     0.0,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 10
+   },
+   {
+    "id": "part",
+    "op": "cut",
+    "base": "plate",
+    "tools": [
+     "h0",
+     "h1",
+     "h2",
+     "h3",
+     "h4",
+     "h5",
+     "h6",
+     "h7",
+     "h8"
+    ],
+    "line": 11
+   },
+   {
+    "id": "featured",
+    "op": "fillet",
+    "base": "part",
+    "radius": 2.0,
+    "edges": [
+     {
+      "near": [
+       2.449747,
+       -4.949747,
+       0.0
+      ]
+     }
+    ],
+    "line": 12
+   }
+  ],
+  "result": "featured"
+ },
+ "expected_volume": null,
+ "occt": "ok",
+ "kern": "step",
+ "kern_volume": 17188.89104405024,
+ "occt_volume": 17188.891043161995,
+ "class": "WRONG",
+ "problems": [
+  "OpenCASCADE says the shape is not valid"
+ ],
+ "note": "kern wrote a shape that disagrees with OpenCASCADE. A STEP file was written, so a user would print the wrong part; the volume and point checks above say where the material went.",
+ "status": "validate.rs fixed 2026-12-18 (now REFUSED); features.rs still worker 2",
+ "owner_file": "crates/kern-topo/src/features.rs",
+ "diagnosis": "fillet 2 on the bottom rim of a 2.5 mm hole whose neighbour is 7 mm away, also r2.5. The opening on the bottom face grows to 4.5, so the two boundary circles are exactly tangent (4.5 + 2.5 = 7) and the bottom face keeps a zero-width point. Here OpenCASCADE actually builds the fillet and the volume agrees to 1e-9, but its BOP check still calls kern's STEP invalid: the two wires of the bottom face touch. kern's own validate does not notice intersecting boundary wires. The minimised 4-op recipe (plate, two holes, fillet) in p23_00077_min.json reproduces the same WRONG result. This one also shows a validate.rs gap: a face whose wires intersect at a point should not pass as a solid. FIXED: validate.rs now measures inner-wire clearance on the exact curves and the recipe replays as REFUSED; regression test kern-topo/tests/wire_clearance.rs."
+}

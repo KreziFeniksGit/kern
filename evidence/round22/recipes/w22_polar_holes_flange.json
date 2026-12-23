@@ -1,0 +1,44 @@
+{
+ "ops": [
+  {
+   "id": "disc",
+   "line": 1,
+   "op": "cylinder",
+   "radius": 40,
+   "height": 8
+  },
+  {
+   "id": "hole",
+   "line": 2,
+   "op": "cylinder",
+   "radius": 3,
+   "height": 10,
+   "at": [
+    28,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "flange",
+   "line": 3,
+   "op": "polar",
+   "base": "disc",
+   "tool": "hole",
+   "count": 6,
+   "angle_deg": 360,
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "mode": "cut"
+  }
+ ],
+ "result": "flange"
+}

@@ -1,0 +1,96 @@
+{
+ "ops": [
+  {
+   "id": "base",
+   "op": "box",
+   "size": [
+    70,
+    44,
+    6
+   ],
+   "line": 1
+  },
+  {
+   "id": "arch",
+   "op": "cylinder",
+   "radius": 16,
+   "height": 52,
+   "at": [
+    9,
+    22,
+    20
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "line": 2
+  },
+  {
+   "id": "body",
+   "op": "fuse",
+   "base": "base",
+   "tools": [
+    "arch"
+   ],
+   "line": 3
+  },
+  {
+   "id": "pipe_bore",
+   "op": "cylinder",
+   "radius": 12,
+   "height": 60,
+   "at": [
+    5,
+    22,
+    20
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "line": 4
+  },
+  {
+   "id": "bored",
+   "op": "cut",
+   "base": "body",
+   "tools": [
+    "pipe_bore"
+   ],
+   "line": 5
+  },
+  {
+   "id": "bolts",
+   "op": "hole",
+   "base": "bored",
+   "diameter": 5.5,
+   "positions": [
+    [
+     10,
+     8,
+     6
+    ],
+    [
+     60,
+     8,
+     6
+    ],
+    [
+     10,
+     36,
+     6
+    ],
+    [
+     60,
+     36,
+     6
+    ]
+   ],
+   "line": 6
+  }
+ ],
+ "result": "bolts"
+}

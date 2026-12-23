@@ -1,0 +1,40 @@
+{
+ "ops": [
+  {
+   "id": "c",
+   "op": "cylinder",
+   "radius": 5,
+   "height": 6,
+   "at": [0, 0, 0],
+   "dir": [0, 0, 1],
+   "line": 1
+  },
+  {
+   "id": "f",
+   "op": "fillet",
+   "base": "c",
+   "radius": 2.25,
+   "edges": [
+    {"near": [-5, 0, 0]}
+   ],
+   "line": 2
+  },
+  {
+   "id": "x",
+   "op": "cylinder",
+   "radius": 0.6,
+   "height": 20,
+   "at": [1.5, 1.5, -5],
+   "dir": [0, 0, 1],
+   "line": 3
+  },
+  {
+   "id": "k",
+   "op": "cut",
+   "base": "f",
+   "tools": ["x"],
+   "line": 4
+  }
+ ],
+ "result": "k"
+}

@@ -1,0 +1,154 @@
+{
+ "name": "p24_00018",
+ "seed": 24,
+ "case": 18,
+ "family": "feature_after_boolean",
+ "recipe": {
+  "ops": [
+   {
+    "id": "plate",
+    "op": "box",
+    "size": [
+     75,
+     55,
+     6.5
+    ],
+    "at": [
+     -37.5,
+     -27.5,
+     0
+    ],
+    "line": 1
+   },
+   {
+    "id": "h0",
+    "op": "cylinder",
+    "radius": 3.0,
+    "height": 8.5,
+    "at": [
+     -17.0,
+     0.0,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 2
+   },
+   {
+    "id": "h1",
+    "op": "cylinder",
+    "radius": 3.0,
+    "height": 8.5,
+    "at": [
+     -8.5,
+     0.0,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 3
+   },
+   {
+    "id": "h2",
+    "op": "cylinder",
+    "radius": 3.0,
+    "height": 8.5,
+    "at": [
+     -0.0,
+     0.0,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 4
+   },
+   {
+    "id": "h3",
+    "op": "cylinder",
+    "radius": 3.0,
+    "height": 8.5,
+    "at": [
+     8.5,
+     -0.0,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 5
+   },
+   {
+    "id": "h4",
+    "op": "cylinder",
+    "radius": 3.0,
+    "height": 8.5,
+    "at": [
+     17.0,
+     -0.0,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 6
+   },
+   {
+    "id": "part",
+    "op": "cut",
+    "base": "plate",
+    "tools": [
+     "h0",
+     "h1",
+     "h2",
+     "h3",
+     "h4"
+    ],
+    "line": 7
+   },
+   {
+    "id": "featured",
+    "op": "fillet",
+    "base": "part",
+    "radius": 2.5,
+    "edges": [
+     {
+      "near": [
+       -11.5,
+       0.0,
+       6.5
+      ]
+     }
+    ],
+    "line": 8
+   }
+  ],
+  "result": "featured"
+ },
+ "expected_volume": null,
+ "occt": "error",
+ "kern": "step",
+ "kern_volume": 25863.595941271855,
+ "class": "WRONG",
+ "problems": [
+  "OpenCASCADE says the shape is not valid",
+  "self-check failed: Intersecting wires\nNo error\nNo error\n",
+  "OCCT: {'op': 'featured', 'message': 'class StdFail_NotDone BRep_API: command not done'}"
+ ],
+ "note": "kern wrote a shape that disagrees with OpenCASCADE. A STEP file was written, so a user would print the wrong part; the volume and point checks above say where the material went.",
+ "status": "validate.rs fixed 2026-12-18 (now BOTH_FAIL)",
+ "owner_file": "crates/kern-topo/src/features.rs",
+ "diagnosis": "fillet 2.5 on the top rim of a 3 mm hole 8.5 mm from a neighbouring 3 mm hole. The opening on the top face grows to 5.5 and is exactly tangent to the neighbour's wall; the top face keeps zero-width material. OpenCASCADE refuses (StdFail_NotDone); kern builds it and its STEP is called invalid ('Intersecting wires'). Same root cause as p23_00077, on the top face. The minimised 4-op recipe in p24_00018_min.json reproduces it. FIXED: validate.rs now measures wire clearance on the exact curves and refuses coincident wires (BOTH_FAIL: both kernels refuse), regression kern-topo/tests/wire_clearance.rs."
+}

@@ -1,0 +1,104 @@
+{
+ "name": "p74_00026",
+ "case": 26,
+ "family": "h6_import_feature",
+ "recipe": {
+  "ops": [
+   {
+    "id": "raw",
+    "op": "import",
+    "path": "@SOURCE@",
+    "line": 1
+   },
+   {
+    "id": "tool1",
+    "op": "box",
+    "size": [
+     8.0,
+     12.0,
+     13.0
+    ],
+    "at": [
+     7.0,
+     7.0,
+     15.2
+    ],
+    "line": 2
+   },
+   {
+    "id": "cut1",
+    "op": "cut",
+    "base": "raw",
+    "tools": [
+     "tool1"
+    ],
+    "line": 3
+   },
+   {
+    "id": "part",
+    "op": "fillet",
+    "base": "cut1",
+    "edges": [
+     {
+      "near": [
+       11.0,
+       7.0,
+       15.2
+      ]
+     }
+    ],
+    "radius": 0.5,
+    "line": 4
+   }
+  ],
+  "result": "part",
+  "import_source": {
+   "ops": [
+    {
+     "id": "body",
+     "op": "cylinder",
+     "radius": 20.0,
+     "height": 23.0,
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "dir": [
+      0,
+      0,
+      1
+     ],
+     "line": 1
+    },
+    {
+     "id": "blended",
+     "op": "fillet",
+     "base": "body",
+     "edges": [
+      {
+       "near": [
+        0.0,
+        20.0,
+        23.0
+       ]
+      }
+     ],
+     "radius": 3.5,
+     "line": 2
+    }
+   ],
+   "result": "blended"
+  }
+ },
+ "expected_volume": null,
+ "occt": "ok",
+ "kern": "error",
+ "kern_seconds": 0.14,
+ "class": "REFUSED",
+ "problems": [
+  "NOT_IMPLEMENTED: 'cut1' (cut) cannot be built by this kernel yet: the kept region of the torus face is bounded by a loop that winds around the torus, crosses a chart seam or spans a whole turn, without being a latitude circle or one side of a band between two such loops, which this build does not trim."
+ ],
+ "seed": 74,
+ "note": "A cut on an imported filleted part trims a torus face with a boundary loop that is not a latitude circle or a band between two latitude circles; kern refuses to build that kept region. Direct build without import refuses identically. 9 REFUSED cases in h6_import."
+}

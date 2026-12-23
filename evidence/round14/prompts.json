@@ -1,0 +1,1046 @@
+{
+ "round": 14,
+ "count": 40,
+ "prompts": [
+  {
+   "name": "thin_shell_box_04",
+   "prompt": "Open-top rectangular box 60 x 40 x 20 mm, wall and floor 0.4 mm thick.",
+   "category": "thin wall 0.4 mm",
+   "expectation_note": "build",
+   "expected": {
+    "volume": 2515.455999999991,
+    "bbox_min": [
+     0,
+     0,
+     0
+    ],
+    "bbox_max": [
+     60,
+     40,
+     20
+    ],
+    "bbox": [
+     60,
+     40,
+     20
+    ],
+    "volume_formula": "60*40*20 - 59.2*39.2*19.6"
+   },
+   "recipe": "evidence/round14/recipes/thin_shell_box_04.json"
+  },
+  {
+   "name": "thin_wall_tube_04",
+   "prompt": "Cylindrical sleeve OD 40 mm, ID 39.2 mm, height 50 mm (0.4 mm wall).",
+   "category": "thin wall 0.4 mm",
+   "expectation_note": "build",
+   "expected": {
+    "volume": 2488.141381643103,
+    "bbox_min": [
+     -20,
+     -20,
+     0
+    ],
+    "bbox_max": [
+     20,
+     20,
+     50
+    ],
+    "bbox": [
+     40,
+     40,
+     50
+    ],
+    "volume_formula": "pi*(20^2-19.6^2)*50"
+   },
+   "recipe": "evidence/round14/recipes/thin_wall_tube_04.json"
+  },
+  {
+   "name": "thin_sleeve_both_open_04",
+   "prompt": "Rectangular sleeve 50 x 30 x 100 mm, 0.4 mm wall, open at both 50 x 30 ends.",
+   "category": "thin wall 0.4 mm",
+   "expectation_note": "build",
+   "expected": {
+    "volume": 6336.0,
+    "bbox_min": [
+     0,
+     0,
+     0
+    ],
+    "bbox_max": [
+     50,
+     30,
+     100
+    ],
+    "bbox": [
+     50,
+     30,
+     100
+    ],
+    "volume_formula": "50*30*100 - 49.2*29.2*100"
+   },
+   "recipe": "evidence/round14/recipes/thin_sleeve_both_open_04.json"
+  },
+  {
+   "name": "fillet_plate_half_thickness",
+   "prompt": "40 x 20 x 0.4 mm plate with all four vertical edges rounded R0.2 (radius = half the 0.4 mm wall thickness).",
+   "category": "fillet radius = half wall",
+   "expectation_note": "build",
+   "expected": {
+    "volume": 319.98626548245744,
+    "bbox_min": [
+     0,
+     0,
+     0
+    ],
+    "bbox_max": [
+     40,
+     20,
+     0.4
+    ],
+    "bbox": [
+     40,
+     20,
+     0.4
+    ],
+    "volume_formula": "(40*20-(4-pi)*0.2^2)*0.4"
+   },
+   "recipe": "evidence/round14/recipes/fillet_plate_half_thickness.json"
+  },
+  {
+   "name": "hole_edge_01_box",
+   "prompt": "20 x 20 x 10 mm block with a 2 mm through hole whose centre is 1.1 mm from one side (0.1 mm wall between hole and side).",
+   "category": "hole 0.1 mm from edge",
+   "expectation_note": "build",
+   "expected": {
+    "volume": 3968.584073464102,
+    "bbox_min": [
+     0,
+     0,
+     0
+    ],
+    "bbox_max": [
+     20,
+     20,
+     10
+    ],
+    "bbox": [
+     20,
+     20,
+     10
+    ],
+    "volume_formula": "20*20*10 - pi*1^2*10"
+   },
+   "recipe": "evidence/round14/recipes/hole_edge_01_box.json"
+  },
+  {
+   "name": "hole_edge_01_three",
+   "prompt": "30 x 20 x 10 mm plate with three 2 mm through holes: one centred 1.1 mm from both adjacent sides at a corner, one 1.1 mm from the right side, one 1.1 mm from the front side.",
+   "category": "hole 0.1 mm from edge",
+   "expectation_note": "build",
+   "expected": {
+    "volume": 5905.752220392306,
+    "bbox_min": [
+     0,
+     0,
+     0
+    ],
+    "bbox_max": [
+     30,
+     20,
+     10
+    ],
+    "bbox": [
+     30,
+     20,
+     10
+    ],
+    "volume_formula": "30*20*10 - 3*pi*1^2*10"
+   },
+   "recipe": "evidence/round14/recipes/hole_edge_01_three.json"
+  },
+  {
+   "name": "linear_220_holes",
+   "prompt": "500 x 20 x 5 mm strip with 220 through holes of diameter 1 mm in a single line, 2 mm pitch starting at x = 2 mm, y = 10 mm.",
+   "category": "pattern 200+ holes",
+   "expectation_note": "build",
+   "expected": {
+    "volume": 49136.062020262805,
+    "bbox_min": [
+     0,
+     0,
+     0
+    ],
+    "bbox_max": [
+     500,
+     20,
+     5
+    ],
+    "bbox": [
+     500,
+     20,
+     5
+    ],
+    "volume_formula": "500*20*5 - 220*pi*0.5^2*5"
+   },
+   "recipe": "evidence/round14/recipes/linear_220_holes.json"
+  },
+  {
+   "name": "polar_240_holes",
+   "prompt": "Disc diameter 100 mm (radius 50) x 5 mm thick, with 240 through holes of diameter 0.8 mm on a 40 mm radius circle, equally spaced all round.",
+   "category": "pattern 200+ holes",
+   "expectation_note": "build",
+   "expected": {
+    "volume": 38666.72238038318,
+    "bbox_min": [
+     -50,
+     -50,
+     0
+    ],
+    "bbox_max": [
+     50,
+     50,
+     5
+    ],
+    "bbox": [
+     100,
+     100,
+     5
+    ],
+    "volume_formula": "pi*50^2*5 - 240*pi*0.4^2*5"
+   },
+   "recipe": "evidence/round14/recipes/polar_240_holes.json"
+  },
+  {
+   "name": "linear_250_square_pockets",
+   "prompt": "300 x 10 x 2 mm plate with 250 square pockets 0.8 x 0.8 mm, 0.6 mm deep, in one row at 1 mm pitch, the first pocket flush with the left end of the plate (it spans x = 0 to 0.8 mm).",
+   "category": "pattern 200+ holes",
+   "expectation_note": "build",
+   "expected": {
+    "volume": 5904.0,
+    "bbox_min": [
+     0,
+     0,
+     0
+    ],
+    "bbox_max": [
+     300,
+     10,
+     2
+    ],
+    "bbox": [
+     300,
+     10,
+     2
+    ],
+    "volume_formula": "300*10*2 - 250*0.8*0.8*0.6"
+   },
+   "recipe": "evidence/round14/recipes/linear_250_square_pockets.json"
+  },
+  {
+   "name": "tiny_hole_005_200",
+   "prompt": "200 x 200 x 10 mm plate with a single 0.05 mm diameter through hole at its centre.",
+   "category": "tiny 0.05 mm feature on 200 mm part",
+   "expectation_note": "build",
+   "expected": {
+    "volume": 399999.9803650459,
+    "bbox_min": [
+     0,
+     0,
+     0
+    ],
+    "bbox_max": [
+     200,
+     200,
+     10
+    ],
+    "bbox": [
+     200,
+     200,
+     10
+    ],
+    "volume_formula": "200*200*10 - pi*0.025^2*10"
+   },
+   "recipe": "evidence/round14/recipes/tiny_hole_005_200.json"
+  },
+  {
+   "name": "tiny_fillet_005_200",
+   "prompt": "200 x 200 x 5 mm plate with all four vertical edges filleted R0.05 mm.",
+   "category": "tiny 0.05 mm feature on 200 mm part",
+   "expectation_note": "build",
+   "expected": {
+    "volume": 199999.98926990817,
+    "bbox_min": [
+     0,
+     0,
+     0
+    ],
+    "bbox_max": [
+     200,
+     200,
+     5
+    ],
+    "bbox": [
+     200,
+     200,
+     5
+    ],
+    "volume_formula": "(200*200-(4-pi)*0.05^2)*5"
+   },
+   "recipe": "evidence/round14/recipes/tiny_fillet_005_200.json"
+  },
+  {
+   "name": "tiny_pocket_005_200",
+   "prompt": "200 x 200 x 10 mm plate with a 0.05 x 0.05 mm square pocket 0.05 mm deep at its centre.",
+   "category": "tiny 0.05 mm feature on 200 mm part",
+   "expectation_note": "build",
+   "expected": {
+    "volume": 399999.999875,
+    "bbox_min": [
+     0,
+     0,
+     0
+    ],
+    "bbox_max": [
+     200,
+     200,
+     10
+    ],
+    "bbox": [
+     200,
+     200,
+     10
+    ],
+    "volume_formula": "200*200*10 - 0.05^3"
+   },
+   "recipe": "evidence/round14/recipes/tiny_pocket_005_200.json"
+  },
+  {
+   "name": "far_100k_box_hole",
+   "prompt": "100 x 60 x 20 mm block with its corner at (100000, 100000, 100000) and a 10 mm through hole at the block centre.",
+   "category": "far from origin 1e5 mm",
+   "expectation_note": "build",
+   "expected": {
+    "volume": 118429.2036732051,
+    "bbox_min": [
+     100000,
+     100000,
+     100000
+    ],
+    "bbox_max": [
+     100100,
+     100060,
+     100020
+    ],
+    "bbox": [
+     100,
+     60,
+     20
+    ],
+    "volume_formula": "100*60*20 - pi*5^2*20"
+   },
+   "recipe": "evidence/round14/recipes/far_100k_box_hole.json"
+  },
+  {
+   "name": "far_100k_fillet_shell",
+   "prompt": "80 x 50 x 20 mm open-top box at (100000, 100000, 100000), four vertical edges rounded R4, shell 2 mm thick with the top open.",
+   "category": "far from origin 1e5 mm",
+   "expectation_note": "build",
+   "expected": {
+    "volume": 16859.114978090256,
+    "bbox_min": [
+     100000,
+     100000,
+     100000
+    ],
+    "bbox_max": [
+     100080,
+     100050,
+     100020
+    ],
+    "bbox": [
+     80,
+     50,
+     20
+    ],
+    "volume_formula": "(80*50-(4-pi)*4^2)*20 - (76*46-(4-pi)*2^2)*18"
+   },
+   "recipe": "evidence/round14/recipes/far_100k_fillet_shell.json"
+  },
+  {
+   "name": "far_neg_100k_holes",
+   "prompt": "40 x 40 x 20 mm plate at (-100000, -100000, 50000) with two 6 mm through holes 10 mm apart along x.",
+   "category": "far from origin 1e5 mm",
+   "expectation_note": "build",
+   "expected": {
+    "volume": 30869.026644707676,
+    "bbox_min": [
+     -100000,
+     -100000,
+     50000
+    ],
+    "bbox_max": [
+     -99960,
+     -99960,
+     50020
+    ],
+    "bbox": [
+     40,
+     40,
+     20
+    ],
+    "volume_formula": "40*40*20 - 2*pi*3^2*20"
+   },
+   "recipe": "evidence/round14/recipes/far_neg_100k_holes.json"
+  },
+  {
+   "name": "flat_plate_001",
+   "prompt": "100 x 50 x 0.01 mm plate.",
+   "category": "very flat 0.01 mm plate",
+   "expectation_note": "build",
+   "expected": {
+    "volume": 50.0,
+    "bbox_min": [
+     0,
+     0,
+     0
+    ],
+    "bbox_max": [
+     100,
+     50,
+     0.01
+    ],
+    "bbox": [
+     100,
+     50,
+     0.01
+    ],
+    "volume_formula": "100*50*0.01"
+   },
+   "recipe": "evidence/round14/recipes/flat_plate_001.json"
+  },
+  {
+   "name": "flat_plate_001_hole",
+   "prompt": "100 x 50 x 0.01 mm plate with a 10 mm through hole at (25, 25).",
+   "category": "very flat 0.01 mm plate",
+   "expectation_note": "build",
+   "expected": {
+    "volume": 49.214601836602554,
+    "bbox_min": [
+     0,
+     0,
+     0
+    ],
+    "bbox_max": [
+     100,
+     50,
+     0.01
+    ],
+    "bbox": [
+     100,
+     50,
+     0.01
+    ],
+    "volume_formula": "(100*50 - pi*5^2)*0.01"
+   },
+   "recipe": "evidence/round14/recipes/flat_plate_001_hole.json"
+  },
+  {
+   "name": "flat_plate_001_slot",
+   "prompt": "100 x 50 x 0.01 mm plate with a 6 mm wide through slot between end centres (20, 25) and (80, 25).",
+   "category": "very flat 0.01 mm plate",
+   "expectation_note": "build",
+   "expected": {
+    "volume": 46.11725666117692,
+    "bbox_min": [
+     0,
+     0,
+     0
+    ],
+    "bbox_max": [
+     100,
+     50,
+     0.01
+    ],
+    "bbox": [
+     100,
+     50,
+     0.01
+    ],
+    "volume_formula": "(100*50 - (60*6 + pi*3^2))*0.01"
+   },
+   "recipe": "evidence/round14/recipes/flat_plate_001_slot.json"
+  },
+  {
+   "name": "flat_plate_001_fillet",
+   "prompt": "100 x 50 x 0.01 mm plate with four vertical corner fillets R0.005 mm.",
+   "category": "very flat 0.01 mm plate",
+   "expectation_note": "build",
+   "expected": {
+    "volume": 49.99999978539817,
+    "bbox_min": [
+     0,
+     0,
+     0
+    ],
+    "bbox_max": [
+     100,
+     50,
+     0.01
+    ],
+    "bbox": [
+     100,
+     50,
+     0.01
+    ],
+    "volume_formula": "(100*50-(4-pi)*0.005^2)*0.01"
+   },
+   "recipe": "evidence/round14/recipes/flat_plate_001_fillet.json"
+  },
+  {
+   "name": "sphere_through_hole",
+   "prompt": "Sphere radius 30 mm centred at the origin with a 10 mm diameter hole drilled straight through along z from its north pole.",
+   "category": "sphere/cone/torus with holes",
+   "expectation_note": "build",
+   "expected": {
+    "volume": 108417.82457704829,
+    "bbox_min": [
+     -30,
+     -30,
+     -29.58039891549808
+    ],
+    "bbox_max": [
+     30,
+     30,
+     29.58039891549808
+    ],
+    "bbox": [
+     60,
+     60,
+     59.16079783099616
+    ],
+    "volume_formula": "4/3*pi*(30^2-5^2)^(3/2); removed = integral_0^5 2*pi*rho*2*sqrt(30^2-rho^2) drho = 4*pi/3*(30^3 - (30^2-5^2)^(3/2))"
+   },
+   "recipe": "evidence/round14/recipes/sphere_through_hole.json"
+  },
+  {
+   "name": "cone_through_hole",
+   "prompt": "Cone base radius 30 mm, top radius 10 mm, height 40 mm, with a 12 mm through hole on its axis.",
+   "category": "sphere/cone/torus with holes",
+   "expectation_note": "build",
+   "expected": {
+    "volume": 49930.37924105378,
+    "bbox_min": [
+     -30,
+     -30,
+     0
+    ],
+    "bbox_max": [
+     30,
+     30,
+     40
+    ],
+    "bbox": [
+     60,
+     60,
+     40
+    ],
+    "volume_formula": "pi*40/3*(30^2+30*10+10^2) - pi*6^2*40"
+   },
+   "recipe": "evidence/round14/recipes/cone_through_hole.json"
+  },
+  {
+   "name": "torus_vertical_hole",
+   "prompt": "Torus major radius 30 mm, tube radius 10 mm, with a 4 mm diameter vertical hole through the tube at its outermost radius x = 30 mm.",
+   "category": "sphere/cone/torus with holes",
+   "expectation_note": "build",
+   "expected": {
+    "volume": 58967.56175976107,
+    "bbox_min": [
+     -40,
+     -40,
+     -10
+    ],
+    "bbox_max": [
+     40,
+     40,
+     10
+    ],
+    "bbox": [
+     80,
+     80,
+     20
+    ],
+    "volume_formula": "2*pi^2*30*10^2 - quadrature of vertical cylinder through torus tube"
+   },
+   "recipe": "evidence/round14/recipes/torus_vertical_hole.json"
+  },
+  {
+   "name": "torus_on_plate_holes",
+   "prompt": "100 x 60 x 5 mm plate occupying z = -5 to 0 (top face at z = 0), with a torus (major radius 25, tube radius 5) standing on its top face at the plate centre (50, 30), and two 6 mm through holes in the plate at (15, 15) and (85, 45).",
+   "category": "sphere/cone/torus with holes",
+   "expectation_note": "build",
+   "expected": {
+    "volume": 42054.26216253862,
+    "bbox_min": [
+     0,
+     0,
+     -5
+    ],
+    "bbox_max": [
+     100,
+     60,
+     10
+    ],
+    "bbox": [
+     100,
+     60,
+     15
+    ],
+    "volume_formula": "100*60*5 + 2*pi^2*25*5^2 - 2*pi*3^2*5"
+   },
+   "recipe": "evidence/round14/recipes/torus_on_plate_holes.json"
+  },
+  {
+   "name": "nested_6_holes",
+   "prompt": "80 x 60 x 20 mm block with six 6 mm through holes: five in a row at y = 10 mm and x = 10..70 mm, plus one at (40, 45). Cut them in three nested operations: first three, then two, then one.",
+   "category": "nested booleans 6+ tools",
+   "expectation_note": "build",
+   "expected": {
+    "volume": 92607.07993412303,
+    "bbox_min": [
+     0,
+     0,
+     0
+    ],
+    "bbox_max": [
+     80,
+     60,
+     20
+    ],
+    "bbox": [
+     80,
+     60,
+     20
+    ],
+    "volume_formula": "80*60*20 - 6*pi*3^2*20"
+   },
+   "recipe": "evidence/round14/recipes/nested_6_holes.json"
+  },
+  {
+   "name": "nested_8_box_pockets_boss",
+   "prompt": "100 x 60 x 20 mm block with six 4 x 4 mm through square pockets at y = 10 mm and x = 10..85 mm, plus a 10 x 10 x 5 mm boss at (45, 40, 20) with a 4 mm through hole. Use nested cuts for the pockets, then fuse the boss, then cut its hole.",
+   "category": "nested booleans 6+ tools",
+   "expectation_note": "build",
+   "expected": {
+    "volume": 118517.1681469282,
+    "bbox_min": [
+     0,
+     0,
+     0
+    ],
+    "bbox_max": [
+     100,
+     60,
+     25
+    ],
+    "bbox": [
+     100,
+     60,
+     25
+    ],
+    "volume_formula": "100*60*20 - 6*4*4*20 + 10*10*5 - pi*2^2*5"
+   },
+   "recipe": "evidence/round14/recipes/nested_8_box_pockets_boss.json"
+  },
+  {
+   "name": "nested_8_mixed_tools",
+   "prompt": "120 x 80 x 10 mm base plate with four R5 x 20 mm posts centred at its corners (20,20), (100,20), (20,60), (100,60), three 10 x 10 mm through square pockets with lower-left corners at (45,15), (55,35), (45,55) and one 8 mm through hole centred at (85, 40); combine all eight tools in nested fuse/cut steps.",
+   "category": "nested booleans 6+ tools",
+   "expectation_note": "build",
+   "expected": {
+    "volume": 95638.93782901543,
+    "bbox_min": [
+     0,
+     0,
+     0
+    ],
+    "bbox_max": [
+     120,
+     80,
+     20
+    ],
+    "bbox": [
+     120,
+     80,
+     20
+    ],
+    "volume_formula": "120*80*10 + 4*pi*5^2*10 - 3*10*10*10 - pi*4^2*10"
+   },
+   "recipe": "evidence/round14/recipes/nested_8_mixed_tools.json"
+  },
+  {
+   "name": "revolve_arc_dome",
+   "prompt": "Solid of revolution around z: radius 20 mm cylinder from z = 0 to 10 mm, topped by a hemispherical dome of radius 20 mm reaching z = 30 mm.",
+   "category": "revolve with arcs",
+   "expectation_note": "build",
+   "expected": {
+    "volume": 29321.531433504737,
+    "bbox_min": [
+     -20,
+     -20,
+     0
+    ],
+    "bbox_max": [
+     20,
+     20,
+     30
+    ],
+    "bbox": [
+     40,
+     40,
+     30
+    ],
+    "volume_formula": "pi*20^2*10 + 2/3*pi*20^3"
+   },
+   "recipe": "evidence/round14/recipes/revolve_arc_dome.json"
+  },
+  {
+   "name": "revolve_arc_groove_cylinder",
+   "prompt": "Solid cylinder radius 20 mm, height 30 mm, with a semicircular groove of radius 3 mm cut all round its outside at mid-height (arc profile in a 360-degree revolve).",
+   "category": "revolve with arcs",
+   "expectation_note": "build",
+   "expected": {
+    "volume": 36035.68038641066,
+    "bbox_min": [
+     -20,
+     -20,
+     0
+    ],
+    "bbox_max": [
+     20,
+     20,
+     30
+    ],
+    "bbox": [
+     40,
+     40,
+     30
+    ],
+    "volume_formula": "pi*20^2*30 - 2*pi*(20-4/pi)*(pi*3^2/2)"
+   },
+   "recipe": "evidence/round14/recipes/revolve_arc_groove_cylinder.json"
+  },
+  {
+   "name": "revolve_partial90_block",
+   "prompt": "90-degree partial revolve around z of a 20 x 10 mm rectangular profile lying from radius 10 to 30 mm (a quarter of a ring).",
+   "category": "revolve with arcs",
+   "expectation_note": "build",
+   "expected": {
+    "volume": 6283.185307179586,
+    "bbox_min": [
+     0,
+     0,
+     0
+    ],
+    "bbox_max": [
+     30,
+     30,
+     10
+    ],
+    "bbox": [
+     30,
+     30,
+     10
+    ],
+    "volume_formula": "1/4 * 2*pi*20*(20*10)"
+   },
+   "recipe": "evidence/round14/recipes/revolve_partial90_block.json"
+  },
+  {
+   "name": "revolve_vgroove_pulley_bore",
+   "prompt": "Pulley 60 mm diameter x 20 mm wide with a 4 mm deep, 8 mm wide V-groove around its rim at mid-width and a 16 mm central bore (revolve the grooved profile, then drill the bore).",
+   "category": "revolve with arcs",
+   "expectation_note": "build",
+   "expected": {
+    "volume": 49645.5415071283,
+    "bbox_min": [
+     -30,
+     -30,
+     0
+    ],
+    "bbox_max": [
+     30,
+     30,
+     20
+    ],
+    "bbox": [
+     60,
+     60,
+     20
+    ],
+    "volume_formula": "pi*30^2*20 - 2*pi*(86/3)*16 - pi*8^2*20"
+   },
+   "recipe": "evidence/round14/recipes/revolve_vgroove_pulley_bore.json"
+  },
+  {
+   "name": "sweep_arc_90_tube",
+   "prompt": "Round rod 6 mm diameter swept along a path 20 mm up, around a 90-degree bend of centreline radius 20 mm, then 20 mm horizontally.",
+   "category": "sweep along curved path",
+   "expectation_note": "build",
+   "expected": {
+    "volume": 2019.237751390368,
+    "bbox_min": [
+     -3,
+     -3,
+     0
+    ],
+    "bbox_max": [
+     40,
+     3,
+     43
+    ],
+    "bbox": [
+     43,
+     6,
+     43
+    ],
+    "volume_formula": "pi*3^2*(20 + 20*pi/2 + 20)"
+   },
+   "recipe": "evidence/round14/recipes/sweep_arc_90_tube.json"
+  },
+  {
+   "name": "sweep_arc_hollow_quarter",
+   "prompt": "Hollow tube OD 10 mm, ID 6 mm bent through a 90-degree arc of centreline radius 20 mm (only the arc, no straight ends).",
+   "category": "sweep along curved path",
+   "expectation_note": "build",
+   "expected": {
+    "volume": 1579.1367041742972,
+    "bbox_min": [
+     -5,
+     -5,
+     0
+    ],
+    "bbox_max": [
+     20,
+     5,
+     25
+    ],
+    "bbox": [
+     25,
+     10,
+     25
+    ],
+    "volume_formula": "pi*(5^2-3^2)*(10*pi)"
+   },
+   "recipe": "evidence/round14/recipes/sweep_arc_hollow_quarter.json"
+  },
+  {
+   "name": "sweep_two_arcs_path",
+   "prompt": "Round rod 4 mm diameter swept along a 180-degree semicircular bend of radius 20 mm, written as two 90-degree arcs joined tangentially.",
+   "category": "sweep along curved path",
+   "expectation_note": "may refuse",
+   "expected": {
+    "volume": 789.5683520871486,
+    "bbox_min": [
+     -2,
+     -2,
+     0
+    ],
+    "bbox_max": [
+     42,
+     2,
+     22
+    ],
+    "bbox": [
+     44,
+     4,
+     22
+    ],
+    "volume_formula": "pi*2^2*(pi*20); expected documented refusal (two arcs in one path)"
+   },
+   "recipe": "evidence/round14/recipes/sweep_two_arcs_path.json"
+  },
+  {
+   "name": "sweep_polygon_curved",
+   "prompt": "4 x 4 mm square bar swept along a 90-degree arc of centreline radius 20 mm.",
+   "category": "sweep along curved path",
+   "expectation_note": "may refuse",
+   "expected": {
+    "volume": 502.6548245743669,
+    "bbox_min": [
+     -2,
+     -2,
+     0
+    ],
+    "bbox_max": [
+     20,
+     2,
+     22
+    ],
+    "bbox": [
+     22,
+     4,
+     22
+    ],
+    "volume_formula": "16*(10*pi); expected documented refusal (polygon profile on arc)"
+   },
+   "recipe": "evidence/round14/recipes/sweep_polygon_curved.json"
+  },
+  {
+   "name": "stacked_ring_shaft_revolve",
+   "prompt": "Diameter 16 mm x 50 mm shaft with nine annular semicircular grooves 1 mm deep and 2 mm wide at 5 mm pitch from z = 5 to 45 mm (helical-looking stacked rings, made by a revolved arc profile).",
+   "category": "helical-looking stacked rings",
+   "expectation_note": "build",
+   "expected": {
+    "volume": 9380.184086451982,
+    "bbox_min": [
+     -8,
+     -8,
+     0
+    ],
+    "bbox_max": [
+     8,
+     8,
+     50
+    ],
+    "bbox": [
+     16,
+     16,
+     50
+    ],
+    "volume_formula": "pi*8^2*50 - 9*2*pi*(8-4/(3*pi))*(pi/2)"
+   },
+   "recipe": "evidence/round14/recipes/stacked_ring_shaft_revolve.json"
+  },
+  {
+   "name": "stacked_tori_on_core",
+   "prompt": "R10 x 50 mm vertical core shaft with eight R12 major / R3 tube tori stacked on it at 6.2 mm pitch from z = 4 mm (oversized rings fused onto the core, looking like a coarse helical thread).",
+   "category": "helical-looking stacked rings",
+   "expectation_note": "build",
+   "expected": {
+    "volume": 31268.939284765875,
+    "bbox_min": [
+     -15,
+     -15,
+     0
+    ],
+    "bbox_max": [
+     15,
+     15,
+     50.4
+    ],
+    "bbox": [
+     30,
+     30,
+     50.4
+    ],
+    "volume_formula": "pi*10^2*50 + 8*(2*pi^2*12*3^2 - 4*pi*(F(10-12) - F(-3))) with F(u)=12*(u/2*sqrt(9-u^2)+9/2*asin(u/3))-(9-u^2)^(3/2)/3"
+   },
+   "recipe": "evidence/round14/recipes/stacked_tori_on_core.json"
+  },
+  {
+   "name": "sphere_box_hemisphere_common",
+   "prompt": "Common (intersection) of a radius-30 mm sphere at the origin and the half-space box z >= 0 (100 x 100 x 100 mm box from z = 0).",
+   "category": "sphere/cone/torus with holes",
+   "expectation_note": "build",
+   "expected": {
+    "volume": 56548.66776461627,
+    "bbox_min": [
+     -30,
+     -30,
+     0
+    ],
+    "bbox_max": [
+     30,
+     30,
+     30
+    ],
+    "bbox": [
+     60,
+     60,
+     30
+    ],
+    "volume_formula": "2/3*pi*30^3"
+   },
+   "recipe": "evidence/round14/recipes/sphere_box_hemisphere_common.json"
+  },
+  {
+   "name": "sphere_box_octant_common",
+   "prompt": "Common (intersection) of a radius-50 mm sphere at the origin and the positive octant box x,y,z >= 0 (100 mm cube from the origin).",
+   "category": "sphere/cone/torus with holes",
+   "expectation_note": "build",
+   "expected": {
+    "volume": 65449.84694978735,
+    "bbox_min": [
+     0,
+     0,
+     0
+    ],
+    "bbox_max": [
+     50,
+     50,
+     50
+    ],
+    "bbox": [
+     50,
+     50,
+     50
+    ],
+    "volume_formula": "1/8 * 4/3*pi*50^3"
+   },
+   "recipe": "evidence/round14/recipes/sphere_box_octant_common.json"
+  },
+  {
+   "name": "box_rim_fillet_then_shell",
+   "prompt": "40 x 30 x 20 mm box with its four top rim edges rounded R2, then hollowed with 1.5 mm walls open at the bottom.",
+   "category": "fillet radius = half wall",
+   "expectation_note": "may refuse",
+   "expected": {
+    "volume": null,
+    "bbox_min": [
+     0,
+     0,
+     0
+    ],
+    "bbox_max": [
+     40,
+     30,
+     20
+    ],
+    "bbox": [
+     40,
+     30,
+     20
+    ],
+    "volume_formula": "expected documented refusal: shell after a rounded box rim"
+   },
+   "recipe": "evidence/round14/recipes/box_rim_fillet_then_shell.json"
+  },
+  {
+   "name": "tube_rim_fillet_half_wall",
+   "prompt": "Tube OD 40 mm, ID 38.4 mm, height 20 mm (0.8 mm wall) with its top outer circular rim filleted R0.4 mm (radius = half the wall).",
+   "category": "fillet radius = half wall",
+   "expectation_note": "build",
+   "expected": {
+    "volume": 1966.1113622658352,
+    "bbox_min": [
+     -20,
+     -20,
+     0
+    ],
+    "bbox_max": [
+     20,
+     20,
+     20
+    ],
+    "bbox": [
+     40,
+     40,
+     20
+    ],
+    "volume_formula": "pi*(20^2-19.2^2)*20 - 2*pi*(19.6+r/(6-1.5*pi))*r^2*(1-pi/4)"
+   },
+   "recipe": "evidence/round14/recipes/tube_rim_fillet_half_wall.json"
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+{"ops":[{"id":"p","op":"import","path":"evidence/round4/parts/y_motor_mount.step","line":1},{"id":"c","op":"box","size":[60,70,30],"at":[-30,-35,30],"line":2},{"id":"u","op":"cut","base":"p","tools":["c"],"line":3}],"result":"u"}

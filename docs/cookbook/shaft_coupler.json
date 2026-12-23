@@ -1,0 +1,64 @@
+{
+  "ops": [
+    {
+      "id": "barrel",
+      "op": "cylinder",
+      "radius": 10,
+      "height": 22
+    },
+    {
+      "id": "bore",
+      "op": "cylinder",
+      "radius": 4.5,
+      "height": 28,
+      "at": [
+        0,
+        0,
+        -3
+      ]
+    },
+    {
+      "id": "pin_x",
+      "op": "cylinder",
+      "radius": 2,
+      "height": 24,
+      "at": [
+        -12,
+        0,
+        11
+      ],
+      "dir": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "pin_y",
+      "op": "cylinder",
+      "radius": 2,
+      "height": 24,
+      "at": [
+        0,
+        -12,
+        11
+      ],
+      "dir": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "coupler",
+      "op": "cut",
+      "base": "barrel",
+      "tools": [
+        "bore",
+        "pin_x",
+        "pin_y"
+      ]
+    }
+  ],
+  "result": "coupler"
+}

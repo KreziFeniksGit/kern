@@ -1,0 +1,439 @@
+{
+ "name": "p23_00285",
+ "seed": 23,
+ "case": 285,
+ "family": "feature_after_boolean",
+ "recipe": {
+  "ops": [
+   {
+    "id": "plate",
+    "op": "box",
+    "size": [
+     85,
+     95,
+     6.0
+    ],
+    "at": [
+     -42.5,
+     -47.5,
+     0
+    ],
+    "line": 1
+   },
+   {
+    "id": "b0",
+    "op": "cylinder",
+    "radius": 6.5,
+    "height": 9.0,
+    "at": [
+     -16.5,
+     -16.5,
+     6.0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 2
+   },
+   {
+    "id": "b1",
+    "op": "cylinder",
+    "radius": 6.5,
+    "height": 9.0,
+    "at": [
+     -16.5,
+     0.0,
+     6.0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 3
+   },
+   {
+    "id": "b2",
+    "op": "cylinder",
+    "radius": 6.5,
+    "height": 9.0,
+    "at": [
+     -16.5,
+     16.5,
+     6.0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 4
+   },
+   {
+    "id": "b3",
+    "op": "cylinder",
+    "radius": 6.5,
+    "height": 9.0,
+    "at": [
+     0.0,
+     -16.5,
+     6.0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 5
+   },
+   {
+    "id": "b4",
+    "op": "cylinder",
+    "radius": 6.5,
+    "height": 9.0,
+    "at": [
+     0.0,
+     0.0,
+     6.0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 6
+   },
+   {
+    "id": "b5",
+    "op": "cylinder",
+    "radius": 6.5,
+    "height": 9.0,
+    "at": [
+     0.0,
+     16.5,
+     6.0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 7
+   },
+   {
+    "id": "b6",
+    "op": "cylinder",
+    "radius": 6.5,
+    "height": 9.0,
+    "at": [
+     16.5,
+     -16.5,
+     6.0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 8
+   },
+   {
+    "id": "b7",
+    "op": "cylinder",
+    "radius": 6.5,
+    "height": 9.0,
+    "at": [
+     16.5,
+     0.0,
+     6.0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 9
+   },
+   {
+    "id": "b8",
+    "op": "cylinder",
+    "radius": 6.5,
+    "height": 9.0,
+    "at": [
+     16.5,
+     16.5,
+     6.0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 10
+   },
+   {
+    "id": "body",
+    "op": "fuse",
+    "base": "plate",
+    "tools": [
+     "b0",
+     "b1",
+     "b2",
+     "b3",
+     "b4",
+     "b5",
+     "b6",
+     "b7",
+     "b8"
+    ],
+    "line": 11
+   },
+   {
+    "id": "h0",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 17.0,
+    "at": [
+     -16.5,
+     -16.5,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 12
+   },
+   {
+    "id": "h2",
+    "op": "cylinder",
+    "radius": 3.5,
+    "height": 17.0,
+    "at": [
+     -16.5,
+     16.5,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 13
+   },
+   {
+    "id": "c2",
+    "op": "cylinder",
+    "radius": 5.5,
+    "height": 4.0,
+    "at": [
+     -16.5,
+     16.5,
+     12.0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 14
+   },
+   {
+    "id": "h3",
+    "op": "cylinder",
+    "radius": 3.0,
+    "height": 17.0,
+    "at": [
+     0.0,
+     -16.5,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 15
+   },
+   {
+    "id": "h4",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 17.0,
+    "at": [
+     0.0,
+     0.0,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 16
+   },
+   {
+    "id": "c4",
+    "op": "cylinder",
+    "radius": 4.5,
+    "height": 5.0,
+    "at": [
+     0.0,
+     0.0,
+     11.0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 17
+   },
+   {
+    "id": "h5",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 17.0,
+    "at": [
+     0.0,
+     16.5,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 18
+   },
+   {
+    "id": "c5",
+    "op": "cylinder",
+    "radius": 3.5,
+    "height": 3.5,
+    "at": [
+     0.0,
+     16.5,
+     12.5
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 19
+   },
+   {
+    "id": "h7",
+    "op": "cylinder",
+    "radius": 3.0,
+    "height": 17.0,
+    "at": [
+     16.5,
+     0.0,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 20
+   },
+   {
+    "id": "c7",
+    "op": "cylinder",
+    "radius": 4.5,
+    "height": 4.0,
+    "at": [
+     16.5,
+     0.0,
+     12.0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 21
+   },
+   {
+    "id": "h8",
+    "op": "cylinder",
+    "radius": 3.0,
+    "height": 17.0,
+    "at": [
+     16.5,
+     16.5,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 22
+   },
+   {
+    "id": "part",
+    "op": "cut",
+    "base": "body",
+    "tools": [
+     "h0",
+     "h2",
+     "c2",
+     "h3",
+     "h4",
+     "c4",
+     "h5",
+     "c5",
+     "h7",
+     "c7",
+     "h8"
+    ],
+    "line": 23
+   },
+   {
+    "id": "featured",
+    "op": "chamfer",
+    "base": "part",
+    "distance": 1.0,
+    "edges": [
+     {
+      "near": [
+       -42.5,
+       47.5,
+       3.0
+      ]
+     },
+     {
+      "near": [
+       -22.0,
+       16.5,
+       15.0
+      ]
+     }
+    ],
+    "line": 24
+   }
+  ],
+  "result": "featured"
+ },
+ "expected_volume": null,
+ "occt": "error",
+ "kern": "step",
+ "kern_volume": 56514.49773468098,
+ "class": "WRONG",
+ "problems": [
+  "OpenCASCADE says the shape is not valid",
+  "self-check failed: Invalid imbrication of wires\nNo error\nNo error\n",
+  "OCCT: {'op': 'featured', 'message': 'class StdFail_NotDone BRep_API: command not done'}"
+ ],
+ "note": "kern wrote a shape that disagrees with OpenCASCADE. A STEP file was written, so a user would print the wrong part; the volume and point checks above say where the material went.",
+ "status": "validate.rs fixed 2026-12-18 (now BOTH_FAIL)",
+ "owner_file": "crates/kern-topo/src/features.rs",
+ "diagnosis": "chamfer 1 on the rim of a 5.5 mm counterbore in a 6.5 mm boss. The opening becomes 6.5, exactly the boss radius, so the blend reaches the boss wall; OpenCASCADE refuses the feature and calls kern's STEP invalid ('Invalid imbrication of wires'). Same class as p22_00328. The minimised 6-op recipe (plate, boss, drill, counterbore, chamfer) in p23_00285_min.json reproduces it. FIXED: validate.rs now measures wire clearance on the exact curves and refuses coincident wires (BOTH_FAIL: both kernels refuse), regression kern-topo/tests/wire_clearance.rs."
+}

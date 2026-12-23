@@ -1,0 +1,81 @@
+{
+ "ops": [
+  {
+   "id": "ball",
+   "op": "sphere",
+   "radius": 26.0,
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "line": 1
+  },
+  {
+   "id": "trim",
+   "op": "cylinder",
+   "radius": 17.6528,
+   "height": 52.0,
+   "at": [
+    0,
+    0,
+    -26.0
+   ],
+   "line": 2
+  },
+  {
+   "id": "base",
+   "op": "common",
+   "base": "ball",
+   "tools": [
+    "trim"
+   ],
+   "line": 3
+  },
+  {
+   "id": "tool",
+   "op": "cylinder",
+   "radius": 2.7035,
+   "height": 56.0,
+   "at": [
+    9.37574825,
+    4.66860056,
+    -28.0
+   ],
+   "line": 4
+  },
+  {
+   "id": "pattern",
+   "op": "polar",
+   "base": "base",
+   "tool": "tool",
+   "count": 4,
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "angle_deg": 360,
+   "mode": "cut",
+   "line": 5
+  },
+  {
+   "id": "finish",
+   "op": "chamfer",
+   "base": "pattern",
+   "distance": 0.758,
+   "edges": [
+    {
+     "all_edges": true
+    }
+   ],
+   "line": 6
+  }
+ ],
+ "result": "finish"
+}

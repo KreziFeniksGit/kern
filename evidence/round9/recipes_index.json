@@ -1,0 +1,551 @@
+{
+ "count": 40,
+ "recipes": {
+  "r9_enclosure_base_posts": {
+   "recipe": "evidence/round9/recipes/r9_enclosure_base_posts.json",
+   "theme": "enclosure with lid and screw posts",
+   "ops": [
+    "prism",
+    "shell",
+    "cylinder",
+    "cylinder",
+    "cylinder",
+    "cylinder",
+    "fuse",
+    "hole",
+    "hole"
+   ],
+   "n_ops": 9,
+   "uses_params": false
+  },
+  "r9_enclosure_lid_vented": {
+   "recipe": "evidence/round9/recipes/r9_enclosure_lid_vented.json",
+   "theme": "enclosure with lid and screw posts",
+   "ops": [
+    "prism",
+    "prism",
+    "fuse",
+    "fillet",
+    "hole",
+    "hole"
+   ],
+   "n_ops": 6,
+   "uses_params": false
+  },
+  "r9_snap_clip_cantilever": {
+   "recipe": "evidence/round9/recipes/r9_snap_clip_cantilever.json",
+   "theme": "snap-fit clip",
+   "ops": [
+    "box",
+    "box",
+    "prism",
+    "fuse",
+    "hole"
+   ],
+   "n_ops": 5,
+   "uses_params": false
+  },
+  "r9_snap_clip_cable_c": {
+   "recipe": "evidence/round9/recipes/r9_snap_clip_cable_c.json",
+   "theme": "snap-fit clip",
+   "ops": [
+    "cylinder",
+    "cylinder",
+    "box",
+    "cut",
+    "box",
+    "fuse",
+    "hole"
+   ],
+   "n_ops": 7,
+   "uses_params": false
+  },
+  "r9_hinge_leaf_left": {
+   "recipe": "evidence/round9/recipes/r9_hinge_leaf_left.json",
+   "theme": "hinge halves",
+   "ops": [
+    "box",
+    "cylinder",
+    "cylinder",
+    "fuse",
+    "hole",
+    "hole"
+   ],
+   "n_ops": 6,
+   "uses_params": false
+  },
+  "r9_hinge_leaf_right": {
+   "recipe": "evidence/round9/recipes/r9_hinge_leaf_right.json",
+   "theme": "hinge halves",
+   "ops": [
+    "box",
+    "cylinder",
+    "fuse",
+    "hole",
+    "hole"
+   ],
+   "n_ops": 5,
+   "uses_params": false
+  },
+  "r9_hinge_pin_headed": {
+   "recipe": "evidence/round9/recipes/r9_hinge_pin_headed.json",
+   "theme": "hinge halves",
+   "ops": [
+    "cylinder",
+    "cylinder",
+    "fuse",
+    "cylinder",
+    "polar",
+    "chamfer"
+   ],
+   "n_ops": 6,
+   "uses_params": false
+  },
+  "r9_bracket_wall_gussets": {
+   "recipe": "evidence/round9/recipes/r9_bracket_wall_gussets.json",
+   "theme": "bracket with ribs and gussets",
+   "ops": [
+    "box",
+    "box",
+    "prism",
+    "prism",
+    "fuse",
+    "hole",
+    "hole"
+   ],
+   "n_ops": 7,
+   "uses_params": false
+  },
+  "r9_bracket_ribs_linear": {
+   "recipe": "evidence/round9/recipes/r9_bracket_ribs_linear.json",
+   "theme": "bracket with ribs and gussets",
+   "ops": [
+    "box",
+    "box",
+    "fuse",
+    "prism",
+    "linear",
+    "hole",
+    "hole"
+   ],
+   "n_ops": 7,
+   "uses_params": false
+  },
+  "r9_pulley_flanged_vgroove": {
+   "recipe": "evidence/round9/recipes/r9_pulley_flanged_vgroove.json",
+   "theme": "pulley",
+   "ops": [
+    "revolve",
+    "cylinder",
+    "fuse",
+    "hole",
+    "hole"
+   ],
+   "n_ops": 5,
+   "uses_params": false
+  },
+  "r9_pulley_timing_belt": {
+   "recipe": "evidence/round9/recipes/r9_pulley_timing_belt.json",
+   "theme": "pulley",
+   "ops": [
+    "cylinder",
+    "cylinder",
+    "cylinder",
+    "cylinder",
+    "fuse",
+    "hole",
+    "hole",
+    "cylinder",
+    "polar"
+   ],
+   "n_ops": 9,
+   "uses_params": false
+  },
+  "r9_gear_on_shaft": {
+   "recipe": "evidence/round9/recipes/r9_gear_on_shaft.json",
+   "theme": "spur gear on shaft",
+   "ops": [
+    "gear",
+    "cylinder",
+    "cylinder",
+    "fuse"
+   ],
+   "n_ops": 4,
+   "uses_params": false
+  },
+  "r9_knob_fluted_skirt": {
+   "recipe": "evidence/round9/recipes/r9_knob_fluted_skirt.json",
+   "theme": "knob with knurl-like pattern",
+   "ops": [
+    "revolve",
+    "cylinder",
+    "polar",
+    "hole"
+   ],
+   "n_ops": 4,
+   "uses_params": false
+  },
+  "r9_knob_wing_finger": {
+   "recipe": "evidence/round9/recipes/r9_knob_wing_finger.json",
+   "theme": "knob with knurl-like pattern",
+   "ops": [
+    "cylinder",
+    "prism",
+    "fuse",
+    "hole",
+    "chamfer"
+   ],
+   "n_ops": 5,
+   "uses_params": false
+  },
+  "r9_pipe_clamp_arch": {
+   "recipe": "evidence/round9/recipes/r9_pipe_clamp_arch.json",
+   "theme": "pipe clamp",
+   "ops": [
+    "box",
+    "cylinder",
+    "fuse",
+    "cylinder",
+    "cut",
+    "hole"
+   ],
+   "n_ops": 6,
+   "uses_params": false
+  },
+  "r9_pipe_clamp_split": {
+   "recipe": "evidence/round9/recipes/r9_pipe_clamp_split.json",
+   "theme": "pipe clamp",
+   "ops": [
+    "cylinder",
+    "box",
+    "box",
+    "fuse",
+    "cylinder",
+    "cut",
+    "hole"
+   ],
+   "n_ops": 7,
+   "uses_params": false
+  },
+  "r9_cable_comb_6finger": {
+   "recipe": "evidence/round9/recipes/r9_cable_comb_6finger.json",
+   "theme": "cable comb",
+   "ops": [
+    "box",
+    "box",
+    "linear",
+    "chamfer",
+    "hole"
+   ],
+   "n_ops": 5,
+   "uses_params": false
+  },
+  "r9_drawer_handle_bar": {
+   "recipe": "evidence/round9/recipes/r9_drawer_handle_bar.json",
+   "theme": "drawer handle with fillets",
+   "ops": [
+    "cylinder",
+    "cylinder",
+    "cylinder",
+    "cylinder",
+    "cylinder",
+    "fuse",
+    "fillet"
+   ],
+   "n_ops": 7,
+   "uses_params": false
+  },
+  "r9_phone_stand_wedge": {
+   "recipe": "evidence/round9/recipes/r9_phone_stand_wedge.json",
+   "theme": "phone stand",
+   "ops": [
+    "prism",
+    "fillet",
+    "chamfer",
+    "slot"
+   ],
+   "n_ops": 4,
+   "uses_params": false
+  },
+  "r9_bearing_pillow_block": {
+   "recipe": "evidence/round9/recipes/r9_bearing_pillow_block.json",
+   "theme": "bearing holder",
+   "ops": [
+    "box",
+    "box",
+    "fuse",
+    "cylinder",
+    "cut",
+    "slot",
+    "slot",
+    "hole"
+   ],
+   "n_ops": 8,
+   "uses_params": false
+  },
+  "r9_motor_mount_30_slots": {
+   "recipe": "evidence/round9/recipes/r9_motor_mount_30_slots.json",
+   "theme": "motor mount with slotted holes",
+   "ops": [
+    "box",
+    "fillet",
+    "hole",
+    "slot",
+    "slot",
+    "slot",
+    "slot"
+   ],
+   "n_ops": 7,
+   "uses_params": false
+  },
+  "r9_motor_mount_u_bracket": {
+   "recipe": "evidence/round9/recipes/r9_motor_mount_u_bracket.json",
+   "theme": "motor mount with slotted holes",
+   "ops": [
+    "box",
+    "box",
+    "box",
+    "fuse",
+    "hole",
+    "slot",
+    "slot"
+   ],
+   "n_ops": 7,
+   "uses_params": false
+  },
+  "r9_flange_bolt_circle_revolve": {
+   "recipe": "evidence/round9/recipes/r9_flange_bolt_circle_revolve.json",
+   "theme": "flange with bolt circle",
+   "ops": [
+    "revolve",
+    "fillet",
+    "hole",
+    "chamfer"
+   ],
+   "n_ops": 4,
+   "uses_params": false
+  },
+  "r9_flange_octagon_bolts": {
+   "recipe": "evidence/round9/recipes/r9_flange_octagon_bolts.json",
+   "theme": "flange with bolt circle",
+   "ops": [
+    "prism",
+    "cylinder",
+    "fuse",
+    "hole",
+    "hole"
+   ],
+   "n_ops": 5,
+   "uses_params": false
+  },
+  "r9_fan_duct_square_loft": {
+   "recipe": "evidence/round9/recipes/r9_fan_duct_square_loft.json",
+   "theme": "fan duct (loft/sweep)",
+   "ops": [
+    "box",
+    "loft",
+    "fuse",
+    "loft",
+    "cut",
+    "hole"
+   ],
+   "n_ops": 6,
+   "uses_params": false
+  },
+  "r9_fan_duct_elbow_sweep": {
+   "recipe": "evidence/round9/recipes/r9_fan_duct_elbow_sweep.json",
+   "theme": "fan duct (loft/sweep)",
+   "ops": [
+    "sweep",
+    "cylinder",
+    "fuse",
+    "hole"
+   ],
+   "n_ops": 4,
+   "uses_params": false
+  },
+  "r9_vase_hollow_revolve": {
+   "recipe": "evidence/round9/recipes/r9_vase_hollow_revolve.json",
+   "theme": "vase (revolve)",
+   "ops": [
+    "revolve",
+    "fillet"
+   ],
+   "n_ops": 2,
+   "uses_params": false
+  },
+  "r9_vase_stack_loft": {
+   "recipe": "evidence/round9/recipes/r9_vase_stack_loft.json",
+   "theme": "vase (revolve)",
+   "ops": [
+    "loft",
+    "cylinder",
+    "fuse",
+    "loft",
+    "cut"
+   ],
+   "n_ops": 5,
+   "uses_params": false
+  },
+  "r9_name_tag_text_cut": {
+   "recipe": "evidence/round9/recipes/r9_name_tag_text_cut.json",
+   "theme": "name tag with text-like cut pattern",
+   "ops": [
+    "prism",
+    "fillet",
+    "slot",
+    "slot",
+    "slot",
+    "slot",
+    "hole",
+    "hole"
+   ],
+   "n_ops": 8,
+   "uses_params": false
+  },
+  "r9_param_box_chamfer": {
+   "recipe": "evidence/round9/recipes/r9_param_box_chamfer.json",
+   "theme": "parametric box with chamfers",
+   "ops": [
+    "box",
+    "shell",
+    "chamfer",
+    "chamfer",
+    "slot"
+   ],
+   "n_ops": 5,
+   "uses_params": true
+  },
+  "r9_thread_insert_boss": {
+   "recipe": "evidence/round9/recipes/r9_thread_insert_boss.json",
+   "theme": "threaded insert boss",
+   "ops": [
+    "box",
+    "cylinder",
+    "fuse",
+    "hole",
+    "thread"
+   ],
+   "n_ops": 5,
+   "uses_params": false
+  },
+  "r9_thread_insert_boss_grooves": {
+   "recipe": "evidence/round9/recipes/r9_thread_insert_boss_grooves.json",
+   "theme": "threaded insert boss",
+   "ops": [
+    "box",
+    "revolve",
+    "fuse",
+    "hole",
+    "hole"
+   ],
+   "n_ops": 5,
+   "uses_params": false
+  },
+  "r9_standoff_hex_male_female": {
+   "recipe": "evidence/round9/recipes/r9_standoff_hex_male_female.json",
+   "theme": "standoff set",
+   "ops": [
+    "prism",
+    "cylinder",
+    "fuse",
+    "hole"
+   ],
+   "n_ops": 4,
+   "uses_params": false
+  },
+  "r9_standoff_round_knurl": {
+   "recipe": "evidence/round9/recipes/r9_standoff_round_knurl.json",
+   "theme": "standoff set",
+   "ops": [
+    "cylinder",
+    "cylinder",
+    "polar",
+    "hole",
+    "chamfer"
+   ],
+   "n_ops": 5,
+   "uses_params": false
+  },
+  "r9_cable_clip_dual": {
+   "recipe": "evidence/round9/recipes/r9_cable_clip_dual.json",
+   "theme": "extras: dual cable clip",
+   "ops": [
+    "box",
+    "cylinder",
+    "cylinder",
+    "fuse",
+    "cylinder",
+    "cylinder",
+    "cut",
+    "hole"
+   ],
+   "n_ops": 8,
+   "uses_params": false
+  },
+  "r9_pcb_stand_posts": {
+   "recipe": "evidence/round9/recipes/r9_pcb_stand_posts.json",
+   "theme": "extras: PCB stand",
+   "ops": [
+    "box",
+    "cylinder",
+    "cylinder",
+    "cylinder",
+    "cylinder",
+    "fuse",
+    "hole"
+   ],
+   "n_ops": 7,
+   "uses_params": false
+  },
+  "r9_fan_grille_ring": {
+   "recipe": "evidence/round9/recipes/r9_fan_grille_ring.json",
+   "theme": "extras: fan grille",
+   "ops": [
+    "cylinder",
+    "hole",
+    "hole",
+    "cylinder",
+    "polar"
+   ],
+   "n_ops": 5,
+   "uses_params": false
+  },
+  "r9_servo_horn_arm": {
+   "recipe": "evidence/round9/recipes/r9_servo_horn_arm.json",
+   "theme": "extras: servo horn",
+   "ops": [
+    "revolve",
+    "box",
+    "fuse",
+    "slot"
+   ],
+   "n_ops": 4,
+   "uses_params": false
+  },
+  "r9_pen_cup_hex": {
+   "recipe": "evidence/round9/recipes/r9_pen_cup_hex.json",
+   "theme": "extras: hexagonal pen cup",
+   "ops": [
+    "prism",
+    "shell",
+    "hole"
+   ],
+   "n_ops": 3,
+   "uses_params": false
+  },
+  "r9_zip_tie_anchor": {
+   "recipe": "evidence/round9/recipes/r9_zip_tie_anchor.json",
+   "theme": "extras: zip tie anchor",
+   "ops": [
+    "box",
+    "fillet",
+    "slot",
+    "slot",
+    "hole"
+   ],
+   "n_ops": 5,
+   "uses_params": false
+  }
+ }
+}

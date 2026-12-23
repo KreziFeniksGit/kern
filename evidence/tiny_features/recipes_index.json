@@ -1,0 +1,62 @@
+{
+ "t01_micro_orifice_plate": {
+  "family": "tiny_hole"
+ },
+ "t02_fuel_injector_nozzle": {
+  "family": "tiny_feature"
+ },
+ "t03_watch_gear_blank": {
+  "family": "tiny_feature"
+ },
+ "t04_inkjet_nozzle_block": {
+  "family": "tiny_feature"
+ },
+ "t05_microfluidic_chip": {
+  "family": "tiny_feature"
+ },
+ "t06_alignment_pin_plate": {
+  "family": "tiny_feature"
+ },
+ "t07_nozzle_cone_micro_bore": {
+  "family": "tiny_feature"
+ },
+ "t08_tiny_vent_block": {
+  "family": "tiny_feature"
+ },
+ "t09_chamfered_micro_shim": {
+  "family": "tiny_feature"
+ },
+ "t10_mini_flange_tiny_bolts": {
+  "family": "tiny_feature"
+ },
+ "t11_micro_manifold": {
+  "family": "tiny_feature"
+ },
+ "t12_tiny_spout": {
+  "family": "tiny_feature"
+ },
+ "t13_micro_hinge_leaf": {
+  "family": "tiny_feature"
+ },
+ "t14_spray_plate": {
+  "family": "tiny_feature"
+ },
+ "t15_micro_filter_screen": {
+  "family": "tiny_feature"
+ },
+ "t16_tiny_boss_on_plate": {
+  "family": "tiny_feature"
+ },
+ "t17_micro_valve_body": {
+  "family": "tiny_feature"
+ },
+ "t18_tiny_nozzle_ring": {
+  "family": "tiny_feature"
+ },
+ "t19_chamfered_micro_cube": {
+  "family": "tiny_feature"
+ },
+ "t20_tiny_syringe_tip": {
+  "family": "tiny_feature"
+ }
+}

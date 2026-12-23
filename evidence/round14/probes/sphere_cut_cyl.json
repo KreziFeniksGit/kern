@@ -1,0 +1,1 @@
+{"ops":[{"id":"ball","op":"sphere","radius":30},{"id":"tool","op":"cylinder","radius":5,"height":61,"at":[0,0,-30.5]},{"id":"out","op":"cut","base":"ball","tools":["tool"]}],"result":"out"}

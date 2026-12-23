@@ -1,0 +1,113 @@
+{
+  "ops": [
+    {
+      "id": "plate",
+      "op": "box",
+      "size": [
+        90,
+        64,
+        4
+      ]
+    },
+    {
+      "id": "lip_outer",
+      "op": "box",
+      "size": [
+        84.2,
+        58.2,
+        4
+      ],
+      "at": [
+        2.9,
+        2.9,
+        -4
+      ]
+    },
+    {
+      "id": "lip_inner",
+      "op": "box",
+      "size": [
+        79.4,
+        53.4,
+        6
+      ],
+      "at": [
+        5.3,
+        5.3,
+        -5
+      ]
+    },
+    {
+      "id": "lip",
+      "op": "cut",
+      "base": "lip_outer",
+      "tools": [
+        "lip_inner"
+      ]
+    },
+    {
+      "id": "lid_body",
+      "op": "fuse",
+      "base": "plate",
+      "tools": [
+        "lip"
+      ]
+    },
+    {
+      "id": "hole_a",
+      "op": "cylinder",
+      "radius": 1.7,
+      "height": 6,
+      "at": [
+        12,
+        12,
+        -1
+      ]
+    },
+    {
+      "id": "hole_b",
+      "op": "cylinder",
+      "radius": 1.7,
+      "height": 6,
+      "at": [
+        78,
+        12,
+        -1
+      ]
+    },
+    {
+      "id": "hole_c",
+      "op": "cylinder",
+      "radius": 1.7,
+      "height": 6,
+      "at": [
+        78,
+        52,
+        -1
+      ]
+    },
+    {
+      "id": "hole_d",
+      "op": "cylinder",
+      "radius": 1.7,
+      "height": 6,
+      "at": [
+        12,
+        52,
+        -1
+      ]
+    },
+    {
+      "id": "lid",
+      "op": "cut",
+      "base": "lid_body",
+      "tools": [
+        "hole_a",
+        "hole_b",
+        "hole_c",
+        "hole_d"
+      ]
+    }
+  ],
+  "result": "lid"
+}

@@ -1,0 +1,1 @@
+{"ops":[{"id":"b","op":"box","size":[10.0,10.0,5.0],"line":1},{"id":"s","op":"sphere","radius":3.0,"at":[1.0,1.0,4.0],"line":2},{"id":"u","op":"cut","base":"b","tools":["s"],"line":3}],"result":"u"}

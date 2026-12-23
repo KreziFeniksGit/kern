@@ -1,0 +1,9423 @@
+{
+ "meta": {
+  "date": "2026-12-19T10:50:43",
+  "commit": "70e7efb",
+  "dirty_tracked_files": true,
+  "data_dir": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data",
+  "recipes": 111,
+  "seconds": 646.17,
+  "jobs": 2,
+  "limit_s": 120.0,
+  "tolerance": 1e-06,
+  "slow_factor": 3.0,
+  "counts": {
+   "OK": 35,
+   "WRONG": 16,
+   "SLOWER": 51,
+   "HANG": 4,
+   "REFUSED": 5
+  },
+  "baseline": "evidence/round4/regress.json",
+  "changes": [
+   {
+    "name": "bugs_cone_y_top",
+    "from": "WRONG (detail changed)",
+    "to": "WRONG"
+   },
+   {
+    "name": "iso_c_arc_prism_cut_cyl",
+    "from": "OK",
+    "to": "SLOWER"
+   },
+   {
+    "name": "iso_c_arc_prism_fuse_box",
+    "from": "REFUSED",
+    "to": "OK"
+   },
+   {
+    "name": "iso_cyl_hole_side",
+    "from": "OK",
+    "to": "SLOWER"
+   },
+   {
+    "name": "iso_doc_rr_hole",
+    "from": "REFUSED",
+    "to": "SLOWER"
+   },
+   {
+    "name": "iso_doc_rr_holeop",
+    "from": "REFUSED",
+    "to": "SLOWER"
+   },
+   {
+    "name": "iso_gear8_fuse_hub",
+    "from": "HANG",
+    "to": "WRONG"
+   },
+   {
+    "name": "iso_gear_alone",
+    "from": "NO_REF",
+    "to": "WRONG"
+   },
+   {
+    "name": "iso_gear_cut_cyl",
+    "from": "HANG (detail changed)",
+    "to": "HANG"
+   },
+   {
+    "name": "iso_gear_fuse_hub",
+    "from": "HANG (detail changed)",
+    "to": "HANG"
+   },
+   {
+    "name": "iso_gear_fuse_hub_overlap",
+    "from": "HANG (detail changed)",
+    "to": "HANG"
+   },
+   {
+    "name": "iso_halfdisc_fuse_box",
+    "from": "REFUSED",
+    "to": "OK"
+   },
+   {
+    "name": "iso_revolve_hole_side",
+    "from": "SLOWER (detail changed)",
+    "to": "SLOWER"
+   },
+   {
+    "name": "iso_rr_cut_cyl_through",
+    "from": "REFUSED",
+    "to": "SLOWER"
+   },
+   {
+    "name": "iso_rr_fuse_box_top",
+    "from": "REFUSED",
+    "to": "OK"
+   },
+   {
+    "name": "iso_rr_fuse_cyl_top",
+    "from": "REFUSED",
+    "to": "SLOWER"
+   },
+   {
+    "name": "iso_rr_minus_rr_coplanar",
+    "from": "REFUSED",
+    "to": "OK"
+   },
+   {
+    "name": "iso_rr_minus_rr_flush",
+    "from": "REFUSED",
+    "to": "SLOWER"
+   },
+   {
+    "name": "iso_rr_minus_rr_flush_top",
+    "from": "REFUSED",
+    "to": "SLOWER"
+   },
+   {
+    "name": "iso_rr_shell_post_corner",
+    "from": "REFUSED",
+    "to": "SLOWER"
+   },
+   {
+    "name": "iso_rr_shell_post_mid",
+    "from": "REFUSED",
+    "to": "SLOWER"
+   },
+   {
+    "name": "iso_tiny",
+    "from": "SLOWER (detail changed)",
+    "to": "SLOWER"
+   },
+   {
+    "name": "iso_vpulley_cut_cyl",
+    "from": "REFUSED",
+    "to": "SLOWER"
+   },
+   {
+    "name": "new_brk_cut_flush_top",
+    "from": "OK",
+    "to": "SLOWER"
+   },
+   {
+    "name": "new_brk_cuts_touch_line",
+    "from": "REFUSED",
+    "to": "SLOWER"
+   },
+   {
+    "name": "new_brk_hole_tangent_edge",
+    "from": "REFUSED",
+    "to": "SLOWER"
+   },
+   {
+    "name": "new_enclosure_box",
+    "from": "REFUSED",
+    "to": "SLOWER"
+   },
+   {
+    "name": "new_enclosure_box_sq",
+    "from": "OK",
+    "to": "SLOWER"
+   },
+   {
+    "name": "new_enclosure_lid",
+    "from": "REFUSED",
+    "to": "SLOWER"
+   },
+   {
+    "name": "new_enclosure_lid_sq",
+    "from": "SLOWER (detail changed)",
+    "to": "SLOWER"
+   },
+   {
+    "name": "new_flat_pulley_setscrew",
+    "from": "SLOWER (detail changed)",
+    "to": "SLOWER"
+   },
+   {
+    "name": "new_gear_plain",
+    "from": "NO_REF",
+    "to": "WRONG"
+   },
+   {
+    "name": "new_knob",
+    "from": "SLOWER (detail changed)",
+    "to": "SLOWER"
+   },
+   {
+    "name": "new_knob_scaled_125",
+    "from": "SLOWER (detail changed)",
+    "to": "SLOWER"
+   },
+   {
+    "name": "new_l_bracket",
+    "from": "OK",
+    "to": "SLOWER"
+   },
+   {
+    "name": "new_pipe_clip",
+    "from": "REFUSED",
+    "to": "SLOWER"
+   },
+   {
+    "name": "new_pipe_clip_cyl",
+    "from": "SLOWER",
+    "to": "OK"
+   },
+   {
+    "name": "new_pipe_flange",
+    "from": "SLOWER (detail changed)",
+    "to": "SLOWER"
+   },
+   {
+    "name": "new_plate_fillet_after_holes",
+    "from": "REFUSED",
+    "to": "SLOWER"
+   },
+   {
+    "name": "new_plate_fillet_after_holes_1call",
+    "from": "OK",
+    "to": "SLOWER"
+   },
+   {
+    "name": "new_slotted_plate",
+    "from": "SLOWER (detail changed)",
+    "to": "SLOWER"
+   },
+   {
+    "name": "new_v_pulley",
+    "from": "REFUSED",
+    "to": "SLOWER"
+   },
+   {
+    "name": "new_xmm_convex_drop",
+    "from": "OK",
+    "to": "SLOWER"
+   },
+   {
+    "name": "practice_wrist_pivot_spacer",
+    "from": "SLOWER (detail changed)",
+    "to": "SLOWER"
+   },
+   {
+    "name": "practice_x_motor_mount",
+    "from": "OK",
+    "to": "SLOWER"
+   },
+   {
+    "name": "practice_x_motor_mount_raw",
+    "from": "OK",
+    "to": "SLOWER"
+   },
+   {
+    "name": "r2_bp_cone_in",
+    "from": "SLOWER (detail changed)",
+    "to": "SLOWER"
+   },
+   {
+    "name": "r2_bp_sphere",
+    "from": "OK",
+    "to": "SLOWER"
+   },
+   {
+    "name": "r2_cone_csk_flush",
+    "from": "SLOWER (detail changed)",
+    "to": "SLOWER"
+   },
+   {
+    "name": "r3_cone_fuse_side",
+    "from": "SLOWER (detail changed)",
+    "to": "SLOWER"
+   },
+   {
+    "name": "r3_cone_y_top",
+    "from": "WRONG (detail changed)",
+    "to": "WRONG"
+   },
+   {
+    "name": "r3_magnet_hub",
+    "from": "OK",
+    "to": "SLOWER"
+   },
+   {
+    "name": "r_carriage_block",
+    "from": "SLOWER (detail changed)",
+    "to": "SLOWER"
+   },
+   {
+    "name": "r_cross_holes",
+    "from": "SLOWER (detail changed)",
+    "to": "SLOWER"
+   },
+   {
+    "name": "r_ebox_holes",
+    "from": "OK",
+    "to": "SLOWER"
+   },
+   {
+    "name": "r_fillet_all",
+    "from": "OK",
+    "to": "SLOWER"
+   },
+   {
+    "name": "r_flush_cut",
+    "from": "OK",
+    "to": "SLOWER"
+   },
+   {
+    "name": "r_idler_ring",
+    "from": "OK",
+    "to": "SLOWER"
+   },
+   {
+    "name": "r_idler_ring_rev",
+    "from": "OK",
+    "to": "SLOWER"
+   },
+   {
+    "name": "r_lift_shim",
+    "from": "SLOWER (detail changed)",
+    "to": "SLOWER"
+   },
+   {
+    "name": "r_nema_plate",
+    "from": "OK",
+    "to": "SLOWER"
+   },
+   {
+    "name": "r_pivot_spacer",
+    "from": "OK",
+    "to": "SLOWER"
+   },
+   {
+    "name": "r_sector",
+    "from": "OK",
+    "to": "SLOWER"
+   },
+   {
+    "name": "r_tangent_hole",
+    "from": "SLOWER (detail changed)",
+    "to": "SLOWER"
+   }
+  ]
+ },
+ "results": {
+  "bugs_L_concave_flag": {
+   "name": "bugs_L_concave_flag",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\bugs\\L_concave_flag.json",
+   "kern_s": 0.0123,
+   "kern": {
+    "volume": 3000.0000000000014,
+    "area": 1400.0000000000007,
+    "measure_s": 0.0123,
+    "bbox": {
+     "max": [
+      20.0,
+      20.0,
+      10.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 8
+   },
+   "fc": {
+    "volume": 2999.9999999999995,
+    "area": 1399.9999999999998,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     8.333333333333332,
+     11.666666666666666,
+     4.999999999999999
+    ],
+    "inertia": [
+     116666.66666666669,
+     116666.66666666669,
+     183333.3333333335,
+     -33333.33333333337,
+     -4.3655745685100555e-11,
+     0.0
+    ],
+    "build_s": 0.01567909998993855
+   },
+   "step": {
+    "volume": 2999.9999999999995,
+    "area": 1399.9999999999998,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     8.333333333333334,
+     11.666666666666666,
+     4.999999999999999
+    ],
+    "inertia": [
+     116666.66666666669,
+     116666.66666666663,
+     183333.3333333335,
+     -33333.333333333314,
+     0.0,
+     0.0
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "OK",
+   "detail": "",
+   "wall_s": 0.588
+  },
+  "bugs_bp_cone_edge": {
+   "name": "bugs_bp_cone_edge",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\bugs\\bp_cone_edge.json",
+   "kern_s": 0.3607,
+   "kern": {
+    "volume": 3916.147524501706,
+    "area": 1604.9052105532464,
+    "measure_s": 0.3607,
+    "bbox": {
+     "max": [
+      20.0,
+      20.0,
+      10.000000000000998
+     ],
+     "min": [
+      -1.5,
+      -1.5,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 8
+   },
+   "fc": {
+    "volume": 3916.147524419643,
+    "area": 1604.9052105397163,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     -2.1316282072803006e-14,
+     -2.531308496145357e-14,
+     0.0,
+     20.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     10.146357001779478,
+     10.146357001781327,
+     4.916446845982695
+    ],
+    "inertia": [
+     161079.53744346154,
+     161079.53744355816,
+     258199.52797764144,
+     3999.3460686355247,
+     -2274.904767720145,
+     -2274.9047677476774
+    ],
+    "build_s": 0.013007300003664568
+   },
+   "step": {
+    "volume": 3916.147529507658,
+    "area": 1604.9052065312007,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     -1.0024126656228418e-07,
+     -1.0024126656228418e-07,
+     0.0,
+     20.0,
+     20.0,
+     10.0000001
+    ],
+    "center": [
+     10.146356992355372,
+     10.146356992342879,
+     4.9164468502000425
+    ],
+    "inertia": [
+     161079.53778146557,
+     161079.53778150497,
+     258199.52854393702,
+     3999.345795693749,
+     -2274.9046442471445,
+     -2274.9046444365813
+    ]
+   },
+   "bbox_rel": 1.5,
+   "status": "WRONG",
+   "detail": "bbox kern [-1.5, -1.5, 0.0, 20.0, 20.0, 10.0] vs FC [-0.0, -0.0, 0.0, 20.0, 20.0, 10.0] (rel 1.50e+00)",
+   "wall_s": 1.293
+  },
+  "bugs_cone_edge_x": {
+   "name": "bugs_cone_edge_x",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\bugs\\cone_edge_x.json",
+   "kern_s": 0.2155,
+   "kern": {
+    "volume": 3912.130770899549,
+    "area": 1614.1047861859881,
+    "measure_s": 0.2155,
+    "bbox": {
+     "max": [
+      20.0,
+      20.0,
+      10.00000000000096
+     ],
+     "min": [
+      -1.5000000000000018,
+      0.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 8
+   },
+   "fc": {
+    "volume": 3912.1307709096286,
+    "area": 1614.104786175704,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     10.153690049487228,
+     10.00000000000001,
+     4.911658004886277
+    ],
+    "inertia": [
+     164943.0501249825,
+     160780.14444240695,
+     261939.38737084728,
+     3.4924596548080444e-10,
+     -2408.839192293992,
+     -1.7462298274040222e-10
+    ],
+    "build_s": 0.012028400000417605
+   },
+   "step": {
+    "volume": 3912.1307737497536,
+    "area": 1614.104783808412,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     -1.0000000133226763e-07,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     10.0000001
+    ],
+    "center": [
+     10.153690043573258,
+     9.999999999999996,
+     4.911658007243764
+    ],
+    "inertia": [
+     164943.0501601303,
+     160780.14466739527,
+     261939.38756940886,
+     -1.1641532182693481e-10,
+     -2408.8391156305734,
+     0.0
+    ]
+   },
+   "bbox_rel": 1.5,
+   "status": "WRONG",
+   "detail": "bbox kern [-1.5, 0.0, 0.0, 20.0, 20.0, 10.0] vs FC [0.0, 0.0, 0.0, 20.0, 20.0, 10.0] (rel 1.50e+00)",
+   "wall_s": 0.963
+  },
+  "bugs_cone_y_top": {
+   "name": "bugs_cone_y_top",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\bugs\\cone_y_top.json",
+   "kern_s": 0.3945,
+   "kern": {
+    "volume": 3329.3921658338936,
+    "area": 1728.8926619363115,
+    "measure_s": 0.3945,
+    "bbox": {
+     "max": [
+      20.0,
+      20.000000000000068,
+      13.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 7
+   },
+   "fc": {
+    "volume": 3329.3921658275544,
+    "area": 1728.892661931284,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     9.999999999999998,
+     9.539973744628256,
+     4.522987739947621
+    ],
+    "inertia": [
+     136831.20926744433,
+     157669.72667109076,
+     240234.9510197899,
+     5.820766091346741e-11,
+     0.0,
+     3235.082472948445
+    ],
+    "build_s": 0.014221900011762045
+   },
+   "step": {
+    "volume": 3464.4893553640964,
+    "area": 1551.329670689738,
+    "solids": 1,
+    "valid": false,
+    "faces": 10,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.000000000002935,
+     10.00000000000019
+    ],
+    "center": [
+     10.000000338132168,
+     9.497659094184234,
+     4.456498053805094
+    ],
+    "inertia": [
+     136414.08571198228,
+     155556.44947631157,
+     244221.27312457748,
+     -0.0027359678642824292,
+     -0.0036279325431678444,
+     5693.695720980759
+    ]
+   },
+   "bbox_rel": 0.3,
+   "status": "WRONG",
+   "detail": "bbox kern [0.0, 0.0, 0.0, 20.0, 20.0, 13.0] vs FC [0.0, 0.0, 0.0, 20.0, 20.0, 10.0] (rel 3.00e-01); STEP readback invalid; STEP volume 3464.48936 vs measure 3329.39217 (rel 4.06e-02)",
+   "wall_s": 1.339
+  },
+  "bugs_csk_near_edge": {
+   "name": "bugs_csk_near_edge",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\bugs\\csk_near_edge.json",
+   "kern_s": 0.2251,
+   "kern": {
+    "volume": 1920.1020507184548,
+    "area": 1218.893500868885,
+    "measure_s": 0.2251,
+    "bbox": {
+     "max": [
+      20.0,
+      20.0,
+      5.0
+     ],
+     "min": [
+      -1.5,
+      0.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 8
+   },
+   "fc": {
+    "volume": 1920.1020506980776,
+    "area": 1218.8935008854594,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     -1.0080825063596421e-13,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     5.0
+    ],
+    "center": [
+     10.306353351765619,
+     10.000000000000027,
+     2.464101622622192
+    ],
+    "inertia": [
+     70448.00816636602,
+     65966.12849220182,
+     128516.73833275464,
+     4.656612873077393e-10,
+     -515.0103082246205,
+     -5.820766091346741e-11
+    ],
+    "build_s": 0.018246100007672794
+   },
+   "step": {
+    "volume": 1920.102053949405,
+    "area": 1218.8934986256434,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     -1.0000038102854205e-07,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     5.0000001000248355
+    ],
+    "center": [
+     10.306353337557368,
+     9.999999999999627,
+     2.464101624308657
+    ],
+    "inertia": [
+     70448.00817335729,
+     65966.12873014616,
+     128516.73857082939,
+     -6.461050361394882e-09,
+     -515.0102808684751,
+     4.147295840084553e-10
+    ]
+   },
+   "bbox_rel": 1.5,
+   "status": "WRONG",
+   "detail": "bbox kern [-1.5, 0.0, 0.0, 20.0, 20.0, 5.0] vs FC [-0.0, 0.0, 0.0, 20.0, 20.0, 5.0] (rel 1.50e+00)",
+   "wall_s": 0.972
+  },
+  "bugs_cyl_on_concave_edge": {
+   "name": "bugs_cyl_on_concave_edge",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\bugs\\cyl_on_concave_edge.json",
+   "kern_s": 0.0328,
+   "kern": {
+    "volume": 2976.438055098078,
+    "area": 1422.4115008234621,
+    "measure_s": 0.0328,
+    "bbox": {
+     "max": [
+      20.0,
+      20.0,
+      10.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 9
+   },
+   "fc": {
+    "volume": 2976.4380550980763,
+    "area": 1422.4115008234621,
+    "solids": 1,
+    "valid": true,
+    "faces": 9,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     8.321259648555992,
+     11.678740351444008,
+     5.0
+    ],
+    "inertia": [
+     116409.6540168766,
+     116409.65401687654,
+     183212.00711545197,
+     -33386.85595604859,
+     1.4551915228366852e-11,
+     -2.9103830456733704e-11
+    ],
+    "build_s": 0.02251100000285078
+   },
+   "step": {
+    "volume": 2976.438055098076,
+    "area": 1422.411500823462,
+    "solids": 1,
+    "valid": true,
+    "faces": 9,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     8.32125964855599,
+     11.67874035144401,
+     5.000000000000001
+    ],
+    "inertia": [
+     116409.6540168766,
+     116409.65401687665,
+     183212.00711545197,
+     -33386.85595604859,
+     0.0,
+     5.820766091346741e-11
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "OK",
+   "detail": "",
+   "wall_s": 0.618
+  },
+  "bugs_cyl_seam_on_face": {
+   "name": "bugs_cyl_seam_on_face",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\bugs\\cyl_seam_on_face.json",
+   "kern_s": 0.0254,
+   "kern": {
+    "volume": 1984.2920367320512,
+    "area": 1008.2743338823083,
+    "measure_s": 0.0254,
+    "bbox": {
+     "max": [
+      20.0,
+      10.0,
+      10.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 8
+   },
+   "fc": {
+    "volume": 1984.2920367320507,
+    "area": 1008.274333882308,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     10.0,
+     10.0
+    ],
+    "center": [
+     10.0,
+     4.963778945667974,
+     5.0
+    ],
+    "inertia": [
+     32869.87091232541,
+     83198.50664861678,
+     82996.843615408,
+     0.0,
+     0.0,
+     7.275957614183426e-12
+    ],
+    "build_s": 0.011002200000802986
+   },
+   "step": {
+    "volume": 1984.2920367320507,
+    "area": 1008.274333882308,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     10.0,
+     10.0
+    ],
+    "center": [
+     10.0,
+     4.963778945667973,
+     5.0
+    ],
+    "inertia": [
+     32869.87091232542,
+     83198.50664861678,
+     82996.84361540797,
+     -2.9103830456733704e-11,
+     0.0,
+     -7.275957614183426e-12
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "OK",
+   "detail": "",
+   "wall_s": 0.607
+  },
+  "iso_box_shell_post": {
+   "name": "iso_box_shell_post",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\iso\\box_shell_post.json",
+   "kern_s": 0.0471,
+   "kern": {
+    "volume": 20954.112750161865,
+    "area": 21021.778714378215,
+    "measure_s": 0.0471,
+    "bbox": {
+     "max": [
+      70.0,
+      50.0,
+      30.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 13
+   },
+   "fc": {
+    "volume": 20954.112750161876,
+    "area": 21021.778714378215,
+    "solids": 1,
+    "valid": true,
+    "faces": 13,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     70.0,
+     50.0,
+     30.0
+    ],
+    "center": [
+     33.737331380005685,
+     24.196483605458177,
+     10.920177704760105
+    ],
+    "inertia": [
+     9107027.125152161,
+     14651938.833258282,
+     19883553.140289664,
+     -441757.2433912046,
+     94715.2985230228,
+     60273.37178736925
+    ],
+    "build_s": 0.018714900012128055
+   },
+   "step": {
+    "volume": 20954.11275016189,
+    "area": 21021.778714378215,
+    "solids": 1,
+    "valid": true,
+    "faces": 13,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     70.0,
+     50.0,
+     30.0
+    ],
+    "center": [
+     33.737331380005635,
+     24.19648360545815,
+     10.920177704760096
+    ],
+    "inertia": [
+     9107027.125152208,
+     14651938.833258335,
+     19883553.14028971,
+     -441757.24339125305,
+     94715.2985230023,
+     60273.371787358075
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "OK",
+   "detail": "",
+   "wall_s": 0.669
+  },
+  "iso_c_arc_prism_cut_cyl": {
+   "name": "iso_c_arc_prism_cut_cyl",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\iso\\c_arc_prism_cut_cyl.json",
+   "kern_s": 0.101,
+   "kern": {
+    "volume": 850.994618004403,
+    "area": 879.0140887275721,
+    "measure_s": 0.101,
+    "bbox": {
+     "max": [
+      13.0,
+      1.88954265264927e-15,
+      8.0
+     ],
+     "min": [
+      -13.0,
+      -13.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 7
+   },
+   "fc": {
+    "volume": 850.9946180044022,
+    "area": 879.0140887275718,
+    "solids": 1,
+    "valid": true,
+    "faces": 7,
+    "bbox": [
+     -13.0,
+     -12.999999999999998,
+     0.0,
+     13.0,
+     0.0,
+     8.0
+    ],
+    "center": [
+     1.1741889509024926e-15,
+     -7.284444452884378,
+     4.000000000000002
+    ],
+    "inertia": [
+     15563.49151113566,
+     62847.16561326842,
+     69333.38119902383,
+     -8.470759781062112e-12,
+     2.8865798640256493e-14,
+     -3.637978807091713e-12
+    ],
+    "build_s": 0.011749600002076477
+   },
+   "step": {
+    "volume": 850.9946180044033,
+    "area": 879.0140887275719,
+    "solids": 1,
+    "valid": true,
+    "faces": 7,
+    "bbox": [
+     -13.0,
+     -13.0,
+     0.0,
+     13.0,
+     1.88954265264927e-15,
+     8.0
+    ],
+    "center": [
+     -1.9087868159944832e-15,
+     -7.284444452884376,
+     4.0
+    ],
+    "inertia": [
+     15563.491511135682,
+     62847.16561326849,
+     69333.38119902383,
+     1.0910684221671218e-11,
+     -1.2652101588628276e-12,
+     3.637978807091713e-12
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "SLOWER",
+   "detail": "kern 0.101 s > 3 x FC build 0.012 s",
+   "wall_s": 0.767
+  },
+  "iso_c_arc_prism_fuse_box": {
+   "name": "iso_c_arc_prism_fuse_box",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\iso\\c_arc_prism_fuse_box.json",
+   "kern_s": 0.0464,
+   "kern": {
+    "volume": 1773.3219785567055,
+    "area": 1299.2669900021483,
+    "measure_s": 0.0464,
+    "bbox": {
+     "max": [
+      13.0,
+      1.88954265264927e-15,
+      9.0
+     ],
+     "min": [
+      -13.0,
+      -18.0,
+      -1.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 13
+   },
+   "fc": {
+    "volume": 1773.3219785567048,
+    "area": 1299.2669900021476,
+    "solids": 1,
+    "valid": true,
+    "faces": 13,
+    "bbox": [
+     -13.0,
+     -18.0,
+     -1.0,
+     13.0,
+     0.0,
+     9.0
+    ],
+    "center": [
+     2.6430155253431263e-16,
+     -11.344433541452354,
+     4.0
+    ],
+    "inertia": [
+     53037.809091515344,
+     90857.56012275946,
+     119219.93477633657,
+     -1.5422219766353678e-12,
+     -1.0302869668521453e-13,
+     -1.4551915228366852e-11
+    ],
+    "build_s": 0.015538000006927177
+   },
+   "step": {
+    "volume": 1773.3219785567053,
+    "area": 1299.2669900021478,
+    "solids": 1,
+    "valid": true,
+    "faces": 13,
+    "bbox": [
+     -13.0,
+     -18.0,
+     -1.0,
+     13.0,
+     1.88954265264927e-15,
+     9.0
+    ],
+    "center": [
+     -9.937478580225766e-16,
+     -11.344433541452348,
+     4.0
+    ],
+    "inertia": [
+     53037.80909151549,
+     90857.56012275947,
+     119219.93477633677,
+     2.166280889184961e-11,
+     -5.346834086594754e-13,
+     1.4551915228366852e-11
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "OK",
+   "detail": "",
+   "wall_s": 0.626
+  },
+  "iso_cyl_hole_side": {
+   "name": "iso_cyl_hole_side",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\iso\\cyl_hole_side.json",
+   "kern_s": 0.0806,
+   "kern": {
+    "volume": 5614.052266482901,
+    "area": 2249.2737845449115,
+    "measure_s": 0.0806,
+    "bbox": {
+     "max": [
+      15.0,
+      15.0,
+      8.0
+     ],
+     "min": [
+      -15.0,
+      -15.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 5
+   },
+   "fc": {
+    "volume": 5614.052961016605,
+    "area": 2249.2740736360233,
+    "solids": 1,
+    "valid": true,
+    "faces": 5,
+    "bbox": [
+     -15.0000001,
+     -15.0000001,
+     -1e-07,
+     15.0000001,
+     15.0000001,
+     8.0000001
+    ],
+    "center": [
+     1.006778541731329e-06,
+     -0.061764133550468524,
+     3.999999931969652
+    ],
+    "inertia": [
+     344693.9613528405,
+     348225.20033988374,
+     632620.9943797195,
+     -0.04119272008754217,
+     0.00277891628277048,
+     0.0036584609133569757
+    ],
+    "build_s": 0.0195355999894673
+   },
+   "step": {
+    "volume": 5614.052266464507,
+    "area": 2249.2737846038685,
+    "solids": 1,
+    "valid": true,
+    "faces": 5,
+    "bbox": [
+     -15.0000001,
+     -15.0000001,
+     -1e-07,
+     15.0000001,
+     15.000000100003751,
+     8.0000001
+    ],
+    "center": [
+     7.798570573546772e-12,
+     -0.061765240637151546,
+     4.000000000011483
+    ],
+    "inertia": [
+     344693.89559581416,
+     348225.14276250463,
+     632620.8710314047,
+     -5.798192237512462e-07,
+     -1.0373938863444637e-07,
+     -8.310250905196881e-07
+    ]
+   },
+   "bbox_rel": 1e-07,
+   "status": "SLOWER",
+   "detail": "kern 0.081 s > 3 x FC build 0.020 s",
+   "wall_s": 0.698
+  },
+  "iso_doc_rr": {
+   "name": "iso_doc_rr",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\iso\\doc_rr.json",
+   "kern_s": 0.0145,
+   "kern": {
+    "volume": 11785.398163397445,
+    "area": 3671.2388980384685,
+    "measure_s": 0.0145,
+    "bbox": {
+     "max": [
+      40.0,
+      30.0,
+      10.0
+     ],
+     "min": [
+      -4.440892098500626e-16,
+      -4.440892098500626e-16,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 10
+   },
+   "fc": {
+    "volume": 11785.398163397445,
+    "area": 3671.2388980384694,
+    "solids": 1,
+    "valid": true,
+    "faces": 10,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     40.0,
+     30.0,
+     10.0
+    ],
+    "center": [
+     20.000000000000004,
+     15.000000000000002,
+     4.999999999999999
+    ],
+    "inertia": [
+     956660.2062226245,
+     1621501.6433139695,
+     2381738.5468133036,
+     4.656612873077393e-10,
+     -2.3283064365386963e-10,
+     -1.1641532182693481e-10
+    ],
+    "build_s": 0.006848999997600913
+   },
+   "step": {
+    "volume": 11785.398163397445,
+    "area": 3671.2388980384685,
+    "solids": 1,
+    "valid": true,
+    "faces": 10,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     40.0,
+     30.0,
+     10.0
+    ],
+    "center": [
+     20.000000000000004,
+     15.000000000000002,
+     4.999999999999999
+    ],
+    "inertia": [
+     956660.2062226236,
+     1621501.6433139695,
+     2381738.5468133017,
+     4.656612873077393e-10,
+     -2.3283064365386963e-10,
+     -1.1641532182693481e-10
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "OK",
+   "detail": "",
+   "wall_s": 0.571
+  },
+  "iso_doc_rr_hole": {
+   "name": "iso_doc_rr_hole",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\iso\\doc_rr_hole.json",
+   "kern_s": 0.1033,
+   "kern": {
+    "volume": 11502.654824574367,
+    "area": 3803.18578948924,
+    "measure_s": 0.1033,
+    "bbox": {
+     "max": [
+      40.0,
+      30.0,
+      10.0
+     ],
+     "min": [
+      -4.440892098500626e-16,
+      -4.440892098500626e-16,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 11
+   },
+   "fc": {
+    "volume": 11502.654824574367,
+    "area": 3803.18578948924,
+    "solids": 1,
+    "valid": true,
+    "faces": 11,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     40.0,
+     30.0,
+     10.0
+    ],
+    "center": [
+     19.999999999999996,
+     15.0,
+     5.000000000000001
+    ],
+    "inertia": [
+     953667.8392200801,
+     1618509.2763114292,
+     2380466.2017886033,
+     -4.656612873077393e-10,
+     0.0,
+     1.1641532182693481e-10
+    ],
+    "build_s": 0.01680510000733193
+   },
+   "step": {
+    "volume": 11502.654824574365,
+    "area": 3803.1857894892396,
+    "solids": 1,
+    "valid": true,
+    "faces": 11,
+    "bbox": [
+     -8.881784197001252e-16,
+     -8.881784197001252e-16,
+     0.0,
+     40.0,
+     30.0,
+     10.0
+    ],
+    "center": [
+     20.0,
+     14.999999999999998,
+     5.0
+    ],
+    "inertia": [
+     953667.8392200805,
+     1618509.2763114274,
+     2380466.2017886033,
+     -4.656612873077393e-10,
+     0.0,
+     -2.3283064365386963e-10
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "SLOWER",
+   "detail": "kern 0.103 s > 3 x FC build 0.017 s",
+   "wall_s": 0.748
+  },
+  "iso_doc_rr_holeop": {
+   "name": "iso_doc_rr_holeop",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\iso\\doc_rr_holeop.json",
+   "kern_s": 0.0936,
+   "kern": {
+    "volume": 11502.654824574367,
+    "area": 3803.18578948924,
+    "measure_s": 0.0936,
+    "bbox": {
+     "max": [
+      40.0,
+      30.0,
+      10.0
+     ],
+     "min": [
+      -4.440892098500626e-16,
+      -4.440892098500626e-16,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 11
+   },
+   "fc": {
+    "volume": 11502.654824574367,
+    "area": 3803.18578948924,
+    "solids": 1,
+    "valid": true,
+    "faces": 11,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     40.0,
+     30.0,
+     10.0
+    ],
+    "center": [
+     19.999999999999996,
+     15.0,
+     4.999999999999999
+    ],
+    "inertia": [
+     953667.8392200801,
+     1618509.2763114301,
+     2380466.2017886033,
+     -1.3969838619232178e-09,
+     -4.656612873077393e-10,
+     -1.1641532182693481e-10
+    ],
+    "build_s": 0.020528799999738112
+   },
+   "step": {
+    "volume": 11502.654824574365,
+    "area": 3803.1857894892396,
+    "solids": 1,
+    "valid": true,
+    "faces": 11,
+    "bbox": [
+     -8.881784197001252e-16,
+     -8.881784197001252e-16,
+     0.0,
+     40.0,
+     30.0,
+     10.0
+    ],
+    "center": [
+     20.0,
+     14.999999999999998,
+     4.999999999999999
+    ],
+    "inertia": [
+     953667.8392200805,
+     1618509.2763114274,
+     2380466.2017886033,
+     -9.313225746154785e-10,
+     -2.3283064365386963e-10,
+     -3.4924596548080444e-10
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "SLOWER",
+   "detail": "kern 0.094 s > 3 x FC build 0.021 s",
+   "wall_s": 0.723
+  },
+  "iso_gear8_fuse_hub": {
+   "name": "iso_gear8_fuse_hub",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\iso\\gear8_fuse_hub.json",
+   "kern_s": 40.0102,
+   "kern": {
+    "volume": 1491.2676460985647,
+    "area": 1461.550266135926,
+    "measure_s": 40.0102,
+    "bbox": {
+     "max": [
+      10.0,
+      10.00000000000001,
+      12.0
+     ],
+     "min": [
+      -10.000000000000021,
+      -10.00000000000001,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 548
+   },
+   "fc": {
+    "volume": 1303.2540840255383,
+    "area": 1110.078756447171,
+    "solids": 1,
+    "valid": true,
+    "faces": 3236,
+    "bbox": [
+     -10.0,
+     -10.0,
+     0.0,
+     10.0,
+     10.0,
+     12.0
+    ],
+    "center": [
+     -2.9797351268040095e-16,
+     -2.778117186061524e-15,
+     3.781026533689458
+    ],
+    "inertia": [
+     30695.673060006207,
+     30695.67306000639,
+     42947.2857375844,
+     2.132312795741187e-12,
+     1.5962151742187448e-12,
+     -1.6956726736329323e-11
+    ],
+    "build_s": 11.271225800010143
+   },
+   "step": {
+    "volume": 1491.2676460987077,
+    "area": 1461.5502661359278,
+    "solids": 1,
+    "valid": true,
+    "faces": 548,
+    "bbox": [
+     -10.000000000000021,
+     -10.00000000000001,
+     0.0,
+     10.0,
+     10.00000000000001,
+     12.0
+    ],
+    "center": [
+     -1.465125283285087e-14,
+     -3.1255400820654484e-15,
+     3.682557569344408
+    ],
+    "inertia": [
+     40615.19069590814,
+     40615.190695908124,
+     61457.7812419539,
+     1.5887353067249176e-11,
+     -1.5285222409172465e-11,
+     -7.969581216130692e-12
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "WRONG",
+   "detail": "volume kern 1491.26765 vs FC 1303.25408 (rel 1.44e-01); area kern 1461.55027 vs FC 1110.07876 (rel 3.17e-01)",
+   "wall_s": 92.633
+  },
+  "iso_gear_alone": {
+   "name": "iso_gear_alone",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\iso\\gear_alone.json",
+   "kern_s": 1.4916,
+   "kern": {
+    "volume": 5959.06566400225,
+    "area": 4063.2431695534183,
+    "measure_s": 1.4916,
+    "bbox": {
+     "max": [
+      19.5,
+      19.500000000000004,
+      6.0
+     ],
+     "min": [
+      -19.5,
+      -19.5,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 1636
+   },
+   "fc": {
+    "volume": 5874.173871553926,
+    "area": 3470.5093229678746,
+    "solids": 1,
+    "valid": true,
+    "faces": 9699,
+    "bbox": [
+     -19.5,
+     -19.5,
+     0.0,
+     19.5,
+     19.5,
+     6.0
+    ],
+    "center": [
+     -1.7883927014752367e-15,
+     1.6117456336184582e-15,
+     3.000000000000012
+    ],
+    "inertia": [
+     505755.6488228117,
+     505755.6488228081,
+     976266.2544162892,
+     3.4683479373029933e-11,
+     -5.741204950684988e-11,
+     2.0462976814548665e-12
+    ],
+    "build_s": 77.55006900000444
+   },
+   "step": {
+    "volume": 5959.06566400223,
+    "area": 4063.2431695534,
+    "solids": 1,
+    "valid": true,
+    "faces": 1636,
+    "bbox": [
+     -19.5,
+     -19.5,
+     0.0,
+     19.5,
+     19.5,
+     6.0
+    ],
+    "center": [
+     2.950952029060134e-15,
+     1.1157961228007332e-14,
+     3.0000000000000027
+    ],
+    "inertia": [
+     529359.6875532983,
+     529359.687553298,
+     1022964.9811225827,
+     1.2771857589216158e-10,
+     1.3537368508159754e-10,
+     7.755218689453629e-11
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "WRONG",
+   "detail": "volume kern 5959.06566 vs FC 5874.17387 (rel 1.45e-02); area kern 4063.24317 vs FC 3470.50932 (rel 1.71e-01)",
+   "wall_s": 88.315
+  },
+  "iso_gear_cut_cyl": {
+   "name": "iso_gear_cut_cyl",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\iso\\gear_cut_cyl.json",
+   "kern_s": 120.2705,
+   "fc": {
+    "volume": 5874.173871553926,
+    "area": 3470.5093229678746,
+    "solids": 1,
+    "valid": true,
+    "faces": 9699,
+    "bbox": [
+     -19.5,
+     -19.5,
+     0.0,
+     19.5,
+     19.5,
+     6.0
+    ],
+    "center": [
+     -1.7883927014752367e-15,
+     1.6117456336184582e-15,
+     3.000000000000012
+    ],
+    "inertia": [
+     505755.6488228117,
+     505755.6488228081,
+     976266.2544162892,
+     3.4683479373029933e-11,
+     -5.741204950684988e-11,
+     2.0462976814548665e-12
+    ],
+    "build_s": 80.7512415000092
+   },
+   "status": "HANG",
+   "detail": "kern measure still running after 120 s; FC: built volume 5874.17387",
+   "wall_s": 201.645
+  },
+  "iso_gear_fuse_hub": {
+   "name": "iso_gear_fuse_hub",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\iso\\gear_fuse_hub.json",
+   "kern_s": 120.2525,
+   "fc": {
+    "volume": 6915.611836218952,
+    "area": 3679.4252344315723,
+    "solids": 1,
+    "valid": true,
+    "faces": 9700,
+    "bbox": [
+     -19.5,
+     -19.5,
+     0.0,
+     19.5,
+     19.5,
+     12.0
+    ],
+    "center": [
+     7.59002280018988e-15,
+     -1.899854726868253e-14,
+     3.80134188733796
+    ],
+    "inertia": [
+     549188.2510158616,
+     549188.2510158581,
+     999263.3016891894,
+     3.618824241688185e-11,
+     3.574173705744427e-10,
+     -5.342305392118863e-10
+    ],
+    "build_s": 70.8460696000111
+   },
+   "status": "HANG",
+   "detail": "kern measure still running after 120 s; FC: built volume 6915.61184",
+   "wall_s": 191.663
+  },
+  "iso_gear_fuse_hub_overlap": {
+   "name": "iso_gear_fuse_hub_overlap",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\iso\\gear_fuse_hub_overlap.json",
+   "kern_s": 120.262,
+   "fc": {
+    "volume": 6915.611836218952,
+    "area": 3679.4252344315723,
+    "solids": 1,
+    "valid": true,
+    "faces": 9700,
+    "bbox": [
+     -19.5,
+     -19.5,
+     0.0,
+     19.5,
+     19.5,
+     12.0
+    ],
+    "center": [
+     7.59002280018988e-15,
+     -1.899854726868253e-14,
+     3.80134188733796
+    ],
+    "inertia": [
+     549188.2510158616,
+     549188.2510158581,
+     999263.3016891894,
+     3.618824241688185e-11,
+     3.574173705744427e-10,
+     -5.342305392118863e-10
+    ],
+    "build_s": 86.77591470000334
+   },
+   "status": "HANG",
+   "detail": "kern measure still running after 120 s; FC: built volume 6915.61184",
+   "wall_s": 207.688
+  },
+  "iso_halfdisc_fuse_box": {
+   "name": "iso_halfdisc_fuse_box",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\iso\\halfdisc_fuse_box.json",
+   "kern_s": 0.0227,
+   "kern": {
+    "volume": 3029.959039992623,
+    "area": 1522.0988430739442,
+    "measure_s": 0.0227,
+    "bbox": {
+     "max": [
+      13.0,
+      1.88954265264927e-15,
+      9.0
+     ],
+     "min": [
+      -13.0,
+      -18.0,
+      -1.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 11
+   },
+   "fc": {
+    "volume": 3029.9590399926224,
+    "area": 1522.0988430739435,
+    "solids": 1,
+    "valid": true,
+    "faces": 11,
+    "bbox": [
+     -13.0,
+     -18.0,
+     -1.0,
+     13.0,
+     0.0,
+     9.0
+    ],
+    "center": [
+     3.2298277826729435e-16,
+     -8.399673504077677,
+     4.000000000000001
+    ],
+    "inertia": [
+     105598.26052520261,
+     128975.55098631559,
+     196494.24841826368,
+     -5.327107871186585e-12,
+     -1.857625164802812e-12,
+     -2.9103830456733704e-11
+    ],
+    "build_s": 0.012809799998649396
+   },
+   "step": {
+    "volume": 3029.959039992622,
+    "area": 1522.0988430739435,
+    "solids": 1,
+    "valid": true,
+    "faces": 11,
+    "bbox": [
+     -13.0,
+     -18.0,
+     -1.0,
+     13.0,
+     1.88954265264927e-15,
+     9.0
+    ],
+    "center": [
+     -1.1327288218399334e-15,
+     -8.399673504077676,
+     4.000000000000001
+    ],
+    "inertia": [
+     105598.26052520279,
+     128975.55098631559,
+     196494.2484182638,
+     3.429223311906319e-11,
+     -4.440892098500626e-15,
+     2.9103830456733704e-11
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "OK",
+   "detail": "",
+   "wall_s": 0.635
+  },
+  "iso_revolve_hole_side": {
+   "name": "iso_revolve_hole_side",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\iso\\revolve_hole_side.json",
+   "kern_s": 0.1764,
+   "kern": {
+    "volume": 5458.383039809786,
+    "area": 2326.8244012246537,
+    "measure_s": 0.1764,
+    "bbox": {
+     "max": [
+      15.0,
+      15.0,
+      8.0
+     ],
+     "min": [
+      -15.0,
+      -15.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 5
+   },
+   "fc": {
+    "volume": 5458.383947506121,
+    "area": 2326.824718137664,
+    "solids": 1,
+    "valid": true,
+    "faces": 5,
+    "bbox": [
+     -15.0000001,
+     -15.0000001,
+     -1e-07,
+     15.0000001,
+     15.0000001,
+     8.0000001
+    ],
+    "center": [
+     1.2595700593582883e-06,
+     -0.0629498080695017,
+     3.9999999231392485
+    ],
+    "inertia": [
+     343617.9531218094,
+     347142.69387262466,
+     632137.2635379509,
+     -0.04761189555960674,
+     0.0031217634134568864,
+     0.004138458509942211
+    ],
+    "build_s": 0.026140400004805997
+   },
+   "step": {
+    "volume": 5458.3830399235185,
+    "area": 2326.8244010861963,
+    "solids": 1,
+    "valid": true,
+    "faces": 5,
+    "bbox": [
+     -15.0000001,
+     -15.0000001,
+     -1e-07,
+     15.0000001,
+     15.000000100003751,
+     8.0000001
+    ],
+    "center": [
+     6.868615006088348e-12,
+     -0.06295118786043936,
+     4.00000000002129
+    ],
+    "inertia": [
+     343617.8763863985,
+     347142.6259820245,
+     632137.1189038521,
+     -5.15967597014131e-07,
+     -1.0255868687556577e-07,
+     -1.0450064564793138e-06
+    ]
+   },
+   "bbox_rel": 1e-07,
+   "status": "SLOWER",
+   "detail": "kern 0.176 s > 3 x FC build 0.026 s",
+   "wall_s": 0.92
+  },
+  "iso_rr_cut_cyl_through": {
+   "name": "iso_rr_cut_cyl_through",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\iso\\rr_cut_cyl_through.json",
+   "kern_s": 0.0979,
+   "kern": {
+    "volume": 103224.69004940776,
+    "area": 14338.106036232339,
+    "measure_s": 0.0979,
+    "bbox": {
+     "max": [
+      70.0,
+      50.0,
+      30.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 11
+   },
+   "fc": {
+    "volume": 103224.69004940774,
+    "area": 14338.106036232339,
+    "solids": 1,
+    "valid": true,
+    "faces": 11,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     70.0,
+     50.0,
+     30.0
+    ],
+    "center": [
+     35.12325975734049,
+     25.041086585780167,
+     15.0
+    ],
+    "inertia": [
+     29073423.655754626,
+     49370985.24906844,
+     62960705.39741185,
+     64140.014365166426,
+     -1.4901161193847656e-08,
+     -1.4901161193847656e-08
+    ],
+    "build_s": 0.015964999998686835
+   },
+   "step": {
+    "volume": 103224.69004940773,
+    "area": 14338.106036232335,
+    "solids": 1,
+    "valid": true,
+    "faces": 11,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     70.0,
+     50.0,
+     30.0
+    ],
+    "center": [
+     35.123259757340506,
+     25.041086585780164,
+     15.000000000000002
+    ],
+    "inertia": [
+     29073423.655754626,
+     49370985.24906838,
+     62960705.39741185,
+     64140.01436518133,
+     7.450580596923828e-09,
+     -7.450580596923828e-09
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "SLOWER",
+   "detail": "kern 0.098 s > 3 x FC build 0.016 s",
+   "wall_s": 0.744
+  },
+  "iso_rr_fuse_box_top": {
+   "name": "iso_rr_fuse_box_top",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\iso\\rr_fuse_box_top.json",
+   "kern_s": 0.0417,
+   "kern": {
+    "volume": 104572.92006587701,
+    "area": 14029.168026350791,
+    "measure_s": 0.0417,
+    "bbox": {
+     "max": [
+      70.0,
+      50.0,
+      35.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 15
+   },
+   "fc": {
+    "volume": 104572.92006587694,
+    "area": 14029.168026350791,
+    "solids": 1,
+    "valid": true,
+    "faces": 15,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     70.0,
+     50.0,
+     35.0
+    ],
+    "center": [
+     35.000000000000014,
+     25.00000000000001,
+     15.0836736699567
+    ],
+    "inertia": [
+     29317930.618036434,
+     49786532.24965739,
+     63186655.81370324,
+     1.4901161193847656e-08,
+     2.2351741790771484e-08,
+     1.4901161193847656e-08
+    ],
+    "build_s": 0.021117800002684817
+   },
+   "step": {
+    "volume": 104572.92006587696,
+    "area": 14029.168026350788,
+    "solids": 1,
+    "valid": true,
+    "faces": 15,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     70.0,
+     50.0,
+     35.0
+    ],
+    "center": [
+     35.0,
+     25.000000000000007,
+     15.083673669956694
+    ],
+    "inertia": [
+     29317930.61803642,
+     49786532.24965748,
+     63186655.81370327,
+     -1.4901161193847656e-08,
+     -2.2351741790771484e-08,
+     0.0
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "OK",
+   "detail": "",
+   "wall_s": 0.771
+  },
+  "iso_rr_fuse_cyl_top": {
+   "name": "iso_rr_fuse_cyl_top",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\iso\\rr_fuse_cyl_top.json",
+   "kern_s": 0.0886,
+   "kern": {
+    "volume": 104214.29173528854,
+    "area": 13923.415805958486,
+    "measure_s": 0.0886,
+    "bbox": {
+     "max": [
+      70.0,
+      50.0,
+      35.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 12
+   },
+   "fc": {
+    "volume": 104214.29173528851,
+    "area": 13923.415805958486,
+    "solids": 1,
+    "valid": true,
+    "faces": 12,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     70.0,
+     50.0,
+     35.0
+    ],
+    "center": [
+     34.99321726094102,
+     24.993217260941016,
+     15.023739586706458
+    ],
+    "inertia": [
+     29207707.879101947,
+     49676309.510722846,
+     63186017.64748129,
+     -3529.497299551964,
+     12353.240548498929,
+     12353.240548491478
+    ],
+    "build_s": 0.015521099994657561
+   },
+   "step": {
+    "volume": 104214.29173528853,
+    "area": 13923.415805958482,
+    "solids": 1,
+    "valid": true,
+    "faces": 12,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     70.0,
+     50.0,
+     35.0
+    ],
+    "center": [
+     34.99321726094101,
+     24.99321726094101,
+     15.023739586706453
+    ],
+    "inertia": [
+     29207707.87910199,
+     49676309.510722965,
+     63186017.64748141,
+     -3529.497299566865,
+     12353.240548461676,
+     12353.240548476577
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "SLOWER",
+   "detail": "kern 0.089 s > 3 x FC build 0.016 s",
+   "wall_s": 0.766
+  },
+  "iso_rr_minus_rr_coplanar": {
+   "name": "iso_rr_minus_rr_coplanar",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\iso\\rr_minus_rr_coplanar.json",
+   "kern_s": 0.0493,
+   "kern": {
+    "volume": 4772.530964914874,
+    "area": 5158.796447372311,
+    "measure_s": 0.0493,
+    "bbox": {
+     "max": [
+      60.0,
+      40.0,
+      2.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 10
+   },
+   "fc": {
+    "volume": 4772.530964914873,
+    "area": 5158.79644737231,
+    "solids": 1,
+    "valid": true,
+    "faces": 10,
+    "bbox": [
+     -8.881784197001252e-16,
+     -1.3322676295501878e-15,
+     0.0,
+     60.0,
+     40.0,
+     2.0
+    ],
+    "center": [
+     29.999999999999996,
+     19.999999999999993,
+     0.9999999999999998
+    ],
+    "inertia": [
+     631547.5611995067,
+     1418303.8997970866,
+     2046669.7736866493,
+     -9.313225746154785e-10,
+     -2.9103830456733704e-11,
+     -2.9103830456733704e-11
+    ],
+    "build_s": 0.022100699992734008
+   },
+   "step": {
+    "volume": 4772.530964914873,
+    "area": 5158.7964473723105,
+    "solids": 1,
+    "valid": true,
+    "faces": 10,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     60.0,
+     40.0,
+     2.0
+    ],
+    "center": [
+     29.999999999999996,
+     20.0,
+     1.0
+    ],
+    "inertia": [
+     631547.5611995058,
+     1418303.8997970875,
+     2046669.7736866483,
+     -4.656612873077393e-10,
+     0.0,
+     0.0
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "OK",
+   "detail": "",
+   "wall_s": 0.675
+  },
+  "iso_rr_minus_rr_flush": {
+   "name": "iso_rr_minus_rr_flush",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\iso\\rr_minus_rr_flush.json",
+   "kern_s": 0.1034,
+   "kern": {
+    "volume": 1451.398223686156,
+    "area": 2166.796447372312,
+    "measure_s": 0.1034,
+    "bbox": {
+     "max": [
+      60.0,
+      40.0,
+      2.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 18
+   },
+   "fc": {
+    "volume": 1451.398223686155,
+    "area": 2166.79644737231,
+    "solids": 1,
+    "valid": true,
+    "faces": 18,
+    "bbox": [
+     -8.881784197001252e-16,
+     -1.3322676295501878e-15,
+     0.0,
+     60.0,
+     40.0,
+     2.0
+    ],
+    "center": [
+     29.999999999999968,
+     19.999999999999993,
+     1.0
+    ],
+    "inertia": [
+     348113.36693037185,
+     671772.5971943757,
+     1018918.3653089569,
+     -9.313225746154785e-10,
+     -7.275957614183426e-12,
+     -1.8189894035458565e-11
+    ],
+    "build_s": 0.03067900000314694
+   },
+   "step": {
+    "volume": 1451.398223686155,
+    "area": 2166.7964473723123,
+    "solids": 1,
+    "valid": true,
+    "faces": 18,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     60.0,
+     40.0,
+     2.0
+    ],
+    "center": [
+     29.999999999999986,
+     19.999999999999993,
+     1.0
+    ],
+    "inertia": [
+     348113.3669303722,
+     671772.5971943727,
+     1018918.3653089544,
+     -4.656612873077393e-10,
+     0.0,
+     -1.8189894035458565e-11
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "SLOWER",
+   "detail": "kern 0.103 s > 3 x FC build 0.031 s",
+   "wall_s": 0.781
+  },
+  "iso_rr_minus_rr_flush_top": {
+   "name": "iso_rr_minus_rr_flush_top",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\iso\\rr_minus_rr_flush_top.json",
+   "kern_s": 0.1044,
+   "kern": {
+    "volume": 1451.398223686156,
+    "area": 2166.796447372312,
+    "measure_s": 0.1044,
+    "bbox": {
+     "max": [
+      60.0,
+      40.0,
+      2.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 18
+   },
+   "fc": {
+    "volume": 1451.398223686155,
+    "area": 2166.79644737231,
+    "solids": 1,
+    "valid": true,
+    "faces": 18,
+    "bbox": [
+     -8.881784197001252e-16,
+     -1.3322676295501878e-15,
+     0.0,
+     60.0,
+     40.0,
+     2.0
+    ],
+    "center": [
+     29.999999999999968,
+     19.999999999999993,
+     1.0
+    ],
+    "inertia": [
+     348113.36693037185,
+     671772.5971943757,
+     1018918.3653089569,
+     -9.313225746154785e-10,
+     -7.275957614183426e-12,
+     -1.8189894035458565e-11
+    ],
+    "build_s": 0.02933360000315588
+   },
+   "step": {
+    "volume": 1451.398223686155,
+    "area": 2166.7964473723123,
+    "solids": 1,
+    "valid": true,
+    "faces": 18,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     60.0,
+     40.0,
+     2.0
+    ],
+    "center": [
+     29.999999999999986,
+     19.999999999999993,
+     1.0
+    ],
+    "inertia": [
+     348113.3669303722,
+     671772.5971943727,
+     1018918.3653089544,
+     -4.656612873077393e-10,
+     0.0,
+     -1.8189894035458565e-11
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "SLOWER",
+   "detail": "kern 0.104 s > 3 x FC build 0.029 s",
+   "wall_s": 0.782
+  },
+  "iso_rr_shell": {
+   "name": "iso_rr_shell",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\iso\\rr_shell.json",
+   "kern_s": 0.0359,
+   "kern": {
+    "volume": 19449.486557068754,
+    "area": 19908.884780754906,
+    "measure_s": 0.0359,
+    "bbox": {
+     "max": [
+      70.00000000000001,
+      50.0,
+      30.0
+     ],
+     "min": [
+      0.0,
+      -8.881784197001252e-16,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 26
+   },
+   "fc": {
+    "volume": 19449.48655706874,
+    "area": 19908.884780754906,
+    "solids": 1,
+    "valid": true,
+    "faces": 19,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     70.0,
+     50.0,
+     30.0
+    ],
+    "center": [
+     35.000000000000064,
+     25.00000000000004,
+     10.649065940095335
+    ],
+    "inertia": [
+     8377193.463396404,
+     13186120.344122719,
+     17915466.60137856,
+     4.842877388000488e-08,
+     9.313225746154785e-10,
+     -1.862645149230957e-09
+    ],
+    "build_s": 0.027859199995873496
+   },
+   "step": {
+    "volume": 19449.486557068736,
+    "area": 19908.884780754903,
+    "solids": 1,
+    "valid": true,
+    "faces": 26,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     70.0,
+     50.0,
+     30.0
+    ],
+    "center": [
+     35.000000000000064,
+     25.000000000000043,
+     10.649065940095346
+    ],
+    "inertia": [
+     8377193.463396391,
+     13186120.344122682,
+     17915466.601378553,
+     2.60770320892334e-08,
+     5.587935447692871e-09,
+     5.587935447692871e-09
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "OK",
+   "detail": "",
+   "wall_s": 0.667
+  },
+  "iso_rr_shell_post_corner": {
+   "name": "iso_rr_shell_post_corner",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\iso\\rr_shell_post_corner.json",
+   "kern_s": 0.1362,
+   "kern": {
+    "volume": 20411.59930723062,
+    "area": 20458.66349513312,
+    "measure_s": 0.1362,
+    "bbox": {
+     "max": [
+      70.0,
+      50.0,
+      30.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 21
+   },
+   "fc": {
+    "volume": 20411.599307230656,
+    "area": 20458.66349513312,
+    "solids": 1,
+    "valid": true,
+    "faces": 21,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     70.0,
+     50.0,
+     30.0
+    ],
+    "center": [
+     33.70377131006679,
+     24.175127197315316,
+     10.830581984149484
+    ],
+    "inertia": [
+     8724603.955244502,
+     13946074.185639448,
+     18895420.228690736,
+     -441192.19339547865,
+     97085.83111488353,
+     61781.89252766408
+    ],
+    "build_s": 0.036271200006012805
+   },
+   "step": {
+    "volume": 20411.599307230645,
+    "area": 20458.663495133114,
+    "solids": 1,
+    "valid": true,
+    "faces": 21,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     70.0,
+     50.0,
+     30.0
+    ],
+    "center": [
+     33.70377131006689,
+     24.175127197315284,
+     10.830581984149484
+    ],
+    "inertia": [
+     8724603.955244552,
+     13946074.185639348,
+     18895420.228690557,
+     -441192.19339546,
+     97085.83111490775,
+     61781.892527666874
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "SLOWER",
+   "detail": "kern 0.136 s > 3 x FC build 0.036 s",
+   "wall_s": 0.862
+  },
+  "iso_rr_shell_post_mid": {
+   "name": "iso_rr_shell_post_mid",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\iso\\rr_shell_post_mid.json",
+   "kern_s": 0.1339,
+   "kern": {
+    "volume": 20411.59930723062,
+    "area": 20458.66349513312,
+    "measure_s": 0.1339,
+    "bbox": {
+     "max": [
+      70.0,
+      50.0,
+      30.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 21
+   },
+   "fc": {
+    "volume": 20411.599307230634,
+    "area": 20458.66349513312,
+    "solids": 1,
+    "valid": true,
+    "faces": 21,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     70.0,
+     50.0,
+     30.0
+    ],
+    "center": [
+     34.99999999999994,
+     25.000000000000025,
+     10.830581984149484
+    ],
+    "inertia": [
+     8443845.286720157,
+     13252772.167446554,
+     17921359.541973464,
+     -1.4901161193847656e-08,
+     -1.4901161193847656e-08,
+     5.587935447692871e-09
+    ],
+    "build_s": 0.037104499991983175
+   },
+   "step": {
+    "volume": 20411.599307230645,
+    "area": 20458.663495133114,
+    "solids": 1,
+    "valid": true,
+    "faces": 21,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     70.0,
+     50.0,
+     30.0
+    ],
+    "center": [
+     34.99999999999995,
+     24.999999999999982,
+     10.830581984149484
+    ],
+    "inertia": [
+     8443845.286720168,
+     13252772.167446539,
+     17921359.54197339,
+     -1.4901161193847656e-08,
+     -3.725290298461914e-09,
+     -5.587935447692871e-09
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "SLOWER",
+   "detail": "kern 0.134 s > 3 x FC build 0.037 s",
+   "wall_s": 0.878
+  },
+  "iso_tiny": {
+   "name": "iso_tiny",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\iso\\tiny.json",
+   "kern_s": 0.0351,
+   "kern": {
+    "volume": 0.9999999999999996,
+    "area": 6.000000000000005,
+    "measure_s": 0.0351,
+    "bbox": {
+     "max": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 6
+   },
+   "fc": {
+    "volume": 0.9999999999999998,
+    "area": 6.0,
+    "solids": 1,
+    "valid": true,
+    "faces": 6,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "center": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "inertia": [
+     0.16666666666666663,
+     0.16666666666666663,
+     0.16666666666666674,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "build_s": 0.0023741999902995303
+   },
+   "step": {
+    "volume": 0.9999999999999998,
+    "area": 6.0,
+    "solids": 1,
+    "valid": true,
+    "faces": 6,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "center": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "inertia": [
+     0.16666666666666663,
+     0.16666666666666674,
+     0.16666666666666663,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "SLOWER",
+   "detail": "kern 0.035 s > 3 x FC build 0.002 s",
+   "wall_s": 0.582
+  },
+  "iso_vpulley_cut_cyl": {
+   "name": "iso_vpulley_cut_cyl",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\iso\\vpulley_cut_cyl.json",
+   "kern_s": 0.2709,
+   "kern": {
+    "volume": 4675.925735410492,
+    "area": 2436.8229098593365,
+    "measure_s": 0.2709,
+    "bbox": {
+     "max": [
+      15.000000000000002,
+      15.000000000000002,
+      8.0
+     ],
+     "min": [
+      -15.000000000000002,
+      -15.000000000000002,
+      -4.440892098500626e-16
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 9
+   },
+   "fc": {
+    "volume": 4675.925911539542,
+    "area": 2436.822946775912,
+    "solids": 1,
+    "valid": true,
+    "faces": 9,
+    "bbox": [
+     -15.0000001,
+     -15.0000001,
+     -1.000000001110223e-07,
+     15.0000001,
+     15.0,
+     8.0
+    ],
+    "center": [
+     -2.8683997706061836e-08,
+     -0.05790223815917558,
+     4.021500584894023
+    ],
+    "inertia": [
+     264622.9379815819,
+     267418.0736592497,
+     476524.36012707534,
+     0.00027063426303235757,
+     -0.0005273304653706587,
+     -908.1774597256365
+    ],
+    "build_s": 0.03387700000894256
+   },
+   "step": {
+    "volume": 4675.925767269854,
+    "area": 2436.8229180255253,
+    "solids": 1,
+    "valid": true,
+    "faces": 9,
+    "bbox": [
+     -15.0000001,
+     -15.0000001,
+     -1.0000000403843625e-07,
+     15.0000001,
+     15.0000001,
+     8.0
+    ],
+    "center": [
+     -1.6206095074622574e-08,
+     -0.05790223440667245,
+     4.02150067914281
+    ],
+    "inertia": [
+     264622.9268355336,
+     267418.0628455297,
+     476524.3409417766,
+     0.00035510835322409085,
+     -0.00022580117755074594,
+     -908.1772762657735
+    ]
+   },
+   "bbox_rel": 1e-07,
+   "status": "SLOWER",
+   "detail": "kern 0.271 s > 3 x FC build 0.034 s",
+   "wall_s": 1.181
+  },
+  "new_box_fillet_shell": {
+   "name": "new_box_fillet_shell",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\new\\box_fillet_shell.json",
+   "kern_s": 0.0514,
+   "kern": {
+    "volume": 6861.858316913352,
+    "area": 7124.690169985148,
+    "measure_s": 0.0514,
+    "bbox": {
+     "max": [
+      40.0,
+      30.0,
+      20.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 26
+   },
+   "fc": {
+    "volume": 6861.858316913345,
+    "area": 7124.690169985145,
+    "solids": 1,
+    "valid": true,
+    "faces": 19,
+    "bbox": [
+     -8.881784197001252e-16,
+     -8.881784197001252e-16,
+     0.0,
+     40.0,
+     30.0,
+     20.0
+    ],
+    "center": [
+     20.00000000000001,
+     15.000000000000012,
+     7.5649543843397735
+    ],
+    "inertia": [
+     1066134.1185847453,
+     1545959.741532249,
+     2057782.0193706397,
+     1.862645149230957e-09,
+     3.4924596548080444e-10,
+     4.656612873077393e-10
+    ],
+    "build_s": 0.04063940000196453
+   },
+   "step": {
+    "volume": 6861.858316913347,
+    "area": 7124.690169985148,
+    "solids": 1,
+    "valid": true,
+    "faces": 26,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     40.0,
+     30.0,
+     20.0
+    ],
+    "center": [
+     20.0,
+     15.000000000000005,
+     7.5649543843397655
+    ],
+    "inertia": [
+     1066134.1185847467,
+     1545959.7415322484,
+     2057782.0193706444,
+     2.3283064365386963e-10,
+     -1.0477378964424133e-09,
+     3.4924596548080444e-10
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "OK",
+   "detail": "",
+   "wall_s": 0.711
+  },
+  "new_bracket_left": {
+   "name": "new_bracket_left",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\new\\bracket_left.json",
+   "kern_s": 0.094,
+   "kern": {
+    "volume": 3991.3938281180754,
+    "area": 2635.5906969605794,
+    "measure_s": 0.094,
+    "bbox": {
+     "max": [
+      30.0,
+      20.0,
+      25.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 11
+   },
+   "fc": {
+    "volume": 3991.393828118072,
+    "area": 2635.5906969605794,
+    "solids": 1,
+    "valid": true,
+    "faces": 11,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     30.0,
+     20.0,
+     25.0
+    ],
+    "center": [
+     20.444235665682676,
+     10.0,
+     7.079959097006696
+    ],
+    "inertia": [
+     350935.7008454917,
+     553292.439005516,
+     476609.8978648763,
+     -1.1641532182693481e-10,
+     -152933.35632554372,
+     5.820766091346741e-11
+    ],
+    "build_s": 0.03945760001079179
+   },
+   "step": {
+    "volume": 3991.393828118072,
+    "area": 2635.5906969605785,
+    "solids": 1,
+    "valid": true,
+    "faces": 11,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     30.0,
+     20.0,
+     25.0
+    ],
+    "center": [
+     20.44423566568268,
+     9.999999999999998,
+     7.079959097006694
+    ],
+    "inertia": [
+     350935.7008454921,
+     553292.4390055153,
+     476609.89786487585,
+     0.0,
+     -152933.35632554407,
+     -5.820766091346741e-11
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "OK",
+   "detail": "",
+   "wall_s": 0.81
+  },
+  "new_bracket_right_mirror": {
+   "name": "new_bracket_right_mirror",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\new\\bracket_right_mirror.json",
+   "kern_s": 0.0983,
+   "kern": {
+    "volume": 3991.3938281180754,
+    "area": 2635.5906969605794,
+    "measure_s": 0.0983,
+    "bbox": {
+     "max": [
+      0.0,
+      20.0,
+      25.0
+     ],
+     "min": [
+      -30.0,
+      0.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 11
+   },
+   "fc": {
+    "volume": 3991.393828118072,
+    "area": 2635.5906969605794,
+    "solids": 1,
+    "valid": true,
+    "faces": 11,
+    "bbox": [
+     -30.0,
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     25.0
+    ],
+    "center": [
+     -20.444235665682676,
+     10.0,
+     7.079959097006696
+    ],
+    "inertia": [
+     350935.7008454917,
+     553292.439005516,
+     476609.8978648763,
+     1.1641532182693481e-10,
+     152933.35632554372,
+     5.820766091346741e-11
+    ],
+    "build_s": 0.04283910000231117
+   },
+   "step": {
+    "volume": 3991.393828118072,
+    "area": 2635.5906969605785,
+    "solids": 1,
+    "valid": true,
+    "faces": 11,
+    "bbox": [
+     -30.0,
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     25.0
+    ],
+    "center": [
+     -20.44423566568268,
+     9.999999999999998,
+     7.079959097006694
+    ],
+    "inertia": [
+     350935.7008454921,
+     553292.4390055153,
+     476609.89786487585,
+     1.1641532182693481e-10,
+     152933.35632554407,
+     -5.820766091346741e-11
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "OK",
+   "detail": "",
+   "wall_s": 0.841
+  },
+  "new_brk_cut_flush_top": {
+   "name": "new_brk_cut_flush_top",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\new\\brk_cut_flush_top.json",
+   "kern_s": 0.0478,
+   "kern": {
+    "volume": 3497.345175425635,
+    "area": 1750.7964473723102,
+    "measure_s": 0.0478,
+    "bbox": {
+     "max": [
+      20.0,
+      20.0,
+      10.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 7
+   },
+   "fc": {
+    "volume": 3497.345175425632,
+    "area": 1750.79644737231,
+    "solids": 1,
+    "valid": true,
+    "faces": 7,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     10.0,
+     10.0,
+     5.0
+    ],
+    "inertia": [
+     160467.25716358284,
+     160467.25716358295,
+     262645.42807007174,
+     -5.820766091346741e-11,
+     -2.9103830456733704e-11,
+     0.0
+    ],
+    "build_s": 0.009776899998541921
+   },
+   "step": {
+    "volume": 3497.345175425632,
+    "area": 1750.79644737231,
+    "solids": 1,
+    "valid": true,
+    "faces": 7,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     10.000000000000002,
+     10.0,
+     5.0
+    ],
+    "inertia": [
+     160467.25716358284,
+     160467.25716358254,
+     262645.4280700715,
+     0.0,
+     0.0,
+     -2.9103830456733704e-11
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "SLOWER",
+   "detail": "kern 0.048 s > 3 x FC build 0.010 s",
+   "wall_s": 0.705
+  },
+  "new_brk_cut_splits": {
+   "name": "new_brk_cut_splits",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\new\\brk_cut_splits.json",
+   "kern_s": 0.0127,
+   "kern": {
+    "volume": 3800.0000000000014,
+    "area": 1920.0000000000002,
+    "measure_s": 0.0127,
+    "bbox": {
+     "max": [
+      40.0,
+      10.0,
+      10.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "solids": 2,
+    "valid": true,
+    "faces": 12
+   },
+   "fc": {
+    "volume": 3799.999999999999,
+    "area": 1919.9999999999998,
+    "solids": 2,
+    "valid": true,
+    "faces": 12,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     40.0,
+     10.0,
+     10.0
+    ],
+    "center": [
+     20.0,
+     4.999999999999999,
+     5.0
+    ],
+    "inertia": [
+     63333.33333333337,
+     564933.3333333337,
+     564933.3333333335,
+     -9.869616235391732e-11,
+     0.0,
+     -7.275957614183426e-12
+    ],
+    "build_s": 0.013609600006020628
+   },
+   "step": {
+    "volume": 3799.999999999999,
+    "area": 1920.0,
+    "solids": 2,
+    "valid": true,
+    "faces": 12,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     40.0,
+     10.0,
+     10.0
+    ],
+    "center": [
+     20.0,
+     5.0,
+     5.0
+    ],
+    "inertia": [
+     63333.33333333337,
+     564933.3333333335,
+     564933.3333333335,
+     1.4551915228366852e-11,
+     0.0,
+     -1.4551915228366852e-11
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "OK",
+   "detail": "",
+   "wall_s": 0.72
+  },
+  "new_brk_cuts_share_face": {
+   "name": "new_brk_cuts_share_face",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\new\\brk_cuts_share_face.json",
+   "kern_s": 0.0255,
+   "kern": {
+    "volume": 3500.0000000000014,
+    "area": 1800.0000000000005,
+    "measure_s": 0.0255,
+    "bbox": {
+     "max": [
+      20.0,
+      20.0,
+      10.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 11
+   },
+   "fc": {
+    "volume": 3499.999999999999,
+    "area": 1799.9999999999998,
+    "solids": 1,
+    "valid": true,
+    "faces": 11,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     9.999999999999996,
+     9.999999999999998,
+     4.642857142857145
+    ],
+    "inertia": [
+     157886.90476190485,
+     157886.90476190485,
+     258333.33333333372,
+     -2.3283064365386963e-10,
+     5.820766091346741e-11,
+     8.731149137020111e-11
+    ],
+    "build_s": 0.018858100011129864
+   },
+   "step": {
+    "volume": 3499.9999999999995,
+    "area": 1799.9999999999998,
+    "solids": 1,
+    "valid": true,
+    "faces": 11,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     10.000000000000002,
+     10.000000000000002,
+     4.642857142857143
+    ],
+    "inertia": [
+     157886.90476190456,
+     157886.90476190456,
+     258333.33333333302,
+     1.7462298274040222e-10,
+     5.820766091346741e-11,
+     5.820766091346741e-11
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "OK",
+   "detail": "",
+   "wall_s": 0.634
+  },
+  "new_brk_cuts_touch_line": {
+   "name": "new_brk_cuts_touch_line",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\new\\brk_cuts_touch_line.json",
+   "kern_s": 0.1068,
+   "kern": {
+    "volume": 3434.5133223538396,
+    "area": 1863.8937829015429,
+    "measure_s": 0.1068,
+    "bbox": {
+     "max": [
+      20.0,
+      20.0,
+      10.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 8
+   },
+   "fc": {
+    "volume": 3434.513322353837,
+    "area": 1863.8937829015424,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     0.0,
+     0.0,
+     -1e-07,
+     20.0,
+     20.0,
+     10.000000100000001
+    ],
+    "center": [
+     9.999999999999998,
+     9.999999999999998,
+     4.999999999999999
+    ],
+    "inertia": [
+     160681.93266157806,
+     155592.55256276263,
+     259032.59651844366,
+     -5.820766091346741e-11,
+     -2.9103830456733704e-11,
+     -5.820766091346741e-11
+    ],
+    "build_s": 0.017540799992275424
+   },
+   "step": {
+    "volume": 3434.5133223555035,
+    "area": 1863.8937829025426,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     10.000000000000108,
+     9.99999999999818,
+     4.999999999998178
+    ],
+    "inertia": [
+     160681.93266163644,
+     155592.55256278778,
+     259032.59651847684,
+     1.1059455573558807e-09,
+     1.0477378964424133e-09,
+     -2.5087501853704453e-08
+    ]
+   },
+   "bbox_rel": 1e-07,
+   "status": "SLOWER",
+   "detail": "kern 0.107 s > 3 x FC build 0.018 s",
+   "wall_s": 0.784
+  },
+  "new_brk_fillet_exact_max": {
+   "name": "new_brk_fillet_exact_max",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\new\\brk_fillet_exact_max.json",
+   "kern_s": 0.0117,
+   "kern": {
+    "refused": true,
+    "exit": 1,
+    "error": {
+     "op": "f",
+     "line": 2,
+     "code": "FILLET_TOO_LARGE",
+     "message": "'f' (fillet) has radius = 10: the radius is too large for the faces beside the edge."
+    }
+   },
+   "fc": {
+    "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+   },
+   "status": "REFUSED",
+   "detail": "FILLET_TOO_LARGE: 'f' (fillet) has radius = 10: the radius is too large for the faces beside the edge.; FC: error OCCError: class StdFail_NotDone BRep_API: command not done",
+   "wall_s": 0.535
+  },
+  "new_brk_fillet_hole_beside": {
+   "name": "new_brk_fillet_hole_beside",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\new\\brk_fillet_hole_beside.json",
+   "kern_s": 0.0136,
+   "kern": {
+    "refused": true,
+    "exit": 1,
+    "error": {
+     "op": "f",
+     "line": 3,
+     "code": "NOT_IMPLEMENTED",
+     "message": "'f' (fillet) cannot be built by this kernel yet: the blend would cut through other geometry of the solid (the edge that passes through (18.081, 8.086, 10.000) runs through the material it removes), which is not built."
+    }
+   },
+   "fc": {
+    "volume": 3858.855137070704,
+    "area": 1682.980550956659,
+    "solids": 1,
+    "valid": true,
+    "faces": 10,
+    "bbox": [
+     0.0,
+     -1e-07,
+     -1e-07,
+     20.000000100000083,
+     20.0000001,
+     10.000000100000005
+    ],
+    "center": [
+     9.717368835204617,
+     10.000000000000027,
+     4.9817127938376515
+    ],
+    "inertia": [
+     164597.68002517067,
+     156371.94597737736,
+     257047.52522315225,
+     -8.149072527885437e-10,
+     694.0762510080822,
+     -3.7834979593753815e-10
+    ],
+    "build_s": 0.104097700008424
+   },
+   "status": "REFUSED",
+   "detail": "NOT_IMPLEMENTED: 'f' (fillet) cannot be built by this kernel yet: the blend would cut through other geometry of the s; FC: built volume 3858.85514",
+   "wall_s": 0.64
+  },
+  "new_brk_fillet_near_max": {
+   "name": "new_brk_fillet_near_max",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\new\\brk_fillet_near_max.json",
+   "kern_s": 0.0214,
+   "kern": {
+    "volume": 3143.3086098752665,
+    "area": 1342.8210731747677,
+    "measure_s": 0.0214,
+    "bbox": {
+     "max": [
+      20.0,
+      20.0,
+      10.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 8
+   },
+   "fc": {
+    "volume": 3143.3086098752688,
+    "area": 1342.8210731747677,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     -1.7763568394002505e-15,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     10.000000000000002
+    ],
+    "center": [
+     10.0,
+     10.0,
+     4.245445828695866
+    ],
+    "inertia": [
+     126748.19807622145,
+     100596.88687711,
+     183402.59612590657,
+     0.0,
+     -2.9103830456733704e-11,
+     -2.9103830456733704e-11
+    ],
+    "build_s": 0.010496199989574961
+   },
+   "step": {
+    "volume": 3143.3086098752674,
+    "area": 1342.8210731747674,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     10.0,
+     10.0,
+     4.245445828695865
+    ],
+    "inertia": [
+     126748.1980762214,
+     100596.88687710994,
+     183402.59612590657,
+     5.820766091346741e-11,
+     0.0,
+     -2.9103830456733704e-11
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "OK",
+   "detail": "",
+   "wall_s": 0.575
+  },
+  "new_brk_fillet_tiny": {
+   "name": "new_brk_fillet_tiny",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\new\\brk_fillet_tiny.json",
+   "kern_s": 0.0342,
+   "kern": {
+    "volume": 3999.9982835687883,
+    "area": 1599.6565804243744,
+    "measure_s": 0.0342,
+    "bbox": {
+     "max": [
+      20.0,
+      20.0,
+      10.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 10
+   },
+   "fc": {
+    "volume": 3999.998283576095,
+    "area": 1599.6565804276054,
+    "solids": 1,
+    "valid": true,
+    "faces": 10,
+    "bbox": [
+     -1.734723475976807e-18,
+     -1.734723475976807e-18,
+     0.0,
+     20.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     10.0,
+     9.999999999999998,
+     4.999997855426385
+    ],
+    "inertia": [
+     166666.5094171228,
+     166666.5094171227,
+     266666.43791225203,
+     0.0,
+     0.0,
+     -2.9103830456733704e-11
+    ],
+    "build_s": 0.014156499993987381
+   },
+   "step": {
+    "volume": 3999.99828356873,
+    "area": 1599.6565804243512,
+    "solids": 1,
+    "valid": true,
+    "faces": 10,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     9.999999999999998,
+     10.000000000000002,
+     4.9999978554185835
+    ],
+    "inertia": [
+     166666.50941654592,
+     166666.5094165461,
+     266666.437911368,
+     0.0,
+     2.9103830456733704e-11,
+     8.731149137020111e-11
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "OK",
+   "detail": "",
+   "wall_s": 0.608
+  },
+  "new_brk_fillet_too_big": {
+   "name": "new_brk_fillet_too_big",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\new\\brk_fillet_too_big.json",
+   "kern_s": 0.012,
+   "kern": {
+    "refused": true,
+    "exit": 1,
+    "error": {
+     "op": "f",
+     "line": 2,
+     "code": "FILLET_TOO_LARGE",
+     "message": "'f' (fillet) has radius = 12: the radius is too large for the faces beside the edge."
+    }
+   },
+   "fc": {
+    "error": "OCCError: class StdFail_NotDone BRep_API: command not done"
+   },
+   "status": "REFUSED",
+   "detail": "FILLET_TOO_LARGE: 'f' (fillet) has radius = 12: the radius is too large for the faces beside the edge.; FC: error OCCError: class StdFail_NotDone BRep_API: command not done",
+   "wall_s": 0.569
+  },
+  "new_brk_fuse_touching_edge": {
+   "name": "new_brk_fuse_touching_edge",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\new\\brk_fuse_touching_edge.json",
+   "kern_s": 0.0144,
+   "kern": {
+    "volume": 8000.000000000004,
+    "area": 3200.0000000000005,
+    "measure_s": 0.0144,
+    "bbox": {
+     "max": [
+      40.0,
+      40.0,
+      10.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "solids": 2,
+    "valid": true,
+    "faces": 12
+   },
+   "fc": {
+    "volume": 7999.999999999999,
+    "area": 3199.9999999999995,
+    "solids": 2,
+    "valid": true,
+    "faces": 12,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     40.0,
+     40.0,
+     10.0
+    ],
+    "center": [
+     20.0,
+     20.0,
+     4.999999999999999
+    ],
+    "inertia": [
+     1133333.3333333335,
+     1133333.3333333335,
+     2133333.333333333,
+     -800000.0000000002,
+     -1.4551915228366852e-10,
+     -1.4551915228366852e-10
+    ],
+    "build_s": 0.009961500007193536
+   },
+   "step": {
+    "volume": 7999.999999999998,
+    "area": 3199.9999999999995,
+    "solids": 2,
+    "valid": true,
+    "faces": 12,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     40.0,
+     40.0,
+     10.0
+    ],
+    "center": [
+     20.0,
+     20.0,
+     5.0
+    ],
+    "inertia": [
+     1133333.3333333333,
+     1133333.3333333326,
+     2133333.3333333316,
+     -799999.9999999999,
+     1.1641532182693481e-10,
+     0.0
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "OK",
+   "detail": "",
+   "wall_s": 0.569
+  },
+  "new_brk_fuse_touching_face": {
+   "name": "new_brk_fuse_touching_face",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\new\\brk_fuse_touching_face.json",
+   "kern_s": 0.0131,
+   "kern": {
+    "volume": 8000.000000000004,
+    "area": 2800.000000000001,
+    "measure_s": 0.0131,
+    "bbox": {
+     "max": [
+      40.0,
+      20.0,
+      10.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 6
+   },
+   "fc": {
+    "volume": 7999.999999999998,
+    "area": 2799.9999999999995,
+    "solids": 1,
+    "valid": true,
+    "faces": 6,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     40.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     19.999999999999996,
+     10.0,
+     5.0
+    ],
+    "inertia": [
+     333333.33333333326,
+     1133333.333333334,
+     1333333.333333334,
+     -2.3283064365386963e-10,
+     -1.1641532182693481e-10,
+     0.0
+    ],
+    "build_s": 0.011900199999217875
+   },
+   "step": {
+    "volume": 7999.999999999998,
+    "area": 2799.9999999999995,
+    "solids": 1,
+    "valid": true,
+    "faces": 6,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     40.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     20.0,
+     10.0,
+     5.0
+    ],
+    "inertia": [
+     333333.33333333326,
+     1133333.333333333,
+     1333333.333333333,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "OK",
+   "detail": "",
+   "wall_s": 0.555
+  },
+  "new_brk_hole_on_corner": {
+   "name": "new_brk_hole_on_corner",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\new\\brk_hole_on_corner.json",
+   "kern_s": 0.0198,
+   "kern": {
+    "volume": 3929.3141652942318,
+    "area": 1572.9867228626931,
+    "measure_s": 0.0198,
+    "bbox": {
+     "max": [
+      20.0,
+      20.0,
+      10.0
+     ],
+     "min": [
+      -1.8369701987210297e-16,
+      -3.6739403974420594e-16,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 7
+   },
+   "fc": {
+    "volume": 3929.3141652942295,
+    "area": 1572.9867228626927,
+    "solids": 1,
+    "valid": true,
+    "faces": 7,
+    "bbox": [
+     -1.8369701987210297e-16,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     10.156988807997621,
+     10.15698880799762,
+     5.0
+    ],
+    "inertia": [
+     160553.1515888457,
+     160553.1515888456,
+     255617.73375612055,
+     5466.673327185039,
+     5.820766091346741e-11,
+     0.0
+    ],
+    "build_s": 0.011776400002418086
+   },
+   "step": {
+    "volume": 3929.3141652942295,
+    "area": 1572.9867228626927,
+    "solids": 1,
+    "valid": true,
+    "faces": 7,
+    "bbox": [
+     -1.8369701987210297e-16,
+     -3.6739403974420594e-16,
+     0.0,
+     20.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     10.15698880799762,
+     10.15698880799762,
+     4.999999999999999
+    ],
+    "inertia": [
+     160553.15158884582,
+     160553.1515888457,
+     255617.7337561209,
+     5466.6733271849225,
+     -5.820766091346741e-11,
+     -5.820766091346741e-11
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "OK",
+   "detail": "",
+   "wall_s": 0.597
+  },
+  "new_brk_hole_over_edge": {
+   "name": "new_brk_hole_over_edge",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\new\\brk_hole_over_edge.json",
+   "kern_s": 0.0338,
+   "kern": {
+    "volume": 3748.231481978038,
+    "area": 1642.9563758269235,
+    "measure_s": 0.0338,
+    "bbox": {
+     "max": [
+      20.0,
+      20.0,
+      10.0
+     ],
+     "min": [
+      -4.440892098500626e-16,
+      0.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 8
+   },
+   "fc": {
+    "volume": 3748.231481978036,
+    "area": 1642.9563758269232,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     10.517474055231546,
+     10.0,
+     5.0
+    ],
+    "inertia": [
+     163964.84871797584,
+     148189.60518186935,
+     249683.9292002112,
+     5.820766091346741e-11,
+     2.9103830456733704e-11,
+     0.0
+    ],
+    "build_s": 0.011784400005126372
+   },
+   "step": {
+    "volume": 3748.231481978036,
+    "area": 1642.956375826923,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     10.517474055231547,
+     9.999999999999998,
+     5.0
+    ],
+    "inertia": [
+     163964.84871797607,
+     148189.60518186935,
+     249683.9292002113,
+     5.820766091346741e-11,
+     2.9103830456733704e-11,
+     -2.9103830456733704e-11
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "OK",
+   "detail": "",
+   "wall_s": 0.641
+  },
+  "new_brk_hole_tangent_edge": {
+   "name": "new_brk_hole_tangent_edge",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\new\\brk_hole_tangent_edge.json",
+   "kern_s": 0.0505,
+   "kern": {
+    "volume": 3717.2566611769203,
+    "area": 1731.9468914507715,
+    "measure_s": 0.0505,
+    "bbox": {
+     "max": [
+      20.0,
+      20.0,
+      10.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 8
+   },
+   "fc": {
+    "volume": 3717.256661176918,
+    "area": 1731.946891450771,
+    "solids": 1,
+    "valid": true,
+    "faces": 7,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     10.532436566038713,
+     9.999999999999998,
+     4.999999999999999
+    ],
+    "inertia": [
+     163674.2996641224,
+     148766.07581503846,
+     250486.0977928791,
+     -5.820766091346741e-11,
+     -2.9103830456733704e-11,
+     -5.820766091346741e-11
+    ],
+    "build_s": 0.01184260001173243
+   },
+   "step": {
+    "volume": 3717.256661176918,
+    "area": 1731.946891450771,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     10.532436566038713,
+     10.0,
+     5.0
+    ],
+    "inertia": [
+     163674.29966412229,
+     148766.07581503835,
+     250486.09779287898,
+     0.0,
+     -2.9103830456733704e-11,
+     0.0
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "SLOWER",
+   "detail": "kern 0.050 s > 3 x FC build 0.012 s",
+   "wall_s": 0.626
+  },
+  "new_brk_thin_wall_cut": {
+   "name": "new_brk_thin_wall_cut",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\new\\brk_thin_wall_cut.json",
+   "kern_s": 0.0135,
+   "kern": {
+    "volume": 235.23200000000062,
+    "area": 2368.3200000000006,
+    "measure_s": 0.0135,
+    "bbox": {
+     "max": [
+      20.0,
+      20.0,
+      10.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 11
+   },
+   "fc": {
+    "volume": 235.23199999999906,
+    "area": 2368.3199999999997,
+    "solids": 1,
+    "valid": true,
+    "faces": 11,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     9.999999999999988,
+     9.999999999999941,
+     3.3995510814855145
+    ],
+    "inertia": [
+     15373.020965927633,
+     15373.020965927444,
+     25621.120853333436,
+     -7.639755494892597e-11,
+     7.912603905424476e-11,
+     5.002220859751105e-11
+    ],
+    "build_s": 0.009823999993386678
+   },
+   "step": {
+    "volume": 235.23199999999918,
+    "area": 2368.3200000000006,
+    "solids": 1,
+    "valid": true,
+    "faces": 11,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     9.999999999999986,
+     9.999999999999988,
+     3.399551081485506
+    ],
+    "inertia": [
+     15373.02096592759,
+     15373.0209659276,
+     25621.120853333356,
+     -8.36735125631094e-11,
+     -2.7284841053187847e-12,
+     -1.8189894035458565e-12
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "OK",
+   "detail": "",
+   "wall_s": 0.558
+  },
+  "new_brk_thin_wall_shell": {
+   "name": "new_brk_thin_wall_shell",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\new\\brk_thin_wall_shell.json",
+   "kern_s": 0.0154,
+   "kern": {
+    "volume": 235.23200000000017,
+    "area": 2368.3200000000006,
+    "measure_s": 0.0154,
+    "bbox": {
+     "max": [
+      20.0,
+      20.0,
+      10.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 11
+   },
+   "fc": {
+    "volume": 235.23199999999952,
+    "area": 2368.3199999999997,
+    "solids": 1,
+    "valid": true,
+    "faces": 11,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     9.999999999999984,
+     10.00000000000003,
+     3.3995510814855097
+    ],
+    "inertia": [
+     15373.020965927408,
+     15373.020965927422,
+     25621.12085333326,
+     4.001776687800884e-11,
+     2.3646862246096134e-11,
+     5.093170329928398e-11
+    ],
+    "build_s": 0.01203370001167059
+   },
+   "step": {
+    "volume": 235.23199999999883,
+    "area": 2368.3199999999997,
+    "solids": 1,
+    "valid": true,
+    "faces": 11,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     10.000000000000005,
+     10.000000000000014,
+     3.399551081485533
+    ],
+    "inertia": [
+     15373.020965927288,
+     15373.020965927386,
+     25621.120853333283,
+     4.3655745685100555e-11,
+     9.367795428261161e-11,
+     8.822098607197404e-11
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "OK",
+   "detail": "",
+   "wall_s": 0.564
+  },
+  "new_cup": {
+   "name": "new_cup",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\new\\cup.json",
+   "kern_s": 0.0172,
+   "kern": {
+    "volume": 29793.77102530665,
+    "area": 30166.573353532687,
+    "measure_s": 0.0172,
+    "bbox": {
+     "max": [
+      30.0,
+      30.0,
+      70.0
+     ],
+     "min": [
+      -30.0,
+      -30.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 7
+   },
+   "fc": {
+    "volume": 29793.77102530668,
+    "area": 30166.573353532676,
+    "solids": 1,
+    "valid": true,
+    "faces": 7,
+    "bbox": [
+     -30.0,
+     -30.0,
+     -8.881784197001252e-16,
+     30.0,
+     30.0,
+     70.0
+    ],
+    "center": [
+     -7.326320936013703e-15,
+     1.1062254799008592e-15,
+     30.125412666179024
+    ],
+    "inertia": [
+     26055496.931061316,
+     26055496.93106119,
+     22843446.129621588,
+     4.5146315542381783e-10,
+     -4.247430333528396e-09,
+     1.861829399422846e-09
+    ],
+    "build_s": 0.044696600001771
+   },
+   "step": {
+    "volume": 29793.771025306676,
+    "area": 30166.57335353268,
+    "solids": 1,
+    "valid": true,
+    "faces": 7,
+    "bbox": [
+     -30.0,
+     -30.0,
+     0.0,
+     30.0,
+     30.0,
+     70.0000001
+    ],
+    "center": [
+     9.035795821083568e-15,
+     8.65144463386679e-16,
+     30.125412666179034
+    ],
+    "inertia": [
+     26055496.931061275,
+     26055496.93106121,
+     22843446.129621595,
+     4.751139597732137e-10,
+     2.987801189364285e-09,
+     1.811941358747641e-09
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "OK",
+   "detail": "",
+   "wall_s": 0.633
+  },
+  "new_enclosure_box": {
+   "name": "new_enclosure_box",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\new\\enclosure_box.json",
+   "kern_s": 0.7106,
+   "kern": {
+    "volume": 22996.45527563817,
+    "area": 22382.158903626743,
+    "measure_s": 0.7106,
+    "bbox": {
+     "max": [
+      70.0,
+      50.0,
+      30.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 39
+   },
+   "fc": {
+    "volume": 22996.455275638174,
+    "area": 22382.15890362674,
+    "solids": 1,
+    "valid": true,
+    "faces": 39,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     70.0,
+     50.0,
+     30.0
+    ],
+    "center": [
+     35.15543757326649,
+     24.999999999999993,
+     11.190425588581927
+    ],
+    "inertia": [
+     9729338.875304345,
+     16061120.75744655,
+     21695585.208677232,
+     0.0,
+     -2893.8344214316458,
+     4.6566128730773926e-09
+    ],
+    "build_s": 0.16416030000254977
+   },
+   "step": {
+    "volume": 22996.455275638185,
+    "area": 22382.158903626736,
+    "solids": 1,
+    "valid": true,
+    "faces": 39,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     70.0,
+     50.0,
+     30.0
+    ],
+    "center": [
+     35.15543757326646,
+     24.99999999999995,
+     11.19042558858191
+    ],
+    "inertia": [
+     9729338.875304349,
+     16061120.757446669,
+     21695585.208677202,
+     -4.470348358154297e-08,
+     -2893.834421426058,
+     -1.5832483768463135e-08
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "SLOWER",
+   "detail": "kern 0.711 s > 3 x FC build 0.164 s",
+   "wall_s": 2.158
+  },
+  "new_enclosure_box_sq": {
+   "name": "new_enclosure_box_sq",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\new\\enclosure_box_sq.json",
+   "kern_s": 0.5148,
+   "kern": {
+    "volume": 23538.9687185694,
+    "area": 22945.274122871837,
+    "measure_s": 0.5148,
+    "bbox": {
+     "max": [
+      70.0,
+      50.0,
+      30.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 31
+   },
+   "fc": {
+    "volume": 23538.9687185694,
+    "area": 22945.274122871837,
+    "solids": 1,
+    "valid": true,
+    "faces": 31,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     70.0,
+     50.0,
+     30.0
+    ],
+    "center": [
+     35.15185513199462,
+     25.00000000000002,
+     11.261889162834562
+    ],
+    "inertia": [
+     10110169.569071524,
+     16764877.37597112,
+     22682483.412782192,
+     1.1175870895385742e-08,
+     -2638.386931801215,
+     1.862645149230957e-08
+    ],
+    "build_s": 0.0982780000049388
+   },
+   "step": {
+    "volume": 23538.968718569417,
+    "area": 22945.274122871837,
+    "solids": 1,
+    "valid": true,
+    "faces": 31,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     70.0,
+     50.0,
+     30.0
+    ],
+    "center": [
+     35.15185513199462,
+     25.000000000000007,
+     11.261889162834533
+    ],
+    "inertia": [
+     10110169.569071539,
+     16764877.375971172,
+     22682483.41278225,
+     -3.725290298461914e-09,
+     -2638.3869318198413,
+     1.862645149230957e-09
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "SLOWER",
+   "detail": "kern 0.515 s > 3 x FC build 0.098 s",
+   "wall_s": 1.684
+  },
+  "new_enclosure_lid": {
+   "name": "new_enclosure_lid",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\new\\enclosure_lid.json",
+   "kern_s": 1.8092,
+   "kern": {
+    "volume": 7582.774483276738,
+    "area": 8237.937968477509,
+    "measure_s": 1.8092,
+    "bbox": {
+     "max": [
+      70.0,
+      50.0,
+      2.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      -2.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 36
+   },
+   "fc": {
+    "volume": 7582.774483276747,
+    "area": 8237.937968477507,
+    "solids": 1,
+    "valid": true,
+    "faces": 36,
+    "bbox": [
+     0.0,
+     0.0,
+     -2.0,
+     70.0,
+     50.0,
+     2.0
+    ],
+    "center": [
+     35.00000000000002,
+     24.999999999999986,
+     0.7963402886852308
+    ],
+    "inertia": [
+     1656426.344574158,
+     3166726.515818624,
+     4812679.40178553,
+     1.862645149230957e-09,
+     8.731149137020111e-11,
+     -8.731149137020111e-11
+    ],
+    "build_s": 0.17337119999865536
+   },
+   "step": {
+    "volume": 7582.774483276746,
+    "area": 8237.937968477507,
+    "solids": 1,
+    "valid": true,
+    "faces": 36,
+    "bbox": [
+     0.0,
+     0.0,
+     -2.0,
+     70.0,
+     50.0,
+     2.0000001
+    ],
+    "center": [
+     34.999999999999986,
+     24.999999999999982,
+     0.7963402886852312
+    ],
+    "inertia": [
+     1656426.3445741553,
+     3166726.5158186518,
+     4812679.401785556,
+     -3.725290298461914e-09,
+     -5.820766091346741e-11,
+     -2.0372681319713593e-10
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "SLOWER",
+   "detail": "kern 1.809 s > 3 x FC build 0.173 s",
+   "wall_s": 4.346
+  },
+  "new_enclosure_lid_sq": {
+   "name": "new_enclosure_lid_sq",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\new\\enclosure_lid_sq.json",
+   "kern_s": 0.7684,
+   "kern": {
+    "volume": 7662.503357611323,
+    "area": 8340.260124169601,
+    "measure_s": 0.7684,
+    "bbox": {
+     "max": [
+      70.0,
+      50.0,
+      2.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      -2.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 24
+   },
+   "fc": {
+    "volume": 7662.5033576113265,
+    "area": 8340.260124169603,
+    "solids": 1,
+    "valid": true,
+    "faces": 24,
+    "bbox": [
+     0.0,
+     0.0,
+     -2.0,
+     70.0,
+     50.0,
+     2.0
+    ],
+    "center": [
+     34.999999999999986,
+     24.99999999999998,
+     0.7937811340146917
+    ],
+    "inertia": [
+     1700245.4601232344,
+     3255825.4110483266,
+     4945423.560545184,
+     -4.6566128730773926e-09,
+     5.820766091346741e-11,
+     -5.820766091346741e-11
+    ],
+    "build_s": 0.07403160000103526
+   },
+   "step": {
+    "volume": 7662.503357611324,
+    "area": 8340.260124169603,
+    "solids": 1,
+    "valid": true,
+    "faces": 24,
+    "bbox": [
+     0.0,
+     0.0,
+     -2.0,
+     70.0,
+     50.0,
+     2.0000001
+    ],
+    "center": [
+     34.99999999999998,
+     25.000000000000014,
+     0.7937811340146922
+    ],
+    "inertia": [
+     1700245.4601232233,
+     3255825.411048332,
+     4945423.560545189,
+     9.313225746154785e-10,
+     0.0,
+     1.7462298274040222e-10
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "SLOWER",
+   "detail": "kern 0.768 s > 3 x FC build 0.074 s",
+   "wall_s": 2.168
+  },
+  "new_flat_pulley_setscrew": {
+   "name": "new_flat_pulley_setscrew",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\new\\flat_pulley_setscrew.json",
+   "kern_s": 0.2379,
+   "kern": {
+    "volume": 4409.095129011439,
+    "area": 2590.701445843741,
+    "measure_s": 0.2379,
+    "bbox": {
+     "max": [
+      15.0,
+      15.0,
+      8.0
+     ],
+     "min": [
+      -15.0,
+      -15.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 9
+   },
+   "fc": {
+    "volume": 4409.0957275532155,
+    "area": 2590.7017373470235,
+    "solids": 1,
+    "valid": true,
+    "faces": 9,
+    "bbox": [
+     -15.0,
+     -15.0,
+     -1e-07,
+     15.0,
+     15.0,
+     8.0000001
+    ],
+    "center": [
+     8.83218573677104e-07,
+     -0.05798074926677478,
+     3.999999942569725
+    ],
+    "inertia": [
+     237718.23344332754,
+     240004.9275281889,
+     425430.0853528022,
+     -0.024621786940479125,
+     0.001568812142613795,
+     0.0025310523102461957
+    ],
+    "build_s": 0.02673339999455493
+   },
+   "step": {
+    "volume": 4409.0951290685,
+    "area": 2590.701445714602,
+    "solids": 1,
+    "valid": true,
+    "faces": 9,
+    "bbox": [
+     -15.0,
+     -15.0,
+     -1e-07,
+     15.0,
+     15.0,
+     8.0000001
+    ],
+    "center": [
+     -1.3570381286181662e-11,
+     -0.05798176146203164,
+     4.000000000022442
+    ],
+    "inertia": [
+     237718.19270446003,
+     240004.89440734225,
+     425430.01149969985,
+     -3.860533117955363e-07,
+     -1.25198596380393e-07,
+     -8.278927907667821e-07
+    ]
+   },
+   "bbox_rel": 1e-07,
+   "status": "SLOWER",
+   "detail": "kern 0.238 s > 3 x FC build 0.027 s",
+   "wall_s": 1.038
+  },
+  "new_gear_hub": {
+   "name": "new_gear_hub",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\new\\gear_hub.json",
+   "kern_s": 120.2588,
+   "fc": {
+    "error": "FreeCAD timeout"
+   },
+   "status": "HANG",
+   "detail": "kern measure still running after 120 s; FC: timeout",
+   "wall_s": 240.506
+  },
+  "new_gear_plain": {
+   "name": "new_gear_plain",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\new\\gear_plain.json",
+   "kern_s": 1.5084,
+   "kern": {
+    "volume": 5959.06566400225,
+    "area": 4063.2431695534183,
+    "measure_s": 1.5084,
+    "bbox": {
+     "max": [
+      19.5,
+      19.500000000000004,
+      6.0
+     ],
+     "min": [
+      -19.5,
+      -19.5,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 1636
+   },
+   "fc": {
+    "volume": 5874.173871553926,
+    "area": 3470.5093229678746,
+    "solids": 1,
+    "valid": true,
+    "faces": 9699,
+    "bbox": [
+     -19.5,
+     -19.5,
+     0.0,
+     19.5,
+     19.5,
+     6.0
+    ],
+    "center": [
+     -1.7883927014752367e-15,
+     1.6117456336184582e-15,
+     3.000000000000012
+    ],
+    "inertia": [
+     505755.6488228117,
+     505755.6488228081,
+     976266.2544162892,
+     3.4683479373029933e-11,
+     -5.741204950684988e-11,
+     2.0462976814548665e-12
+    ],
+    "build_s": 83.65178369999921
+   },
+   "step": {
+    "volume": 5959.06566400223,
+    "area": 4063.2431695534,
+    "solids": 1,
+    "valid": true,
+    "faces": 1636,
+    "bbox": [
+     -19.5,
+     -19.5,
+     0.0,
+     19.5,
+     19.5,
+     6.0
+    ],
+    "center": [
+     2.950952029060134e-15,
+     1.1157961228007332e-14,
+     3.0000000000000027
+    ],
+    "inertia": [
+     529359.6875532983,
+     529359.687553298,
+     1022964.9811225827,
+     1.2771857589216158e-10,
+     1.3537368508159754e-10,
+     7.755218689453629e-11
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "WRONG",
+   "detail": "volume kern 5959.06566 vs FC 5874.17387 (rel 1.45e-02); area kern 4063.24317 vs FC 3470.50932 (rel 1.71e-01)",
+   "wall_s": 95.356
+  },
+  "new_heat_sink": {
+   "name": "new_heat_sink",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\new\\heat_sink.json",
+   "kern_s": 0.3347,
+   "kern": {
+    "volume": 21871.32036490899,
+    "area": 22496.509726318276,
+    "measure_s": 0.3347,
+    "bbox": {
+     "max": [
+      50.0,
+      50.0,
+      24.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 60
+   },
+   "fc": {
+    "volume": 21871.320364908956,
+    "area": 22496.509726318276,
+    "solids": 1,
+    "valid": true,
+    "faces": 60,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     50.0,
+     50.0,
+     24.0
+    ],
+    "center": [
+     25.068582965041614,
+     25.000000000000014,
+     8.58396464399279
+    ],
+    "inertia": [
+     4811177.76485361,
+     5460872.1016344745,
+     7885908.162984874,
+     1.4901161193847656e-08,
+     -8124.053034006618,
+     1.862645149230957e-09
+    ],
+    "build_s": 0.24389729999529663
+   },
+   "step": {
+    "volume": 21871.320364908956,
+    "area": 22496.509726318272,
+    "solids": 1,
+    "valid": true,
+    "faces": 60,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     50.0,
+     50.0,
+     24.0
+    ],
+    "center": [
+     25.068582965041557,
+     25.000000000000004,
+     8.583964643992788
+    ],
+    "inertia": [
+     4811177.764853625,
+     5460872.10163451,
+     7885908.162984978,
+     -2.60770320892334e-08,
+     -8124.0530340168625,
+     6.51925802230835e-09
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "OK",
+   "detail": "",
+   "wall_s": 1.532
+  },
+  "new_import_arm_cut": {
+   "name": "new_import_arm_cut",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\new\\import_arm_cut.json",
+   "kern_s": 0.1078,
+   "kern": {
+    "refused": true,
+    "exit": 1,
+    "error": {
+     "op": "cut",
+     "line": 4,
+     "code": "NOT_IMPLEMENTED",
+     "message": "'cut' (cut) cannot be built by this kernel yet: the torus and cylinder pair has a tangency or an open intersection this build cannot follow."
+    }
+   },
+   "fc": {
+    "volume": 6121.965084730743,
+    "area": 4230.273168442445,
+    "solids": 1,
+    "valid": true,
+    "faces": 38,
+    "bbox": [
+     -47.5,
+     -7.5,
+     -1.0000000038857805e-07,
+     47.5,
+     7.500000000000001,
+     6.5000001
+    ],
+    "center": [
+     0.5099045935646371,
+     -1.4017089747023132e-09,
+     3.2173954002907807
+    ],
+    "inertia": [
+     171733.71149947672,
+     4606923.031552895,
+     4736167.633557416,
+     -0.00016209509354777747,
+     -101.77893161746579,
+     -1.3926026344309067e-05
+    ],
+    "build_s": 0.2863365000084741
+   },
+   "status": "REFUSED",
+   "detail": "NOT_IMPLEMENTED: 'cut' (cut) cannot be built by this kernel yet: the torus and cylinder pair has a tangency or an ope; FC: built volume 6121.96508",
+   "wall_s": 0.883
+  },
+  "new_knob": {
+   "name": "new_knob",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\new\\knob.json",
+   "kern_s": 3.5864,
+   "kern": {
+    "volume": 10505.251502468125,
+    "area": 3108.597172262634,
+    "measure_s": 3.5864,
+    "bbox": {
+     "max": [
+      16.0,
+      16.0,
+      14.0
+     ],
+     "min": [
+      -16.0,
+      -16.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 43
+   },
+   "fc": {
+    "volume": 10505.251502468112,
+    "area": 3108.5971722626323,
+    "solids": 1,
+    "valid": true,
+    "faces": 43,
+    "bbox": [
+     -16.0000001,
+     -16.0,
+     0.0,
+     16.0,
+     16.0,
+     14.0
+    ],
+    "center": [
+     0.008772755224218371,
+     3.95903060737245e-16,
+     6.910463075287581
+    ],
+    "inertia": [
+     825656.6272845623,
+     825821.7067874377,
+     1319650.6539280838,
+     2.374873158802568e-10,
+     176.06827701852262,
+     4.7637812476919635e-11
+    ],
+    "build_s": 0.283905300006154
+   },
+   "step": {
+    "volume": 10505.251502468127,
+    "area": 3108.5971722626323,
+    "solids": 1,
+    "valid": true,
+    "faces": 43,
+    "bbox": [
+     -16.0000001,
+     -16.0000001,
+     0.0,
+     16.0000001,
+     16.0000001,
+     14.0000001
+    ],
+    "center": [
+     0.008772755224215846,
+     -3.0063384501882507e-15,
+     6.910463075287592
+    ],
+    "inertia": [
+     825656.6272845597,
+     825821.706787434,
+     1319650.6539280827,
+     9.07109308307863e-11,
+     176.06827701845805,
+     -1.0309255615534047e-10
+    ]
+   },
+   "bbox_rel": 6.25e-09,
+   "status": "SLOWER",
+   "detail": "kern 3.586 s > 3 x FC build 0.284 s",
+   "wall_s": 8.174
+  },
+  "new_knob_scaled_125": {
+   "name": "new_knob_scaled_125",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\new\\knob_scaled_125.json",
+   "kern_s": 4.2385,
+   "kern": {
+    "volume": 20518.069340758095,
+    "area": 4857.183081660363,
+    "measure_s": 4.2385,
+    "bbox": {
+     "max": [
+      20.0,
+      20.0,
+      17.5
+     ],
+     "min": [
+      -20.0,
+      -20.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 43
+   },
+   "fc": {
+    "volume": 20518.069340758037,
+    "area": 4857.183081660362,
+    "solids": 1,
+    "valid": true,
+    "faces": 43,
+    "bbox": [
+     -20.0,
+     -20.0,
+     0.0,
+     20.0,
+     20.0,
+     17.5
+    ],
+    "center": [
+     0.010965944030273327,
+     1.20739534799142e-15,
+     8.63807884410948
+    ],
+    "inertia": [
+     2519704.062758061,
+     2520207.8454206483,
+     4027254.1928957626,
+     5.844480382884421e-10,
+     537.3177399246745,
+     2.1229677668845072e-10
+    ],
+    "build_s": 0.259336599992821
+   },
+   "step": {
+    "volume": 20518.069340758062,
+    "area": 4857.1830816603615,
+    "solids": 1,
+    "valid": true,
+    "faces": 43,
+    "bbox": [
+     -20.0000001,
+     -20.0000001,
+     0.0,
+     20.0000001,
+     20.0000001,
+     17.5000001
+    ],
+    "center": [
+     0.01096594403027093,
+     -2.0120111730316732e-15,
+     8.638078844109472
+    ],
+    "inertia": [
+     2519704.06275806,
+     2520207.8454206428,
+     4027254.192895764,
+     3.593408258935407e-11,
+     537.3177399245442,
+     -2.700167751718172e-10
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "SLOWER",
+   "detail": "kern 4.238 s > 3 x FC build 0.259 s",
+   "wall_s": 9.252
+  },
+  "new_l_bracket": {
+   "name": "new_l_bracket",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\new\\l_bracket.json",
+   "kern_s": 0.2168,
+   "kern": {
+    "volume": 7562.522113490005,
+    "area": 4717.084028247572,
+    "measure_s": 0.2168,
+    "bbox": {
+     "max": [
+      40.0,
+      30.0,
+      30.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 14
+   },
+   "fc": {
+    "volume": 7562.52211349,
+    "area": 4717.084028247569,
+    "solids": 1,
+    "valid": true,
+    "faces": 14,
+    "bbox": [
+     0.0,
+     0.0,
+     -8.881784197001252e-16,
+     40.0,
+     30.0,
+     30.0
+    ],
+    "center": [
+     26.9734191806092,
+     15.000000000000002,
+     7.924827277220756
+    ],
+    "inertia": [
+     1150781.4719506777,
+     1770988.489597056,
+     1767173.5982580427,
+     4.656612873077393e-10,
+     -493704.00746214786,
+     0.0
+    ],
+    "build_s": 0.05922599999757949
+   },
+   "step": {
+    "volume": 7562.522113490002,
+    "area": 4717.084028247571,
+    "solids": 1,
+    "valid": true,
+    "faces": 14,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     40.0,
+     30.0,
+     30.0
+    ],
+    "center": [
+     26.973419180609202,
+     15.0,
+     7.924827277220756
+    ],
+    "inertia": [
+     1150781.4719506777,
+     1770988.489597056,
+     1767173.598258039,
+     9.313225746154785e-10,
+     -493704.0074621476,
+     1.1641532182693481e-10
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "SLOWER",
+   "detail": "kern 0.217 s > 3 x FC build 0.059 s",
+   "wall_s": 1.027
+  },
+  "new_phone_stand": {
+   "name": "new_phone_stand",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\new\\phone_stand.json",
+   "kern_s": 0.0754,
+   "kern": {
+    "volume": 82917.30091830133,
+    "area": 28961.088646436343,
+    "measure_s": 0.0754,
+    "bbox": {
+     "max": [
+      95.0,
+      70.0,
+      77.5
+     ],
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 19
+   },
+   "fc": {
+    "volume": 82917.30091830125,
+    "area": 28961.088646436332,
+    "solids": 1,
+    "valid": true,
+    "faces": 19,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     95.0,
+     70.0,
+     77.5
+    ],
+    "center": [
+     54.063706795009594,
+     35.0,
+     22.554550557671824
+    ],
+    "inertia": [
+     80753691.15852976,
+     111448377.04373384,
+     99446277.14668286,
+     -2.9802322387695312e-08,
+     -30511555.618487656,
+     0.0
+    ],
+    "build_s": 0.0640172999992501
+   },
+   "step": {
+    "volume": 82917.30091830132,
+    "area": 28961.088646436332,
+    "solids": 1,
+    "valid": true,
+    "faces": 19,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     95.0,
+     70.0,
+     77.50000000000003
+    ],
+    "center": [
+     54.06370679500961,
+     35.0,
+     22.554550557671842
+    ],
+    "inertia": [
+     80753691.15852979,
+     111448377.04373372,
+     99446277.14668268,
+     2.9802322387695312e-08,
+     -30511555.618487597,
+     5.21540641784668e-08
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "OK",
+   "detail": "",
+   "wall_s": 0.77
+  },
+  "new_pipe_clip": {
+   "name": "new_pipe_clip",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\new\\pipe_clip.json",
+   "kern_s": 0.1867,
+   "kern": {
+    "volume": 1893.7278733331889,
+    "area": 1632.5573509548153,
+    "measure_s": 0.1867,
+    "bbox": {
+     "max": [
+      13.0,
+      8.356238925925014,
+      8.0
+     ],
+     "min": [
+      -13.000000000000004,
+      -18.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 13
+   },
+   "fc": {
+    "volume": 1893.7275351564958,
+    "area": 1632.5574337775302,
+    "solids": 1,
+    "valid": true,
+    "faces": 13,
+    "bbox": [
+     -13.0,
+     -18.0000001,
+     -1e-07,
+     13.0,
+     8.356238925925012,
+     8.0000001
+    ],
+    "center": [
+     4.805017500573799e-07,
+     -7.774934903488369,
+     4.000005589098249
+    ],
+    "inertia": [
+     114085.8831938043,
+     129002.32210993535,
+     222215.45104076195,
+     -0.0051068677364744745,
+     0.07090923462842688,
+     -0.06119278140977258
+    ],
+    "build_s": 0.03923050001321826
+   },
+   "step": {
+    "volume": 1893.727873555816,
+    "area": 1632.5573505803013,
+    "solids": 1,
+    "valid": true,
+    "faces": 13,
+    "bbox": [
+     -13.000000000000004,
+     -18.0000001,
+     -1e-07,
+     13.0,
+     8.356238925925014,
+     8.0000001
+    ],
+    "center": [
+     -3.156205382531596e-16,
+     -7.774934663785041,
+     3.9999999999825517
+    ],
+    "inertia": [
+     114085.89336303179,
+     129002.33145365542,
+     222215.4633303522,
+     2.263562293938673e-11,
+     -1.0913159245719089e-13,
+     -4.757748683914542e-08
+    ]
+   },
+   "bbox_rel": 1e-07,
+   "status": "SLOWER",
+   "detail": "kern 0.187 s > 3 x FC build 0.039 s",
+   "wall_s": 1.002
+  },
+  "new_pipe_clip_cyl": {
+   "name": "new_pipe_clip_cyl",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\new\\pipe_clip_cyl.json",
+   "kern_s": 0.1018,
+   "kern": {
+    "volume": 1949.2646626885155,
+    "area": 1701.2883527164718,
+    "measure_s": 0.1018,
+    "bbox": {
+     "max": [
+      13.0,
+      10.2469507659596,
+      8.0
+     ],
+     "min": [
+      -13.0,
+      -18.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 13
+   },
+   "fc": {
+    "volume": 1949.264204377795,
+    "area": 1701.2884343028563,
+    "solids": 1,
+    "valid": true,
+    "faces": 13,
+    "bbox": [
+     -13.0,
+     -18.0000001,
+     -1e-07,
+     13.0,
+     10.2469507659596,
+     8.0000001
+    ],
+    "center": [
+     4.043716506490102e-07,
+     -7.310029901843873,
+     4.00000600342734
+    ],
+    "inertia": [
+     128770.1970180631,
+     133505.78263896194,
+     240810.83408190886,
+     -0.004890708819057313,
+     0.07465408641925031,
+     -0.057702435231476557
+    ],
+    "build_s": 0.053403700003400445
+   },
+   "step": {
+    "volume": 1949.2646628990167,
+    "area": 1701.2883523419582,
+    "solids": 1,
+    "valid": true,
+    "faces": 13,
+    "bbox": [
+     -13.0,
+     -18.0000001,
+     -1e-07,
+     13.0,
+     10.2469507659596,
+     8.0000001
+    ],
+    "center": [
+     -1.9003623701952938e-11,
+     -7.310029794357922,
+     3.9999999999933595
+    ],
+    "inertia": [
+     128770.20761433852,
+     133505.79271409067,
+     240810.8464223115,
+     -1.0338254255537994e-07,
+     -2.7191891404963406e-08,
+     -2.0532752387225628e-08
+    ]
+   },
+   "bbox_rel": 1e-07,
+   "status": "OK",
+   "detail": "",
+   "wall_s": 0.866
+  },
+  "new_pipe_flange": {
+   "name": "new_pipe_flange",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\new\\pipe_flange.json",
+   "kern_s": 1.354,
+   "kern": {
+    "volume": 44113.59004700365,
+    "area": 16175.213956623422,
+    "measure_s": 1.354,
+    "bbox": {
+     "max": [
+      40.0,
+      40.0,
+      28.0
+     ],
+     "min": [
+      -40.0,
+      -40.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 14
+   },
+   "fc": {
+    "volume": 44113.590047003614,
+    "area": 16175.213956623418,
+    "solids": 1,
+    "valid": true,
+    "faces": 14,
+    "bbox": [
+     -40.0,
+     -40.0,
+     0.0,
+     40.0,
+     40.0,
+     28.0
+    ],
+    "center": [
+     -2.0823280259255437e-15,
+     -1.014611316831168e-15,
+     7.490241848016915
+    ],
+    "inertia": [
+     18927875.61655737,
+     18927875.616557017,
+     33579034.922238976,
+     2.175164448357906e-09,
+     1.2582727989413723e-09,
+     1.3647883365342163e-10
+    ],
+    "build_s": 0.08512699999846518
+   },
+   "step": {
+    "volume": 44113.59004700363,
+    "area": 16175.21395662342,
+    "solids": 1,
+    "valid": true,
+    "faces": 14,
+    "bbox": [
+     -40.0,
+     -40.0,
+     0.0,
+     40.0,
+     40.0,
+     28.0000001
+    ],
+    "center": [
+     9.277699125410835e-17,
+     -1.847697398253986e-15,
+     7.490241848016917
+    ],
+    "inertia": [
+     18927875.616557375,
+     18927875.616557006,
+     33579034.92223898,
+     1.4997365585636511e-09,
+     -1.3000236944138918e-11,
+     4.2947929642121987e-11
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "SLOWER",
+   "detail": "kern 1.354 s > 3 x FC build 0.085 s",
+   "wall_s": 3.313
+  },
+  "new_plate_fillet_after_holes": {
+   "name": "new_plate_fillet_after_holes",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\new\\plate_fillet_after_holes.json",
+   "kern_s": 0.8638,
+   "kern": {
+    "volume": 8626.211000299947,
+    "area": 3983.488571361267,
+    "measure_s": 0.8638,
+    "bbox": {
+     "max": [
+      50.0,
+      30.0,
+      6.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 26
+   },
+   "fc": {
+    "volume": 8626.211000299942,
+    "area": 3983.4885713612675,
+    "solids": 1,
+    "valid": true,
+    "faces": 26,
+    "bbox": [
+     -1.0000000088817842e-07,
+     -1.1102230246251565e-15,
+     0.0,
+     50.0000001,
+     30.0,
+     6.0
+    ],
+    "center": [
+     25.000000000000007,
+     15.000000000000005,
+     2.9911238066587353
+    ],
+    "inertia": [
+     657964.6972722248,
+     1747239.3811819395,
+     2353718.8604116356,
+     9.313225746154785e-10,
+     5.820766091346741e-10,
+     2.3283064365386963e-10
+    ],
+    "build_s": 0.22040890000062063
+   },
+   "step": {
+    "volume": 8626.211000299942,
+    "area": 3983.4885713612666,
+    "solids": 1,
+    "valid": true,
+    "faces": 26,
+    "bbox": [
+     -1e-07,
+     0.0,
+     0.0,
+     50.0,
+     30.0,
+     6.0000001
+    ],
+    "center": [
+     25.000000000000007,
+     15.000000000000005,
+     2.991123806658735
+    ],
+    "inertia": [
+     657964.6972722262,
+     1747239.3811819414,
+     2353718.8604116393,
+     1.3969838619232178e-09,
+     3.4924596548080444e-10,
+     5.820766091346741e-11
+    ]
+   },
+   "bbox_rel": 1e-07,
+   "status": "SLOWER",
+   "detail": "kern 0.864 s > 3 x FC build 0.220 s",
+   "wall_s": 2.657
+  },
+  "new_plate_fillet_after_holes_1call": {
+   "name": "new_plate_fillet_after_holes_1call",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\new\\plate_fillet_after_holes_1call.json",
+   "kern_s": 0.7004,
+   "kern": {
+    "volume": 8653.338031585483,
+    "area": 4049.2955302768096,
+    "measure_s": 0.7004,
+    "bbox": {
+     "max": [
+      50.0,
+      30.0,
+      6.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 14
+   },
+   "fc": {
+    "volume": 8653.338031585481,
+    "area": 4049.2955302768096,
+    "solids": 1,
+    "valid": true,
+    "faces": 14,
+    "bbox": [
+     -8.881784197001252e-16,
+     -8.881784197001252e-16,
+     0.0,
+     50.0,
+     30.0,
+     6.0
+    ],
+    "center": [
+     25.000000000000007,
+     15.000000000000004,
+     2.9999999999999996
+    ],
+    "inertia": [
+     661926.0581823401,
+     1756643.5023161033,
+     2366649.532308927,
+     9.313225746154785e-10,
+     -1.1641532182693481e-10,
+     5.820766091346741e-11
+    ],
+    "build_s": 0.06671660000574775
+   },
+   "step": {
+    "volume": 8653.338031585483,
+    "area": 4049.2955302768096,
+    "solids": 1,
+    "valid": true,
+    "faces": 14,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     50.0,
+     30.0,
+     6.0
+    ],
+    "center": [
+     24.999999999999993,
+     15.000000000000004,
+     2.9999999999999996
+    ],
+    "inertia": [
+     661926.0581823396,
+     1756643.502316107,
+     2366649.5323089333,
+     1.3969838619232178e-09,
+     -1.1641532182693481e-10,
+     1.7462298274040222e-10
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "SLOWER",
+   "detail": "kern 0.700 s > 3 x FC build 0.067 s",
+   "wall_s": 2.126
+  },
+  "new_slotted_plate": {
+   "name": "new_slotted_plate",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\new\\slotted_plate.json",
+   "kern_s": 4.9365,
+   "kern": {
+    "volume": 24995.964519051235,
+    "area": 13428.437108190668,
+    "measure_s": 4.9365,
+    "bbox": {
+     "max": [
+      100.0,
+      60.0,
+      5.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 39
+   },
+   "fc": {
+    "volume": 24995.964519051242,
+    "area": 13428.437108190665,
+    "solids": 1,
+    "valid": true,
+    "faces": 39,
+    "bbox": [
+     -2.220446049250313e-16,
+     -2.220446049250313e-16,
+     0.0,
+     100.0,
+     60.0,
+     5.0
+    ],
+    "center": [
+     50.00000000000007,
+     30.000000000000018,
+     2.488428274676277
+    ],
+    "inertia": [
+     7811353.236885577,
+     22491285.392902844,
+     30198302.640829265,
+     6.705522537231445e-08,
+     4.190951585769653e-09,
+     1.3969838619232178e-09
+    ],
+    "build_s": 0.3775956000026781
+   },
+   "step": {
+    "volume": 24995.964519051246,
+    "area": 13428.437108190674,
+    "solids": 1,
+    "valid": true,
+    "faces": 39,
+    "bbox": [
+     0.0,
+     -4.440892098500626e-16,
+     0.0,
+     100.0,
+     60.0,
+     5.0
+    ],
+    "center": [
+     50.00000000000001,
+     30.000000000000007,
+     2.4884282746762736
+    ],
+    "inertia": [
+     7811353.236885566,
+     22491285.392903037,
+     30198302.64082946,
+     0.0,
+     -4.190951585769653e-09,
+     -3.026798367500305e-09
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "SLOWER",
+   "detail": "kern 4.936 s > 3 x FC build 0.378 s",
+   "wall_s": 11.063
+  },
+  "new_standoff_nut_trap": {
+   "name": "new_standoff_nut_trap",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\new\\standoff_nut_trap.json",
+   "kern_s": 0.106,
+   "kern": {
+    "volume": 455.8751715375463,
+    "area": 522.3542125069451,
+    "measure_s": 0.106,
+    "bbox": {
+     "max": [
+      4.0,
+      4.0,
+      12.0
+     ],
+     "min": [
+      -4.0,
+      -4.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 12
+   },
+   "fc": {
+    "volume": 455.8751715375462,
+    "area": 522.354212506945,
+    "solids": 1,
+    "valid": true,
+    "faces": 12,
+    "bbox": [
+     -4.0,
+     -4.0,
+     0.0,
+     4.0,
+     4.0,
+     12.0
+    ],
+    "center": [
+     -2.2429723519074215e-16,
+     -1.9283944733905987e-16,
+     6.459438318497381
+    ],
+    "inertia": [
+     6972.101230318949,
+     6972.101230318909,
+     4387.598108607323,
+     1.645605826564017e-13,
+     -2.314973425550191e-13,
+     -1.209182023711396e-13
+    ],
+    "build_s": 0.04578499999479391
+   },
+   "step": {
+    "volume": 455.87517153754635,
+    "area": 522.3542125069451,
+    "solids": 1,
+    "valid": true,
+    "faces": 12,
+    "bbox": [
+     -4.0000001,
+     -4.0000001,
+     0.0,
+     4.0000001,
+     4.0000001,
+     12.0000001
+    ],
+    "center": [
+     -2.4353662887159835e-16,
+     6.085328644407184e-17,
+     6.459438318497381
+    ],
+    "inertia": [
+     6972.101230318945,
+     6972.101230318905,
+     4387.598108607324,
+     1.0486297109893854e-13,
+     9.998243138993543e-14,
+     3.0639001951366434e-14
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "OK",
+   "detail": "",
+   "wall_s": 0.967
+  },
+  "new_v_pulley": {
+   "name": "new_v_pulley",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\new\\v_pulley.json",
+   "kern_s": 0.4117,
+   "kern": {
+    "volume": 4674.521802574859,
+    "area": 2433.3727858406774,
+    "measure_s": 0.4117,
+    "bbox": {
+     "max": [
+      15.000000000000002,
+      15.000000000000002,
+      8.0
+     ],
+     "min": [
+      -15.000000000000002,
+      -15.000000000000002,
+      -5.551115123125783e-16
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 8
+   },
+   "fc": {
+    "volume": 4674.521983350645,
+    "area": 2433.37282500601,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     -15.0000001,
+     -15.0000001,
+     -1.0000001265654248e-07,
+     15.0000001,
+     15.0,
+     8.0000001
+    ],
+    "center": [
+     -2.6014922474657295e-08,
+     -0.05873643085304086,
+     4.022509087772564
+    ],
+    "inertia": [
+     264596.01585217036,
+     267401.60712911154,
+     476513.07101150445,
+     0.0002333194734579393,
+     -0.0004977022253482478,
+     -921.272159045227
+    ],
+    "build_s": 0.044937700004084036
+   },
+   "step": {
+    "volume": 4674.521833525303,
+    "area": 2433.3727936523387,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     -15.0000001,
+     -15.0000001,
+     -1.0000000437844205e-07,
+     15.0000001,
+     15.0000001,
+     8.0000001
+    ],
+    "center": [
+     -1.5884704305465556e-08,
+     -0.058736429654764756,
+     4.022509185038135
+    ],
+    "inertia": [
+     264596.00457795046,
+     267401.59618743154,
+     476513.05164376774,
+     0.00034713613305442106,
+     -0.00022235208895100042,
+     -921.2720087395138
+    ]
+   },
+   "bbox_rel": 1e-07,
+   "status": "SLOWER",
+   "detail": "kern 0.412 s > 3 x FC build 0.045 s",
+   "wall_s": 1.59
+  },
+  "new_xmm_convex_drop": {
+   "name": "new_xmm_convex_drop",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\round2\\new\\xmm_convex_drop.json",
+   "kern_s": 12.4269,
+   "kern": {
+    "volume": 51637.40091697441,
+    "area": 19512.36320534692,
+    "measure_s": 12.4269,
+    "bbox": {
+     "max": [
+      209.0,
+      71.5,
+      196.0
+     ],
+     "min": [
+      140.0,
+      30.0,
+      126.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 71
+   },
+   "fc": {
+    "volume": 51637.400916841456,
+    "area": 19512.36320533145,
+    "solids": 1,
+    "valid": true,
+    "faces": 71,
+    "bbox": [
+     140.0,
+     30.0,
+     126.0,
+     209.0,
+     71.5,
+     196.0
+    ],
+    "center": [
+     180.5246940117222,
+     61.35020383622985,
+     160.7994657790268
+    ],
+    "inertia": [
+     35123525.22097087,
+     49634072.96176767,
+     23651452.565825462,
+     2242245.7594219446,
+     40999.47315478325,
+     -60958.81870055199
+    ],
+    "build_s": 0.717873999994481
+   },
+   "step": {
+    "volume": 51637.40091780761,
+    "area": 19512.363205375303,
+    "solids": 1,
+    "valid": true,
+    "faces": 71,
+    "bbox": [
+     140.0,
+     30.0,
+     126.0,
+     209.0,
+     71.5,
+     196.0
+    ],
+    "center": [
+     180.52469401003012,
+     61.35020383739883,
+     160.7994657789394
+    ],
+    "inertia": [
+     35123525.219581604,
+     49634072.964176655,
+     23651452.566194773,
+     2242245.7590922117,
+     40999.47281694412,
+     -60958.818654477596
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "SLOWER",
+   "detail": "kern 12.427 s > 3 x FC build 0.718 s",
+   "wall_s": 23.398
+  },
+  "practice_wrist_pivot_spacer": {
+   "name": "practice_wrist_pivot_spacer",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\practice\\wrist_pivot_spacer.json",
+   "kern_s": 0.1213,
+   "kern": {
+    "volume": 73.89025921243191,
+    "area": 154.81768596890498,
+    "measure_s": 0.1213,
+    "bbox": {
+     "max": [
+      3.5,
+      3.5,
+      3.0
+     ],
+     "min": [
+      -3.5,
+      -3.5,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 4
+   },
+   "fc": {
+    "volume": 73.89025921243194,
+    "area": 154.817685968905,
+    "solids": 1,
+    "valid": true,
+    "faces": 4,
+    "bbox": [
+     -3.5,
+     -3.5,
+     0.0,
+     3.5,
+     3.5,
+     3.0
+    ],
+    "center": [
+     -8.414165823977556e-16,
+     9.216816767320301e-17,
+     1.5
+    ],
+    "inertia": [
+     363.1706240291079,
+     363.1706240291012,
+     615.5058592395612,
+     2.5786247789339987e-14,
+     -1.1546319456101615e-14,
+     -1.4714445225974516e-16
+    ],
+    "build_s": 0.012703300002613105
+   },
+   "step": {
+    "volume": 73.89025921243194,
+    "area": 154.817685968905,
+    "solids": 1,
+    "valid": true,
+    "faces": 4,
+    "bbox": [
+     -3.5,
+     -3.5,
+     0.0,
+     3.5,
+     3.5,
+     3.0
+    ],
+    "center": [
+     -1.153942741574065e-15,
+     3.894277190968341e-17,
+     1.4999999999999993
+    ],
+    "inertia": [
+     363.170624029108,
+     363.1706240291012,
+     615.5058592395611,
+     3.507269766528803e-14,
+     -1.0658141036401452e-14,
+     1.1388708115177401e-14
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "SLOWER",
+   "detail": "kern 0.121 s > 3 x FC build 0.013 s",
+   "wall_s": 1.041
+  },
+  "practice_x_motor_mount": {
+   "name": "practice_x_motor_mount",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\practice\\x_motor_mount.json",
+   "kern_s": 11.1614,
+   "kern": {
+    "volume": 51674.336769264366,
+    "area": 19539.338879000694,
+    "measure_s": 11.1614,
+    "bbox": {
+     "max": [
+      209.0,
+      71.5,
+      196.0
+     ],
+     "min": [
+      140.0,
+      30.0,
+      126.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 70
+   },
+   "fc": {
+    "volume": 51674.33676913013,
+    "area": 19539.33887896973,
+    "solids": 1,
+    "valid": true,
+    "faces": 70,
+    "bbox": [
+     140.0,
+     30.0,
+     126.0,
+     209.0,
+     71.5,
+     196.0
+    ],
+    "center": [
+     180.51828908084101,
+     61.351847040179564,
+     160.80221544314338
+    ],
+    "inertia": [
+     35139757.54086423,
+     49683242.770858765,
+     23685781.96441102,
+     2243730.4065914154,
+     43037.14661574364,
+     -60603.21693408489
+    ],
+    "build_s": 0.9494574000127614
+   },
+   "step": {
+    "volume": 51674.33676697838,
+    "area": 19539.338878741317,
+    "solids": 1,
+    "valid": true,
+    "faces": 70,
+    "bbox": [
+     140.0,
+     30.0,
+     126.0,
+     209.0,
+     71.5,
+     196.0
+    ],
+    "center": [
+     180.51828908019445,
+     61.35184704123265,
+     160.80221544305886
+    ],
+    "inertia": [
+     35139757.53803611,
+     49683242.76924944,
+     23685781.962188005,
+     2243730.4063847065,
+     43037.145856142044,
+     -60603.2169406414
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "SLOWER",
+   "detail": "kern 11.161 s > 3 x FC build 0.949 s",
+   "wall_s": 23.926
+  },
+  "practice_x_motor_mount_raw": {
+   "name": "practice_x_motor_mount_raw",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\practice\\x_motor_mount_raw.json",
+   "kern_s": 1.1272,
+   "kern": {
+    "volume": 51795.94005096012,
+    "area": 19832.823479440216,
+    "measure_s": 1.1272,
+    "bbox": {
+     "max": [
+      209.0,
+      71.5,
+      196.0
+     ],
+     "min": [
+      140.0,
+      30.0,
+      126.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 45
+   },
+   "fc": {
+    "volume": 51795.94005096008,
+    "area": 19832.823479440238,
+    "solids": 1,
+    "valid": true,
+    "faces": 45,
+    "bbox": [
+     140.0,
+     30.0,
+     126.0,
+     209.0,
+     71.5,
+     196.0
+    ],
+    "center": [
+     180.5020645035392,
+     61.34336249174894,
+     160.8000837255987
+    ],
+    "inertia": [
+     35274724.81675172,
+     49878175.63293886,
+     23796627.748135805,
+     2246060.4511128664,
+     41165.500896930695,
+     -61022.57809138298
+    ],
+    "build_s": 0.2900905000133207
+   },
+   "step": {
+    "volume": 51795.94005096002,
+    "area": 19832.823479440216,
+    "solids": 1,
+    "valid": true,
+    "faces": 45,
+    "bbox": [
+     140.0,
+     30.0,
+     126.0,
+     209.0,
+     71.5,
+     196.0
+    ],
+    "center": [
+     180.5020645035393,
+     61.34336249174899,
+     160.8000837255988
+    ],
+    "inertia": [
+     35274724.81675124,
+     49878175.632936954,
+     23796627.74813485,
+     2246060.4511134624,
+     41165.50089812279,
+     -61022.57809114456
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "SLOWER",
+   "detail": "kern 1.127 s > 3 x FC build 0.290 s",
+   "wall_s": 3.321
+  },
+  "r2_bp_both_in": {
+   "name": "r2_bp_both_in",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\r2\\bp_both_in.json",
+   "kern_s": 0.3567,
+   "kern": {
+    "volume": 3774.7482818136295,
+    "area": 1669.7770970067356,
+    "measure_s": 0.3567,
+    "bbox": {
+     "max": [
+      20.0,
+      20.0,
+      10.000000000016133
+     ],
+     "min": [
+      -0.5000000000161329,
+      0.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 9
+   },
+   "fc": {
+    "volume": 3774.7482830887366,
+    "area": 1669.7771011509622,
+    "solids": 1,
+    "valid": true,
+    "faces": 9,
+    "bbox": [
+     -1.000000044408921e-07,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     10.000000100000001
+    ],
+    "center": [
+     10.145014547222173,
+     9.878903102101575,
+     4.780148284663599
+    ],
+    "inertia": [
+     160174.30649189453,
+     159161.71816553932,
+     259532.53987841937,
+     -2806.373559446016,
+     -2285.3703181472083,
+     1909.2959190134134
+    ],
+    "build_s": 0.03799180001078639
+   },
+   "step": {
+    "volume": 3774.7482820684586,
+    "area": 1669.7770963619926,
+    "solids": 1,
+    "valid": true,
+    "faces": 9,
+    "bbox": [
+     -1e-07,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     10.00000010000216
+    ],
+    "center": [
+     10.145014546712723,
+     9.878903102160416,
+     4.780148283539681
+    ],
+    "inertia": [
+     160174.30649040116,
+     159161.71817814745,
+     259532.539925289,
+     -2806.3735371785588,
+     -2285.370310292812,
+     1909.2959181935294
+    ]
+   },
+   "bbox_rel": 0.499999900016,
+   "status": "WRONG",
+   "detail": "bbox kern [-0.5, 0.0, 0.0, 20.0, 20.0, 10.0] vs FC [-0.0, 0.0, 0.0, 20.0, 20.0, 10.0] (rel 5.00e-01)",
+   "wall_s": 1.419
+  },
+  "r2_bp_cone_edge": {
+   "name": "r2_bp_cone_edge",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\r2\\bp_cone_edge.json",
+   "kern_s": 0.3659,
+   "kern": {
+    "volume": 3916.147524501706,
+    "area": 1604.9052105532464,
+    "measure_s": 0.3659,
+    "bbox": {
+     "max": [
+      20.0,
+      20.0,
+      10.000000000000998
+     ],
+     "min": [
+      -1.5,
+      -1.5,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 8
+   },
+   "fc": {
+    "volume": 3916.147524419643,
+    "area": 1604.9052105397163,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     -2.1316282072803006e-14,
+     -2.531308496145357e-14,
+     0.0,
+     20.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     10.146357001779478,
+     10.146357001781327,
+     4.916446845982695
+    ],
+    "inertia": [
+     161079.53744346154,
+     161079.53744355816,
+     258199.52797764144,
+     3999.3460686355247,
+     -2274.904767720145,
+     -2274.9047677476774
+    ],
+    "build_s": 0.018953900013002567
+   },
+   "step": {
+    "volume": 3916.147529507658,
+    "area": 1604.9052065312007,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     -1.0024126656228418e-07,
+     -1.0024126656228418e-07,
+     0.0,
+     20.0,
+     20.0,
+     10.0000001
+    ],
+    "center": [
+     10.146356992355372,
+     10.146356992342879,
+     4.9164468502000425
+    ],
+    "inertia": [
+     161079.53778146557,
+     161079.53778150497,
+     258199.52854393702,
+     3999.345795693749,
+     -2274.9046442471445,
+     -2274.9046444365813
+    ]
+   },
+   "bbox_rel": 1.5,
+   "status": "WRONG",
+   "detail": "bbox kern [-1.5, -1.5, 0.0, 20.0, 20.0, 10.0] vs FC [-0.0, -0.0, 0.0, 20.0, 20.0, 10.0] (rel 1.50e+00)",
+   "wall_s": 1.629
+  },
+  "r2_bp_cone_in": {
+   "name": "r2_bp_cone_in",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\r2\\bp_cone_in.json",
+   "kern_s": 0.0677,
+   "kern": {
+    "volume": 3908.1084148825003,
+    "area": 1623.4232251222347,
+    "measure_s": 0.0677,
+    "bbox": {
+     "max": [
+      20.0,
+      20.0,
+      10.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 8
+   },
+   "fc": {
+    "volume": 3908.1084148824984,
+    "area": 1623.4232251222343,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     10.094052237412422,
+     10.094052237412418,
+     4.9068521110242385
+    ],
+    "inertia": [
+     163343.54651135503,
+     163343.54651135486,
+     263079.6685145097,
+     1504.8357985987095,
+     -1490.3662236121017,
+     -1490.36622361216
+    ],
+    "build_s": 0.011731000005966052
+   },
+   "step": {
+    "volume": 3908.108414882498,
+    "area": 1623.4232251222343,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     10.0000001
+    ],
+    "center": [
+     10.094052237412424,
+     10.094052237412422,
+     4.9068521110242385
+    ],
+    "inertia": [
+     163343.5465113549,
+     163343.5465113549,
+     263079.66851450945,
+     1504.8357985987677,
+     -1490.3662236121309,
+     -1490.366223612189
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "SLOWER",
+   "detail": "kern 0.068 s > 3 x FC build 0.012 s",
+   "wall_s": 0.767
+  },
+  "r2_bp_cyl_edge": {
+   "name": "r2_bp_cyl_edge",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\r2\\bp_cyl_edge.json",
+   "kern_s": 0.0378,
+   "kern": {
+    "volume": 3850.769188761571,
+    "area": 1602.7837853323613,
+    "measure_s": 0.0378,
+    "bbox": {
+     "max": [
+      20.0,
+      20.0,
+      10.0
+     ],
+     "min": [
+      -1.3322676295501878e-15,
+      -1.3322676295501878e-15,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 8
+   },
+   "fc": {
+    "volume": 3850.76918876157,
+    "area": 1602.7837853323613,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     -2.1316282072803006e-14,
+     -2.531308496145357e-14,
+     0.0,
+     20.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     10.251834629397921,
+     10.25183462939792,
+     4.864362725021574
+    ],
+    "inertia": [
+     157504.1216036809,
+     157504.12160368077,
+     252363.26645694883,
+     6510.405531144876,
+     -3525.6848115708563,
+     -3525.6848115708563
+    ],
+    "build_s": 0.017581899999640882
+   },
+   "step": {
+    "volume": 3850.7691887615697,
+    "area": 1602.7837853323608,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     0.0,
+     -1.3322676295501878e-15,
+     0.0,
+     20.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     10.251834629397921,
+     10.25183462939792,
+     4.864362725021572
+    ],
+    "inertia": [
+     157504.12160368107,
+     157504.12160368095,
+     252363.26645694894,
+     6510.405531144817,
+     -3525.6848115709145,
+     -3525.6848115709727
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "OK",
+   "detail": "",
+   "wall_s": 0.833
+  },
+  "r2_bp_sphere": {
+   "name": "r2_bp_sphere",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\r2\\bp_sphere.json",
+   "kern_s": 0.0326,
+   "kern": {
+    "volume": 3865.9587134468375,
+    "area": 1650.2654824574367,
+    "measure_s": 0.0326,
+    "bbox": {
+     "max": [
+      20.0,
+      20.0,
+      10.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 7
+   },
+   "fc": {
+    "volume": 3865.9587134468356,
+    "area": 1650.2654824574365,
+    "solids": 1,
+    "valid": true,
+    "faces": 7,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     10.0,
+     10.0,
+     4.87864730647426
+    ],
+    "inertia": [
+     164411.45761811052,
+     164411.45761811087,
+     265808.80243272637,
+     5.820766091346741e-11,
+     0.0,
+     2.9103830456733704e-11
+    ],
+    "build_s": 0.009447299991734326
+   },
+   "step": {
+    "volume": 3865.958713446835,
+    "area": 1650.2654824574365,
+    "solids": 1,
+    "valid": true,
+    "faces": 7,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     10.000000004
+    ],
+    "center": [
+     9.999999999999998,
+     10.0,
+     4.878647306474261
+    ],
+    "inertia": [
+     164411.4576181107,
+     164411.45761811093,
+     265808.8024327266,
+     -5.820766091346741e-11,
+     0.0,
+     5.820766091346741e-11
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "SLOWER",
+   "detail": "kern 0.033 s > 3 x FC build 0.009 s",
+   "wall_s": 0.606
+  },
+  "r2_cone_csk_flush": {
+   "name": "r2_cone_csk_flush",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\r2\\cone_csk_flush.json",
+   "kern_s": 0.0593,
+   "kern": {
+    "volume": 1942.6303293552467,
+    "area": 1228.089483070164,
+    "measure_s": 0.0593,
+    "bbox": {
+     "max": [
+      20.0,
+      20.0,
+      5.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 8
+   },
+   "fc": {
+    "volume": 1942.6303293552453,
+    "area": 1228.0894830701636,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     5.000000000000001
+    ],
+    "center": [
+     10.0,
+     9.999999999999998,
+     2.482336027169411
+    ],
+    "inertia": [
+     70609.46267317818,
+     70609.46267317806,
+     133196.21231418033,
+     -2.9103830456733704e-11,
+     -7.275957614183426e-12,
+     -7.275957614183426e-12
+    ],
+    "build_s": 0.013591299997642636
+   },
+   "step": {
+    "volume": 1942.6303293552453,
+    "area": 1228.0894830701636,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     5.0000001
+    ],
+    "center": [
+     10.0,
+     9.999999999999998,
+     2.4823360271694104
+    ],
+    "inertia": [
+     70609.46267317823,
+     70609.46267317812,
+     133196.21231418033,
+     -2.9103830456733704e-11,
+     -1.4551915228366852e-11,
+     -1.4551915228366852e-11
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "SLOWER",
+   "detail": "kern 0.059 s > 3 x FC build 0.014 s",
+   "wall_s": 0.658
+  },
+  "r2_cone_edge_x": {
+   "name": "r2_cone_edge_x",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\r2\\cone_edge_x.json",
+   "kern_s": 0.1997,
+   "kern": {
+    "volume": 3912.130770899549,
+    "area": 1614.1047861859881,
+    "measure_s": 0.1997,
+    "bbox": {
+     "max": [
+      20.0,
+      20.0,
+      10.00000000000096
+     ],
+     "min": [
+      -1.5000000000000018,
+      0.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 8
+   },
+   "fc": {
+    "volume": 3912.1307709096286,
+    "area": 1614.104786175704,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     10.153690049487228,
+     10.00000000000001,
+     4.911658004886277
+    ],
+    "inertia": [
+     164943.0501249825,
+     160780.14444240695,
+     261939.38737084728,
+     3.4924596548080444e-10,
+     -2408.839192293992,
+     -1.7462298274040222e-10
+    ],
+    "build_s": 0.01447750000806991
+   },
+   "step": {
+    "volume": 3912.1307737497536,
+    "area": 1614.104783808412,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     -1.0000000133226763e-07,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     10.0000001
+    ],
+    "center": [
+     10.153690043573258,
+     9.999999999999996,
+     4.911658007243764
+    ],
+    "inertia": [
+     164943.0501601303,
+     160780.14466739527,
+     261939.38756940886,
+     -1.1641532182693481e-10,
+     -2408.8391156305734,
+     0.0
+    ]
+   },
+   "bbox_rel": 1.5,
+   "status": "WRONG",
+   "detail": "bbox kern [-1.5, 0.0, 0.0, 20.0, 20.0, 10.0] vs FC [0.0, 0.0, 0.0, 20.0, 20.0, 10.0] (rel 1.50e+00)",
+   "wall_s": 1.01
+  },
+  "r2_sphere_edge": {
+   "name": "r2_sphere_edge",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\r2\\sphere_edge.json",
+   "kern_s": 0.0525,
+   "kern": {
+    "volume": 3886.9026644707687,
+    "area": 1616.1101428960499,
+    "measure_s": 0.0525,
+    "bbox": {
+     "max": [
+      20.0,
+      20.0,
+      10.0
+     ],
+     "min": [
+      -2.0,
+      0.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 7
+   },
+   "fc": {
+    "volume": 3886.902665137409,
+    "area": 1616.1101407968906,
+    "solids": 1,
+    "valid": true,
+    "faces": 7,
+    "bbox": [
+     -1.7763568394002505e-15,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     10.218227746784725,
+     10.000000000134106,
+     4.899694897365921
+    ],
+    "inertia": [
+     164787.16988877277,
+     158381.70916127675,
+     259492.14405870426,
+     4.5931083150208e-06,
+     -2987.858575717517,
+     -8.127244655042887e-07
+    ],
+    "build_s": 0.0186905000009574
+   },
+   "step": {
+    "volume": 3886.902660456607,
+    "area": 1616.1101428263673,
+    "solids": 1,
+    "valid": true,
+    "faces": 7,
+    "bbox": [
+     -1.0000000177635683e-07,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     10.000000004
+    ],
+    "center": [
+     10.218227743702432,
+     10.000000000000002,
+     4.8996948516233605
+    ],
+    "inertia": [
+     164787.16819656163,
+     158381.7085010177,
+     259492.14419260505,
+     5.820766091346741e-11,
+     -2987.8600212603633,
+     0.0
+    ]
+   },
+   "bbox_rel": 2.0,
+   "status": "WRONG",
+   "detail": "bbox kern [-2.0, 0.0, 0.0, 20.0, 20.0, 10.0] vs FC [-0.0, 0.0, 0.0, 20.0, 20.0, 10.0] (rel 2.00e+00)",
+   "wall_s": 0.7
+  },
+  "r2_sphere_full_in": {
+   "name": "r2_sphere_full_in",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\r2\\sphere_full_in.json",
+   "kern_s": 0.0138,
+   "kern": {
+    "volume": 7731.917426893675,
+    "area": 2601.0619298297474,
+    "measure_s": 0.0138,
+    "bbox": {
+     "max": [
+      20.0,
+      20.0,
+      20.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 7
+   },
+   "fc": {
+    "volume": 7731.9174268936695,
+    "area": 2601.061929829746,
+    "solids": 1,
+    "valid": true,
+    "faces": 7,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     20.0
+    ],
+    "center": [
+     10.0,
+     10.0,
+     9.999999999999998
+    ],
+    "inertia": [
+     531617.6048654532,
+     531617.6048654532,
+     531617.604865453,
+     0.0,
+     -1.1641532182693481e-10,
+     -1.1641532182693481e-10
+    ],
+    "build_s": 0.011021900005289353
+   },
+   "step": {
+    "volume": 7731.9174268936695,
+    "area": 2601.061929829746,
+    "solids": 1,
+    "valid": true,
+    "faces": 7,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     20.0
+    ],
+    "center": [
+     10.0,
+     10.0,
+     9.999999999999998
+    ],
+    "inertia": [
+     531617.6048654532,
+     531617.6048654532,
+     531617.604865453,
+     0.0,
+     -1.1641532182693481e-10,
+     -1.1641532182693481e-10
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "OK",
+   "detail": "",
+   "wall_s": 0.618
+  },
+  "r3_cone_fuse_side": {
+   "name": "r3_cone_fuse_side",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\r3\\cone_fuse_side.json",
+   "kern_s": 0.1902,
+   "kern": {
+    "volume": 4018.028088972627,
+    "area": 1614.1720523568736,
+    "measure_s": 0.1902,
+    "bbox": {
+     "max": [
+      22.0,
+      20.0,
+      10.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      -4.754443366783434e-15
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 7
+   },
+   "fc": {
+    "volume": 4018.0280887037793,
+    "area": 1614.1720523239212,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     22.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     10.047573590565808,
+     9.999999999999593,
+     4.984815132459347
+    ],
+    "inertia": [
+     166920.55302061717,
+     168920.81968947058,
+     268708.6238772989,
+     1.4086253941059113e-08,
+     647.8427043397387,
+     -7.275957614183426e-10
+    ],
+    "build_s": 0.022537900003953837
+   },
+   "step": {
+    "volume": 4018.0280891082534,
+    "area": 1614.1720520751842,
+    "solids": 1,
+    "valid": true,
+    "faces": 7,
+    "bbox": [
+     0.0,
+     0.0,
+     -7.105427357601002e-15,
+     22.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     10.047573591547307,
+     10.0,
+     4.984815133137885
+    ],
+    "inertia": [
+     166920.55298494973,
+     168920.81969790324,
+     268708.6239098668,
+     -1.1641532182693481e-10,
+     647.842679456895,
+     -2.9103830456733704e-11
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "SLOWER",
+   "detail": "kern 0.190 s > 3 x FC build 0.023 s",
+   "wall_s": 1.06
+  },
+  "r3_cone_y_top": {
+   "name": "r3_cone_y_top",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\r3\\cone_y_top.json",
+   "kern_s": 0.4488,
+   "kern": {
+    "volume": 3329.3921658338936,
+    "area": 1728.8926619363115,
+    "measure_s": 0.4488,
+    "bbox": {
+     "max": [
+      20.0,
+      20.000000000000068,
+      13.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 7
+   },
+   "fc": {
+    "volume": 3329.3921658275544,
+    "area": 1728.892661931284,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     9.999999999999998,
+     9.539973744628256,
+     4.522987739947621
+    ],
+    "inertia": [
+     136831.20926744433,
+     157669.72667109076,
+     240234.9510197899,
+     5.820766091346741e-11,
+     0.0,
+     3235.082472948445
+    ],
+    "build_s": 0.013656099996296689
+   },
+   "step": {
+    "volume": 3464.4893553640964,
+    "area": 1551.329670689738,
+    "solids": 1,
+    "valid": false,
+    "faces": 10,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.000000000002935,
+     10.00000000000019
+    ],
+    "center": [
+     10.000000338132168,
+     9.497659094184234,
+     4.456498053805094
+    ],
+    "inertia": [
+     136414.08571198228,
+     155556.44947631157,
+     244221.27312457748,
+     -0.0027359678642824292,
+     -0.0036279325431678444,
+     5693.695720980759
+    ]
+   },
+   "bbox_rel": 0.3,
+   "status": "WRONG",
+   "detail": "bbox kern [0.0, 0.0, 0.0, 20.0, 20.0, 13.0] vs FC [0.0, 0.0, 0.0, 20.0, 20.0, 10.0] (rel 3.00e-01); STEP readback invalid; STEP volume 3464.48936 vs measure 3329.39217 (rel 4.06e-02)",
+   "wall_s": 1.477
+  },
+  "r3_csk_near_edge": {
+   "name": "r3_csk_near_edge",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\r3\\csk_near_edge.json",
+   "kern_s": 0.293,
+   "kern": {
+    "volume": 1920.1020507184548,
+    "area": 1218.893500868885,
+    "measure_s": 0.293,
+    "bbox": {
+     "max": [
+      20.0,
+      20.0,
+      5.0
+     ],
+     "min": [
+      -1.5,
+      0.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 8
+   },
+   "fc": {
+    "volume": 1920.1020506980776,
+    "area": 1218.8935008854594,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     -1.0080825063596421e-13,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     5.0
+    ],
+    "center": [
+     10.306353351765619,
+     10.000000000000027,
+     2.464101622622192
+    ],
+    "inertia": [
+     70448.00816636602,
+     65966.12849220182,
+     128516.73833275464,
+     4.656612873077393e-10,
+     -515.0103082246205,
+     -5.820766091346741e-11
+    ],
+    "build_s": 0.01714719999290537
+   },
+   "step": {
+    "volume": 1920.102053949405,
+    "area": 1218.8934986256434,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     -1.0000038102854205e-07,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     5.0000001000248355
+    ],
+    "center": [
+     10.306353337557368,
+     9.999999999999627,
+     2.464101624308657
+    ],
+    "inertia": [
+     70448.00817335729,
+     65966.12873014616,
+     128516.73857082939,
+     -6.461050361394882e-09,
+     -515.0102808684751,
+     4.147295840084553e-10
+    ]
+   },
+   "bbox_rel": 1.5,
+   "status": "WRONG",
+   "detail": "bbox kern [-1.5, 0.0, 0.0, 20.0, 20.0, 5.0] vs FC [-0.0, 0.0, 0.0, 20.0, 20.0, 5.0] (rel 1.50e+00)",
+   "wall_s": 1.085
+  },
+  "r3_magnet_hub": {
+   "name": "r3_magnet_hub",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\r3\\magnet_hub.json",
+   "kern_s": 0.1203,
+   "kern": {
+    "volume": 2825.032050573434,
+    "area": 1272.666400679597,
+    "measure_s": 0.1203,
+    "bbox": {
+     "max": [
+      9.0,
+      9.0,
+      12.0
+     ],
+     "min": [
+      -9.0,
+      -9.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 5
+   },
+   "fc": {
+    "volume": 2825.0320505734335,
+    "area": 1272.666400679597,
+    "solids": 1,
+    "valid": true,
+    "faces": 5,
+    "bbox": [
+     -9.0,
+     -9.0,
+     0.0,
+     9.0,
+     9.0,
+     12.0
+    ],
+    "center": [
+     -1.3883721781491342e-15,
+     5.911270988218615e-18,
+     5.909474066670905
+    ],
+    "inertia": [
+     92924.64379885409,
+     92924.64379885313,
+     119836.23770680523,
+     1.0706297685674442e-12,
+     -8.512512897612645e-12,
+     8.90255200995908e-13
+    ],
+    "build_s": 0.029501600001822226
+   },
+   "step": {
+    "volume": 2825.0320505734335,
+    "area": 1272.666400679597,
+    "solids": 1,
+    "valid": true,
+    "faces": 5,
+    "bbox": [
+     -9.0000001,
+     -9.0000001,
+     0.0,
+     9.0000001,
+     9.0000001,
+     12.0000001
+    ],
+    "center": [
+     -5.986097434773442e-16,
+     2.0008260122116537e-16,
+     5.909474066670904
+    ],
+    "inertia": [
+     92924.64379885411,
+     92924.64379885315,
+     119836.23770680522,
+     2.411166960534958e-12,
+     -5.9007364531828106e-12,
+     1.94855252127257e-12
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "SLOWER",
+   "detail": "kern 0.120 s > 3 x FC build 0.030 s",
+   "wall_s": 0.849
+  },
+  "r3_torus_side": {
+   "name": "r3_torus_side",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\r3\\torus_side.json",
+   "kern_s": 0.2095,
+   "kern": {
+    "volume": 3683.693857091032,
+    "area": 1887.1810948640823,
+    "measure_s": 0.2095,
+    "bbox": {
+     "max": [
+      20.0,
+      20.0,
+      10.0
+     ],
+     "min": [
+      -2.5712445269546746,
+      0.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 7
+   },
+   "fc": {
+    "volume": 3683.693911626011,
+    "area": 1887.1813357553838,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     -1e-07,
+     -1e-07,
+     -1e-07,
+     20.0,
+     20.0000001,
+     10.0000001
+    ],
+    "center": [
+     10.381840637931457,
+     9.999999872149347,
+     4.999999992256588
+    ],
+    "inertia": [
+     159060.17044767458,
+     156752.5751224722,
+     249778.34311336768,
+     -0.002864201262127608,
+     -0.00026429910212755203,
+     -9.936920832842588e-06
+    ],
+    "build_s": 0.08166100000380538
+   },
+   "step": {
+    "volume": 3683.693850322751,
+    "area": 1887.1810865914401,
+    "solids": 1,
+    "valid": true,
+    "faces": 7,
+    "bbox": [
+     -3.0000001052672807,
+     -1e-07,
+     -1e-07,
+     20.0,
+     20.0000001,
+     10.0000001
+    ],
+    "center": [
+     10.381840895863629,
+     9.999999999870703,
+     5.000000000015424
+    ],
+    "inertia": [
+     159060.1714050707,
+     156752.56592803256,
+     249778.33499617444,
+     -6.9151283241808414e-06,
+     -1.535314368084073e-06,
+     -2.0845909602940083e-06
+    ]
+   },
+   "bbox_rel": 2.571244426955,
+   "status": "WRONG",
+   "detail": "bbox kern [-2.571245, 0.0, 0.0, 20.0, 20.0, 10.0] vs FC [-0.0, -0.0, -0.0, 20.0, 20.0, 10.0] (rel 2.57e+00)",
+   "wall_s": 1.168
+  },
+  "r_angled_hole": {
+   "name": "r_angled_hole",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\r\\angled_hole.json",
+   "kern_s": 0.0477,
+   "kern": {
+    "volume": 17719.931766785845,
+    "area": 4435.8948696015195,
+    "measure_s": 0.0477,
+    "bbox": {
+     "max": [
+      30.0,
+      30.0,
+      22.89913780286484
+     ],
+     "min": [
+      0.0,
+      -2.8991378028648453,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 7
+   },
+   "fc": {
+    "volume": 17719.931766732643,
+    "area": 4435.894869596633,
+    "solids": 1,
+    "valid": true,
+    "faces": 7,
+    "bbox": [
+     0.0,
+     -4.440892098500626e-16,
+     0.0,
+     30.0,
+     30.0,
+     20.000000000000004
+    ],
+    "center": [
+     14.999999999999904,
+     15.117432467065639,
+     9.961593862421326
+    ],
+    "inertia": [
+     1921526.510088889,
+     1942481.7455656882,
+     2678456.2711480735,
+     -2.8870999813079834e-08,
+     1.909211277961731e-08,
+     116.24530813097954
+    ],
+    "build_s": 0.012228200008394197
+   },
+   "step": {
+    "volume": 17719.931910168136,
+    "area": 4435.895644553767,
+    "solids": 1,
+    "valid": true,
+    "faces": 7,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     30.0,
+     30.0,
+     20.000000000000007
+    ],
+    "center": [
+     15.000000000000004,
+     15.117432488717016,
+     9.961593807751877
+    ],
+    "inertia": [
+     1921526.5289106881,
+     1942481.7573162476,
+     2678456.2770664757,
+     0.0,
+     -4.656612873077393e-10,
+     116.2205238561146
+    ]
+   },
+   "bbox_rel": 2.899137802865,
+   "status": "WRONG",
+   "detail": "bbox kern [0.0, -2.899138, 0.0, 30.0, 30.0, 22.899138] vs FC [0.0, -0.0, 0.0, 30.0, 30.0, 20.0] (rel 2.90e+00)",
+   "wall_s": 0.659
+  },
+  "r_ball_pocket": {
+   "name": "r_ball_pocket",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\r\\ball_pocket.json",
+   "kern_s": 0.3922,
+   "kern": {
+    "volume": 3782.1062379485415,
+    "area": 1655.170693010683,
+    "measure_s": 0.3922,
+    "bbox": {
+     "max": [
+      20.0,
+      20.0,
+      10.000000000000998
+     ],
+     "min": [
+      -1.5,
+      -1.5,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 9
+   },
+   "fc": {
+    "volume": 3782.1062378621605,
+    "area": 1655.170692997153,
+    "solids": 1,
+    "valid": true,
+    "faces": 9,
+    "bbox": [
+     -2.1316282072803006e-14,
+     -2.531308496145357e-14,
+     0.0,
+     20.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     10.151544027105997,
+     10.151544027109011,
+     4.789442461386747
+    ],
+    "inertia": [
+     158737.94880190055,
+     158737.94880205044,
+     257335.71779790334,
+     4002.319041536015,
+     -2347.698043412791,
+     -2347.698043458222
+    ],
+    "build_s": 0.031333699997048825
+   },
+   "step": {
+    "volume": 3782.1062435214812,
+    "area": 1655.1706889886373,
+    "solids": 1,
+    "valid": true,
+    "faces": 9,
+    "bbox": [
+     -1.0024126656228418e-07,
+     -1.0024126656228418e-07,
+     0.0,
+     20.0,
+     20.0,
+     10.0000001
+    ],
+    "center": [
+     10.15154401642003,
+     10.151544016373675,
+     4.7894424665277935
+    ],
+    "inertia": [
+     158737.94917840773,
+     158737.94917737157,
+     257335.71841386147,
+     4002.3187451416743,
+     -2347.6979006151378,
+     -2347.6979005104804
+    ]
+   },
+   "bbox_rel": 1.5,
+   "status": "WRONG",
+   "detail": "bbox kern [-1.5, -1.5, 0.0, 20.0, 20.0, 10.0] vs FC [-0.0, -0.0, 0.0, 20.0, 20.0, 10.0] (rel 1.50e+00)",
+   "wall_s": 1.467
+  },
+  "r_carriage_block": {
+   "name": "r_carriage_block",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\r\\carriage_block.json",
+   "kern_s": 0.1631,
+   "kern": {
+    "volume": 15344.385279751905,
+    "area": 4568.439869886543,
+    "measure_s": 0.1631,
+    "bbox": {
+     "max": [
+      40.0,
+      20.0,
+      20.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 14
+   },
+   "fc": {
+    "volume": 15344.385279751896,
+    "area": 4568.4398698865425,
+    "solids": 1,
+    "valid": true,
+    "faces": 14,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     40.0,
+     20.0,
+     20.0
+    ],
+    "center": [
+     19.875575048423592,
+     10.0,
+     9.923893982790014
+    ],
+    "inertia": [
+     1039950.1000575889,
+     2602542.4293000465,
+     2606761.802513703,
+     0.0,
+     -345.7156860893592,
+     -2.3283064365386963e-10
+    ],
+    "build_s": 0.03296710000722669
+   },
+   "step": {
+    "volume": 15344.385279751894,
+    "area": 4568.4398698865425,
+    "solids": 1,
+    "valid": true,
+    "faces": 14,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     40.0,
+     20.0,
+     20.0
+    ],
+    "center": [
+     19.875575048423592,
+     10.0,
+     9.923893982790018
+    ],
+    "inertia": [
+     1039950.1000575894,
+     2602542.4293000484,
+     2606761.802513702,
+     0.0,
+     -345.71568608889356,
+     0.0
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "SLOWER",
+   "detail": "kern 0.163 s > 3 x FC build 0.033 s",
+   "wall_s": 0.963
+  },
+  "r_chamfer_bottom": {
+   "name": "r_chamfer_bottom",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\r\\chamfer_bottom.json",
+   "kern_s": 0.0176,
+   "kern": {
+    "volume": 5987.666666666669,
+    "area": 2170.296464556282,
+    "measure_s": 0.0176,
+    "bbox": {
+     "max": [
+      30.0,
+      20.0,
+      10.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 10
+   },
+   "fc": {
+    "volume": 5987.666666666666,
+    "area": 2170.296464556282,
+    "solids": 1,
+    "valid": true,
+    "faces": 10,
+    "bbox": [
+     -8.881784197001252e-16,
+     -8.881784197001252e-16,
+     -5.551115123125783e-17,
+     30.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     15.000000000000002,
+     10.000000000000002,
+     5.009954489784557
+    ],
+    "inertia": [
+     248835.2525042647,
+     498085.04417093145,
+     647497.9333333324,
+     4.656612873077393e-10,
+     5.820766091346741e-11,
+     5.820766091346741e-11
+    ],
+    "build_s": 0.017361799997161143
+   },
+   "step": {
+    "volume": 5987.666666666666,
+    "area": 2170.2964645562815,
+    "solids": 1,
+    "valid": true,
+    "faces": 10,
+    "bbox": [
+     0.0,
+     -1.1102230246251565e-16,
+     -1.1102230246251565e-16,
+     30.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     15.000000000000002,
+     10.000000000000002,
+     5.009954489784556
+    ],
+    "inertia": [
+     248835.25250426517,
+     498085.0441709319,
+     647497.9333333329,
+     2.3283064365386963e-10,
+     -1.1641532182693481e-10,
+     -1.1641532182693481e-10
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "OK",
+   "detail": "",
+   "wall_s": 0.668
+  },
+  "r_coplanar_fuse": {
+   "name": "r_coplanar_fuse",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\r\\coplanar_fuse.json",
+   "kern_s": 0.0329,
+   "kern": {
+    "volume": 8500.000000000004,
+    "area": 3000.000000000001,
+    "measure_s": 0.0329,
+    "bbox": {
+     "max": [
+      40.0,
+      20.0,
+      15.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 11
+   },
+   "fc": {
+    "volume": 8499.999999999998,
+    "area": 2999.9999999999995,
+    "solids": 1,
+    "valid": true,
+    "faces": 11,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     40.0,
+     20.0,
+     15.0
+    ],
+    "center": [
+     19.411764705882355,
+     10.000000000000002,
+     5.4411764705882355
+    ],
+    "inertia": [
+     365012.25490196096,
+     1212071.078431372,
+     1388725.4901960786,
+     2.3283064365386963e-10,
+     35294.117647058796,
+     5.820766091346741e-11
+    ],
+    "build_s": 0.022264499988523312
+   },
+   "step": {
+    "volume": 8499.999999999998,
+    "area": 2999.9999999999995,
+    "solids": 1,
+    "valid": true,
+    "faces": 11,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     40.0,
+     20.0,
+     15.0
+    ],
+    "center": [
+     19.411764705882355,
+     10.000000000000002,
+     5.4411764705882355
+    ],
+    "inertia": [
+     365012.2549019605,
+     1212071.078431372,
+     1388725.4901960786,
+     2.3283064365386963e-10,
+     35294.117647058796,
+     5.820766091346741e-11
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "OK",
+   "detail": "",
+   "wall_s": 0.674
+  },
+  "r_cross_holes": {
+   "name": "r_cross_holes",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\r\\cross_holes.json",
+   "kern_s": 0.1098,
+   "kern": {
+    "volume": 7013.026644707679,
+    "area": 2896.8849013323193,
+    "measure_s": 0.1098,
+    "bbox": {
+     "max": [
+      20.0,
+      20.0,
+      20.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 10
+   },
+   "fc": {
+    "volume": 7013.026644709912,
+    "area": 2896.8849013301337,
+    "solids": 1,
+    "valid": true,
+    "faces": 10,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     20.0
+    ],
+    "center": [
+     9.999999999999174,
+     9.999999999999954,
+     9.999999999999993
+    ],
+    "inertia": [
+     511271.5423376947,
+     511271.5423376942,
+     493780.73144085775,
+     3.4924596548080444e-10,
+     1.6298145055770874e-09,
+     5.820766091346741e-10
+    ],
+    "build_s": 0.027104100008727983
+   },
+   "step": {
+    "volume": 7013.0265284949,
+    "area": 2896.885017545092,
+    "solids": 1,
+    "valid": true,
+    "faces": 10,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     20.0
+    ],
+    "center": [
+     10.0,
+     9.999999999999998,
+     9.999999996347134
+    ],
+    "inertia": [
+     511271.54173982306,
+     511271.54173982353,
+     493780.73031509365,
+     1.1641532182693481e-10,
+     -4.656612873077393e-10,
+     -4.656612873077393e-10
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "SLOWER",
+   "detail": "kern 0.110 s > 3 x FC build 0.027 s",
+   "wall_s": 0.904
+  },
+  "r_ebox": {
+   "name": "r_ebox",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\r\\ebox.json",
+   "kern_s": 0.0594,
+   "kern": {
+    "volume": 13367.61053730566,
+    "area": 13753.876019763093,
+    "measure_s": 0.0594,
+    "bbox": {
+     "max": [
+      60.0,
+      40.0,
+      25.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 26
+   },
+   "fc": {
+    "volume": 13367.61053730565,
+    "area": 13753.876019763095,
+    "solids": 1,
+    "valid": true,
+    "faces": 19,
+    "bbox": [
+     -8.881784197001252e-16,
+     -8.881784197001252e-16,
+     0.0,
+     60.0,
+     40.0,
+     25.0
+    ],
+    "center": [
+     30.000000000000032,
+     19.99999999999997,
+     9.037225078861388
+    ],
+    "inertia": [
+     3751023.5735871056,
+     6511339.999255462,
+     8542434.730878778,
+     -1.862645149230957e-09,
+     -4.656612873077393e-10,
+     -4.6566128730773926e-09
+    ],
+    "build_s": 0.04334309999831021
+   },
+   "step": {
+    "volume": 13367.610537305643,
+    "area": 13753.87601976309,
+    "solids": 1,
+    "valid": true,
+    "faces": 26,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     60.0,
+     40.0,
+     25.0
+    ],
+    "center": [
+     30.00000000000003,
+     19.99999999999999,
+     9.03722507886138
+    ],
+    "inertia": [
+     3751023.5735871065,
+     6511339.999255462,
+     8542434.730878744,
+     -1.0244548320770264e-08,
+     -2.3283064365386963e-09,
+     -6.51925802230835e-09
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "OK",
+   "detail": "",
+   "wall_s": 0.825
+  },
+  "r_ebox_holes": {
+   "name": "r_ebox_holes",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\r\\ebox_holes.json",
+   "kern_s": 0.3336,
+   "kern": {
+    "volume": 13139.533726230133,
+    "area": 13600.484868776419,
+    "measure_s": 0.3336,
+    "bbox": {
+     "max": [
+      60.0,
+      40.0,
+      25.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 24
+   },
+   "fc": {
+    "volume": 13139.53372623015,
+    "area": 13600.484868776417,
+    "solids": 1,
+    "valid": true,
+    "faces": 24,
+    "bbox": [
+     -8.881784197001252e-16,
+     -8.881784197001252e-16,
+     0.0,
+     60.0,
+     40.0,
+     25.0
+    ],
+    "center": [
+     30.00000000000002,
+     19.72271162159077,
+     8.884780237525913
+    ],
+    "inertia": [
+     3644319.236496336,
+     6460286.389968459,
+     8446974.612161908,
+     9587.638123931363,
+     4.656612873077393e-10,
+     44159.29349138867
+    ],
+    "build_s": 0.061398399993777275
+   },
+   "step": {
+    "volume": 13139.533726230167,
+    "area": 13600.484868776417,
+    "solids": 1,
+    "valid": true,
+    "faces": 24,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     60.0,
+     40.0,
+     25.0
+    ],
+    "center": [
+     30.00000000000003,
+     19.72271162159075,
+     8.884780237525908
+    ],
+    "inertia": [
+     3644319.236496336,
+     6460286.389968444,
+     8446974.612161871,
+     9587.638123935089,
+     5.122274160385132e-09,
+     44159.29349139007
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "SLOWER",
+   "detail": "kern 0.334 s > 3 x FC build 0.061 s",
+   "wall_s": 1.257
+  },
+  "r_fillet_all": {
+   "name": "r_fillet_all",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\r\\fillet_all.json",
+   "kern_s": 0.4484,
+   "kern": {
+    "volume": 5658.39878492487,
+    "area": 2212.514324253851,
+    "measure_s": 0.4484,
+    "bbox": {
+     "max": [
+      30.0,
+      20.0,
+      10.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 29
+   },
+   "fc": {
+    "volume": 5658.398784924867,
+    "area": 2212.5143242538493,
+    "solids": 1,
+    "valid": true,
+    "faces": 29,
+    "bbox": [
+     -2.220446049250313e-16,
+     -2.220446049250313e-16,
+     -2.220446049250313e-16,
+     30.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     15.000000000000004,
+     10.000000000000002,
+     5.000000000000001
+    ],
+    "inertia": [
+     242015.35729699978,
+     488480.46693499875,
+     637648.9318943564,
+     0.0,
+     5.820766091346741e-11,
+     5.820766091346741e-11
+    ],
+    "build_s": 0.09533430000010412
+   },
+   "step": {
+    "volume": 5658.398784924868,
+    "area": 2212.5143242538506,
+    "solids": 1,
+    "valid": true,
+    "faces": 29,
+    "bbox": [
+     0.0,
+     0.0,
+     -1e-07,
+     30.0,
+     20.0,
+     10.0000001
+    ],
+    "center": [
+     14.999999999999998,
+     10.000000000000005,
+     4.999999999999998
+    ],
+    "inertia": [
+     242015.35729699908,
+     488480.46693499945,
+     637648.931894355,
+     6.984919309616089e-10,
+     -5.820766091346741e-11,
+     2.9103830456733704e-10
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "SLOWER",
+   "detail": "kern 0.448 s > 3 x FC build 0.095 s",
+   "wall_s": 1.597
+  },
+  "r_flush_cut": {
+   "name": "r_flush_cut",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\r\\flush_cut.json",
+   "kern_s": 0.044,
+   "kern": {
+    "volume": 1858.6283305884604,
+    "area": 1237.6991118430776,
+    "measure_s": 0.044,
+    "bbox": {
+     "max": [
+      20.0,
+      20.0,
+      5.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 7
+   },
+   "fc": {
+    "volume": 1858.628330588459,
+    "area": 1237.6991118430772,
+    "solids": 1,
+    "valid": true,
+    "faces": 7,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     5.0
+    ],
+    "center": [
+     10.0,
+     10.0,
+     2.5
+    ],
+    "inertia": [
+     70220.72276588331,
+     70220.72276588331,
+     132697.16082098137,
+     0.0,
+     -7.275957614183426e-12,
+     0.0
+    ],
+    "build_s": 0.009265700005926192
+   },
+   "step": {
+    "volume": 1858.628330588459,
+    "area": 1237.6991118430772,
+    "solids": 1,
+    "valid": true,
+    "faces": 7,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     5.0
+    ],
+    "center": [
+     10.0,
+     9.999999999999996,
+     2.5
+    ],
+    "inertia": [
+     70220.72276588352,
+     70220.72276588331,
+     132697.16082098155,
+     -5.820766091346741e-11,
+     7.275957614183426e-12,
+     -1.4551915228366852e-11
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "SLOWER",
+   "detail": "kern 0.044 s > 3 x FC build 0.009 s",
+   "wall_s": 0.63
+  },
+  "r_idler_ring": {
+   "name": "r_idler_ring",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\r\\idler_ring.json",
+   "kern_s": 0.0999,
+   "kern": {
+    "volume": 15.305839408289472,
+    "area": 72.88494956328319,
+    "measure_s": 0.0999,
+    "bbox": {
+     "max": [
+      3.2,
+      1.4,
+      3.2
+     ],
+     "min": [
+      -3.2,
+      0.0,
+      -3.2
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 4
+   },
+   "fc": {
+    "volume": 15.305839408289472,
+    "area": 72.8849495632832,
+    "solids": 1,
+    "valid": true,
+    "faces": 4,
+    "bbox": [
+     -3.2,
+     0.0,
+     -3.2,
+     3.2,
+     1.4,
+     3.2
+    ],
+    "center": [
+     -5.2795067409657883e-17,
+     0.7000000000000005,
+     2.3211491928213954e-15
+    ],
+    "inertia": [
+     67.54977125525082,
+     130.0996349704615,
+     67.54977125525188,
+     1.4482828958528107e-16,
+     1.5970404872928733e-14,
+     -8.88178419700123e-15
+    ],
+    "build_s": 0.007624100006069057
+   },
+   "step": {
+    "volume": 15.305839408289469,
+    "area": 72.8849495632832,
+    "solids": 1,
+    "valid": true,
+    "faces": 4,
+    "bbox": [
+     -3.2,
+     0.0,
+     -3.2,
+     3.2,
+     1.4,
+     3.2
+    ],
+    "center": [
+     -9.257555495770903e-19,
+     0.7000000000000001,
+     1.7988906244365816e-15
+    ],
+    "inertia": [
+     67.54977125525085,
+     130.09963497046155,
+     67.54977125525187,
+     4.199339173657111e-15,
+     1.5313595636397458e-14,
+     5.9507954119908384e-15
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "SLOWER",
+   "detail": "kern 0.100 s > 3 x FC build 0.008 s",
+   "wall_s": 0.7
+  },
+  "r_idler_ring_rev": {
+   "name": "r_idler_ring_rev",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\r\\idler_ring_rev.json",
+   "kern_s": 0.0143,
+   "kern": {
+    "volume": 15.30583940828945,
+    "area": 72.8849495632832,
+    "measure_s": 0.0143,
+    "bbox": {
+     "max": [
+      3.2,
+      1.4,
+      3.2
+     ],
+     "min": [
+      -3.2,
+      0.0,
+      -3.2
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 4
+   },
+   "fc": {
+    "volume": 15.305839408289469,
+    "area": 72.8849495632832,
+    "solids": 1,
+    "valid": true,
+    "faces": 4,
+    "bbox": [
+     -3.2,
+     0.0,
+     -3.2,
+     3.2,
+     1.4,
+     3.2
+    ],
+    "center": [
+     4.642298385642791e-16,
+     0.7000000000000004,
+     5.26114000021209e-16
+    ],
+    "inertia": [
+     67.54977125525187,
+     130.09963497046164,
+     67.54977125525075,
+     -2.1316282072802977e-15,
+     -1.510377854706412e-14,
+     -3.1622432749523355e-16
+    ],
+    "build_s": 0.003095499996561557
+   },
+   "step": {
+    "volume": 15.305839408289469,
+    "area": 72.8849495632832,
+    "solids": 1,
+    "valid": true,
+    "faces": 4,
+    "bbox": [
+     -3.2,
+     0.0,
+     -3.2,
+     3.2,
+     1.4,
+     3.2
+    ],
+    "center": [
+     0.0,
+     0.7000000000000002,
+     5.770305552479503e-16
+    ],
+    "inertia": [
+     67.54977125525187,
+     130.09963497046158,
+     67.54977125525072,
+     -7.105427357601002e-15,
+     -1.1608825316168913e-14,
+     -9.400895561039011e-18
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "SLOWER",
+   "detail": "kern 0.014 s > 3 x FC build 0.003 s",
+   "wall_s": 0.529
+  },
+  "r_l_inner_fillet": {
+   "name": "r_l_inner_fillet",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\r\\l_inner_fillet.json",
+   "kern_s": 0.0177,
+   "kern": {
+    "volume": 7038.62833058846,
+    "area": 3678.1106126665404,
+    "measure_s": 0.0177,
+    "bbox": {
+     "max": [
+      40.0,
+      20.0,
+      35.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 9
+   },
+   "fc": {
+    "volume": 7038.628330588461,
+    "area": 3678.1106126665395,
+    "solids": 1,
+    "valid": true,
+    "faces": 9,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     40.0,
+     20.0,
+     35.0
+    ],
+    "center": [
+     12.462517201469279,
+     9.999999999999998,
+     9.976237321631253
+    ],
+    "inertia": [
+     993686.7302862152,
+     1825453.3677122737,
+     1301008.5261319564,
+     -2.3283064365386963e-10,
+     523871.11427243764,
+     -1.1641532182693481e-10
+    ],
+    "build_s": 0.01870059999055229
+   },
+   "step": {
+    "volume": 7038.628330588459,
+    "area": 3678.1106126665395,
+    "solids": 1,
+    "valid": true,
+    "faces": 9,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     40.0,
+     20.0,
+     35.0
+    ],
+    "center": [
+     12.462517201469284,
+     10.000000000000002,
+     9.976237321631256
+    ],
+    "inertia": [
+     993686.7302862147,
+     1825453.3677122723,
+     1301008.5261319552,
+     3.4924596548080444e-10,
+     523871.11427243805,
+     2.3283064365386963e-10
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "OK",
+   "detail": "",
+   "wall_s": 0.573
+  },
+  "r_lift_shim": {
+   "name": "r_lift_shim",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\r\\lift_shim.json",
+   "kern_s": 0.1001,
+   "kern": {
+    "volume": 96.05733697616148,
+    "area": 186.4849399170901,
+    "measure_s": 0.1001,
+    "bbox": {
+     "max": [
+      3.5,
+      3.9000000000000004,
+      3.5
+     ],
+     "min": [
+      -3.5,
+      0.0,
+      -3.5
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 4
+   },
+   "fc": {
+    "volume": 96.0573369761615,
+    "area": 186.48493991709012,
+    "solids": 1,
+    "valid": true,
+    "faces": 4,
+    "bbox": [
+     -3.5,
+     0.0,
+     -3.5,
+     3.5,
+     3.9000000000000004,
+     3.5
+    ],
+    "center": [
+     -2.8563502816025167e-17,
+     1.9499999999999997,
+     -5.732728363589107e-16
+    ],
+    "inertia": [
+     521.8314831229955,
+     800.1576170114297,
+     521.8314831230039,
+     -1.057791493425361e-14,
+     5.415286429186307e-14,
+     5.959677196187841e-14
+    ],
+    "build_s": 0.007546700013335794
+   },
+   "step": {
+    "volume": 96.05733697616151,
+    "area": 186.48493991709012,
+    "solids": 1,
+    "valid": true,
+    "faces": 4,
+    "bbox": [
+     -3.5,
+     0.0,
+     -3.5,
+     3.5,
+     3.9000000000000004,
+     3.5
+    ],
+    "center": [
+     3.4857865765311044e-17,
+     1.9499999999999995,
+     -7.581995577650108e-16
+    ],
+    "inertia": [
+     521.8314831229952,
+     800.1576170114296,
+     521.8314831230039,
+     1.0635137776799062e-14,
+     5.715679103577306e-14,
+     2.1405099914773064e-14
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "SLOWER",
+   "detail": "kern 0.100 s > 3 x FC build 0.008 s",
+   "wall_s": 0.712
+  },
+  "r_magnet_hub": {
+   "name": "r_magnet_hub",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\r\\magnet_hub.json",
+   "kern_s": 0.0124,
+   "kern": {
+    "refused": true,
+    "exit": 1,
+    "error": {
+     "op": "f",
+     "line": 2,
+     "code": "SELECTOR_AMBIGUOUS",
+     "message": "'f' (fillet) has near = 0: more than one edge passes through the selector point. Run inspect on the base shape and copy the \"near\" point of the edge or face you meant: a point on a corner, or on the surface at large, belongs to more than one entity and selects none of them."
+    }
+   },
+   "fc": {
+    "volume": 2717.804464911034,
+    "area": 1311.5712148803582,
+    "solids": 1,
+    "valid": true,
+    "faces": 12,
+    "bbox": [
+     -9.0,
+     -9.0,
+     0.0,
+     9.0,
+     9.0,
+     12.0
+    ],
+    "center": [
+     -6.274559438844924e-17,
+     -1.6762648781218203e-16,
+     6.07949899142537
+    ],
+    "inertia": [
+     90213.14192291423,
+     90213.1419229136,
+     118736.13939131875,
+     2.8165936338588833e-12,
+     6.667876860844834e-13,
+     -1.4114753441723717e-12
+    ],
+    "build_s": 0.03967779999948107
+   },
+   "status": "REFUSED",
+   "detail": "SELECTOR_AMBIGUOUS: 'f' (fillet) has near = 0: more than one edge passes through the selector point. Run inspect on the ; FC: built volume 2717.80446",
+   "wall_s": 0.557
+  },
+  "r_nema_plate": {
+   "name": "r_nema_plate",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\r\\nema_plate.json",
+   "kern_s": 0.6039,
+   "kern": {
+    "volume": 6629.380701702536,
+    "area": 4031.486737934874,
+    "measure_s": 0.6039,
+    "bbox": {
+     "max": [
+      21.0,
+      21.0,
+      5.0
+     ],
+     "min": [
+      -21.0,
+      -21.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 15
+   },
+   "fc": {
+    "volume": 6629.380701702535,
+    "area": 4031.4867379348716,
+    "solids": 1,
+    "valid": true,
+    "faces": 15,
+    "bbox": [
+     -21.0,
+     -21.0,
+     0.0,
+     21.0,
+     21.0,
+     5.0
+    ],
+    "center": [
+     -8.060000795464515e-16,
+     -6.173617630568564e-16,
+     2.5
+    ],
+    "inertia": [
+     1188824.9923855586,
+     1188824.9923855609,
+     2350027.565180693,
+     -3.6379788070917097e-12,
+     1.801936377887614e-11,
+     -2.0463630789890885e-12
+    ],
+    "build_s": 0.044557600005646236
+   },
+   "step": {
+    "volume": 6629.380701702534,
+    "area": 4031.486737934872,
+    "solids": 1,
+    "valid": true,
+    "faces": 15,
+    "bbox": [
+     -21.0,
+     -21.0,
+     0.0,
+     21.0,
+     21.0,
+     5.0
+    ],
+    "center": [
+     1.303319277564475e-15,
+     -6.002128251941661e-16,
+     2.5000000000000004
+    ],
+    "inertia": [
+     1188824.9923855592,
+     1188824.9923855602,
+     2350027.5651806924,
+     -1.8189894035458617e-12,
+     4.547473508864674e-13,
+     -1.76214598468505e-12
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "SLOWER",
+   "detail": "kern 0.604 s > 3 x FC build 0.045 s",
+   "wall_s": 1.764
+  },
+  "r_pivot_spacer": {
+   "name": "r_pivot_spacer",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\r\\pivot_spacer.json",
+   "kern_s": 0.1006,
+   "kern": {
+    "volume": 73.89025921243191,
+    "area": 154.81768596890498,
+    "measure_s": 0.1006,
+    "bbox": {
+     "max": [
+      3.5,
+      3.0,
+      3.5
+     ],
+     "min": [
+      -3.5,
+      0.0,
+      -3.5
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 4
+   },
+   "fc": {
+    "volume": 73.89025921243194,
+    "area": 154.817685968905,
+    "solids": 1,
+    "valid": true,
+    "faces": 4,
+    "bbox": [
+     -3.5,
+     0.0,
+     -3.5,
+     3.5,
+     3.0,
+     3.5
+    ],
+    "center": [
+     9.216816767320301e-17,
+     1.5,
+     -8.414165823977556e-16
+    ],
+    "inertia": [
+     363.1706240291012,
+     615.5058592395612,
+     363.1706240291079,
+     -1.4714445225974516e-16,
+     2.5786247789339987e-14,
+     -1.1546319456101615e-14
+    ],
+    "build_s": 0.007136500003980473
+   },
+   "step": {
+    "volume": 73.89025921243194,
+    "area": 154.817685968905,
+    "solids": 1,
+    "valid": true,
+    "faces": 4,
+    "bbox": [
+     -3.5,
+     0.0,
+     -3.5,
+     3.5,
+     3.0,
+     3.5
+    ],
+    "center": [
+     3.894277190968341e-17,
+     1.4999999999999993,
+     -1.153942741574065e-15
+    ],
+    "inertia": [
+     363.1706240291012,
+     615.5058592395611,
+     363.170624029108,
+     1.1388708115177401e-14,
+     3.507269766528803e-14,
+     -1.0658141036401452e-14
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "SLOWER",
+   "detail": "kern 0.101 s > 3 x FC build 0.007 s",
+   "wall_s": 0.722
+  },
+  "r_sector": {
+   "name": "r_sector",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\r\\sector.json",
+   "kern_s": 0.2494,
+   "kern": {
+    "volume": 6870.745307957442,
+    "area": 3185.5158303653284,
+    "measure_s": 0.2494,
+    "bbox": {
+     "max": [
+      31.0,
+      11.0,
+      16.701894335212753
+     ],
+     "min": [
+      -7.0,
+      0.0,
+      -16.701894335212756
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 15
+   },
+   "fc": {
+    "volume": 6870.7453079574425,
+    "area": 3185.5158303653293,
+    "solids": 1,
+    "valid": true,
+    "faces": 15,
+    "bbox": [
+     -7.0,
+     0.0,
+     -16.701894335212753,
+     31.0,
+     11.0,
+     16.701894335212753
+    ],
+    "center": [
+     15.822298895734809,
+     5.406545842049227,
+     -0.1976348468395222
+    ],
+    "inertia": [
+     360123.7674785368,
+     1019670.9787481183,
+     797987.2278699309,
+     2682.9514847180108,
+     10242.59555391111,
+     124.5735810014321
+    ],
+    "build_s": 0.04832520001218654
+   },
+   "step": {
+    "volume": 6870.745307957438,
+    "area": 3185.515830365328,
+    "solids": 1,
+    "valid": true,
+    "faces": 15,
+    "bbox": [
+     -7.0,
+     0.0,
+     -16.701894335212756,
+     31.0,
+     11.0,
+     16.701894335212753
+    ],
+    "center": [
+     15.822298895734813,
+     5.406545842049225,
+     -0.19763484683952187
+    ],
+    "inertia": [
+     360123.7674785366,
+     1019670.9787481164,
+     797987.22786993,
+     2682.9514847180108,
+     10242.595553911222,
+     124.57358100143392
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "SLOWER",
+   "detail": "kern 0.249 s > 3 x FC build 0.048 s",
+   "wall_s": 1.112
+  },
+  "r_sliver": {
+   "name": "r_sliver",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\r\\sliver.json",
+   "kern_s": 0.0161,
+   "kern": {
+    "volume": 1.0000000000000004,
+    "area": 200.50000000000003,
+    "measure_s": 0.0161,
+    "bbox": {
+     "max": [
+      20.0,
+      0.01,
+      5.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 6
+   },
+   "fc": {
+    "volume": 0.9999999999999999,
+    "area": 200.5,
+    "solids": 1,
+    "valid": true,
+    "faces": 6,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     0.01,
+     5.0
+    ],
+    "center": [
+     10.000000000000002,
+     0.005000000000000001,
+     2.5
+    ],
+    "inertia": [
+     2.0833416666666675,
+     35.41666666666663,
+     33.333341666666655,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "build_s": 0.010755700001027435
+   },
+   "step": {
+    "volume": 0.9999999999999999,
+    "area": 200.49999999999994,
+    "solids": 1,
+    "valid": true,
+    "faces": 6,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     0.01,
+     5.0
+    ],
+    "center": [
+     10.0,
+     0.005000000000000002,
+     2.5000000000000004
+    ],
+    "inertia": [
+     2.083341666666665,
+     35.41666666666667,
+     33.33334166666667,
+     6.938893903907228e-18,
+     0.0,
+     5.204170427930421e-18
+    ]
+   },
+   "bbox_rel": 0.0,
+   "status": "OK",
+   "detail": "",
+   "wall_s": 0.531
+  },
+  "r_tangent_hole": {
+   "name": "r_tangent_hole",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\_orchestrator\\round2-data\\r\\tangent_hole.json",
+   "kern_s": 0.0592,
+   "kern": {
+    "volume": 1858.6283305884604,
+    "area": 1237.6991118430776,
+    "measure_s": 0.0592,
+    "bbox": {
+     "max": [
+      20.0,
+      20.0,
+      5.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "solids": 1,
+    "valid": true,
+    "faces": 8
+   },
+   "fc": {
+    "volume": 1858.6283305884592,
+    "area": 1237.6991118430772,
+    "solids": 1,
+    "valid": true,
+    "faces": 7,
+    "bbox": [
+     -1e-07,
+     0.0,
+     -1e-07,
+     20.0,
+     20.0,
+     5.000000100000001
+    ],
+    "center": [
+     10.532436566038715,
+     9.999999999999996,
+     2.499999999999999
+    ],
+    "inertia": [
+     70220.72276588343,
+     62766.61084134126,
+     125243.04889643943,
+     0.0,
+     0.0,
+     -2.9103830456733704e-11
+    ],
+    "build_s": 0.013890800008084625
+   },
+   "step": {
+    "volume": 1858.628330588459,
+    "area": 1237.6991118430772,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     5.0
+    ],
+    "center": [
+     10.532436566038715,
+     9.999999999999996,
+     2.5
+    ],
+    "inertia": [
+     70220.72276588352,
+     62766.61084134129,
+     125243.04889643949,
+     -2.9103830456733704e-11,
+     0.0,
+     -1.4551915228366852e-11
+    ]
+   },
+   "bbox_rel": 1e-07,
+   "status": "SLOWER",
+   "detail": "kern 0.059 s > 3 x FC build 0.014 s",
+   "wall_s": 0.662
+  }
+ }
+}

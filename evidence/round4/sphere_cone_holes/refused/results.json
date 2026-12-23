@@ -1,0 +1,38 @@
+{
+ "s_cross_holes_fillet": {
+  "error": {
+   "code": "NOT_IMPLEMENTED",
+   "line": 5,
+   "message": "'f' (fillet) cannot be built by this kernel yet: the blend of the edge through (9.798, 2.000, -0.000) is not built: the exact circular blend cannot be built here: it would leave no strip of one of the faces beside the edge, or the two faces are not surfaces of revolution about the edge's axis.",
+   "op": "f"
+  },
+  "ok": false
+ },
+ "s_offcentre_z_fillet": {
+  "error": {
+   "code": "NOT_IMPLEMENTED",
+   "line": 4,
+   "message": "'f' (fillet) cannot be built by this kernel yet: the blend of the edge through (3.004, 2.000, 9.326) is not built: the edge is not a straight line, and the only curved edge that is blended is a whole circle around a face.",
+   "op": "f"
+  },
+  "ok": false
+ },
+ "s_through_x_fillet": {
+  "error": {
+   "code": "NOT_IMPLEMENTED",
+   "line": 4,
+   "message": "'f' (fillet) cannot be built by this kernel yet: the blend of the edge through (9.798, 2.000, -0.000) is not built: the exact circular blend cannot be built here: it would leave no strip of one of the faces beside the edge, or the two faces are not surfaces of revolution about the edge's axis.",
+   "op": "f"
+  },
+  "ok": false
+ },
+ "torus_cone_offset_axis": {
+  "error": {
+   "code": "INVALID_RESULT",
+   "line": 3,
+   "message": "the shape built by 'u' is not a valid closed solid: wires 1 and 2 of face 0 touch: they come within 2.273e-11",
+   "op": "u"
+  },
+  "ok": false
+ }
+}

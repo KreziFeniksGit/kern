@@ -1,0 +1,67 @@
+{
+ "ops": [
+  {
+   "id": "shaft",
+   "op": "cylinder",
+   "radius": 10,
+   "height": 60,
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "keyway",
+   "op": "box",
+   "size": [
+    40,
+    8,
+    8
+   ],
+   "at": [
+    10,
+    -4,
+    5
+   ]
+  },
+  {
+   "id": "cut1",
+   "op": "cut",
+   "base": "shaft",
+   "tools": [
+    "keyway"
+   ]
+  },
+  {
+   "id": "cross",
+   "op": "cylinder",
+   "radius": 2,
+   "height": 35,
+   "at": [
+    30,
+    0,
+    -15
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "body",
+   "op": "cut",
+   "base": "cut1",
+   "tools": [
+    "cross"
+   ]
+  }
+ ],
+ "result": "body"
+}

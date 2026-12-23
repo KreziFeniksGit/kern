@@ -1,0 +1,80 @@
+{
+ "ops": [
+  {
+   "id": "foot",
+   "op": "cylinder",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "radius": 10.0,
+   "height": 9.0,
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "line": 1
+  },
+  {
+   "id": "fillet_bottom",
+   "op": "fillet",
+   "base": "foot",
+   "radius": 1.5,
+   "edges": [
+    {
+     "near": [
+      10.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "line": 2
+  },
+  {
+   "id": "fillet_top",
+   "op": "fillet",
+   "base": "fillet_bottom",
+   "radius": 0.5,
+   "edges": [
+    {
+     "near": [
+      10.0,
+      0.0,
+      9.0
+     ]
+    }
+   ],
+   "line": 3
+  },
+  {
+   "id": "o4",
+   "op": "cylinder",
+   "at": [
+    0.0,
+    0.0,
+    2.51
+   ],
+   "radius": 2.05,
+   "height": 6.5,
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "line": 4
+  },
+  {
+   "id": "foot_insert",
+   "op": "cut",
+   "base": "fillet_top",
+   "tools": [
+    "o4"
+   ],
+   "line": 5
+  }
+ ],
+ "result": "foot_insert"
+}

@@ -1,0 +1,70 @@
+{
+  "ops": [
+    {
+      "id": "disc",
+      "op": "cylinder",
+      "radius": 24,
+      "height": 8
+    },
+    {
+      "id": "bore",
+      "op": "cylinder",
+      "radius": 9,
+      "height": 14,
+      "at": [
+        0,
+        0,
+        -2
+      ]
+    },
+    {
+      "id": "screw_a",
+      "op": "cylinder",
+      "radius": 2,
+      "height": 12,
+      "at": [
+        -15,
+        11,
+        -2
+      ]
+    },
+    {
+      "id": "screw_b",
+      "op": "cylinder",
+      "radius": 2,
+      "height": 12,
+      "at": [
+        -15,
+        -11,
+        -2
+      ]
+    },
+    {
+      "id": "body",
+      "op": "cut",
+      "base": "disc",
+      "tools": [
+        "bore",
+        "screw_a",
+        "screw_b"
+      ]
+    },
+    {
+      "id": "grommet",
+      "op": "slot",
+      "base": "body",
+      "to": [
+        21,
+        0,
+        8
+      ],
+      "width": 8,
+      "from": [
+        10,
+        0,
+        8
+      ]
+    }
+  ],
+  "result": "grommet"
+}

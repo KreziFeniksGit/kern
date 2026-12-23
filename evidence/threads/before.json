@@ -1,0 +1,170 @@
+[
+ {
+  "part": "ai2_threaded_rod",
+  "measure_s": 1.458,
+  "exact_volume": 1316.2844179755436,
+  "stl": {
+   "s": 60.014,
+   "ok": false,
+   "message": "TIMEOUT"
+  }
+ },
+ {
+  "part": "r20_bottle_cap_thread_sleeve",
+  "measure_s": 1.103,
+  "exact_volume": 3632.987918794974,
+  "stl": {
+   "s": 10.943,
+   "ok": true,
+   "triangles": 4126,
+   "volume": 3630.023453075432,
+   "open_edges": 0,
+   "degenerate": 0,
+   "volume_error": 0.0008159855705012881
+  }
+ },
+ {
+  "part": "r20_bottle_neck_thread",
+  "measure_s": 1.297,
+  "exact_volume": 13317.748353758006,
+  "stl": {
+   "s": 17.973,
+   "ok": true,
+   "triangles": 6510,
+   "volume": 13309.188764162493,
+   "open_edges": 0,
+   "degenerate": 0,
+   "volume_error": 0.000642720478578389
+  }
+ },
+ {
+  "part": "w22_thread_internal_coupling_long",
+  "measure_s": 1.734,
+  "exact_volume": 9978.284324015414,
+  "stl": {
+   "s": 20.065,
+   "ok": true,
+   "triangles": 8724,
+   "volume": 9974.614613997177,
+   "open_edges": 0,
+   "degenerate": 0,
+   "volume_error": 0.00036776963845429523
+  }
+ },
+ {
+  "part": "w22_thread_internal_nut_sleeve",
+  "measure_s": 1.337,
+  "exact_volume": 2306.376159164331,
+  "stl": {
+   "s": 14.668,
+   "ok": true,
+   "triangles": 4526,
+   "volume": 2305.134417646003,
+   "open_edges": 0,
+   "degenerate": 0,
+   "volume_error": 0.000538395054680953
+  }
+ },
+ {
+  "part": "w22_thread_left_hand_spindle",
+  "measure_s": 1.049,
+  "exact_volume": 924.493134273443,
+  "stl": {
+   "s": 60.013,
+   "ok": false,
+   "message": "TIMEOUT"
+  }
+ },
+ {
+  "part": "w22_thread_m10_bolt_shaft",
+  "measure_s": 5.413,
+  "exact_volume": 1723.3219309632461,
+  "stl": {
+   "s": 60.384,
+   "ok": false,
+   "message": "TIMEOUT"
+  }
+ },
+ {
+  "part": "w22_thread_partial_length_shoulder",
+  "measure_s": 1.367,
+  "exact_volume": 2227.294264329955,
+  "stl": {
+   "s": 41.846,
+   "ok": true,
+   "triangles": 13336,
+   "volume": 2225.4912824783596,
+   "open_edges": 0,
+   "degenerate": 0,
+   "volume_error": 0.0008094942282525812
+  }
+ },
+ {
+  "part": "w22_thread_square_lead_screw",
+  "measure_s": 1.072,
+  "exact_volume": 3709.592605430855,
+  "stl": {
+   "s": 21.708,
+   "ok": true,
+   "triangles": 16834,
+   "volume": 3707.7705399563765,
+   "open_edges": 0,
+   "degenerate": 0,
+   "volume_error": 0.0004911767054450042
+  }
+ },
+ {
+  "part": "m20x60_rod",
+  "measure_s": 1.165,
+  "exact_volume": 16906.586460810657,
+  "stl": {
+   "s": 62.083,
+   "ok": false,
+   "message": "TIMEOUT"
+  }
+ },
+ {
+  "part": "m3x30_rod",
+  "measure_s": 2.133,
+  "exact_volume": 183.43993620514675,
+  "stl": {
+   "s": 60.012,
+   "ok": false,
+   "message": "TIMEOUT"
+  }
+ },
+ {
+  "part": "m8x100_rod",
+  "measure_s": 3.284,
+  "exact_volume": 4387.6147265851605,
+  "stl": {
+   "s": 60.013,
+   "ok": false,
+   "message": "TIMEOUT"
+  }
+ },
+ {
+  "part": "m8x200_rod",
+  "measure_s": 4.887,
+  "exact_volume": 8775.229453170288,
+  "stl": {
+   "s": 60.013,
+   "ok": false,
+   "message": "TIMEOUT"
+  }
+ },
+ {
+  "part": "tr40x7_square",
+  "measure_s": 1.658,
+  "exact_volume": 105596.78305724147,
+  "stl": {
+   "s": 31.496,
+   "ok": true,
+   "triangles": 19270,
+   "volume": 105564.16537923878,
+   "open_edges": 0,
+   "degenerate": 0,
+   "volume_error": 0.0003088889363703998
+  }
+ }
+]

@@ -1,0 +1,2126 @@
+[
+ {
+  "name": "thin_shell_box_04",
+  "category": "thin wall 0.4 mm",
+  "recipe": "evidence/round14/recipes/thin_shell_box_04.json",
+  "kern_classification": "OK",
+  "kern_elapsed_s": 0.034,
+  "kern_volume": 2515.4560000000147,
+  "kern_area": 12657.28000000001,
+  "fc_cmd": [
+   "cmd",
+   "/c",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fcpy.bat",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fc_props.py",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/thin_shell_box_04.json"
+  ],
+  "exit": 0,
+  "wall_s": 1.057,
+  "timeout": false,
+  "heat_c": 79.0,
+  "stdout_tail": "RESULT {\"fc\": {\"volume\": 2515.45599999999, \"area\": 12657.279999999999, \"solids\": 1, \"valid\": true, \"faces\": 11, \"bbox\": [0.0, 0.0, 0.0, 60.0, 40.0, 20.0], \"center\": [29.999999999999964, 19.999999999999936, 6.38359454508445], \"inertia\": [684723.1646994806, 1225257.948699486, 1691639.8353066794, -4.6566128730773926e-09, -1.3387762010097504e-09, -3.0850060284137726e-09], \"build_s\": 0.055794999992940575}}",
+  "stderr_tail": "",
+  "fc": {
+   "volume": 2515.45599999999,
+   "area": 12657.279999999999,
+   "solids": 1,
+   "valid": true,
+   "faces": 11,
+   "bbox": [
+    0.0,
+    0.0,
+    0.0,
+    60.0,
+    40.0,
+    20.0
+   ],
+   "center": [
+    29.999999999999964,
+    19.999999999999936,
+    6.38359454508445
+   ],
+   "inertia": [
+    684723.1646994806,
+    1225257.948699486,
+    1691639.8353066794,
+    -4.6566128730773926e-09,
+    -1.3387762010097504e-09,
+    -3.0850060284137726e-09
+   ],
+   "build_s": 0.055794999992940575
+  },
+  "status": "FC_OK",
+  "volume_rel": 9.76218902173966e-15,
+  "area_rel": 8.622655437246502e-16,
+  "fc_valid": true,
+  "fc_solids": 1,
+  "fc_build_s": 0.055794999992940575,
+  "time_ratio_kern_over_fc_build": 0.609,
+  "time_ratio_fc_build_over_kern": 1.641
+ },
+ {
+  "name": "thin_wall_tube_04",
+  "category": "thin wall 0.4 mm",
+  "recipe": "evidence/round14/recipes/thin_wall_tube_04.json",
+  "kern_classification": "OK",
+  "kern_elapsed_s": 0.078,
+  "kern_volume": 2488.141381643116,
+  "kern_area": 12540.232563481306,
+  "fc_cmd": [
+   "cmd",
+   "/c",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fcpy.bat",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fc_props.py",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/thin_wall_tube_04.json"
+  ],
+  "exit": 0,
+  "wall_s": 1.004,
+  "timeout": false,
+  "heat_c": 79.0,
+  "stdout_tail": "RESULT {\"fc\": {\"volume\": 2488.1413816431086, \"area\": 12540.232563481306, \"solids\": 1, \"valid\": true, \"faces\": 4, \"bbox\": [-20.0, -20.0, 0.0, 20.0, 20.0, 50.0], \"center\": [7.603060636523899e-14, -1.499412403246111e-14, 24.999999999999986], \"inertia\": [1006138.0242996356, 1006138.0242996505, 975550.4729146473, -1.3436162348664705e-10, 7.275957614183095e-11, -1.56256508710784e-11], \"build_s\": 0.012209400010760874}}",
+  "stderr_tail": "",
+  "fc": {
+   "volume": 2488.1413816431086,
+   "area": 12540.232563481306,
+   "solids": 1,
+   "valid": true,
+   "faces": 4,
+   "bbox": [
+    -20.0,
+    -20.0,
+    0.0,
+    20.0,
+    20.0,
+    50.0
+   ],
+   "center": [
+    7.603060636523899e-14,
+    -1.499412403246111e-14,
+    24.999999999999986
+   ],
+   "inertia": [
+    1006138.0242996356,
+    1006138.0242996505,
+    975550.4729146473,
+    -1.3436162348664705e-10,
+    7.275957614183095e-11,
+    -1.56256508710784e-11
+   ],
+   "build_s": 0.012209400010760874
+  },
+  "status": "FC_OK",
+  "volume_rel": 2.9242540909707306e-15,
+  "area_rel": 0.0,
+  "fc_valid": true,
+  "fc_solids": 1,
+  "fc_build_s": 0.012209400010760874,
+  "time_ratio_kern_over_fc_build": 6.389,
+  "time_ratio_fc_build_over_kern": 0.1565
+ },
+ {
+  "name": "thin_sleeve_both_open_04",
+  "category": "thin wall 0.4 mm",
+  "recipe": "evidence/round14/recipes/thin_sleeve_both_open_04.json",
+  "kern_classification": "OK",
+  "kern_elapsed_s": 0.025,
+  "kern_volume": 6335.9999999998945,
+  "kern_area": 31806.72000000001,
+  "fc_cmd": [
+   "cmd",
+   "/c",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fcpy.bat",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fc_props.py",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/thin_sleeve_both_open_04.json"
+  ],
+  "exit": 0,
+  "wall_s": 0.939,
+  "timeout": false,
+  "heat_c": 79.0,
+  "stdout_tail": "RESULT {\"fc\": {\"volume\": 6335.999999999953, \"area\": 31806.72, \"solids\": 1, \"valid\": true, \"faces\": 10, \"bbox\": [0.0, 0.0, 0.0, 50.0, 30.0, 100.0], \"center\": [25.00000000000004, 14.999999999999929, 50.00000000000004], \"inertia\": [6322193.919999927, 7550097.919999935, 3312291.8399999747, -1.5366822481155396e-08, 1.210719347000122e-08, -2.3283064365386963e-08], \"build_s\": 0.020471600000746548}}",
+  "stderr_tail": "",
+  "fc": {
+   "volume": 6335.999999999953,
+   "area": 31806.72,
+   "solids": 1,
+   "valid": true,
+   "faces": 10,
+   "bbox": [
+    0.0,
+    0.0,
+    0.0,
+    50.0,
+    30.0,
+    100.0
+   ],
+   "center": [
+    25.00000000000004,
+    14.999999999999929,
+    50.00000000000004
+   ],
+   "inertia": [
+    6322193.919999927,
+    7550097.919999935,
+    3312291.8399999747,
+    -1.5366822481155396e-08,
+    1.210719347000122e-08,
+    -2.3283064365386963e-08
+   ],
+   "build_s": 0.020471600000746548
+  },
+  "status": "FC_OK",
+  "volume_rel": 9.186815169423586e-15,
+  "area_rel": 2.2875535780437043e-16,
+  "fc_valid": true,
+  "fc_solids": 1,
+  "fc_build_s": 0.020471600000746548,
+  "time_ratio_kern_over_fc_build": 1.221,
+  "time_ratio_fc_build_over_kern": 0.8189
+ },
+ {
+  "name": "fillet_plate_half_thickness",
+  "category": "fillet radius = half wall",
+  "recipe": "evidence/round14/recipes/fillet_plate_half_thickness.json",
+  "kern_classification": "OK",
+  "kern_elapsed_s": 0.038,
+  "kern_volume": 319.98626548245744,
+  "kern_area": 1647.7939822368603,
+  "fc_cmd": [
+   "cmd",
+   "/c",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fcpy.bat",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fc_props.py",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/fillet_plate_half_thickness.json"
+  ],
+  "exit": 0,
+  "wall_s": 0.942,
+  "timeout": false,
+  "heat_c": 79.0,
+  "stdout_tail": "RESULT {\"fc\": {\"volume\": 319.9862654824574, \"area\": 1647.793982236861, \"solids\": 1, \"valid\": true, \"faces\": 10, \"bbox\": [-2.7755575615628914e-17, -2.7755575615628914e-17, 0.0, 40.0, 20.0, 0.4], \"center\": [20.000000000000007, 10.0, 0.20000000000000004], \"inertia\": [10669.571923129806, 42665.46383927051, 53326.50279532076, 0.0, 2.2737367544323206e-13, 0.0], \"build_s\": 0.052474600001005456}}",
+  "stderr_tail": "",
+  "fc": {
+   "volume": 319.9862654824574,
+   "area": 1647.793982236861,
+   "solids": 1,
+   "valid": true,
+   "faces": 10,
+   "bbox": [
+    -2.7755575615628914e-17,
+    -2.7755575615628914e-17,
+    0.0,
+    40.0,
+    20.0,
+    0.4
+   ],
+   "center": [
+    20.000000000000007,
+    10.0,
+    0.20000000000000004
+   ],
+   "inertia": [
+    10669.571923129806,
+    42665.46383927051,
+    53326.50279532076,
+    0.0,
+    2.2737367544323206e-13,
+    0.0
+   ],
+   "build_s": 0.052474600001005456
+  },
+  "status": "FC_OK",
+  "volume_rel": 1.7764330845607603e-16,
+  "area_rel": 4.139601392424828e-16,
+  "fc_valid": true,
+  "fc_solids": 1,
+  "fc_build_s": 0.052474600001005456,
+  "time_ratio_kern_over_fc_build": 0.724,
+  "time_ratio_fc_build_over_kern": 1.3809
+ },
+ {
+  "name": "hole_edge_01_box",
+  "category": "hole 0.1 mm from edge",
+  "recipe": "evidence/round14/recipes/hole_edge_01_box.json",
+  "kern_classification": "OK",
+  "kern_elapsed_s": 0.046,
+  "kern_volume": 3968.584073464104,
+  "kern_area": 1656.5486677646165,
+  "fc_cmd": [
+   "cmd",
+   "/c",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fcpy.bat",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fc_props.py",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/hole_edge_01_box.json"
+  ],
+  "exit": 0,
+  "wall_s": 0.906,
+  "timeout": false,
+  "heat_c": 79.0,
+  "stdout_tail": "RESULT {\"fc\": {\"volume\": 3968.5840734641015, \"area\": 1656.548667764616, \"solids\": 1, \"valid\": true, \"faces\": 7, \"bbox\": [0.0, 0.0, 0.0, 20.0, 20.0, 10.0], \"center\": [10.070453779230494, 10.0, 5.0], \"inertia\": [166397.01329723344, 163888.8587566279, 264142.8041627931, 0.0, 0.0, 0.0], \"build_s\": 0.023900400003185496}}",
+  "stderr_tail": "",
+  "fc": {
+   "volume": 3968.5840734641015,
+   "area": 1656.548667764616,
+   "solids": 1,
+   "valid": true,
+   "faces": 7,
+   "bbox": [
+    0.0,
+    0.0,
+    0.0,
+    20.0,
+    20.0,
+    10.0
+   ],
+   "center": [
+    10.070453779230494,
+    10.0,
+    5.0
+   ],
+   "inertia": [
+    166397.01329723344,
+    163888.8587566279,
+    264142.8041627931,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "build_s": 0.023900400003185496
+  },
+  "status": "FC_OK",
+  "volume_rel": 6.875208020822255e-16,
+  "area_rel": 2.7451493562221167e-16,
+  "fc_valid": true,
+  "fc_solids": 1,
+  "fc_build_s": 0.023900400003185496,
+  "time_ratio_kern_over_fc_build": 1.925,
+  "time_ratio_fc_build_over_kern": 0.5196
+ },
+ {
+  "name": "hole_edge_01_three",
+  "category": "hole 0.1 mm from edge",
+  "recipe": "evidence/round14/recipes/hole_edge_01_three.json",
+  "kern_classification": "OK",
+  "kern_elapsed_s": 0.106,
+  "kern_volume": 5905.752220392307,
+  "kern_area": 2369.6460032938485,
+  "fc_cmd": [
+   "cmd",
+   "/c",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fcpy.bat",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fc_props.py",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/hole_edge_01_three.json"
+  ],
+  "exit": 0,
+  "wall_s": 0.839,
+  "timeout": false,
+  "heat_c": 79.0,
+  "stdout_tail": "RESULT {\"fc\": {\"volume\": 5905.752220392307, \"area\": 2369.646003293848, \"solids\": 1, \"valid\": true, \"faces\": 9, \"bbox\": [0.0, 0.0, 0.0, 30.0, 20.0, 10.0], \"center\": [14.999999999999998, 9.999999999999998, 4.999999999999999], \"inertia\": [244214.1288098836, 487051.29755969904, 632836.2226963772, 3886.464271755889, 0.0, 0.0], \"build_s\": 0.035901600000215694}}",
+  "stderr_tail": "",
+  "fc": {
+   "volume": 5905.752220392307,
+   "area": 2369.646003293848,
+   "solids": 1,
+   "valid": true,
+   "faces": 9,
+   "bbox": [
+    0.0,
+    0.0,
+    0.0,
+    30.0,
+    20.0,
+    10.0
+   ],
+   "center": [
+    14.999999999999998,
+    9.999999999999998,
+    4.999999999999999
+   ],
+   "inertia": [
+    244214.1288098836,
+    487051.29755969904,
+    632836.2226963772,
+    3886.464271755889,
+    0.0,
+    0.0
+   ],
+   "build_s": 0.035901600000215694
+  },
+  "status": "FC_OK",
+  "volume_rel": 0.0,
+  "area_rel": 1.919051834132008e-16,
+  "fc_valid": true,
+  "fc_solids": 1,
+  "fc_build_s": 0.035901600000215694,
+  "time_ratio_kern_over_fc_build": 2.953,
+  "time_ratio_fc_build_over_kern": 0.3387
+ },
+ {
+  "name": "linear_220_holes",
+  "category": "pattern 200+ holes",
+  "recipe": "evidence/round14/recipes/linear_220_holes.json",
+  "kern_classification": "OK",
+  "kern_elapsed_s": 1.213,
+  "kern_volume": 49136.06202026342,
+  "kern_area": 28310.176727053622,
+  "fc_cmd": [
+   "cmd",
+   "/c",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fcpy.bat",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fc_props.py",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/linear_220_holes.json"
+  ],
+  "exit": 0,
+  "wall_s": 12.596,
+  "timeout": false,
+  "heat_c": 79.0,
+  "stdout_tail": "RESULT {\"fc\": {\"volume\": 49136.06202026341, \"area\": 28310.17672705362, \"solids\": 1, \"valid\": true, \"faces\": 226, \"bbox\": [0.0, 0.0, 0.0, 500.0, 20.0, 5.0], \"center\": [250.50989437049222, 9.999999999999998, 2.4999999999999996], \"inertia\": [1768979.4664184349, 1027091721.2021198, 1028655967.076787, 5.364418029785156e-07, 1.30385160446167e-07, 3.329478204250336e-08], \"build_s\": 11.570688700012397}}",
+  "stderr_tail": "",
+  "fc": {
+   "volume": 49136.06202026341,
+   "area": 28310.17672705362,
+   "solids": 1,
+   "valid": true,
+   "faces": 226,
+   "bbox": [
+    0.0,
+    0.0,
+    0.0,
+    500.0,
+    20.0,
+    5.0
+   ],
+   "center": [
+    250.50989437049222,
+    9.999999999999998,
+    2.4999999999999996
+   ],
+   "inertia": [
+    1768979.4664184349,
+    1027091721.2021198,
+    1028655967.076787,
+    5.364418029785156e-07,
+    1.30385160446167e-07,
+    3.329478204250336e-08
+   ],
+   "build_s": 11.570688700012397
+  },
+  "status": "FC_OK",
+  "volume_rel": 2.9615550432929955e-16,
+  "area_rel": 1.285042775312387e-16,
+  "fc_valid": true,
+  "fc_solids": 1,
+  "fc_build_s": 11.570688700012397,
+  "time_ratio_kern_over_fc_build": 0.105,
+  "time_ratio_fc_build_over_kern": 9.5389
+ },
+ {
+  "name": "polar_240_holes",
+  "category": "pattern 200+ holes",
+  "recipe": "evidence/round14/recipes/polar_240_holes.json",
+  "kern_classification": "OK",
+  "kern_elapsed_s": 2.698,
+  "kern_volume": 38666.72238038276,
+  "kern_area": 20053.41422639478,
+  "fc_cmd": [
+   "cmd",
+   "/c",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fcpy.bat",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fc_props.py",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/polar_240_holes.json"
+  ],
+  "exit": 0,
+  "wall_s": 14.539,
+  "timeout": false,
+  "heat_c": 78.0,
+  "stdout_tail": "RESULT {\"fc\": {\"volume\": 38666.72238038277, \"area\": 20053.41422639478, \"solids\": 1, \"valid\": true, \"faces\": 243, \"bbox\": [-50.0, -50.0, 0.0, 50.0, 50.0, 5.0], \"center\": [-4.061664687791938e-15, -1.157876722516265e-15, 2.5], \"inertia\": [24141675.51877343, 24141675.51877295, 48122239.694294855, 1.981334207812324e-09, 6.071587677070056e-12, -7.222666909001418e-12], \"build_s\": 13.703688999987207}}",
+  "stderr_tail": "",
+  "fc": {
+   "volume": 38666.72238038277,
+   "area": 20053.41422639478,
+   "solids": 1,
+   "valid": true,
+   "faces": 243,
+   "bbox": [
+    -50.0,
+    -50.0,
+    0.0,
+    50.0,
+    50.0,
+    5.0
+   ],
+   "center": [
+    -4.061664687791938e-15,
+    -1.157876722516265e-15,
+    2.5
+   ],
+   "inertia": [
+    24141675.51877343,
+    24141675.51877295,
+    48122239.694294855,
+    1.981334207812324e-09,
+    6.071587677070056e-12,
+    -7.222666909001418e-12
+   ],
+   "build_s": 13.703688999987207
+  },
+  "status": "FC_OK",
+  "volume_rel": 3.763420929556119e-16,
+  "area_rel": 0.0,
+  "fc_valid": true,
+  "fc_solids": 1,
+  "fc_build_s": 13.703688999987207,
+  "time_ratio_kern_over_fc_build": 0.197,
+  "time_ratio_fc_build_over_kern": 5.0792
+ },
+ {
+  "name": "linear_250_square_pockets",
+  "category": "pattern 200+ holes",
+  "recipe": "evidence/round14/recipes/linear_250_square_pockets.json",
+  "kern_classification": "OK",
+  "kern_elapsed_s": 0.119,
+  "kern_volume": 5904.000000000094,
+  "kern_area": 7720.000000000123,
+  "fc_cmd": [
+   "cmd",
+   "/c",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fcpy.bat",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fc_props.py",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/linear_250_square_pockets.json"
+  ],
+  "exit": 0,
+  "wall_s": 36.909,
+  "timeout": false,
+  "heat_c": 78.0,
+  "stdout_tail": "RESULT {\"fc\": {\"volume\": 5903.999999999917, \"area\": 7719.999999999649, \"solids\": 1, \"valid\": true, \"faces\": 1256, \"bbox\": [0.0, 0.0, 0.0, 300.0, 10.0, 2.0], \"center\": [150.40162601626164, 5.000000000000053, 0.9886178861788604], \"inertia\": [51944.19512195414, 44442431.21951151, 44490476.784389436, 3.166496753692627e-08, -1686.8292682991596, -1.0550138540565968e-10], \"build_s\": 36.030193200014764}}",
+  "stderr_tail": "",
+  "fc": {
+   "volume": 5903.999999999917,
+   "area": 7719.999999999649,
+   "solids": 1,
+   "valid": true,
+   "faces": 1256,
+   "bbox": [
+    0.0,
+    0.0,
+    0.0,
+    300.0,
+    10.0,
+    2.0
+   ],
+   "center": [
+    150.40162601626164,
+    5.000000000000053,
+    0.9886178861788604
+   ],
+   "inertia": [
+    51944.19512195414,
+    44442431.21951151,
+    44490476.784389436,
+    3.166496753692627e-08,
+    -1686.8292682991596,
+    -1.0550138540565968e-10
+   ],
+   "build_s": 36.030193200014764
+  },
+  "status": "FC_OK",
+  "volume_rel": 2.988515788346046e-14,
+  "area_rel": 6.137911135022242e-14,
+  "fc_valid": true,
+  "fc_solids": 1,
+  "fc_build_s": 36.030193200014764,
+  "time_ratio_kern_over_fc_build": 0.003,
+  "time_ratio_fc_build_over_kern": 302.7747
+ },
+ {
+  "name": "tiny_hole_005_200",
+  "category": "tiny 0.05 mm feature on 200 mm part",
+  "recipe": "evidence/round14/recipes/tiny_hole_005_200.json",
+  "kern_classification": "OK",
+  "kern_elapsed_s": 0.054,
+  "kern_volume": 399999.98036504595,
+  "kern_area": 88001.56686933598,
+  "fc_cmd": [
+   "cmd",
+   "/c",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fcpy.bat",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fc_props.py",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/tiny_hole_005_200.json"
+  ],
+  "exit": 0,
+  "wall_s": 0.991,
+  "timeout": false,
+  "heat_c": 76.0,
+  "stdout_tail": "RESULT {\"fc\": {\"volume\": 399999.98036504583, \"area\": 88001.56686933598, \"solids\": 1, \"valid\": true, \"faces\": 7, \"bbox\": [0.0, 0.0, 0.0, 200.0, 200.0, 10.0], \"center\": [100.00000000000001, 100.00000000000001, 5.0], \"inertia\": [1336666666.5030384, 1336666666.5030375, 2666666666.6666574, 9.5367431640625e-07, 0.0, 0.0], \"build_s\": 0.014068999997107312}}",
+  "stderr_tail": "",
+  "fc": {
+   "volume": 399999.98036504583,
+   "area": 88001.56686933598,
+   "solids": 1,
+   "valid": true,
+   "faces": 7,
+   "bbox": [
+    0.0,
+    0.0,
+    0.0,
+    200.0,
+    200.0,
+    10.0
+   ],
+   "center": [
+    100.00000000000001,
+    100.00000000000001,
+    5.0
+   ],
+   "inertia": [
+    1336666666.5030384,
+    1336666666.5030375,
+    2666666666.6666574,
+    9.5367431640625e-07,
+    0.0,
+    0.0
+   ],
+   "build_s": 0.014068999997107312
+  },
+  "status": "FC_OK",
+  "volume_rel": 2.9103831885364715e-16,
+  "area_rel": 0.0,
+  "fc_valid": true,
+  "fc_solids": 1,
+  "fc_build_s": 0.014068999997107312,
+  "time_ratio_kern_over_fc_build": 3.838,
+  "time_ratio_fc_build_over_kern": 0.2605
+ },
+ {
+  "name": "tiny_fillet_005_200",
+  "category": "tiny 0.05 mm feature on 200 mm part",
+  "recipe": "evidence/round14/recipes/tiny_fillet_005_200.json",
+  "kern_classification": "OK",
+  "kern_elapsed_s": 0.028,
+  "kern_volume": 199999.9892699081,
+  "kern_area": 83999.56650429002,
+  "fc_cmd": [
+   "cmd",
+   "/c",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fcpy.bat",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fc_props.py",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/tiny_fillet_005_200.json"
+  ],
+  "exit": 0,
+  "wall_s": 0.76,
+  "timeout": false,
+  "heat_c": 76.0,
+  "stdout_tail": "RESULT {\"fc\": {\"volume\": 199999.9892699081, \"area\": 83999.56650429005, \"solids\": 1, \"valid\": true, \"faces\": 10, \"bbox\": [-6.938893903907228e-18, -6.938893903907228e-18, 0.0, 200.0, 200.0, 5.0], \"center\": [100.00000000000001, 100.00000000000001, 2.500000000000001], \"inertia\": [667083226.0340254, 667083226.0340254, 1333333118.7794256, 4.76837158203125e-07, 2.2351741790771484e-08, 0.0], \"build_s\": 0.03112390000023879}}",
+  "stderr_tail": "",
+  "fc": {
+   "volume": 199999.9892699081,
+   "area": 83999.56650429005,
+   "solids": 1,
+   "valid": true,
+   "faces": 10,
+   "bbox": [
+    -6.938893903907228e-18,
+    -6.938893903907228e-18,
+    0.0,
+    200.0,
+    200.0,
+    5.0
+   ],
+   "center": [
+    100.00000000000001,
+    100.00000000000001,
+    2.500000000000001
+   ],
+   "inertia": [
+    667083226.0340254,
+    667083226.0340254,
+    1333333118.7794256,
+    4.76837158203125e-07,
+    2.2351741790771484e-08,
+    0.0
+   ],
+   "build_s": 0.03112390000023879
+  },
+  "status": "FC_OK",
+  "volume_rel": 0.0,
+  "area_rel": 3.464759601497146e-16,
+  "fc_valid": true,
+  "fc_solids": 1,
+  "fc_build_s": 0.03112390000023879,
+  "time_ratio_kern_over_fc_build": 0.9,
+  "time_ratio_fc_build_over_kern": 1.1116
+ },
+ {
+  "name": "tiny_pocket_005_200",
+  "category": "tiny 0.05 mm feature on 200 mm part",
+  "recipe": "evidence/round14/recipes/tiny_pocket_005_200.json",
+  "kern_classification": "OK",
+  "kern_elapsed_s": 0.028,
+  "kern_volume": 399999.9998750001,
+  "kern_area": 88000.01000000001,
+  "fc_cmd": [
+   "cmd",
+   "/c",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fcpy.bat",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fc_props.py",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/tiny_pocket_005_200.json"
+  ],
+  "exit": 0,
+  "wall_s": 0.809,
+  "timeout": false,
+  "heat_c": 76.0,
+  "stdout_tail": "RESULT {\"fc\": {\"volume\": 399999.9998749999, \"area\": 88000.01000000001, \"solids\": 1, \"valid\": true, \"faces\": 11, \"bbox\": [0.0, 0.0, 0.0, 200.0, 200.0, 10.0], \"center\": [100.00000000000001, 100.0, 4.999999998445315], \"inertia\": [1336666666.6635747, 1336666666.6635733, 2666666666.666668, 9.5367431640625e-07, 8.940696716308594e-08, 8.940696716308594e-08], \"build_s\": 0.015016399993328378}}",
+  "stderr_tail": "",
+  "fc": {
+   "volume": 399999.9998749999,
+   "area": 88000.01000000001,
+   "solids": 1,
+   "valid": true,
+   "faces": 11,
+   "bbox": [
+    0.0,
+    0.0,
+    0.0,
+    200.0,
+    200.0,
+    10.0
+   ],
+   "center": [
+    100.00000000000001,
+    100.0,
+    4.999999998445315
+   ],
+   "inertia": [
+    1336666666.6635747,
+    1336666666.6635733,
+    2666666666.666668,
+    9.5367431640625e-07,
+    8.940696716308594e-08,
+    8.940696716308594e-08
+   ],
+   "build_s": 0.015016399993328378
+  },
+  "status": "FC_OK",
+  "volume_rel": 4.3655745698742984e-16,
+  "area_rel": 0.0,
+  "fc_valid": true,
+  "fc_solids": 1,
+  "fc_build_s": 0.015016399993328378,
+  "time_ratio_kern_over_fc_build": 1.865,
+  "time_ratio_fc_build_over_kern": 0.5363
+ },
+ {
+  "name": "far_100k_box_hole",
+  "category": "far from origin 1e5 mm",
+  "recipe": "evidence/round14/recipes/far_100k_box_hole.json",
+  "kern_classification": "OK",
+  "kern_elapsed_s": 0.054,
+  "kern_volume": 118429.20367320419,
+  "kern_area": 18871.238898038733,
+  "fc_cmd": [
+   "cmd",
+   "/c",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fcpy.bat",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fc_props.py",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/far_100k_box_hole.json"
+  ],
+  "exit": 0,
+  "wall_s": 0.73,
+  "timeout": false,
+  "heat_c": 76.0,
+  "stdout_tail": "RESULT {\"fc\": {\"volume\": 118429.20367320545, \"area\": 18871.238898038468, \"solids\": 1, \"valid\": true, \"faces\": 7, \"bbox\": [100000.0, 100000.0, 100000.0, 100100.0, 100060.0, 100020.0], \"center\": [100050.00000000001, 100030.0, 100010.00000000001], \"inertia\": [39937822.5, 103937822.0, 135980364.5, 0.0, 0.25, 0.25], \"build_s\": 0.013202100002672523}}",
+  "stderr_tail": "",
+  "fc": {
+   "volume": 118429.20367320545,
+   "area": 18871.238898038468,
+   "solids": 1,
+   "valid": true,
+   "faces": 7,
+   "bbox": [
+    100000.0,
+    100000.0,
+    100000.0,
+    100100.0,
+    100060.0,
+    100020.0
+   ],
+   "center": [
+    100050.00000000001,
+    100030.0,
+    100010.00000000001
+   ],
+   "inertia": [
+    39937822.5,
+    103937822.0,
+    135980364.5,
+    0.0,
+    0.25,
+    0.25
+   ],
+   "build_s": 0.013202100002672523
+  },
+  "status": "FC_OK",
+  "volume_rel": 1.0690071245951911e-14,
+  "area_rel": 1.4072867942194268e-14,
+  "fc_valid": true,
+  "fc_solids": 1,
+  "fc_build_s": 0.013202100002672523,
+  "time_ratio_kern_over_fc_build": 4.09,
+  "time_ratio_fc_build_over_kern": 0.2445
+ },
+ {
+  "name": "far_100k_fillet_shell",
+  "category": "far from origin 1e5 mm",
+  "recipe": "evidence/round14/recipes/far_100k_fillet_shell.json",
+  "kern_classification": "OK",
+  "kern_elapsed_s": 0.047,
+  "kern_volume": 16859.11497809428,
+  "kern_area": 17365.38046054746,
+  "fc_cmd": [
+   "cmd",
+   "/c",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fcpy.bat",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fc_props.py",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/far_100k_fillet_shell.json"
+  ],
+  "exit": 0,
+  "wall_s": 0.795,
+  "timeout": false,
+  "heat_c": 76.0,
+  "stdout_tail": "RESULT {\"fc\": {\"volume\": 16859.114978090653, \"area\": 17365.380460547734, \"solids\": 1, \"valid\": true, \"faces\": 19, \"bbox\": [100000.0, 100000.0, 100000.0, 100080.0, 100050.0, 100020.0], \"center\": [100039.99999999996, 100025.00000000003, 100006.27108571513], \"inertia\": [6104859.25, 12707082.5, 17486272.5, -0.0625, -0.125, -0.09375], \"build_s\": 0.04641759998048656}}",
+  "stderr_tail": "",
+  "fc": {
+   "volume": 16859.114978090653,
+   "area": 17365.380460547734,
+   "solids": 1,
+   "valid": true,
+   "faces": 19,
+   "bbox": [
+    100000.0,
+    100000.0,
+    100000.0,
+    100080.0,
+    100050.0,
+    100020.0
+   ],
+   "center": [
+    100039.99999999996,
+    100025.00000000003,
+    100006.27108571513
+   ],
+   "inertia": [
+    6104859.25,
+    12707082.5,
+    17486272.5,
+    -0.0625,
+    -0.125,
+    -0.09375
+   ],
+   "build_s": 0.04641759998048656
+  },
+  "status": "FC_OK",
+  "volume_rel": 2.1513969596767138e-13,
+  "area_rel": 1.571220458726836e-14,
+  "fc_valid": true,
+  "fc_solids": 1,
+  "fc_build_s": 0.04641759998048656,
+  "time_ratio_kern_over_fc_build": 1.013,
+  "time_ratio_fc_build_over_kern": 0.9876
+ },
+ {
+  "name": "far_neg_100k_holes",
+  "category": "far from origin 1e5 mm",
+  "recipe": "evidence/round14/recipes/far_neg_100k_holes.json",
+  "kern_classification": "OK",
+  "kern_elapsed_s": 0.075,
+  "kern_volume": 30869.026644709094,
+  "kern_area": 7040.884901331164,
+  "fc_cmd": [
+   "cmd",
+   "/c",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fcpy.bat",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fc_props.py",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/far_neg_100k_holes.json"
+  ],
+  "exit": 0,
+  "wall_s": 0.742,
+  "timeout": false,
+  "heat_c": 76.0,
+  "stdout_tail": "RESULT {\"fc\": {\"volume\": 30869.02664470739, \"area\": 7040.884901332316, \"solids\": 1, \"valid\": true, \"faces\": 8, \"bbox\": [-100000.0, -100000.0, 50000.0, -99960.0, -99960.0, 50020.0], \"center\": [-99980.18318902122, -99980.0, 50010.00000000001], \"inertia\": [5293089.625, 5235504.8125, 8470659.375, 0.0625, -0.03125, -0.03125], \"build_s\": 0.02692939998814836}}",
+  "stderr_tail": "",
+  "fc": {
+   "volume": 30869.02664470739,
+   "area": 7040.884901332316,
+   "solids": 1,
+   "valid": true,
+   "faces": 8,
+   "bbox": [
+    -100000.0,
+    -100000.0,
+    50000.0,
+    -99960.0,
+    -99960.0,
+    50020.0
+   ],
+   "center": [
+    -99980.18318902122,
+    -99980.0,
+    50010.00000000001
+   ],
+   "inertia": [
+    5293089.625,
+    5235504.8125,
+    8470659.375,
+    0.0625,
+    -0.03125,
+    -0.03125
+   ],
+   "build_s": 0.02692939998814836
+  },
+  "status": "FC_OK",
+  "volume_rel": 5.5272622624741873e-14,
+  "area_rel": 1.6366263662799683e-13,
+  "fc_valid": true,
+  "fc_solids": 1,
+  "fc_build_s": 0.02692939998814836,
+  "time_ratio_kern_over_fc_build": 2.785,
+  "time_ratio_fc_build_over_kern": 0.3591
+ },
+ {
+  "name": "flat_plate_001",
+  "category": "very flat 0.01 mm plate",
+  "recipe": "evidence/round14/recipes/flat_plate_001.json",
+  "kern_classification": "OK",
+  "kern_elapsed_s": 0.028,
+  "kern_volume": 49.999999999999986,
+  "kern_area": 10003.000000000002,
+  "fc_cmd": [
+   "cmd",
+   "/c",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fcpy.bat",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fc_props.py",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/flat_plate_001.json"
+  ],
+  "exit": 0,
+  "wall_s": 0.752,
+  "timeout": false,
+  "heat_c": 76.0,
+  "stdout_tail": "RESULT {\"fc\": {\"volume\": 50.0, \"area\": 10003.0, \"solids\": 1, \"valid\": true, \"faces\": 6, \"bbox\": [0.0, 0.0, 0.0, 100.0, 50.0, 0.01], \"center\": [50.0, 25.0, 0.005], \"inertia\": [10416.667083333334, 41666.66708333335, 52083.33333333334, -7.275957614183426e-12, -1.7763568394002505e-15, -8.881784197001252e-16], \"build_s\": 0.003780399973038584}}",
+  "stderr_tail": "",
+  "fc": {
+   "volume": 50.0,
+   "area": 10003.0,
+   "solids": 1,
+   "valid": true,
+   "faces": 6,
+   "bbox": [
+    0.0,
+    0.0,
+    0.0,
+    100.0,
+    50.0,
+    0.01
+   ],
+   "center": [
+    50.0,
+    25.0,
+    0.005
+   ],
+   "inertia": [
+    10416.667083333334,
+    41666.66708333335,
+    52083.33333333334,
+    -7.275957614183426e-12,
+    -1.7763568394002505e-15,
+    -8.881784197001252e-16
+   ],
+   "build_s": 0.003780399973038584
+  },
+  "status": "FC_OK",
+  "volume_rel": 2.842170943040401e-16,
+  "area_rel": 1.818443870384741e-16,
+  "fc_valid": true,
+  "fc_solids": 1,
+  "fc_build_s": 0.003780399973038584,
+  "time_ratio_kern_over_fc_build": 7.407,
+  "time_ratio_fc_build_over_kern": 0.135
+ },
+ {
+  "name": "flat_plate_001_hole",
+  "category": "very flat 0.01 mm plate",
+  "recipe": "evidence/round14/recipes/flat_plate_001_hole.json",
+  "kern_classification": "OK",
+  "kern_elapsed_s": 0.061,
+  "kern_volume": 49.214601836602554,
+  "kern_area": 9846.23452658587,
+  "fc_cmd": [
+   "cmd",
+   "/c",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fcpy.bat",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fc_props.py",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/flat_plate_001_hole.json"
+  ],
+  "exit": 0,
+  "wall_s": 0.96,
+  "timeout": false,
+  "heat_c": 76.0,
+  "stdout_tail": "RESULT {\"fc\": {\"volume\": 49.21460183660255, \"area\": 9846.23452658587, \"solids\": 1, \"valid\": true, \"faces\": 7, \"bbox\": [0.0, 0.0, 0.0, 100.0, 50.0, 0.01], \"center\": [50.39896602537041, 25.000000000000004, 0.005000000000000002], \"inertia\": [10411.758338267096, 41163.05080655406, 51574.80832457784, 1.4551915228366852e-11, 1.7763568394002505e-15, 1.7763568394002505e-15], \"build_s\": 0.024830899987136945}}",
+  "stderr_tail": "",
+  "fc": {
+   "volume": 49.21460183660255,
+   "area": 9846.23452658587,
+   "solids": 1,
+   "valid": true,
+   "faces": 7,
+   "bbox": [
+    0.0,
+    0.0,
+    0.0,
+    100.0,
+    50.0,
+    0.01
+   ],
+   "center": [
+    50.39896602537041,
+    25.000000000000004,
+    0.005000000000000002
+   ],
+   "inertia": [
+    10411.758338267096,
+    41163.05080655406,
+    51574.80832457784,
+    1.4551915228366852e-11,
+    1.7763568394002505e-15,
+    1.7763568394002505e-15
+   ],
+   "build_s": 0.024830899987136945
+  },
+  "status": "FC_OK",
+  "volume_rel": 1.443764064411562e-16,
+  "area_rel": 0.0,
+  "fc_valid": true,
+  "fc_solids": 1,
+  "fc_build_s": 0.024830899987136945,
+  "time_ratio_kern_over_fc_build": 2.457,
+  "time_ratio_fc_build_over_kern": 0.4071
+ },
+ {
+  "name": "flat_plate_001_slot",
+  "category": "very flat 0.01 mm plate",
+  "recipe": "evidence/round14/recipes/flat_plate_001_slot.json",
+  "kern_classification": "OK",
+  "kern_elapsed_s": 0.044,
+  "kern_volume": 46.117256661176924,
+  "kern_area": 9227.839827794598,
+  "fc_cmd": [
+   "cmd",
+   "/c",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fcpy.bat",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fc_props.py",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/flat_plate_001_slot.json"
+  ],
+  "exit": 0,
+  "wall_s": 0.857,
+  "timeout": false,
+  "heat_c": 76.0,
+  "stdout_tail": "RESULT {\"fc\": {\"volume\": 46.11725666117691, \"area\": 9227.839827794598, \"solids\": 1, \"valid\": true, \"faces\": 10, \"bbox\": [0.0, 0.0, 0.0, 100.0, 50.0, 0.01], \"center\": [50.00000000000001, 25.000000000000004, 0.005000000000000002], \"inertia\": [10405.230878464794, 40309.96187352399, 50715.19198336784, 1.4551915228366852e-11, 3.552713678800501e-15, 1.7763568394002505e-15], \"build_s\": 0.05096309998771176}}",
+  "stderr_tail": "",
+  "fc": {
+   "volume": 46.11725666117691,
+   "area": 9227.839827794598,
+   "solids": 1,
+   "valid": true,
+   "faces": 10,
+   "bbox": [
+    0.0,
+    0.0,
+    0.0,
+    100.0,
+    50.0,
+    0.01
+   ],
+   "center": [
+    50.00000000000001,
+    25.000000000000004,
+    0.005000000000000002
+   ],
+   "inertia": [
+    10405.230878464794,
+    40309.96187352399,
+    50715.19198336784,
+    1.4551915228366852e-11,
+    3.552713678800501e-15,
+    1.7763568394002505e-15
+   ],
+   "build_s": 0.05096309998771176
+  },
+  "status": "FC_OK",
+  "volume_rel": 3.0814614190104655e-16,
+  "area_rel": 0.0,
+  "fc_valid": true,
+  "fc_solids": 1,
+  "fc_build_s": 0.05096309998771176,
+  "time_ratio_kern_over_fc_build": 0.863,
+  "time_ratio_fc_build_over_kern": 1.1583
+ },
+ {
+  "name": "flat_plate_001_fillet",
+  "category": "very flat 0.01 mm plate",
+  "recipe": "evidence/round14/recipes/flat_plate_001_fillet.json",
+  "kern_classification": "OK",
+  "kern_elapsed_s": 0.029,
+  "kern_volume": 49.999999785398174,
+  "kern_area": 10002.999871238899,
+  "fc_cmd": [
+   "cmd",
+   "/c",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fcpy.bat",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fc_props.py",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/flat_plate_001_fillet.json"
+  ],
+  "exit": 0,
+  "wall_s": 0.736,
+  "timeout": false,
+  "heat_c": 76.0,
+  "stdout_tail": "RESULT {\"fc\": {\"volume\": 49.99999978539816, \"area\": 10002.9998712389, \"solids\": 1, \"valid\": true, \"faces\": 10, \"bbox\": [-8.673617379884035e-19, -8.673617379884035e-19, 0.0, 100.0, 50.0, 0.01], \"center\": [50.0, 25.000000000000004, 0.005000000000000002], \"inertia\": [10416.666949219161, 41666.666546852706, 52083.33266273854, 1.4551915228366852e-11, 5.329070518200751e-15, 2.6645352591003757e-15], \"build_s\": 0.026595100003760308}}",
+  "stderr_tail": "",
+  "fc": {
+   "volume": 49.99999978539816,
+   "area": 10002.9998712389,
+   "solids": 1,
+   "valid": true,
+   "faces": 10,
+   "bbox": [
+    -8.673617379884035e-19,
+    -8.673617379884035e-19,
+    0.0,
+    100.0,
+    50.0,
+    0.01
+   ],
+   "center": [
+    50.0,
+    25.000000000000004,
+    0.005000000000000002
+   ],
+   "inertia": [
+    10416.666949219161,
+    41666.666546852706,
+    52083.33266273854,
+    1.4551915228366852e-11,
+    5.329070518200751e-15,
+    2.6645352591003757e-15
+   ],
+   "build_s": 0.026595100003760308
+  },
+  "status": "FC_OK",
+  "volume_rel": 2.8421709552391033e-16,
+  "area_rel": 1.8184438937922022e-16,
+  "fc_valid": true,
+  "fc_solids": 1,
+  "fc_build_s": 0.026595100003760308,
+  "time_ratio_kern_over_fc_build": 1.09,
+  "time_ratio_fc_build_over_kern": 0.9171
+ },
+ {
+  "name": "sphere_through_hole",
+  "category": "sphere/cone/torus with holes",
+  "recipe": "evidence/round14/recipes/sphere_through_hole.json",
+  "kern_classification": "OK",
+  "kern_elapsed_s": 0.05,
+  "kern_volume": 108417.82457704825,
+  "kern_area": 13010.138949245806,
+  "fc_cmd": [
+   "cmd",
+   "/c",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fcpy.bat",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fc_props.py",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/sphere_through_hole.json"
+  ],
+  "exit": 0,
+  "wall_s": 0.796,
+  "timeout": false,
+  "heat_c": 74.0,
+  "stdout_tail": "RESULT {\"fc\": {\"volume\": 108417.82457704829, \"area\": 13010.138949245795, \"solids\": 1, \"valid\": true, \"faces\": 2, \"bbox\": [-30.0, -30.0, -29.580398915498083, 30.0, 30.0, 29.58039891549808], \"center\": [-1.3697286843941066e-15, -3.7256926991223507e-16, -8.344837986688928e-16], \"inertia\": [39301461.40918001, 39301461.40918001, 40656684.21639311, 1.146177931728477e-09, 6.011567954403327e-11, 3.699551935374032e-11], \"build_s\": 0.028014899988193065}}",
+  "stderr_tail": "",
+  "fc": {
+   "volume": 108417.82457704829,
+   "area": 13010.138949245795,
+   "solids": 1,
+   "valid": true,
+   "faces": 2,
+   "bbox": [
+    -30.0,
+    -30.0,
+    -29.580398915498083,
+    30.0,
+    30.0,
+    29.58039891549808
+   ],
+   "center": [
+    -1.3697286843941066e-15,
+    -3.7256926991223507e-16,
+    -8.344837986688928e-16
+   ],
+   "inertia": [
+    39301461.40918001,
+    39301461.40918001,
+    40656684.21639311,
+    1.146177931728477e-09,
+    6.011567954403327e-11,
+    3.699551935374032e-11
+   ],
+   "build_s": 0.028014899988193065
+  },
+  "status": "FC_OK",
+  "volume_rel": 4.0266207014766405e-16,
+  "area_rel": 8.388793128076334e-16,
+  "fc_valid": true,
+  "fc_solids": 1,
+  "fc_build_s": 0.028014899988193065,
+  "time_ratio_kern_over_fc_build": 1.785,
+  "time_ratio_fc_build_over_kern": 0.5603
+ },
+ {
+  "name": "cone_through_hole",
+  "category": "sphere/cone/torus with holes",
+  "recipe": "evidence/round14/recipes/cone_through_hole.json",
+  "kern_classification": "OK",
+  "kern_elapsed_s": 0.048,
+  "kern_volume": 49930.37924105376,
+  "kern_area": 10043.214241087007,
+  "fc_cmd": [
+   "cmd",
+   "/c",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fcpy.bat",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fc_props.py",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/cone_through_hole.json"
+  ],
+  "exit": 0,
+  "wall_s": 0.775,
+  "timeout": false,
+  "heat_c": 74.0,
+  "stdout_tail": "RESULT {\"fc\": {\"volume\": 49930.37924105378, \"area\": 10043.21424108701, \"solids\": 1, \"valid\": true, \"faces\": 4, \"bbox\": [-30.0, -30.0, 0.0, 30.0, 30.0, 40.00000000000001], \"center\": [-1.0291620338409018e-15, 2.5424820917123264e-18, 13.288590604026844], \"inertia\": [12417112.4931616, 12417112.493161328, 15123878.361793691, 4.2438482185423107e-10, 6.122669500405057e-10, -1.3993335876721094e-10], \"build_s\": 0.016551900014746934}}",
+  "stderr_tail": "",
+  "fc": {
+   "volume": 49930.37924105378,
+   "area": 10043.21424108701,
+   "solids": 1,
+   "valid": true,
+   "faces": 4,
+   "bbox": [
+    -30.0,
+    -30.0,
+    0.0,
+    30.0,
+    30.0,
+    40.00000000000001
+   ],
+   "center": [
+    -1.0291620338409018e-15,
+    2.5424820917123264e-18,
+    13.288590604026844
+   ],
+   "inertia": [
+    12417112.4931616,
+    12417112.493161328,
+    15123878.361793691,
+    4.2438482185423107e-10,
+    6.122669500405057e-10,
+    -1.3993335876721094e-10
+   ],
+   "build_s": 0.016551900014746934
+  },
+  "status": "FC_OK",
+  "volume_rel": 4.3716617366693168e-16,
+  "area_rel": 1.8111626018136016e-16,
+  "fc_valid": true,
+  "fc_solids": 1,
+  "fc_build_s": 0.016551900014746934,
+  "time_ratio_kern_over_fc_build": 2.9,
+  "time_ratio_fc_build_over_kern": 0.3448
+ },
+ {
+  "name": "torus_on_plate_holes",
+  "category": "sphere/cone/torus with holes",
+  "recipe": "evidence/round14/recipes/torus_on_plate_holes.json",
+  "kern_classification": "OK",
+  "kern_elapsed_s": 0.062,
+  "kern_volume": 42054.262162538624,
+  "kern_area": 18610.200424230836,
+  "fc_cmd": [
+   "cmd",
+   "/c",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fcpy.bat",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fc_props.py",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/torus_on_plate_holes.json"
+  ],
+  "exit": 0,
+  "wall_s": 0.861,
+  "timeout": false,
+  "heat_c": 74.0,
+  "stdout_tail": "RESULT {\"fc\": {\"volume\": 42054.26216253862, \"area\": 18610.200424230832, \"solids\": 2, \"valid\": true, \"faces\": 10, \"bbox\": [0.0, 0.0, -5.0, 100.0, 60.0, 10.0000001], \"center\": [50.0, 30.0, -0.2998058579033875], \"inertia\": [13536115.462952487, 29253372.124129437, 41530697.10518345, 148440.25288211182, -9.302406597918137e-10, -2.322896862420372e-10], \"build_s\": 0.09494690000428818}}",
+  "stderr_tail": "",
+  "fc": {
+   "volume": 42054.26216253862,
+   "area": 18610.200424230832,
+   "solids": 2,
+   "valid": true,
+   "faces": 10,
+   "bbox": [
+    0.0,
+    0.0,
+    -5.0,
+    100.0,
+    60.0,
+    10.0000001
+   ],
+   "center": [
+    50.0,
+    30.0,
+    -0.2998058579033875
+   ],
+   "inertia": [
+    13536115.462952487,
+    29253372.124129437,
+    41530697.10518345,
+    148440.25288211182,
+    -9.302406597918137e-10,
+    -2.322896862420372e-10
+   ],
+   "build_s": 0.09494690000428818
+  },
+  "status": "FC_OK",
+  "volume_rel": 1.7301356010151935e-16,
+  "area_rel": 1.954830536029583e-16,
+  "fc_valid": true,
+  "fc_solids": 2,
+  "fc_build_s": 0.09494690000428818,
+  "time_ratio_kern_over_fc_build": 0.653,
+  "time_ratio_fc_build_over_kern": 1.5314
+ },
+ {
+  "name": "nested_6_holes",
+  "category": "nested booleans 6+ tools",
+  "recipe": "evidence/round14/recipes/nested_6_holes.json",
+  "kern_classification": "OK",
+  "kern_elapsed_s": 0.128,
+  "kern_volume": 92607.07993412306,
+  "kern_area": 17122.654703996952,
+  "fc_cmd": [
+   "cmd",
+   "/c",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fcpy.bat",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fc_props.py",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/nested_6_holes.json"
+  ],
+  "exit": 0,
+  "wall_s": 0.764,
+  "timeout": false,
+  "heat_c": 74.0,
+  "stdout_tail": "RESULT {\"fc\": {\"volume\": 92607.07993412304, \"area\": 17122.654703996945, \"solids\": 1, \"valid\": true, \"faces\": 12, \"bbox\": [0.0, 0.0, 0.0, 80.0, 60.0, 20.0], \"center\": [39.999999999999986, 30.51903556006858, 9.999999999999993], \"inertia\": [30596112.582532197, 53006923.56961876, 77429230.82320935, -2.9802322387695312e-08, -2.9802322387695312e-08, -1.4901161193847656e-08], \"build_s\": 0.0443684000056237}}",
+  "stderr_tail": "",
+  "fc": {
+   "volume": 92607.07993412304,
+   "area": 17122.654703996945,
+   "solids": 1,
+   "valid": true,
+   "faces": 12,
+   "bbox": [
+    0.0,
+    0.0,
+    0.0,
+    80.0,
+    60.0,
+    20.0
+   ],
+   "center": [
+    39.999999999999986,
+    30.51903556006858,
+    9.999999999999993
+   ],
+   "inertia": [
+    30596112.582532197,
+    53006923.56961876,
+    77429230.82320935,
+    -2.9802322387695312e-08,
+    -2.9802322387695312e-08,
+    -1.4901161193847656e-08
+   ],
+   "build_s": 0.0443684000056237
+  },
+  "status": "FC_OK",
+  "volume_rel": 1.5713609843565415e-16,
+  "area_rel": 4.2493163238787953e-16,
+  "fc_valid": true,
+  "fc_solids": 1,
+  "fc_build_s": 0.0443684000056237,
+  "time_ratio_kern_over_fc_build": 2.885,
+  "time_ratio_fc_build_over_kern": 0.3466
+ },
+ {
+  "name": "nested_8_box_pockets_boss",
+  "category": "nested booleans 6+ tools",
+  "recipe": "evidence/round14/recipes/nested_8_box_pockets_boss.json",
+  "kern_classification": "OK",
+  "kern_elapsed_s": 0.081,
+  "kern_volume": 118517.1681469282,
+  "kern_area": 20390.8318530718,
+  "fc_cmd": [
+   "cmd",
+   "/c",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fcpy.bat",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fc_props.py",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/nested_8_box_pockets_boss.json"
+  ],
+  "exit": 0,
+  "wall_s": 0.987,
+  "timeout": false,
+  "heat_c": 74.0,
+  "stdout_tail": "RESULT {\"fc\": {\"volume\": 118517.16814692834, \"area\": 20390.831853071795, \"solids\": 1, \"valid\": true, \"faces\": 37, \"bbox\": [0.0, 0.0, 0.0, 100.0, 60.0, 25.0], \"center\": [50.00810009229044, 30.34693304646754, 10.046108103341005], \"inertia\": [39468527.96813516, 102746022.38622963, 134204617.69935668, 17613.055724322796, 44.26377918571234, -80073.17658616602], \"build_s\": 0.10283060002257116}}",
+  "stderr_tail": "",
+  "fc": {
+   "volume": 118517.16814692834,
+   "area": 20390.831853071795,
+   "solids": 1,
+   "valid": true,
+   "faces": 37,
+   "bbox": [
+    0.0,
+    0.0,
+    0.0,
+    100.0,
+    60.0,
+    25.0
+   ],
+   "center": [
+    50.00810009229044,
+    30.34693304646754,
+    10.046108103341005
+   ],
+   "inertia": [
+    39468527.96813516,
+    102746022.38622963,
+    134204617.69935668,
+    17613.055724322796,
+    44.26377918571234,
+    -80073.17658616602
+   ],
+   "build_s": 0.10283060002257116
+  },
+  "status": "FC_OK",
+  "volume_rel": 1.1050486533135749e-15,
+  "area_rel": 1.7841247641614318e-16,
+  "fc_valid": true,
+  "fc_solids": 1,
+  "fc_build_s": 0.10283060002257116,
+  "time_ratio_kern_over_fc_build": 0.788,
+  "time_ratio_fc_build_over_kern": 1.2695
+ },
+ {
+  "name": "nested_8_mixed_tools",
+  "category": "nested booleans 6+ tools",
+  "recipe": "evidence/round14/recipes/nested_8_mixed_tools.json",
+  "kern_classification": "OK",
+  "kern_elapsed_s": 0.119,
+  "kern_volume": 95638.93782901544,
+  "kern_area": 25207.433508808233,
+  "fc_cmd": [
+   "cmd",
+   "/c",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fcpy.bat",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fc_props.py",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/nested_8_mixed_tools.json"
+  ],
+  "exit": 0,
+  "wall_s": 0.883,
+  "timeout": false,
+  "heat_c": 74.0,
+  "stdout_tail": "RESULT {\"fc\": {\"volume\": 95638.93782901541, \"area\": 25207.43350880823, \"solids\": 1, \"valid\": true, \"faces\": 27, \"bbox\": [0.0, 0.0, 0.0, 120.0, 80.0, 20.0], \"center\": [60.077725971810054, 40.00000000000003, 5.328484686771236], \"inertia\": [52750092.159368694, 120805266.29224956, 171353696.9253254, 1.1920928955078125e-07, 2441.8334203138947, 7.450580596923828e-09], \"build_s\": 0.09279480000259355}}",
+  "stderr_tail": "",
+  "fc": {
+   "volume": 95638.93782901541,
+   "area": 25207.43350880823,
+   "solids": 1,
+   "valid": true,
+   "faces": 27,
+   "bbox": [
+    0.0,
+    0.0,
+    0.0,
+    120.0,
+    80.0,
+    20.0
+   ],
+   "center": [
+    60.077725971810054,
+    40.00000000000003,
+    5.328484686771236
+   ],
+   "inertia": [
+    52750092.159368694,
+    120805266.29224956,
+    171353696.9253254,
+    1.1920928955078125e-07,
+    2441.8334203138947,
+    7.450580596923828e-09
+   ],
+   "build_s": 0.09279480000259355
+  },
+  "status": "FC_OK",
+  "volume_rel": 3.0430942791068973e-16,
+  "area_rel": 1.4432166629817726e-16,
+  "fc_valid": true,
+  "fc_solids": 1,
+  "fc_build_s": 0.09279480000259355,
+  "time_ratio_kern_over_fc_build": 1.282,
+  "time_ratio_fc_build_over_kern": 0.7798
+ },
+ {
+  "name": "revolve_arc_dome",
+  "category": "revolve with arcs",
+  "recipe": "evidence/round14/recipes/revolve_arc_dome.json",
+  "kern_classification": "OK",
+  "kern_elapsed_s": 0.023,
+  "kern_volume": 29321.531433504737,
+  "kern_area": 5026.548245743666,
+  "fc_cmd": [
+   "cmd",
+   "/c",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fcpy.bat",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fc_props.py",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/revolve_arc_dome.json"
+  ],
+  "exit": 0,
+  "wall_s": 0.836,
+  "timeout": false,
+  "heat_c": 74.0,
+  "stdout_tail": "RESULT {\"fc\": {\"volume\": 29321.531433504733, \"area\": 5026.548245743668, \"solids\": 1, \"valid\": true, \"faces\": 3, \"bbox\": [-20.0, -20.0, 0.0, 20.0, 20.0, 30.0], \"center\": [1.9386238058444293e-16, -1.3462979956997744e-16, 12.142857142857144], \"inertia\": [4221702.12782402, 4221702.12782399, 5194099.853935139, 4.029837618593478e-10, -1.0078175754253088e-09, -4.1482052326641847e-11], \"build_s\": 0.010852999985218048}}",
+  "stderr_tail": "",
+  "fc": {
+   "volume": 29321.531433504733,
+   "area": 5026.548245743668,
+   "solids": 1,
+   "valid": true,
+   "faces": 3,
+   "bbox": [
+    -20.0,
+    -20.0,
+    0.0,
+    20.0,
+    20.0,
+    30.0
+   ],
+   "center": [
+    1.9386238058444293e-16,
+    -1.3462979956997744e-16,
+    12.142857142857144
+   ],
+   "inertia": [
+    4221702.12782402,
+    4221702.12782399,
+    5194099.853935139,
+    4.029837618593478e-10,
+    -1.0078175754253088e-09,
+    -4.1482052326641847e-11
+   ],
+   "build_s": 0.010852999985218048
+  },
+  "status": "FC_OK",
+  "volume_rel": 1.2407192357404348e-16,
+  "area_rel": 5.428146656364402e-16,
+  "fc_valid": true,
+  "fc_solids": 1,
+  "fc_build_s": 0.010852999985218048,
+  "time_ratio_kern_over_fc_build": 2.119,
+  "time_ratio_fc_build_over_kern": 0.4719
+ },
+ {
+  "name": "revolve_arc_groove_cylinder",
+  "category": "revolve with arcs",
+  "recipe": "evidence/round14/recipes/revolve_arc_groove_cylinder.json",
+  "kern_classification": "OK",
+  "kern_elapsed_s": 0.03,
+  "kern_volume": 36035.680386410684,
+  "kern_area": 6600.458262919522,
+  "fc_cmd": [
+   "cmd",
+   "/c",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fcpy.bat",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fc_props.py",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/revolve_arc_groove_cylinder.json"
+  ],
+  "exit": 0,
+  "wall_s": 0.855,
+  "timeout": false,
+  "heat_c": 74.0,
+  "stdout_tail": "RESULT {\"fc\": {\"volume\": 36035.68038641067, \"area\": 6600.4582629195265, \"solids\": 1, \"valid\": true, \"faces\": 5, \"bbox\": [-20.0, -20.0, 0.0, 20.0, 20.0, 30.0], \"center\": [2.3219628897214696e-15, -2.6552241380425074e-16, 15.0], \"inertia\": [6300311.391368749, 6300311.391368676, 6953343.235432772, 5.430694223697501e-10, 5.566107574850321e-10, -3.3094492149471815e-11], \"build_s\": 0.038639700011117384}}",
+  "stderr_tail": "",
+  "fc": {
+   "volume": 36035.68038641067,
+   "area": 6600.4582629195265,
+   "solids": 1,
+   "valid": true,
+   "faces": 5,
+   "bbox": [
+    -20.0,
+    -20.0,
+    0.0,
+    20.0,
+    20.0,
+    30.0
+   ],
+   "center": [
+    2.3219628897214696e-15,
+    -2.6552241380425074e-16,
+    15.0
+   ],
+   "inertia": [
+    6300311.391368749,
+    6300311.391368676,
+    6953343.235432772,
+    5.430694223697501e-10,
+    5.566107574850321e-10,
+    -3.3094492149471815e-11
+   ],
+   "build_s": 0.038639700011117384
+  },
+  "status": "FC_OK",
+  "volume_rel": 4.0381963299503816e-16,
+  "area_rel": 6.889633003835092e-16,
+  "fc_valid": true,
+  "fc_solids": 1,
+  "fc_build_s": 0.038639700011117384,
+  "time_ratio_kern_over_fc_build": 0.776,
+  "time_ratio_fc_build_over_kern": 1.288
+ },
+ {
+  "name": "revolve_partial90_block",
+  "category": "revolve with arcs",
+  "recipe": "evidence/round14/recipes/revolve_partial90_block.json",
+  "kern_classification": "OK",
+  "kern_elapsed_s": 0.026,
+  "kern_volume": 6283.185307179586,
+  "kern_area": 2284.9555921538754,
+  "fc_cmd": [
+   "cmd",
+   "/c",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fcpy.bat",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fc_props.py",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/revolve_partial90_block.json"
+  ],
+  "exit": 0,
+  "wall_s": 0.801,
+  "timeout": false,
+  "heat_c": 74.0,
+  "stdout_tail": "RESULT {\"fc\": {\"volume\": 6283.185307179585, \"area\": 2284.9555921538754, \"solids\": 1, \"valid\": true, \"faces\": 6, \"bbox\": [6.123233995736766e-16, 0.0, 0.0, 30.0, 30.0, 10.0], \"center\": [13.7934284012976, 13.793428401297598, 5.000000000000001], \"inertia\": [427725.7429089346, 427725.7429089346, 750731.7306982088, 195430.461445792, 1.7462298274040222e-10, 5.820766091346741e-11], \"build_s\": 0.005263099999865517}}",
+  "stderr_tail": "",
+  "fc": {
+   "volume": 6283.185307179585,
+   "area": 2284.9555921538754,
+   "solids": 1,
+   "valid": true,
+   "faces": 6,
+   "bbox": [
+    6.123233995736766e-16,
+    0.0,
+    0.0,
+    30.0,
+    30.0,
+    10.0
+   ],
+   "center": [
+    13.7934284012976,
+    13.793428401297598,
+    5.000000000000001
+   ],
+   "inertia": [
+    427725.7429089346,
+    427725.7429089346,
+    750731.7306982088,
+    195430.461445792,
+    1.7462298274040222e-10,
+    5.820766091346741e-11
+   ],
+   "build_s": 0.005263099999865517
+  },
+  "status": "FC_OK",
+  "volume_rel": 1.4475057750305075e-16,
+  "area_rel": 0.0,
+  "fc_valid": true,
+  "fc_solids": 1,
+  "fc_build_s": 0.005263099999865517,
+  "time_ratio_kern_over_fc_build": 4.94,
+  "time_ratio_fc_build_over_kern": 0.2024
+ },
+ {
+  "name": "revolve_vgroove_pulley_bore",
+  "category": "revolve with arcs",
+  "recipe": "evidence/round14/recipes/revolve_vgroove_pulley_bore.json",
+  "kern_classification": "OK",
+  "kern_elapsed_s": 0.355,
+  "kern_volume": 49645.54150712831,
+  "kern_area": 10510.410832830466,
+  "fc_cmd": [
+   "cmd",
+   "/c",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fcpy.bat",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fc_props.py",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/revolve_vgroove_pulley_bore.json"
+  ],
+  "exit": 0,
+  "wall_s": 0.832,
+  "timeout": false,
+  "heat_c": 74.0,
+  "stdout_tail": "RESULT {\"fc\": {\"volume\": 49645.54150712831, \"area\": 10510.41083283047, \"solids\": 1, \"valid\": true, \"faces\": 7, \"bbox\": [-30.0, -30.0, 0.0, 30.0, 30.0, 20.0], \"center\": [5.422650726573955e-15, -5.031201618277597e-16, 10.0], \"inertia\": [13214242.417753274, 13214242.41775302, 22942312.24657428, 9.189784945893326e-10, -8.585629984736438e-10, 1.2258521909691036e-11], \"build_s\": 0.02891809999709949}}",
+  "stderr_tail": "",
+  "fc": {
+   "volume": 49645.54150712831,
+   "area": 10510.41083283047,
+   "solids": 1,
+   "valid": true,
+   "faces": 7,
+   "bbox": [
+    -30.0,
+    -30.0,
+    0.0,
+    30.0,
+    30.0,
+    20.0
+   ],
+   "center": [
+    5.422650726573955e-15,
+    -5.031201618277597e-16,
+    10.0
+   ],
+   "inertia": [
+    13214242.417753274,
+    13214242.41775302,
+    22942312.24657428,
+    9.189784945893326e-10,
+    -8.585629984736438e-10,
+    1.2258521909691036e-11
+   ],
+   "build_s": 0.02891809999709949
+  },
+  "status": "FC_OK",
+  "volume_rel": 0.0,
+  "area_rel": 3.461309805063062e-16,
+  "fc_valid": true,
+  "fc_solids": 1,
+  "fc_build_s": 0.02891809999709949,
+  "time_ratio_kern_over_fc_build": 12.276,
+  "time_ratio_fc_build_over_kern": 0.0815
+ },
+ {
+  "name": "sweep_arc_90_tube",
+  "category": "sweep along curved path",
+  "recipe": "evidence/round14/recipes/sweep_arc_90_tube.json",
+  "kern_classification": "OK",
+  "kern_elapsed_s": 0.021,
+  "kern_volume": 2019.2377513903687,
+  "kern_area": 1402.7071686915267,
+  "fc_cmd": [
+   "cmd",
+   "/c",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fcpy.bat",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fc_props.py",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/sweep_arc_90_tube.json"
+  ],
+  "exit": 0,
+  "wall_s": 0.99,
+  "timeout": false,
+  "heat_c": 74.0,
+  "stdout_tail": "RESULT {\"fc\": {\"volume\": 2019.2377513903673, \"area\": 1402.707168691528, \"solids\": 1, \"valid\": true, \"faces\": 6, \"bbox\": [-3.0, -3.0000001, 0.0, 40.0, 3.0000001, 43.0], \"center\": [11.567007119941612, 1.202247511537248e-16, 28.432992880058386], \"inertia\": [344460.4586489373, 679834.3474166177, 344460.4586489375, -1.1658203881964762e-12, -254787.65560963098, -1.2649370443999145e-12], \"build_s\": 0.12873769999714568}}",
+  "stderr_tail": "",
+  "fc": {
+   "volume": 2019.2377513903673,
+   "area": 1402.707168691528,
+   "solids": 1,
+   "valid": true,
+   "faces": 6,
+   "bbox": [
+    -3.0,
+    -3.0000001,
+    0.0,
+    40.0,
+    3.0000001,
+    43.0
+   ],
+   "center": [
+    11.567007119941612,
+    1.202247511537248e-16,
+    28.432992880058386
+   ],
+   "inertia": [
+    344460.4586489373,
+    679834.3474166177,
+    344460.4586489375,
+    -1.1658203881964762e-12,
+    -254787.65560963098,
+    -1.2649370443999145e-12
+   ],
+   "build_s": 0.12873769999714568
+  },
+  "status": "FC_OK",
+  "volume_rel": 6.756222994147318e-16,
+  "area_rel": 9.725779429301579e-16,
+  "fc_valid": true,
+  "fc_solids": 1,
+  "fc_build_s": 0.12873769999714568,
+  "time_ratio_kern_over_fc_build": 0.163,
+  "time_ratio_fc_build_over_kern": 6.1304
+ },
+ {
+  "name": "sweep_arc_hollow_quarter",
+  "category": "sweep along curved path",
+  "recipe": "evidence/round14/recipes/sweep_arc_hollow_quarter.json",
+  "kern_classification": "OK",
+  "kern_elapsed_s": 0.029,
+  "kern_volume": 1579.1367041742967,
+  "kern_area": 1679.6676690891704,
+  "fc_cmd": [
+   "cmd",
+   "/c",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fcpy.bat",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fc_props.py",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/sweep_arc_hollow_quarter.json"
+  ],
+  "exit": 0,
+  "wall_s": 1.058,
+  "timeout": false,
+  "heat_c": 74.0,
+  "stdout_tail": "RESULT {\"fc\": {\"volume\": 1579.1367041742972, \"area\": 1679.6676690891709, \"solids\": 1, \"valid\": true, \"faces\": 6, \"bbox\": [-5.0000001, -5.0000001, 0.0, 20.0, 5.0000001, 25.0], \"center\": [6.997041149392148, 2.8797212406271283e-16, 13.002958850607845], \"inertia\": [82388.39579856343, 137931.46762616368, 82388.3957985633, -4.560928803620533e-13, -53115.97214360698, -1.3628965231838052e-12], \"build_s\": 0.16167879998101853}}",
+  "stderr_tail": "",
+  "fc": {
+   "volume": 1579.1367041742972,
+   "area": 1679.6676690891709,
+   "solids": 1,
+   "valid": true,
+   "faces": 6,
+   "bbox": [
+    -5.0000001,
+    -5.0000001,
+    0.0,
+    20.0,
+    5.0000001,
+    25.0
+   ],
+   "center": [
+    6.997041149392148,
+    2.8797212406271283e-16,
+    13.002958850607845
+   ],
+   "inertia": [
+    82388.39579856343,
+    137931.46762616368,
+    82388.3957985633,
+    -4.560928803620533e-13,
+    -53115.97214360698,
+    -1.3628965231838052e-12
+   ],
+   "build_s": 0.16167879998101853
+  },
+  "status": "FC_OK",
+  "volume_rel": 2.8797212406271283e-16,
+  "area_rel": 2.70736502973269e-16,
+  "fc_valid": true,
+  "fc_solids": 1,
+  "fc_build_s": 0.16167879998101853,
+  "time_ratio_kern_over_fc_build": 0.179,
+  "time_ratio_fc_build_over_kern": 5.5751
+ },
+ {
+  "name": "stacked_ring_shaft_revolve",
+  "category": "helical-looking stacked rings",
+  "recipe": "evidence/round14/recipes/stacked_ring_shaft_revolve.json",
+  "kern_classification": "OK",
+  "kern_elapsed_s": 0.022,
+  "kern_volume": 9380.184086451984,
+  "kern_area": 3318.7449965251035,
+  "fc_cmd": [
+   "cmd",
+   "/c",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fcpy.bat",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fc_props.py",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/stacked_ring_shaft_revolve.json"
+  ],
+  "exit": 0,
+  "wall_s": 0.93,
+  "timeout": false,
+  "heat_c": 74.0,
+  "stdout_tail": "RESULT {\"fc\": {\"volume\": 9380.18408645198, \"area\": 3318.744996525103, \"solids\": 1, \"valid\": true, \"faces\": 21, \"bbox\": [-8.0, -8.0, 0.0, 8.0, 8.0, 50.0], \"center\": [-1.0665506803807678e-15, 2.6139440532654285e-17, 25.000000000000007], \"inertia\": [2123543.072394614, 2123543.0723946113, 282940.3011283262, 1.2455818375317358e-11, 4.092726157978172e-11, -1.5127502443683324e-12], \"build_s\": 0.18910180000239052}}",
+  "stderr_tail": "",
+  "fc": {
+   "volume": 9380.18408645198,
+   "area": 3318.744996525103,
+   "solids": 1,
+   "valid": true,
+   "faces": 21,
+   "bbox": [
+    -8.0,
+    -8.0,
+    0.0,
+    8.0,
+    8.0,
+    50.0
+   ],
+   "center": [
+    -1.0665506803807678e-15,
+    2.6139440532654285e-17,
+    25.000000000000007
+   ],
+   "inertia": [
+    2123543.072394614,
+    2123543.0723946113,
+    282940.3011283262,
+    1.2455818375317358e-11,
+    4.092726157978172e-11,
+    -1.5127502443683324e-12
+   ],
+   "build_s": 0.18910180000239052
+  },
+  "status": "FC_OK",
+  "volume_rel": 3.8783661104755194e-16,
+  "area_rel": 1.3702389046540424e-16,
+  "fc_valid": true,
+  "fc_solids": 1,
+  "fc_build_s": 0.18910180000239052,
+  "time_ratio_kern_over_fc_build": 0.116,
+  "time_ratio_fc_build_over_kern": 8.5955
+ },
+ {
+  "name": "stacked_tori_on_core",
+  "category": "helical-looking stacked rings",
+  "recipe": "evidence/round14/recipes/stacked_tori_on_core.json",
+  "kern_classification": "OK",
+  "kern_elapsed_s": 0.118,
+  "kern_volume": 31268.939284765875,
+  "kern_area": 10522.212934182477,
+  "fc_cmd": [
+   "cmd",
+   "/c",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fcpy.bat",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fc_props.py",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/stacked_tori_on_core.json"
+  ],
+  "exit": 0,
+  "wall_s": 1.337,
+  "timeout": false,
+  "heat_c": 74.0,
+  "stdout_tail": "RESULT {\"fc\": {\"volume\": 31268.939284765827, \"area\": 10522.21293418242, \"solids\": 1, \"valid\": true, \"faces\": 27, \"bbox\": [-15.0, -15.0000001, 0.0, 15.0000001, 15.0000001, 50.4000001], \"center\": [-3.1994822812478186e-16, 4.952157330644828e-16, 25.348354739908892], \"inertia\": [8062777.090227354, 8062777.090227347, 3218603.993186745, 1.5312500237395022e-10, 5.031034541943902e-10, -3.4751003442999266e-11], \"build_s\": 0.5636679000162985}}",
+  "stderr_tail": "",
+  "fc": {
+   "volume": 31268.939284765827,
+   "area": 10522.21293418242,
+   "solids": 1,
+   "valid": true,
+   "faces": 27,
+   "bbox": [
+    -15.0,
+    -15.0000001,
+    0.0,
+    15.0000001,
+    15.0000001,
+    50.4000001
+   ],
+   "center": [
+    -3.1994822812478186e-16,
+    4.952157330644828e-16,
+    25.348354739908892
+   ],
+   "inertia": [
+    8062777.090227354,
+    8062777.090227347,
+    3218603.993186745,
+    1.5312500237395022e-10,
+    5.031034541943902e-10,
+    -3.4751003442999266e-11
+   ],
+   "build_s": 0.5636679000162985
+  },
+  "status": "FC_OK",
+  "volume_rel": 1.5124825329535144e-15,
+  "area_rel": 5.359012582489899e-15,
+  "fc_valid": true,
+  "fc_solids": 1,
+  "fc_build_s": 0.5636679000162985,
+  "time_ratio_kern_over_fc_build": 0.209,
+  "time_ratio_fc_build_over_kern": 4.7768
+ },
+ {
+  "name": "sphere_box_hemisphere_common",
+  "category": "sphere/cone/torus with holes",
+  "recipe": "evidence/round14/recipes/sphere_box_hemisphere_common.json",
+  "kern_classification": "OK",
+  "kern_elapsed_s": 0.024,
+  "kern_volume": 56548.667764616315,
+  "kern_area": 8482.30016469244,
+  "fc_cmd": [
+   "cmd",
+   "/c",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fcpy.bat",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fc_props.py",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/sphere_box_hemisphere_common.json"
+  ],
+  "exit": 0,
+  "wall_s": 0.825,
+  "timeout": false,
+  "heat_c": 74.0,
+  "stdout_tail": "RESULT {\"fc\": {\"volume\": 56548.667764616286, \"area\": 8482.300164692442, \"solids\": 1, \"valid\": true, \"faces\": 2, \"bbox\": [-30.0, -30.0, 0.0, 30.0, 30.0, 30.0], \"center\": [2.1873420600460992e-15, -8.101652687958766e-16, 11.249999999999996], \"inertia\": [13200579.631302737, 13200579.631302588, 20357520.395261955, 1.617941396073345e-09, -1.373336999677122e-09, -8.663830837557304e-11], \"build_s\": 0.011119900009362027}}",
+  "stderr_tail": "",
+  "fc": {
+   "volume": 56548.667764616286,
+   "area": 8482.300164692442,
+   "solids": 1,
+   "valid": true,
+   "faces": 2,
+   "bbox": [
+    -30.0,
+    -30.0,
+    0.0,
+    30.0,
+    30.0,
+    30.0
+   ],
+   "center": [
+    2.1873420600460992e-15,
+    -8.101652687958766e-16,
+    11.249999999999996
+   ],
+   "inertia": [
+    13200579.631302737,
+    13200579.631302588,
+    20357520.395261955,
+    1.617941396073345e-09,
+    -1.373336999677122e-09,
+    -8.663830837557304e-11
+   ],
+   "build_s": 0.011119900009362027
+  },
+  "status": "FC_OK",
+  "volume_rel": 5.146687200108469e-16,
+  "area_rel": 2.1444530000451955e-16,
+  "fc_valid": true,
+  "fc_solids": 1,
+  "fc_build_s": 0.011119900009362027,
+  "time_ratio_kern_over_fc_build": 2.158,
+  "time_ratio_fc_build_over_kern": 0.4633
+ },
+ {
+  "name": "sphere_box_octant_common",
+  "category": "sphere/cone/torus with holes",
+  "recipe": "evidence/round14/recipes/sphere_box_octant_common.json",
+  "kern_classification": "OK",
+  "kern_elapsed_s": 0.042,
+  "kern_volume": 65449.84694978739,
+  "kern_area": 9817.477042468105,
+  "fc_cmd": [
+   "cmd",
+   "/c",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fcpy.bat",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fc_props.py",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/sphere_box_octant_common.json"
+  ],
+  "exit": 0,
+  "wall_s": 0.763,
+  "timeout": false,
+  "heat_c": 74.0,
+  "stdout_tail": "RESULT {\"fc\": {\"volume\": 65449.84694978736, \"area\": 9817.477042468105, \"solids\": 1, \"valid\": true, \"faces\": 4, \"bbox\": [0.0, -1.2246467991473532e-14, -1.433331939511674e-12, 50.0, 50.0, 50.0], \"center\": [18.75, 18.749999999999996, 18.749999999999993], \"inertia\": [19430423.31321814, 19430423.31321814, 19430423.31321813, 2176378.48495128, 2176378.484951284, 2176378.48495128], \"build_s\": 0.023761699994793162}}",
+  "stderr_tail": "",
+  "fc": {
+   "volume": 65449.84694978736,
+   "area": 9817.477042468105,
+   "solids": 1,
+   "valid": true,
+   "faces": 4,
+   "bbox": [
+    0.0,
+    -1.2246467991473532e-14,
+    -1.433331939511674e-12,
+    50.0,
+    50.0,
+    50.0
+   ],
+   "center": [
+    18.75,
+    18.749999999999996,
+    18.749999999999993
+   ],
+   "inertia": [
+    19430423.31321814,
+    19430423.31321814,
+    19430423.31321813,
+    2176378.48495128,
+    2176378.484951284,
+    2176378.48495128
+   ],
+   "build_s": 0.023761699994793162
+  },
+  "status": "FC_OK",
+  "volume_rel": 4.446737740893718e-16,
+  "area_rel": 0.0,
+  "fc_valid": true,
+  "fc_solids": 1,
+  "fc_build_s": 0.023761699994793162,
+  "time_ratio_kern_over_fc_build": 1.768,
+  "time_ratio_fc_build_over_kern": 0.5658
+ },
+ {
+  "name": "tube_rim_fillet_half_wall",
+  "category": "fillet radius = half wall",
+  "recipe": "evidence/round14/recipes/tube_rim_fillet_half_wall.json",
+  "kern_classification": "OK",
+  "kern_elapsed_s": 0.078,
+  "kern_volume": 1966.1113622658431,
+  "kern_area": 5101.412670125341,
+  "fc_cmd": [
+   "cmd",
+   "/c",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fcpy.bat",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\tools\\fc_props.py",
+   "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence/round14/recipes/tube_rim_fillet_half_wall.json"
+  ],
+  "exit": 0,
+  "wall_s": 0.799,
+  "timeout": false,
+  "heat_c": 74.0,
+  "stdout_tail": "RESULT {\"fc\": {\"volume\": 1966.1113622658359, \"area\": 5101.412670125339, \"solids\": 1, \"valid\": true, \"faces\": 5, \"bbox\": [-20.0, -20.0, 0.0, 20.0, 20.0000001, 20.0], \"center\": [-3.3306159449780376e-14, -5.769135003056154e-16, 9.978347619443754], \"inertia\": [443039.2900306154, 443039.29003060516, 755563.8096407698, -1.960577767893486e-10, -3.6238000448061057e-10, 9.785738508164292e-12], \"build_s\": 0.04879540001275018}}",
+  "stderr_tail": "",
+  "fc": {
+   "volume": 1966.1113622658359,
+   "area": 5101.412670125339,
+   "solids": 1,
+   "valid": true,
+   "faces": 5,
+   "bbox": [
+    -20.0,
+    -20.0,
+    0.0,
+    20.0,
+    20.0000001,
+    20.0
+   ],
+   "center": [
+    -3.3306159449780376e-14,
+    -5.769135003056154e-16,
+    9.978347619443754
+   ],
+   "inertia": [
+    443039.2900306154,
+    443039.29003060516,
+    755563.8096407698,
+    -1.960577767893486e-10,
+    -3.6238000448061057e-10,
+    9.785738508164292e-12
+   ],
+   "build_s": 0.04879540001275018
+  },
+  "status": "FC_OK",
+  "volume_rel": 3.700684383308931e-15,
+  "area_rel": 3.565658222864697e-16,
+  "fc_valid": true,
+  "fc_solids": 1,
+  "fc_build_s": 0.04879540001275018,
+  "time_ratio_kern_over_fc_build": 1.599,
+  "time_ratio_fc_build_over_kern": 0.6256
+ }
+]

@@ -1,0 +1,45 @@
+{
+ "ops": [
+  {
+   "id": "od",
+   "op": "cylinder",
+   "radius": 20,
+   "height": 20
+  },
+  {
+   "id": "bore",
+   "op": "cylinder",
+   "radius": 19.2,
+   "height": 22,
+   "at": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "tube",
+   "op": "cut",
+   "base": "od",
+   "tools": [
+    "bore"
+   ]
+  },
+  {
+   "id": "rimmed",
+   "op": "fillet",
+   "base": "tube",
+   "radius": 0.4,
+   "edges": [
+    {
+     "near": [
+      20,
+      0,
+      20
+     ]
+    }
+   ]
+  }
+ ],
+ "result": "rimmed"
+}

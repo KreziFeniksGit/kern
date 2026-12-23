@@ -1,0 +1,60 @@
+{
+ "name": "s100_0010",
+ "recipe": {
+  "ops": [
+   {
+    "id": "a",
+    "op": "box",
+    "size": [
+     7.5,
+     17.761,
+     15.5
+    ],
+    "at": [
+     -3.75,
+     -8.88,
+     -8.0
+    ],
+    "line": 1
+   },
+   {
+    "id": "b",
+    "op": "torus",
+    "radius1": 6.0,
+    "radius2": 4.611,
+    "at": [
+     0,
+     0,
+     0.0
+    ],
+    "dir": [
+     -0.9837,
+     -0.1509,
+     -0.0974
+    ],
+    "line": 2
+   },
+   {
+    "id": "u",
+    "op": "fuse",
+    "base": "a",
+    "tools": [
+     "b"
+    ],
+    "line": 3
+   }
+  ],
+  "result": "u"
+ },
+ "occt": "ok",
+ "kern": "step",
+ "class": "WRONG",
+ "problems": [
+  "volume 2792.61101, expected 2789.5808 (off by 1.1e-03, allowed 1e-06)",
+  "area 1182.83433, expected 1180.58043 (off by 1.9e-03, allowed 1e-06)",
+  "centre of mass is off by 0.004",
+  "moments of inertia differ by 4.0e-04 (relative): material is in the wrong place"
+ ],
+ "kern_volume": 2792.6110138854824,
+ "occt_volume": 2789.580797796697
+}

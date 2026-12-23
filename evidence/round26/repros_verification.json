@@ -1,0 +1,1219 @@
+{
+ "count": 33,
+ "rows": [
+  {
+   "repro": "min_bad_input_op_hole_is_placed_at_n_n_n_which_is_not_on_a_f.json",
+   "kern_seconds": 0.0857,
+   "kern_returncode": 1,
+   "kern_ok": false,
+   "kern_volume": null,
+   "kern_area": null,
+   "kern_bbox": null,
+   "kern_error": {
+    "op": "drains",
+    "line": 4,
+    "code": "BAD_INPUT",
+    "message": "'drains' (hole) is placed at [28, 0, 0], which is not on a face of the base. Give a point on a face: inspect reports a \"near\" point for every face."
+   },
+   "fc_seconds": 0.0752,
+   "fc": {
+    "volume": 45432.95234862897,
+    "area": 20948.086017123875,
+    "solids": 1,
+    "valid": true,
+    "faces": 6,
+    "bbox": [
+     -30.0,
+     -30.0,
+     0.0,
+     30.0,
+     30.0,
+     60.0
+    ],
+    "center": [
+     -9.688902281327993e-15,
+     -2.188805338039179e-15,
+     29.365106215759457
+    ]
+   },
+   "fc_ok": true
+  },
+  {
+   "repro": "min_bad_input_op_shell_has_thickness_n_the_walls_do_not_fit.json",
+   "kern_seconds": 0.041,
+   "kern_returncode": 1,
+   "kern_ok": false,
+   "kern_volume": null,
+   "kern_area": null,
+   "kern_bbox": null,
+   "kern_error": {
+    "op": "hollowed",
+    "code": "BAD_INPUT",
+    "message": "'hollowed' (shell) has thickness = 2: the walls do not fit between the two ends of the prism."
+   },
+   "fc_seconds": 0.19,
+   "fc": {
+    "volume": 144.00000000000003,
+    "area": 3768.3442251713413,
+    "solids": 2,
+    "valid": true,
+    "faces": 36,
+    "bbox": [
+     -4.440892098500626e-16,
+     -4.0,
+     0.0,
+     76.0,
+     48.0,
+     2.0
+    ]
+   },
+   "fc_ok": true
+  },
+  {
+   "repro": "min_bad_input_op_shell_has_thickness_n_the_walls_fill_the_bo.json",
+   "kern_seconds": 0.0254,
+   "kern_returncode": 1,
+   "kern_ok": false,
+   "kern_volume": null,
+   "kern_area": null,
+   "kern_bbox": null,
+   "kern_error": {
+    "op": "tray",
+    "code": "BAD_INPUT",
+    "message": "'tray' (shell) has thickness = 2.5: the walls fill the box along the open face: the thickness must be less than the depth from the open face to the opposite side."
+   },
+   "fc_seconds": 0.1549,
+   "fc": {
+    "volume": 6581.506578279944,
+    "area": 12772.867198482567,
+    "solids": 1,
+    "valid": true,
+    "faces": 22,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     92.0,
+     64.0,
+     8.0
+    ],
+    "center": [
+     45.99999999999999,
+     31.999999999999982,
+     0.9065712783036404
+    ]
+   },
+   "fc_ok": true
+  },
+  {
+   "repro": "min_bad_input_the_counterbore_depth_is_not_less_than_the_hol.json",
+   "kern_seconds": 0.0226,
+   "kern_returncode": 1,
+   "kern_ok": false,
+   "kern_volume": null,
+   "kern_area": null,
+   "kern_bbox": null,
+   "kern_error": {
+    "op": "part",
+    "code": "BAD_INPUT",
+    "message": "the counterbore depth is not less than the hole depth, so the wider step would pass through the whole hole. Raise 'depth' or lower the counterbore depth."
+   },
+   "fc_seconds": 0.0245,
+   "fc": {
+    "volume": 47057.52220392306,
+    "area": 9306.813246565478,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     60.0,
+     40.0,
+     30.0
+    ],
+    "center": [
+     35.06214018408937,
+     19.999999999999996,
+     10.763743988623444
+    ]
+   },
+   "fc_ok": true
+  },
+  {
+   "repro": "min_bad_input_the_counterbore_diameter_must_be_a_finite_numb.json",
+   "kern_seconds": 0.0238,
+   "kern_returncode": 1,
+   "kern_ok": false,
+   "kern_volume": null,
+   "kern_area": null,
+   "kern_bbox": null,
+   "kern_error": {
+    "op": "part",
+    "code": "BAD_INPUT",
+    "message": "the counterbore 'diameter' must be a finite number greater than the hole diameter."
+   },
+   "fc_seconds": 0.0212,
+   "fc": {
+    "volume": 47660.7079934123,
+    "area": 9156.016799193168,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     60.0,
+     40.0,
+     30.0
+    ],
+    "center": [
+     35.02208734946741,
+     20.000000000000004,
+     10.808598225152688
+    ]
+   },
+   "fc_ok": true
+  },
+  {
+   "repro": "min_bad_input_the_gear_has_n_teeth_at_least_n_are_needed_for.json",
+   "kern_seconds": 0.0243,
+   "kern_returncode": 1,
+   "kern_ok": false,
+   "kern_volume": null,
+   "kern_area": null,
+   "kern_bbox": null,
+   "kern_error": {
+    "op": "gear",
+    "code": "BAD_INPUT",
+    "message": "the gear has 2 teeth; at least 4 are needed for a usable involute profile"
+   },
+   "fc_seconds": 0.1238,
+   "fc": {
+    "volume": 6239.505824130052,
+    "area": 2421.6612302605545,
+    "solids": 1,
+    "valid": true,
+    "faces": 5,
+    "bbox": [
+     -10.0000001,
+     -10.0000001,
+     -2.0000001,
+     10.0000001,
+     10.0000001,
+     20.0000001
+    ],
+    "center": [
+     2.9840985788326377e-06,
+     -0.051542749132952606,
+     8.943947497642684
+    ]
+   },
+   "fc_ok": true
+  },
+  {
+   "repro": "min_bad_input_the_linear_pattern_has_count_n_a_pattern_needs.json",
+   "kern_seconds": 0.022,
+   "kern_returncode": 1,
+   "kern_ok": false,
+   "kern_volume": null,
+   "kern_area": null,
+   "kern_bbox": null,
+   "kern_error": {
+    "op": "grille",
+    "line": 3,
+    "code": "BAD_INPUT",
+    "message": "the 'linear' pattern has count 1; a pattern needs at least 2 copies. Use the tool 'hole' once, or raise 'count'."
+   },
+   "fc_seconds": 0.0076,
+   "fc": {
+    "volume": 21482.190275490382,
+    "area": 8814.977871437823,
+    "solids": 1,
+    "valid": true,
+    "faces": 7,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     90.0,
+     40.0,
+     6.0
+    ],
+    "center": [
+     45.191942269617684,
+     20.0,
+     3.0
+    ]
+   },
+   "fc_ok": true
+  },
+  {
+   "repro": "min_bad_input_the_linear_pattern_has_count_n_a_pattern_needs_2.json",
+   "kern_seconds": 0.0216,
+   "kern_returncode": 1,
+   "kern_ok": false,
+   "kern_volume": null,
+   "kern_area": null,
+   "kern_bbox": null,
+   "kern_error": {
+    "op": "pilots",
+    "line": 3,
+    "code": "BAD_INPUT",
+    "message": "the 'linear' pattern has count 1; a pattern needs at least 2 copies. Use the tool 'pilot' once, or raise 'count'."
+   },
+   "fc_seconds": 0.02,
+   "fc": {
+    "volume": 23865.958713446835,
+    "area": 8145.88096587226,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     100.0,
+     30.0,
+     8.0
+    ],
+    "center": [
+     50.2134240216443,
+     15.000000000000004,
+     3.9952611442562533
+    ]
+   },
+   "fc_ok": true
+  },
+  {
+   "repro": "min_bad_input_the_polar_pattern_has_count_n_a_pattern_needs.json",
+   "kern_seconds": 0.0209,
+   "kern_returncode": 1,
+   "kern_ok": false,
+   "kern_volume": null,
+   "kern_area": null,
+   "kern_bbox": null,
+   "kern_error": {
+    "op": "sleeve",
+    "line": 3,
+    "code": "BAD_INPUT",
+    "message": "the 'polar' pattern has count 1; a pattern needs at least 2 copies. Use the tool 'rib' once, or raise 'count'."
+   },
+   "fc_seconds": 0.0203,
+   "fc": {
+    "volume": 98881.9534519931,
+    "area": 12224.42433962533,
+    "solids": 1,
+    "valid": true,
+    "faces": 6,
+    "bbox": [
+     -28.0,
+     -28.0,
+     0.0,
+     31.0,
+     28.0,
+     40.0
+    ],
+    "center": [
+     0.10785587893117819,
+     -2.6364135400818135e-15,
+     19.99999999999992
+    ]
+   },
+   "fc_ok": true
+  },
+  {
+   "repro": "min_bad_input_the_polar_pattern_has_count_n_a_pattern_needs_2.json",
+   "kern_seconds": 0.0206,
+   "kern_returncode": 1,
+   "kern_ok": false,
+   "kern_volume": null,
+   "kern_area": null,
+   "kern_bbox": null,
+   "kern_error": {
+    "op": "star",
+    "line": 3,
+    "code": "BAD_INPUT",
+    "message": "the 'polar' pattern has count 1; a pattern needs at least 2 copies. Use the tool 'grip' once, or raise 'count'."
+   },
+   "fc_seconds": 0.0316,
+   "fc": {
+    "volume": 7268.586677426207,
+    "area": 2656.645810993403,
+    "solids": 1,
+    "valid": true,
+    "faces": 5,
+    "bbox": [
+     -12.0,
+     -12.0,
+     0.0,
+     17.5,
+     12.0,
+     16.0
+    ],
+    "center": [
+     1.6181547118249073,
+     -2.2703770773750118e-16,
+     8.000000000000009
+    ]
+   },
+   "fc_ok": true
+  },
+  {
+   "repro": "min_chamfer_distance_exceeds_radius_cyl_r6_d7.json",
+   "kern_seconds": 0.0271,
+   "kern_returncode": 0,
+   "kern_ok": true,
+   "kern_volume": 654.4984694978735,
+   "kern_area": 418.51127675117164,
+   "kern_bbox": {
+    "min": [
+     -6.0,
+     -6.0,
+     0.0
+    ],
+    "max": [
+     6.0,
+     6.0,
+     10.0
+    ],
+    "size": [
+     12.0,
+     12.0,
+     10.0
+    ]
+   },
+   "kern_error": null,
+   "fc_seconds": 0.0108,
+   "fc": {
+    "volume": 754.2677327065046,
+    "area": 500.56313456933907,
+    "solids": 1,
+    "valid": false,
+    "faces": 4,
+    "bbox": [
+     -6.0000001,
+     -6.0000001,
+     -1e-07,
+     6.0000001,
+     6.0000001,
+     10.000000100000017
+    ],
+    "center": [
+     0.2545517806737402,
+     -2.034962235818074e-14,
+     4.198636238697172
+    ]
+   },
+   "fc_ok": true
+  },
+  {
+   "repro": "min_chamfer_distance_exceeds_radius_cyl_r6_d8.json",
+   "kern_seconds": 0.0228,
+   "kern_returncode": 0,
+   "kern_ok": true,
+   "kern_volume": 661.8288523562501,
+   "kern_area": 425.85600122305027,
+   "kern_bbox": {
+    "min": [
+     -6.0,
+     -6.0,
+     0.0
+    ],
+    "max": [
+     6.0,
+     6.0,
+     10.0
+    ],
+    "size": [
+     12.0,
+     12.0,
+     10.0
+    ]
+   },
+   "kern_error": null,
+   "fc_seconds": 0.0093,
+   "fc": {
+    "volume": 626.0337406982119,
+    "area": 466.8295455960166,
+    "solids": 1,
+    "valid": false,
+    "faces": 4,
+    "bbox": [
+     -6.0000001,
+     -6.0000001,
+     -1e-07,
+     6.00000010000639,
+     6.0000001,
+     10.000000100000197
+    ],
+    "center": [
+     0.2519907493870906,
+     6.227485780132199e-14,
+     4.020957740623016
+    ]
+   },
+   "fc_ok": true
+  },
+  {
+   "repro": "min_chamfer_distance_exceeds_radius_cyl_r6_d9.json",
+   "kern_seconds": 0.0224,
+   "kern_returncode": 0,
+   "kern_ok": true,
+   "kern_volume": 706.8583470577034,
+   "kern_area": 447.30466443111294,
+   "kern_bbox": {
+    "min": [
+     -6.0,
+     -6.0,
+     0.0
+    ],
+    "max": [
+     6.0,
+     6.0,
+     10.0
+    ],
+    "size": [
+     12.0,
+     12.0,
+     10.0
+    ]
+   },
+   "kern_error": null,
+   "fc_seconds": 0.0081,
+   "fc": {
+    "volume": 480.663677333848,
+    "area": 435.5410588937094,
+    "solids": 1,
+    "valid": false,
+    "faces": 4,
+    "bbox": [
+     -6.0000001,
+     -6.0000001,
+     -1e-07,
+     6.000000100024443,
+     6.0000001,
+     10.000000100000197
+    ],
+    "center": [
+     0.20855619837401088,
+     9.146415254365559e-14,
+     3.838235250835203
+    ]
+   },
+   "fc_ok": true
+  },
+  {
+   "repro": "min_fc_ref_invalid_w24_curved_collar_cross_holes.json",
+   "kern_seconds": 0.0829,
+   "kern_returncode": 0,
+   "kern_ok": true,
+   "kern_volume": 6035.428944108182,
+   "kern_area": 4118.728229021347,
+   "kern_bbox": {
+    "min": [
+     -15.00000000045951,
+     -15.0,
+     -3.8873635656156577e-10
+    ],
+    "max": [
+     15.000000000459508,
+     15.0,
+     20.000000000388738
+    ],
+    "size": [
+     30.000000000919016,
+     30.0,
+     20.000000000777476
+    ]
+   },
+   "kern_error": null,
+   "fc_seconds": 0.1282,
+   "fc": {
+    "volume": 7501.521866929584,
+    "area": 3678.906579894909,
+    "solids": 2,
+    "valid": false,
+    "faces": 16,
+    "bbox": [
+     -15.0000001,
+     -15.0000001,
+     -1e-07,
+     15.0000001,
+     15.0000001,
+     20.0000001
+    ]
+   },
+   "fc_ok": true
+  },
+  {
+   "repro": "min_invalid_result_the_shape_built_by_mounts_is_not_a_valid.json",
+   "kern_seconds": 0.0678,
+   "kern_returncode": 1,
+   "kern_ok": false,
+   "kern_volume": null,
+   "kern_area": null,
+   "kern_bbox": null,
+   "kern_error": {
+    "op": "mounts",
+    "line": 7,
+    "code": "INVALID_RESULT",
+    "message": "the shape built by 'mounts' is not a valid closed solid: edge 32 is used 1 times; a closed solid needs exactly 2"
+   },
+   "fc_seconds": 0.1169,
+   "fc": {
+    "volume": 7956.566168533198,
+    "area": 3379.2482976997658,
+    "solids": 1,
+    "valid": true,
+    "faces": 12,
+    "bbox": [
+     -1.0000000177635683e-07,
+     -1e-07,
+     -1e-07,
+     30.0000001,
+     24.0000001,
+     14.0000001
+    ],
+    "center": [
+     15.00000700044919,
+     12.000001130036397,
+     6.999998615621452
+    ]
+   },
+   "fc_ok": true
+  },
+  {
+   "repro": "min_kern_ok_fc_fail_w24_chain_tab_tray.json",
+   "kern_seconds": 0.0825,
+   "kern_returncode": 0,
+   "kern_ok": true,
+   "kern_volume": 10790.26352166015,
+   "kern_area": 11317.75023547954,
+   "kern_bbox": {
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max": [
+     55.0,
+     44.0,
+     16.0
+    ],
+    "size": [
+     55.0,
+     44.0,
+     16.0
+    ]
+   },
+   "kern_error": null,
+   "fc_seconds": 0.1411,
+   "fc_ok": false,
+   "fc_error": "RuntimeError: face point [19.5, 22, 16] on 0 faces"
+  },
+  {
+   "repro": "min_kern_ok_fc_fail_w25_drawer_knob_round.json",
+   "kern_seconds": 0.0479,
+   "kern_returncode": 0,
+   "kern_ok": true,
+   "kern_volume": 8130.9062747159305,
+   "kern_area": 3000.2339425184455,
+   "kern_bbox": {
+    "min": [
+     -16.0,
+     -16.0,
+     0.0
+    ],
+    "max": [
+     16.0,
+     16.0,
+     22.0
+    ],
+    "size": [
+     32.0,
+     32.0,
+     22.0
+    ]
+   },
+   "kern_error": null,
+   "fc_seconds": 0.0003,
+   "fc_ok": false,
+   "fc_error": "OCCError: Both points are equal"
+  },
+  {
+   "repro": "min_not_implemented_op_chamfer_cannot_be_built_by_this_kerne.json",
+   "kern_seconds": 0.0317,
+   "kern_returncode": 1,
+   "kern_ok": false,
+   "kern_volume": null,
+   "kern_area": null,
+   "kern_bbox": null,
+   "kern_error": {
+    "op": "shaft",
+    "line": 5,
+    "code": "NOT_IMPLEMENTED",
+    "message": "'shaft' (chamfer) cannot be built by this kernel yet: the blend of the edge through (-1.000, 0.000, 50.000) is not built: the chamfer flat has zero width or reaches the edge's axis at this distance."
+   },
+   "fc_seconds": 0.0182,
+   "fc": {
+    "volume": 6383.141708554933,
+    "area": 2064.855029681393,
+    "solids": 1,
+    "valid": true,
+    "faces": 6,
+    "bbox": [
+     -10.0,
+     -10.0,
+     0.0,
+     10.0,
+     10.0,
+     50.0
+    ],
+    "center": [
+     -7.836612577544591e-16,
+     -6.405567008265341e-16,
+     10.368826829103746
+    ]
+   },
+   "fc_ok": true
+  },
+  {
+   "repro": "min_not_implemented_op_cut_cannot_be_built_by_this_kernel_ye.json",
+   "kern_seconds": 0.0322,
+   "kern_returncode": 1,
+   "kern_ok": false,
+   "kern_volume": null,
+   "kern_area": null,
+   "kern_bbox": null,
+   "kern_error": {
+    "op": "seated",
+    "line": 5,
+    "code": "NOT_IMPLEMENTED",
+    "message": "'seated' (cut) cannot be built by this kernel yet: the boundary left on the plane face at [0.000000, 0.000000, 10.000000] does not close into a loop (open chain of 1 arcs from [0.000000, 26.000000, 10.000000] to [0.000000, 0.000000, 10.000000]), so the result cannot be sewn; a pair of surfaces that leaves an open trace on a face is not built yet."
+   },
+   "fc_seconds": 0.0493,
+   "fc": {
+    "volume": 29812.56516484022,
+    "area": 11085.486195336509,
+    "solids": 2,
+    "valid": true,
+    "faces": 12,
+    "bbox": [
+     0.0,
+     -1.0,
+     0.0,
+     60.0,
+     27.0,
+     44.0
+    ]
+   },
+   "fc_ok": true
+  },
+  {
+   "repro": "min_not_implemented_op_cut_cannot_be_built_by_this_kernel_ye_2.json",
+   "kern_seconds": 0.03,
+   "kern_returncode": 1,
+   "kern_ok": false,
+   "kern_volume": null,
+   "kern_area": null,
+   "kern_bbox": null,
+   "kern_error": {
+    "op": "channeled",
+    "line": 6,
+    "code": "NOT_IMPLEMENTED",
+    "message": "'channeled' (cut) cannot be built by this kernel yet: this solid type is not supported yet."
+   },
+   "fc_seconds": 0.1288,
+   "fc": {
+    "volume": 21912.55658746828,
+    "area": 12292.187776262806,
+    "solids": 5,
+    "valid": true,
+    "faces": 32,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     110.0,
+     24.0,
+     14.0
+    ]
+   },
+   "fc_ok": true
+  },
+  {
+   "repro": "min_not_implemented_op_cut_cannot_be_built_by_this_kernel_ye_3.json",
+   "kern_seconds": 0.0863,
+   "kern_returncode": 1,
+   "kern_ok": false,
+   "kern_volume": null,
+   "kern_area": null,
+   "kern_bbox": null,
+   "kern_error": {
+    "op": "hollow",
+    "line": 3,
+    "code": "NOT_IMPLEMENTED",
+    "message": "'hollow' (cut) cannot be built by this kernel yet: the kept region of the cone face is bounded by a number of latitude circles this build does not chain."
+   },
+   "fc_seconds": 0.0415,
+   "fc": {
+    "volume": 5315.847879873857,
+    "area": 5494.402445290581,
+    "solids": 2,
+    "valid": true,
+    "faces": 6,
+    "bbox": [
+     -30.000000000000004,
+     -30.000000000000004,
+     2.0689655172413794,
+     30.000000000000004,
+     30.000000000000004,
+     60.00000000000001
+    ]
+   },
+   "fc_ok": true
+  },
+  {
+   "repro": "min_not_implemented_op_cut_cannot_be_built_by_this_kernel_ye_4.json",
+   "kern_seconds": 0.0323,
+   "kern_returncode": 1,
+   "kern_ok": false,
+   "kern_volume": null,
+   "kern_area": null,
+   "kern_bbox": null,
+   "kern_error": {
+    "op": "pulley",
+    "line": 7,
+    "code": "NOT_IMPLEMENTED",
+    "message": "'pulley' (cut) cannot be built by this kernel yet: the kept region of the torus face is bounded by a number of latitude circles this build does not chain."
+   },
+   "fc_seconds": 0.0408,
+   "fc": {
+    "volume": 2914.7878620617494,
+    "area": 3251.0940150450215,
+    "solids": 2,
+    "valid": true,
+    "faces": 9,
+    "bbox": [
+     -22.0000001,
+     -22.0000001,
+     -1.0000001,
+     22.0000001,
+     22.0000001,
+     2.0000001
+    ]
+   },
+   "fc_ok": true
+  },
+  {
+   "repro": "min_not_implemented_op_cut_cannot_be_built_by_this_kernel_ye_5.json",
+   "kern_seconds": 0.0273,
+   "kern_returncode": 1,
+   "kern_ok": false,
+   "kern_volume": null,
+   "kern_area": null,
+   "kern_bbox": null,
+   "kern_error": {
+    "op": "grooved",
+    "code": "NOT_IMPLEMENTED",
+    "message": "'grooved' (cut) cannot be built by this kernel yet: the kept region of the torus face is boundary in one place and not in another, with no edge between."
+   },
+   "fc_seconds": 0.0334,
+   "fc": {
+    "volume": 9496.50749661899,
+    "area": 4646.317262714097,
+    "solids": 1,
+    "valid": true,
+    "faces": 14,
+    "bbox": [
+     -16.0000001,
+     -16.0000001,
+     0.0,
+     16.0000001,
+     16.0000001,
+     22.0
+    ],
+    "center": [
+     -2.6134977743130867e-15,
+     -2.3742353266831765e-16,
+     13.29363484866323
+    ]
+   },
+   "fc_ok": true
+  },
+  {
+   "repro": "min_not_implemented_op_hole_cannot_cut_this_solid_this_build.json",
+   "kern_seconds": 0.0332,
+   "kern_returncode": 1,
+   "kern_ok": false,
+   "kern_volume": null,
+   "kern_area": null,
+   "kern_bbox": null,
+   "kern_error": {
+    "op": "part",
+    "code": "NOT_IMPLEMENTED",
+    "message": "'part' (hole) cannot cut this solid: this build trims a cone or torus only along circles about its own axis, and the hole meets the base in a different curve (for example, a vertical hole through the tube of a torus). Holes in boxes, cylinders, prisms and spheres build; put the hole in one of those bodies, or drill the stock before adding the cone or torus."
+   },
+   "fc_seconds": 0.0247,
+   "fc": {
+    "volume": 2937.946240203693,
+    "area": 2236.7320951269794,
+    "solids": 2,
+    "valid": true,
+    "faces": 14,
+    "bbox": [
+     -14.0,
+     -14.0,
+     0.0,
+     14.0,
+     14.0,
+     22.0
+    ]
+   },
+   "fc_ok": true
+  },
+  {
+   "repro": "min_not_implemented_op_linear_cannot_be_built_by_this_kernel.json",
+   "kern_seconds": 0.0293,
+   "kern_returncode": 1,
+   "kern_ok": false,
+   "kern_volume": null,
+   "kern_area": null,
+   "kern_bbox": null,
+   "kern_error": {
+    "op": "strip",
+    "line": 5,
+    "code": "NOT_IMPLEMENTED",
+    "message": "'strip' (linear) cannot be built by this kernel yet: the plane and cone pair has a tangency or an open intersection this build cannot follow."
+   },
+   "fc_seconds": 0.1382,
+   "fc": {
+    "volume": 11497.345175425624,
+    "area": 7133.69290048894,
+    "solids": 1,
+    "valid": true,
+    "faces": 18,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     100.0,
+     30.0,
+     4.000000000000001
+    ],
+    "center": [
+     50.13115762384403,
+     15.000000000000014,
+     1.975954435628601
+    ]
+   },
+   "fc_ok": true
+  },
+  {
+   "repro": "min_not_implemented_op_linear_cannot_be_built_by_this_kernel_2.json",
+   "kern_seconds": 0.1225,
+   "kern_returncode": 1,
+   "kern_ok": false,
+   "kern_volume": null,
+   "kern_area": null,
+   "kern_bbox": null,
+   "kern_error": {
+    "op": "strip",
+    "line": 5,
+    "code": "NOT_IMPLEMENTED",
+    "message": "'strip' (linear) cannot be built by this kernel yet: the cylinder and cone pair has a tangency or an open intersection this build cannot follow."
+   },
+   "fc_seconds": 0.3987,
+   "fc": {
+    "volume": 19651.731074312396,
+    "area": 8364.341672127783,
+    "solids": 1,
+    "valid": true,
+    "faces": 18,
+    "bbox": [
+     -5.861977570020827e-14,
+     0.0,
+     0.0,
+     100.0,
+     30.0,
+     8.000000000000007
+    ],
+    "center": [
+     50.653159379835714,
+     15.00000000000001,
+     3.4378941363218067
+    ]
+   },
+   "fc_ok": true
+  },
+  {
+   "repro": "min_not_implemented_op_shell_cannot_be_built_by_this_kernel.json",
+   "kern_seconds": 0.0472,
+   "kern_returncode": 1,
+   "kern_ok": false,
+   "kern_volume": null,
+   "kern_area": null,
+   "kern_bbox": null,
+   "kern_error": {
+    "op": "hollowed",
+    "code": "NOT_IMPLEMENTED",
+    "message": "'hollowed' (shell) cannot be built by this kernel yet: two moved profile edges of this prism miss each other and one of them is curved, so the sharp inner corner between them is not derived yet."
+   },
+   "fc_seconds": 0.295,
+   "fc": {
+    "volume": 4348.989319208627,
+    "area": 4681.1381738783575,
+    "solids": 1,
+    "valid": true,
+    "faces": 52,
+    "bbox": [
+     -4.440892098500626e-16,
+     -4.440892098500626e-16,
+     0.0,
+     20.0,
+     44.0,
+     16.0
+    ],
+    "center": [
+     7.920200688795048,
+     21.999999999999996,
+     6.723400930679544
+    ]
+   },
+   "fc_ok": true
+  },
+  {
+   "repro": "min_not_implemented_op_slot_cannot_be_built_by_this_kernel_y.json",
+   "kern_seconds": 0.0578,
+   "kern_returncode": 1,
+   "kern_ok": false,
+   "kern_volume": null,
+   "kern_area": null,
+   "kern_bbox": null,
+   "kern_error": {
+    "op": "part",
+    "code": "NOT_IMPLEMENTED",
+    "message": "'part' (slot) cannot be built by this kernel yet: the boundary left on the plane face at [0.000000, 0.000000, 8.000000] does not close into a loop (open chain of 6 arcs from [0.000000, 39.800000, 8.000000] to [14.000000, 0.200000, 8.000000]), so the result cannot be sewn; a pair of surfaces that leaves an open trace on a face is not built yet."
+   },
+   "fc_seconds": 0.0639,
+   "fc": {
+    "volume": 18317.872575655074,
+    "area": 6721.062999235377,
+    "solids": 1,
+    "valid": true,
+    "faces": 13,
+    "bbox": [
+     0.0,
+     -2.7755575615628914e-17,
+     0.0,
+     60.0,
+     40.0,
+     8.0
+    ],
+    "center": [
+     29.999999999999996,
+     20.808087029525684,
+     3.903576738987392
+    ]
+   },
+   "fc_ok": true
+  },
+  {
+   "repro": "min_not_implemented_op_slot_cannot_be_built_by_this_kernel_y_2.json",
+   "kern_seconds": 0.0323,
+   "kern_returncode": 1,
+   "kern_ok": false,
+   "kern_volume": null,
+   "kern_area": null,
+   "kern_bbox": null,
+   "kern_error": {
+    "op": "part",
+    "code": "NOT_IMPLEMENTED",
+    "message": "'part' (slot) cannot be built by this kernel yet: two cylinders tangent inside each other intersect in a curve that crosses itself at the tangent point, which this build cannot split."
+   },
+   "fc_seconds": 0.0973,
+   "fc": {
+    "volume": 18088.817369484477,
+    "area": 6344.7955196704115,
+    "solids": 1,
+    "valid": true,
+    "faces": 13,
+    "bbox": [
+     -1e-07,
+     -1.0000000355271367e-07,
+     0.0,
+     60.0000001,
+     40.0,
+     8.0000001
+    ],
+    "center": [
+     30.000000603283567,
+     20.8072629838799,
+     3.86519136882294
+    ]
+   },
+   "fc_ok": true
+  },
+  {
+   "repro": "min_not_implemented_op_torus_cannot_be_built_by_this_kernel.json",
+   "kern_seconds": 0.048,
+   "kern_returncode": 1,
+   "kern_ok": false,
+   "kern_volume": null,
+   "kern_area": null,
+   "kern_bbox": null,
+   "kern_error": {
+    "op": "groove",
+    "code": "NOT_IMPLEMENTED",
+    "message": "'groove' (torus) cannot be built by this kernel yet: a torus whose tube reaches its own axis (radius2 >= radius1) is a horn or spindle torus; this build cannot write one as a STEP it can read back."
+   },
+   "fc_seconds": 0.0248,
+   "fc": {
+    "volume": 9772.856419849491,
+    "area": 4093.6194162530924,
+    "solids": 1,
+    "valid": true,
+    "faces": 14,
+    "bbox": [
+     -16.0,
+     -16.0,
+     0.0,
+     16.0,
+     16.0,
+     22.0
+    ],
+    "center": [
+     -7.480946387275503e-16,
+     -3.9929616190385674e-17,
+     13.398440442306315
+    ]
+   },
+   "fc_ok": true
+  },
+  {
+   "repro": "min_selector_ambiguous_op_hole_is_placed_at_n_n_n_which_lies.json",
+   "kern_seconds": 0.0836,
+   "kern_returncode": 1,
+   "kern_ok": false,
+   "kern_volume": null,
+   "kern_area": null,
+   "kern_bbox": null,
+   "kern_error": {
+    "op": "drains",
+    "line": 4,
+    "code": "SELECTOR_AMBIGUOUS",
+    "message": "'drains' (hole) is placed at [22, 0, 0], which lies on the boundary of more than one face. Move the point into the middle of one face, or name the face with 'face'."
+   },
+   "fc_seconds": 0.155,
+   "fc": {
+    "volume": 45317.32261589186,
+    "area": 20998.623034997177,
+    "solids": 1,
+    "valid": true,
+    "faces": 14,
+    "bbox": [
+     -30.0000001,
+     -30.0000001,
+     -1.000000048849813e-07,
+     30.0000001,
+     30.0000001,
+     60.0000001
+    ],
+    "center": [
+     -6.036127277200584e-11,
+     -4.890437931273183e-11,
+     29.434679899175887
+    ]
+   },
+   "fc_ok": true
+  },
+  {
+   "repro": "min_selector_no_match_op_chamfer_has_a_near_selector_point_n.json",
+   "kern_seconds": 0.039,
+   "kern_returncode": 1,
+   "kern_ok": false,
+   "kern_volume": null,
+   "kern_area": null,
+   "kern_bbox": null,
+   "kern_error": {
+    "op": "head",
+    "line": 2,
+    "code": "SELECTOR_NO_MATCH",
+    "message": "'head' (chamfer) has a near selector point: no edge passes through the selector point. Run inspect on the base shape and copy the \"near\" point of the edge or face you meant: a point on a corner, or on the surface at large, belongs to more than one entity and selects none of them."
+   },
+   "fc_seconds": 0.066,
+   "fc": {
+    "volume": 3724.572690735099,
+    "area": 2365.764437727926,
+    "solids": 1,
+    "valid": true,
+    "faces": 18,
+    "bbox": [
+     -12.0,
+     -12.0,
+     0.0,
+     12.0,
+     12.0,
+     37.0
+    ],
+    "center": [
+     -4.425901395518434e-16,
+     -3.269729821753844e-16,
+     12.199775013311793
+    ]
+   },
+   "fc_ok": true
+  },
+  {
+   "repro": "min_wrong_analytic_w22_blend_stepped_shaft_fillet_chamfer.json",
+   "kern_seconds": 0.0313,
+   "kern_returncode": 0,
+   "kern_ok": true,
+   "kern_volume": 9241.731549123233,
+   "kern_area": 2808.0172703820544,
+   "kern_bbox": {
+    "min": [
+     -10.0,
+     -10.0,
+     0.0
+    ],
+    "max": [
+     10.0,
+     10.0,
+     50.0
+    ],
+    "size": [
+     20.0,
+     20.0,
+     50.0
+    ]
+   },
+   "kern_error": null,
+   "fc_seconds": 0.0225,
+   "fc": {
+    "volume": 9702.498499726127,
+    "area": 2848.9908147550154,
+    "solids": 1,
+    "valid": false,
+    "faces": 7,
+    "bbox": [
+     -10.0,
+     -10.0,
+     0.0,
+     10.0,
+     10.0,
+     50.00000010000011
+    ],
+    "center": [
+     0.1071906347369896,
+     -1.6582559722530382e-14,
+     18.581371904172293
+    ]
+   },
+   "fc_ok": true
+  }
+ ]
+}

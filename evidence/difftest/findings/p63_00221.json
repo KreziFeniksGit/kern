@@ -1,0 +1,92 @@
+{
+ "name": "p63_00221",
+ "case": 221,
+ "family": "cone_wall_breakout",
+ "recipe": {
+  "ops": [
+   {
+    "id": "plate",
+    "line": 1,
+    "op": "prism",
+    "polygon": [
+     [
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      -14.142135623730955,
+      -14.14213562373095,
+      0.0
+     ],
+     [
+      7.071067811865468,
+      -35.35533905932738,
+      0.0
+     ],
+     [
+      21.213203435596423,
+      -21.21320343559643,
+      0.0
+     ]
+    ],
+    "vector": [
+     0.0,
+     0.0,
+     8.0
+    ]
+   },
+   {
+    "id": "hole",
+    "op": "cone",
+    "radius1": 2.5,
+    "radius2": 6.0,
+    "height": 32.0,
+    "at": [
+     -13.081475451951132,
+     -11.667261889578032,
+     4.0
+    ],
+    "dir": [
+     0.7071067811865475,
+     -0.7071067811865477,
+     0.0
+    ]
+   },
+   {
+    "id": "part",
+    "op": "cut",
+    "base": "plate",
+    "tools": [
+     "hole"
+    ],
+    "line": 3
+   }
+  ],
+  "result": "part"
+ },
+ "expected_volume": null,
+ "occt": "ok",
+ "kern": "step",
+ "kern_seconds": 3.0,
+ "kern_volume": 3451.2130880971713,
+ "occt_volume": 3451.8317665409572,
+ "occt_bbox": [
+  -14.142135623730002,
+  -30.529839049776314,
+  0.0,
+  21.213203435596,
+  3.0020430585864233e-12,
+  8.0
+ ],
+ "occt_solids": 1,
+ "class": "WRONG",
+ "problems": [
+  "volume 3451.21309, expected 3451.83177 (off by 1.8e-04, allowed 1e-06)",
+  "area 1943.50475, expected 1944.185 (off by 3.5e-04, allowed 1e-06)",
+  "centre of mass is off by 0.000419",
+  "moments of inertia differ by 4.1e-05 (relative): material is in the wrong place"
+ ],
+ "seed": 63,
+ "note": "kern wrote a shape that disagrees with OpenCASCADE. A STEP file was written, so a user would print the wrong part; the volume and point checks above say where the material went."
+}

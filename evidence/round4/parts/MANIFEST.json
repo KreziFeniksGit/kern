@@ -1,0 +1,62 @@
+{
+ "foot_x4.step": {
+  "source": "C:\\Users\\user\\workspace\\tools\\kern_tests\\imp\\foot_x4.step",
+  "bytes": 7599,
+  "sha256": "4159ae520d5d907a49acb82180890ba1bbc305aac304f5a09e5f434913ec890f"
+ },
+ "post_cap.step": {
+  "source": "C:\\Users\\user\\workspace\\tools\\kern_tests\\imp\\post_cap.step",
+  "bytes": 17509,
+  "sha256": "292e0cd0fce03d906c714307a972315f17ca242de1b4e4d4809d4728ecaf71de"
+ },
+ "wrist_idler_ring_x4.step": {
+  "source": "C:\\Users\\user\\workspace\\tools\\kern_tests\\imp\\wrist_idler_ring_x4.step",
+  "bytes": 4860,
+  "sha256": "0f4e2e0877534230c31adb9dc5ef155f8ef6c8a64ad74b277d11fd1b072a448d"
+ },
+ "x_idler_spacer_A.step": {
+  "source": "C:\\Users\\user\\workspace\\tools\\kern_tests\\imp\\x_idler_spacer_A.step",
+  "bytes": 6587,
+  "sha256": "202aa8ed56eb8b91d3f4b3a38ca9aaa50014733cecc7e9bb9a955f3f63126f1a"
+ },
+ "led_diffuser_x2.step": {
+  "source": "C:\\Users\\user\\workspace\\tools\\kern_tests\\imp\\led_diffuser_x2.step",
+  "bytes": 42996,
+  "sha256": "86374f80aa8ce8684e0ffeae28c5f87c8a51b58f1e904bff23b28cfbd3d0a436"
+ },
+ "wrist_end_plate.step": {
+  "source": "C:\\Users\\user\\workspace\\tools\\kern_tests\\imp\\wrist_end_plate.step",
+  "bytes": 56054,
+  "sha256": "b46291d07a4a89a57b893b8ce8d0120308bdb7e4f1e506a6c3088c2abb9dc28f"
+ },
+ "led_holder_mx.step": {
+  "source": "C:\\Users\\user\\workspace\\tools\\kern_tests\\imp\\led_holder_mx.step",
+  "bytes": 51705,
+  "sha256": "9274cff35231fdfce794dc1465547f069b308845173539c4a580dae37da50773"
+ },
+ "x_idler_bracket.step": {
+  "source": "C:\\Users\\user\\workspace\\tools\\kern_tests\\imp\\x_idler_bracket.step",
+  "bytes": 142407,
+  "sha256": "e15977f82d10e45c3567709a62e761db59fb8461df893a13cbaca164cd75ded9"
+ },
+ "y_carriage.step": {
+  "source": "C:\\Users\\user\\workspace\\tools\\kern_tests\\imp\\y_carriage.step",
+  "bytes": 76412,
+  "sha256": "d143599601466e54ba4b06651386351dfeee89bb0f87e26d04cb790e70039921"
+ },
+ "camera_mount.step": {
+  "source": "C:\\Users\\user\\workspace\\tools\\kern_tests\\imp\\camera_mount.step",
+  "bytes": 66520,
+  "sha256": "3721e60440528ae53362b494f58ad2e031d701d96061b88effbf9ad6680e603d"
+ },
+ "y_motor_mount.step": {
+  "source": "C:\\Users\\user\\workspace\\tools\\kern_tests\\imp\\y_motor_mount.step",
+  "bytes": 83381,
+  "sha256": "f2cd28e8bcb7b8a6b227be5787811f75d1594a3e8df6fbe3b2cd1cbf9c5191d7"
+ },
+ "wrist_shelf.step": {
+  "source": "C:\\Users\\user\\workspace\\tools\\kern_tests\\imp\\wrist_shelf.step",
+  "bytes": 77787,
+  "sha256": "43a818e398f014ad1bc12d41f212ee53f2bac5e6886f17a15e8d3adb816e99b3"
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "ops": [
+  {
+   "id": "c",
+   "op": "cylinder",
+   "radius": 6.0,
+   "height": 10.0,
+   "line": 1
+  },
+  {
+   "id": "s",
+   "op": "chamfer",
+   "base": "c",
+   "distance": 9.0,
+   "edges": [
+    {
+     "near": [
+      6.0,
+      0.0,
+      10.0
+     ]
+    }
+   ],
+   "line": 2
+  }
+ ],
+ "result": "s"
+}

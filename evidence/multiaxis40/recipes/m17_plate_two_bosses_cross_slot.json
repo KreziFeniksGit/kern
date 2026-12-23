@@ -1,0 +1,130 @@
+{
+ "ops": [
+  {
+   "id": "plate",
+   "op": "box",
+   "size": [
+    70,
+    40,
+    8
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "b1",
+   "op": "cylinder",
+   "radius": 10,
+   "height": 20,
+   "at": [
+    18,
+    20,
+    8
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "b2",
+   "op": "cylinder",
+   "radius": 10,
+   "height": 20,
+   "at": [
+    52,
+    20,
+    8
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "fused",
+   "op": "fuse",
+   "base": "plate",
+   "tools": [
+    "b1",
+    "b2"
+   ]
+  },
+  {
+   "id": "slot",
+   "op": "prism",
+   "polygon": [
+    [
+     8,
+     0,
+     21
+    ],
+    [
+     62,
+     0,
+     21
+    ],
+    {
+     "arc_through": [
+      65,
+      0,
+      18
+     ]
+    },
+    [
+     62,
+     0,
+     15
+    ],
+    [
+     8,
+     0,
+     15
+    ],
+    {
+     "arc_through": [
+      5,
+      0,
+      18
+     ]
+    }
+   ],
+   "vector": [
+    0,
+    50,
+    0
+   ]
+  },
+  {
+   "id": "drain",
+   "op": "cylinder",
+   "radius": 4,
+   "height": 20,
+   "at": [
+    35,
+    20,
+    -5
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "body",
+   "op": "cut",
+   "base": "fused",
+   "tools": [
+    "slot",
+    "drain"
+   ]
+  }
+ ],
+ "result": "body"
+}

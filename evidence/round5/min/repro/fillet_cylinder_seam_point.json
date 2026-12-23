@@ -1,0 +1,36 @@
+{
+ "ops": [
+  {
+   "id": "c",
+   "op": "cylinder",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "radius": 5,
+   "height": 4,
+   "dir": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "f",
+   "op": "fillet",
+   "base": "c",
+   "radius": 0.5,
+   "edges": [
+    {
+     "near": [
+      5,
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "result": "f"
+}

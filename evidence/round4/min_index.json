@@ -1,0 +1,2506 @@
+{
+ "ch_05": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\ch_05.json",
+  "ops_after": 3,
+  "ops_before": 3,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\recipes\\ch_05.json",
+  "status": "REFUSED",
+  "steps": [
+   "scale x0.5",
+   "scale x0.5",
+   "scale x0.5"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "NOT_IMPLEMENTED: 'c' (chamfer) cannot be built by this kernel yet: the blend of the edge from (6.250, 3.125, 1.000) t; FC: built volume 43.7622259",
+   "fc": {
+    "area": 126.55864469788258,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     10.000000000000002,
+     5.0,
+     1.0000000000000018
+    ],
+    "build_s": 0.7941239000065252,
+    "faces": 19,
+    "solids": 1,
+    "valid": true,
+    "volume": 43.762225862883255
+   },
+   "kern": {
+    "error": {
+     "code": "NOT_IMPLEMENTED",
+     "line": 3,
+     "message": "'c' (chamfer) cannot be built by this kernel yet: the blend of the edge from (6.250, 3.125, 1.000) to (2.500, 3.125, 1.000) is not built: the face at one end (6.250, 3.125, 1.000) is the rounding cylinder of a fillet made by an earlier call, and blending this edge on its own would run the rounding on along the tangent edge into a corner shape this kernel does not build; name every edge that meets at that corner in the same fillet call.",
+     "op": "c"
+    },
+    "exit": 1,
+    "refused": true
+   },
+   "kern_s": 0.419,
+   "name": "ch_05",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\ch_05.json",
+   "status": "REFUSED"
+  },
+  "verify_detail": "NOT_IMPLEMENTED: 'c' (chamfer) cannot be built by this kernel yet: the blend of the edge from (6.250, 3.125, 1.000) t; FC: built volume 43.7622259",
+  "verify_status": "REFUSED"
+ },
+ "ex_01": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\ex_01.json",
+  "ops_after": 1,
+  "ops_before": 1,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\recipes\\ex_01.json",
+  "status": "SLOWER",
+  "steps": [
+   "scale x0.5"
+  ],
+  "still_fails": true,
+  "verify": {
+   "bbox_rel": 0.0,
+   "detail": "kern 0.124 s > 3 x FC build 0.020 s",
+   "fc": {
+    "area": 0.00015000000000000001,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     0.005,
+     0.005,
+     0.005
+    ],
+    "build_s": 0.020132399993599392,
+    "faces": 6,
+    "solids": 1,
+    "valid": true,
+    "volume": 1.2500000000000002e-07
+   },
+   "kern": {
+    "area": 0.00015000000000000012,
+    "bbox": {
+     "max": [
+      0.005,
+      0.005,
+      0.005
+     ],
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "faces": 6,
+    "measure_s": 0.1239,
+    "solids": 1,
+    "valid": true,
+    "volume": 1.2500000000000002e-07
+   },
+   "kern_s": 0.1239,
+   "name": "ex_01",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\ex_01.json",
+   "status": "SLOWER",
+   "step": {
+    "area": 0.00015000000000000001,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     0.005,
+     0.005,
+     0.005
+    ],
+    "faces": 6,
+    "solids": 1,
+    "valid": true,
+    "volume": 1.2500000000000002e-07
+   }
+  },
+  "verify_detail": "kern 0.124 s > 3 x FC build 0.020 s",
+  "verify_status": "SLOWER"
+ },
+ "ex_06": {
+  "flaky": true,
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\ex_06.json",
+  "ops_after": 3,
+  "ops_before": 3,
+  "reruns": {
+   "note": "min is identical to original; full verify flipped once (kern 0.935/0.793 s vs FC 0.199/0.291 s); orig reruns 3/3 SLOWER, min reruns 2/3 SLOWER (5/6 overall, borderline ~2.7-4.7x)",
+   "slower": 5,
+   "total": 6
+  },
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\recipes\\ex_06.json",
+  "status": "SLOWER",
+  "steps": [
+   "original kept: SLOWER margin is thin (3.30x vs 3x threshold); shrinking or rounding can flip timing to OK"
+  ],
+  "still_fails": true,
+  "verify": {
+   "bbox_rel": 0.0,
+   "borderline": true,
+   "detail": "kern 0.935 s > 3 x FC build 0.199 s",
+   "fc": {
+    "area": 527787565.8030852,
+    "bbox": [
+     -5000.0,
+     -5000.0,
+     0.0,
+     5000.0,
+     5000.0,
+     10000.0
+    ],
+    "build_s": 0.19862060000014026,
+    "faces": 4,
+    "solids": 1,
+    "valid": true,
+    "volume": 753982236861.5503
+   },
+   "kern": {
+    "area": 527787565.80308527,
+    "bbox": {
+     "max": [
+      5000.0,
+      5000.0,
+      10000.0
+     ],
+     "min": [
+      -5000.0,
+      -5000.0,
+      0.0
+     ]
+    },
+    "faces": 4,
+    "measure_s": 0.9353,
+    "solids": 1,
+    "valid": true,
+    "volume": 753982236861.5502
+   },
+   "kern_s": 0.9353,
+   "name": "ex_06",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\ex_06.json",
+   "status": "SLOWER",
+   "step": {
+    "area": 527787565.8030852,
+    "bbox": [
+     -5000.0,
+     -5000.0,
+     0.0,
+     5000.0,
+     5000.0,
+     10000.0
+    ],
+    "faces": 4,
+    "solids": 1,
+    "valid": true,
+    "volume": 753982236861.5503
+   }
+  },
+  "verify_detail": "min is identical to original; full verify flipped once (kern 0.935/0.793 s vs FC 0.199/0.291 s); orig reruns 3/3 SLOWER, min reruns 2/3 SLOWER (5/6 overall, borderline ~2.7-4.7x)",
+  "verify_status": "SLOWER (borderline timing)"
+ },
+ "fc_07": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\fc_07.json",
+  "ops_after": 4,
+  "ops_before": 4,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\recipes\\fc_07.json",
+  "status": "REFUSED",
+  "steps": [
+   "original kept: x0.5 scaled/rounded selector point fell off the exact circular edge so FreeCAD selected 0 edges; original is the minimal recipe where both kernel and FreeCAD agree on the edge"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "SELECTOR_NO_MATCH: 'f' (fillet) has near = 0.016060223584709113: no edge passes through the selector point. Run inspect; FC: built volume 4412.12455",
+   "fc": {
+    "area": 1852.7248637794366,
+    "bbox": [
+     -13.26296591635734,
+     -13.26296591635734,
+     0.0,
+     13.26296591635734,
+     13.26296591635734,
+     15.0
+    ],
+    "build_s": 0.04093259999353904,
+    "faces": 5,
+    "solids": 1,
+    "valid": true,
+    "volume": 4412.12454695919
+   },
+   "kern": {
+    "error": {
+     "code": "SELECTOR_NO_MATCH",
+     "line": 4,
+     "message": "'f' (fillet) has near = 0.016060223584709113: no edge passes through the selector point. Run inspect on the base shape and copy the \"near\" point of the edge or face you meant: a point on a corner, or on the surface at large, belongs to more than one entity and selects none of them.",
+     "op": "f"
+    },
+    "exit": 1,
+    "refused": true
+   },
+   "kern_s": 0.123,
+   "name": "fc_07",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\fc_07.json",
+   "status": "REFUSED"
+  },
+  "verify_detail": "SELECTOR_NO_MATCH: 'f' (fillet) has near = 0.016060223584709113: no edge passes through the selector point. Run inspect; FC: built volume 4412.12455",
+  "verify_status": "REFUSED"
+ },
+ "im4_06": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\im4_06.json",
+  "ops_after": 3,
+  "ops_before": 3,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\recipes\\im4_06.json",
+  "status": "WRONG",
+  "steps": [
+   "imported STEP part + cutting box kept: the imported part is the repro and cutting box is the cut; no smaller recipe preserves this imported-part failure"
+  ],
+  "still_fails": true,
+  "verify": {
+   "bbox_rel": 0.0,
+   "detail": "solids kern 1 vs FC 2",
+   "fc": {
+    "area": 60.12206197900524,
+    "bbox": [
+     -3.2,
+     -3.0397368307141335,
+     0.0,
+     3.2,
+     3.0397368307141335,
+     1.4
+    ],
+    "build_s": 0.4661167000012938,
+    "faces": 12,
+    "solids": 2,
+    "valid": true,
+    "volume": 11.874541356946791
+   },
+   "kern": {
+    "area": 60.12206197900524,
+    "bbox": {
+     "max": [
+      3.2,
+      3.0397368307141335,
+      1.4
+     ],
+     "min": [
+      -3.2,
+      -3.0397368307141335,
+      0.0
+     ]
+    },
+    "faces": 12,
+    "measure_s": 0.9427,
+    "solids": 1,
+    "valid": true,
+    "volume": 11.874541356946803
+   },
+   "kern_s": 0.9427,
+   "name": "im4_06",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\im4_06.json",
+   "status": "WRONG",
+   "step": {
+    "area": 60.122061979005245,
+    "bbox": [
+     -3.2,
+     -3.0397368307141335,
+     0.0,
+     3.2,
+     3.039736830714133,
+     1.4
+    ],
+    "faces": 12,
+    "solids": 2,
+    "valid": true,
+    "volume": 11.874541356946787
+   }
+  },
+  "verify_detail": "solids kern 1 vs FC 2",
+  "verify_status": "WRONG"
+ },
+ "im4_07": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\im4_07.json",
+  "ops_after": 3,
+  "ops_before": 3,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\recipes\\im4_07.json",
+  "status": "SLOWER",
+  "steps": [
+   "imported STEP part + cutting box kept: the imported part is the repro and cutting box is the cut; no smaller recipe preserves this imported-part failure"
+  ],
+  "still_fails": true,
+  "verify": {
+   "bbox_rel": 0.0,
+   "detail": "kern 59.762 s > 3 x FC build 0.358 s",
+   "fc": {
+    "area": 1191.7167897170543,
+    "bbox": [
+     -10.5,
+     -10.5,
+     0.0,
+     10.5,
+     10.5,
+     9.0
+    ],
+    "build_s": 0.357777500001248,
+    "faces": 16,
+    "solids": 1,
+    "valid": true,
+    "volume": 1749.6652207465272
+   },
+   "kern": {
+    "area": 1191.7167905773374,
+    "bbox": {
+     "max": [
+      10.5,
+      10.5,
+      9.0
+     ],
+     "min": [
+      -10.5,
+      -10.5,
+      -4.440892098500626e-16
+     ]
+    },
+    "faces": 16,
+    "measure_s": 59.7624,
+    "solids": 1,
+    "valid": true,
+    "volume": 1749.6652270466686
+   },
+   "kern_s": 59.7624,
+   "name": "im4_07",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\im4_07.json",
+   "status": "SLOWER",
+   "step": {
+    "area": 1191.7167898247776,
+    "bbox": [
+     -10.5,
+     -10.5,
+     -4.440892098500626e-16,
+     10.5,
+     10.5,
+     9.0
+    ],
+    "faces": 16,
+    "solids": 1,
+    "valid": true,
+    "volume": 1749.6652211235576
+   }
+  },
+  "verify_detail": "kern 59.762 s > 3 x FC build 0.358 s",
+  "verify_status": "SLOWER"
+ },
+ "im4_08": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\im4_08.json",
+  "ops_after": 3,
+  "ops_before": 3,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\recipes\\im4_08.json",
+  "status": "REFUSED",
+  "steps": [
+   "imported STEP part + cutting box kept: the imported part is the repro and cutting box is the cut; no smaller recipe preserves this imported-part failure"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "NOT_IMPLEMENTED: 'u' (cut) cannot be built by this kernel yet: the torus and cylinder pair has a tangency or an open ; FC: built volume 21047.9599",
+   "fc": {
+    "area": 8696.66363745963,
+    "bbox": [
+     -16.0,
+     -26.5,
+     2.248489181963623e-14,
+     8.0,
+     26.5,
+     57.0000001
+    ],
+    "build_s": 4.170975999993971,
+    "faces": 97,
+    "solids": 1,
+    "valid": true,
+    "volume": 21047.95992987227
+   },
+   "kern": {
+    "error": {
+     "code": "NOT_IMPLEMENTED",
+     "line": 3,
+     "message": "'u' (cut) cannot be built by this kernel yet: the torus and cylinder pair has a tangency or an open intersection this build cannot follow.",
+     "op": "u"
+    },
+    "exit": 1,
+    "refused": true
+   },
+   "kern_s": 13.4501,
+   "name": "im4_08",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\im4_08.json",
+   "status": "REFUSED"
+  },
+  "verify_detail": "NOT_IMPLEMENTED: 'u' (cut) cannot be built by this kernel yet: the torus and cylinder pair has a tangency or an open ; FC: built volume 21047.9599",
+  "verify_status": "REFUSED"
+ },
+ "im4_09": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\im4_09.json",
+  "ops_after": 3,
+  "ops_before": 3,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\recipes\\im4_09.json",
+  "status": "REFUSED",
+  "steps": [
+   "imported STEP part + cutting box kept: the imported part is the repro and cutting box is the cut; no smaller recipe preserves this imported-part failure"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "NOT_IMPLEMENTED: 'u' (cut) cannot be built by this kernel yet: the plane and torus pair has a tangency or an open int; FC: built volume 29039.0681",
+   "fc": {
+    "area": 8873.582980190851,
+    "bbox": [
+     -39.99999995,
+     -30.0,
+     0.0,
+     10.0,
+     30.0,
+     14.0
+    ],
+    "build_s": 3.0515066999942064,
+    "faces": 50,
+    "solids": 1,
+    "valid": true,
+    "volume": 29039.068103904963
+   },
+   "kern": {
+    "error": {
+     "code": "NOT_IMPLEMENTED",
+     "line": 3,
+     "message": "'u' (cut) cannot be built by this kernel yet: the plane and torus pair has a tangency or an open intersection this build cannot follow.",
+     "op": "u"
+    },
+    "exit": 1,
+    "refused": true
+   },
+   "kern_s": 1.9718,
+   "name": "im4_09",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\im4_09.json",
+   "status": "REFUSED"
+  },
+  "verify_detail": "NOT_IMPLEMENTED: 'u' (cut) cannot be built by this kernel yet: the plane and torus pair has a tangency or an open int; FC: built volume 29039.0681",
+  "verify_status": "REFUSED"
+ },
+ "im4_10": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\im4_10.json",
+  "ops_after": 3,
+  "ops_before": 3,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\recipes\\im4_10.json",
+  "status": "HANG",
+  "steps": [
+   "imported STEP part + cutting box kept: the imported part is the repro and cutting box is the cut; no smaller recipe preserves this imported-part failure"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "kern measure still running after 120 s; FC: built volume 31533.9567",
+   "fc": {
+    "area": 11780.926639517354,
+    "bbox": [
+     -37.00000000000001,
+     -29.25,
+     -3.136275306544675e-15,
+     37.0,
+     4.440892098500626e-16,
+     72.0
+    ],
+    "build_s": 1.641044600008172,
+    "faces": 46,
+    "solids": 1,
+    "valid": true,
+    "volume": 31533.95670902637
+   },
+   "kern_s": 121.694,
+   "name": "im4_10",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\im4_10.json",
+   "status": "HANG"
+  },
+  "verify_detail": "kern measure still running after 120 s; FC: built volume 31533.9567",
+  "verify_status": "HANG"
+ },
+ "im4_11": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\im4_11.json",
+  "ops_after": 3,
+  "ops_before": 3,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\recipes\\im4_11.json",
+  "status": "HANG",
+  "steps": [
+   "imported STEP part + cutting box kept: the imported part is the repro and cutting box is the cut; no smaller recipe preserves this imported-part failure"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "kern measure still running after 120 s; FC: built volume 24297.3584",
+   "fc": {
+    "area": 10753.956940218888,
+    "bbox": [
+     -22.0,
+     -27.0,
+     0.0,
+     22.000000000000142,
+     27.0,
+     30.000000000000004
+    ],
+    "build_s": 2.006329199997708,
+    "faces": 55,
+    "solids": 1,
+    "valid": true,
+    "volume": 24297.3583915396
+   },
+   "kern_s": 121.4405,
+   "name": "im4_11",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\im4_11.json",
+   "status": "HANG"
+  },
+  "verify_detail": "kern measure still running after 120 s; FC: built volume 24297.3584",
+  "verify_status": "HANG"
+ },
+ "im4_12": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\im4_12.json",
+  "ops_after": 3,
+  "ops_before": 3,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\recipes\\im4_12.json",
+  "status": "HANG",
+  "steps": [
+   "imported STEP part + cutting box kept: the imported part is the repro and cutting box is the cut; no smaller recipe preserves this imported-part failure"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "kern measure still running after 120 s; FC: built volume 6430.36563",
+   "fc": {
+    "area": 4602.169922265214,
+    "bbox": [
+     -37.0,
+     -21.0,
+     -8.881784197001252e-16,
+     37.0,
+     5.0000000000000036,
+     14.000000000000002
+    ],
+    "build_s": 2.1544451999943703,
+    "faces": 56,
+    "solids": 1,
+    "valid": true,
+    "volume": 6430.365626926296
+   },
+   "kern_s": 121.1958,
+   "name": "im4_12",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\im4_12.json",
+   "status": "HANG"
+  },
+  "verify_detail": "kern measure still running after 120 s; FC: built volume 6430.36563",
+  "verify_status": "HANG"
+ },
+ "lp_01": {
+  "flaky": true,
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\lp_01.json",
+  "ops_after": 3,
+  "ops_before": 3,
+  "reruns": {
+   "note": "min is identical to original; borderline timing around 3x: verify SLOWER then OK, orig reruns 1/3 SLOWER, min reruns 1/3 SLOWER (3/8 overall)",
+   "slower": 3,
+   "total": 8
+  },
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\recipes\\lp_01.json",
+  "status": "SLOWER",
+  "steps": [
+   "original kept: SLOWER margin is thin (3.85x vs 3x threshold); shrinking or rounding can flip timing to OK"
+  ],
+  "still_fails": false,
+  "verify": {
+   "bbox_rel": 0.0,
+   "borderline": true,
+   "detail": "kern 1.781 s > 3 x FC build 0.444 s",
+   "fc": {
+    "area": 4651.327412287182,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     80.0,
+     20.0,
+     6.0
+    ],
+    "build_s": 0.4436223999946378,
+    "faces": 11,
+    "solids": 1,
+    "valid": true,
+    "volume": 9223.008881569225
+   },
+   "kern": {
+    "area": 4651.3274122871835,
+    "bbox": {
+     "max": [
+      80.0,
+      20.0,
+      6.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "faces": 11,
+    "measure_s": 1.7812,
+    "solids": 1,
+    "valid": true,
+    "volume": 9223.008881569229
+   },
+   "kern_s": 1.7812,
+   "name": "lp_01",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\lp_01.json",
+   "status": "SLOWER",
+   "step": {
+    "area": 4651.327412287182,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     80.0,
+     20.0,
+     6.0
+    ],
+    "faces": 11,
+    "solids": 1,
+    "valid": true,
+    "volume": 9223.008881569225
+   }
+  },
+  "verify_detail": "min is identical to original; borderline timing around 3x: verify SLOWER then OK, orig reruns 1/3 SLOWER, min reruns 1/3 SLOWER (3/8 overall)",
+  "verify_status": "SLOWER/OK flaky"
+ },
+ "lp_05": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\lp_05.json",
+  "ops_after": 3,
+  "ops_before": 3,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\recipes\\lp_05.json",
+  "status": "REFUSED",
+  "steps": [
+   "scale x0.5",
+   "scale x0.5",
+   "scale x0.5",
+   "round 3 sig"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "NOT_IMPLEMENTED: 'u' (linear) cannot be built by this kernel yet: the kept region of the cone face is bounded by a nu; FC: built volume 46.3514012",
+   "fc": {
+    "area": 127.55129028456861,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     12.5,
+     3.75,
+     1.0
+    ],
+    "build_s": 0.3933008999883896,
+    "faces": 10,
+    "solids": 1,
+    "valid": true,
+    "volume": 46.35140122440171
+   },
+   "kern": {
+    "error": {
+     "code": "NOT_IMPLEMENTED",
+     "line": 3,
+     "message": "'u' (linear) cannot be built by this kernel yet: the kept region of the cone face is bounded by a number of latitude circles this build does not chain.",
+     "op": "u"
+    },
+    "exit": 1,
+    "refused": true
+   },
+   "kern_s": 1.3356,
+   "name": "lp_05",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\lp_05.json",
+   "status": "REFUSED"
+  },
+  "verify_detail": "NOT_IMPLEMENTED: 'u' (linear) cannot be built by this kernel yet: the kept region of the cone face is bounded by a nu; FC: built volume 46.3514012",
+  "verify_status": "REFUSED"
+ },
+ "lp_10": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\lp_10.json",
+  "ops_after": 3,
+  "ops_before": 3,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\recipes\\lp_10.json",
+  "status": "SLOWER",
+  "steps": [
+   "original kept: SLOWER margin is thin (3.22x vs 3x threshold); shrinking or rounding can flip timing to OK"
+  ],
+  "still_fails": true,
+  "verify": {
+   "bbox_rel": 0.0,
+   "detail": "kern 1.950 s > 3 x FC build 0.601 s",
+   "fc": {
+    "area": 10353.98223686155,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     120.0,
+     30.0,
+     8.0
+    ],
+    "build_s": 0.6006748999934644,
+    "faces": 14,
+    "solids": 1,
+    "valid": true,
+    "volume": 26990.442631532263
+   },
+   "kern": {
+    "area": 10353.98223686155,
+    "bbox": {
+     "max": [
+      120.0,
+      30.0,
+      8.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "faces": 14,
+    "measure_s": 1.9499,
+    "solids": 1,
+    "valid": true,
+    "volume": 26990.442631532278
+   },
+   "kern_s": 1.9499,
+   "name": "lp_10",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\lp_10.json",
+   "status": "SLOWER",
+   "step": {
+    "area": 10353.98223686155,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     120.0,
+     30.0,
+     8.0
+    ],
+    "faces": 14,
+    "solids": 1,
+    "valid": true,
+    "volume": 26990.442631532263
+   }
+  },
+  "verify_detail": "kern 1.950 s > 3 x FC build 0.601 s",
+  "verify_status": "SLOWER"
+ },
+ "mh_02": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\mh_02.json",
+  "ops_after": 3,
+  "ops_before": 3,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\recipes\\mh_02.json",
+  "status": "SLOWER",
+  "steps": [
+   "original kept: SLOWER margin is thin (3.70x vs 3x threshold); shrinking or rounding can flip timing to OK"
+  ],
+  "still_fails": true,
+  "verify": {
+   "bbox_rel": 0.0,
+   "detail": "kern 11.133 s > 3 x FC build 2.839 s",
+   "fc": {
+    "area": 18237.16802635073,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     320.0,
+     20.0,
+     6.0
+    ],
+    "build_s": 2.8391525999904843,
+    "faces": 38,
+    "solids": 1,
+    "valid": true,
+    "volume": 37042.83197364927
+   },
+   "kern": {
+    "area": 18237.16802635074,
+    "bbox": {
+     "max": [
+      320.0,
+      20.0,
+      6.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "faces": 38,
+    "measure_s": 11.1332,
+    "solids": 1,
+    "valid": true,
+    "volume": 37042.8319736493
+   },
+   "kern_s": 11.1332,
+   "name": "mh_02",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\mh_02.json",
+   "status": "SLOWER",
+   "step": {
+    "area": 18237.16802635073,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     320.0,
+     20.0,
+     6.0
+    ],
+    "faces": 38,
+    "solids": 1,
+    "valid": true,
+    "volume": 37042.83197364927
+   }
+  },
+  "verify_detail": "kern 11.133 s > 3 x FC build 2.839 s",
+  "verify_status": "SLOWER"
+ },
+ "mh_03": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\mh_03.json",
+  "ops_after": 3,
+  "ops_before": 3,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\recipes\\mh_03.json",
+  "status": "SLOWER",
+  "steps": [
+   "original kept: SLOWER margin is thin (3.18x vs 3x threshold); shrinking or rounding can flip timing to OK"
+  ],
+  "still_fails": true,
+  "verify": {
+   "bbox_rel": 0.0,
+   "detail": "kern 14.573 s > 3 x FC build 3.756 s",
+   "fc": {
+    "area": 26690.971184898946,
+    "bbox": [
+     -60.0,
+     -60.0,
+     0.0,
+     60.0,
+     60.0,
+     6.0
+    ],
+    "build_s": 3.756347900009132,
+    "faces": 39,
+    "solids": 1,
+    "valid": true,
+    "volume": 65144.06526483786
+   },
+   "kern": {
+    "area": 26690.97118489894,
+    "bbox": {
+     "max": [
+      60.0,
+      60.0,
+      6.0
+     ],
+     "min": [
+      -60.0,
+      -60.0,
+      0.0
+     ]
+    },
+    "faces": 39,
+    "measure_s": 14.5727,
+    "solids": 1,
+    "valid": true,
+    "volume": 65144.065264837845
+   },
+   "kern_s": 14.5727,
+   "name": "mh_03",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\mh_03.json",
+   "status": "SLOWER",
+   "step": {
+    "area": 26690.971184898946,
+    "bbox": [
+     -60.0,
+     -60.0,
+     0.0,
+     60.0,
+     60.0,
+     6.0
+    ],
+    "faces": 39,
+    "solids": 1,
+    "valid": true,
+    "volume": 65144.06526483786
+   }
+  },
+  "verify_detail": "kern 14.573 s > 3 x FC build 3.756 s",
+  "verify_status": "SLOWER"
+ },
+ "mh_04": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\mh_04.json",
+  "ops_after": 3,
+  "ops_before": 3,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\recipes\\mh_04.json",
+  "status": "SLOWER",
+  "steps": [
+   "original kept: SLOWER margin is thin (3.10x vs 3x threshold); shrinking or rounding can flip timing to OK"
+  ],
+  "still_fails": true,
+  "verify": {
+   "bbox_rel": 0.0,
+   "detail": "kern 41.245 s > 3 x FC build 8.268 s",
+   "fc": {
+    "area": 26012.38717172343,
+    "bbox": [
+     -60.0,
+     -60.0,
+     0.0,
+     60.0,
+     60.0,
+     5.0
+    ],
+    "build_s": 8.268319099996006,
+    "faces": 63,
+    "solids": 1,
+    "valid": true,
+    "volume": 55606.18996853933
+   },
+   "kern": {
+    "area": 26012.38717172342,
+    "bbox": {
+     "max": [
+      60.0,
+      60.0,
+      5.0
+     ],
+     "min": [
+      -60.0,
+      -60.0,
+      0.0
+     ]
+    },
+    "faces": 63,
+    "measure_s": 41.2446,
+    "solids": 1,
+    "valid": true,
+    "volume": 55606.18996853936
+   },
+   "kern_s": 41.2446,
+   "name": "mh_04",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\mh_04.json",
+   "status": "SLOWER",
+   "step": {
+    "area": 26012.38717172343,
+    "bbox": [
+     -60.0,
+     -60.0,
+     0.0,
+     60.0,
+     60.0,
+     5.0
+    ],
+    "faces": 63,
+    "solids": 1,
+    "valid": true,
+    "volume": 55606.189968539344
+   }
+  },
+  "verify_detail": "kern 41.245 s > 3 x FC build 8.268 s",
+  "verify_status": "SLOWER"
+ },
+ "mh_08": {
+  "flaky": true,
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\mh_08.json",
+  "ops_after": 5,
+  "ops_before": 5,
+  "reruns": {
+   "note": "min is identical to original; original SLOWER in compare + 3/3 reruns (19.2-22.4 s kern vs 3.5-5.5 s FC); min reruns 1/4 SLOWER (6.2-10.5 s vs 2.2-4.2 s, load-dependent borderline ~2.5-5.5x)",
+   "slower": 5,
+   "total": 8
+  },
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\recipes\\mh_08.json",
+  "status": "SLOWER",
+  "steps": [
+   "original kept: SLOWER margin is thin (3.23x vs 3x threshold); shrinking or rounding can flip timing to OK"
+  ],
+  "still_fails": true,
+  "verify": {
+   "bbox_rel": 0.0,
+   "detail": "",
+   "fc": {
+    "area": 47288.14138164316,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     200.0,
+     100.0,
+     8.0
+    ],
+    "build_s": 4.914289699998335,
+    "faces": 42,
+    "solids": 1,
+    "valid": true,
+    "volume": 157084.60201746898
+   },
+   "kern": {
+    "area": 47288.14138164316,
+    "bbox": {
+     "max": [
+      200.0,
+      100.0,
+      8.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "faces": 42,
+    "measure_s": 14.254,
+    "solids": 1,
+    "valid": true,
+    "volume": 157084.602017469
+   },
+   "kern_s": 14.254,
+   "name": "mh_08",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\mh_08.json",
+   "status": "OK",
+   "step": {
+    "area": 47288.14138164316,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     200.0,
+     100.0,
+     8.0
+    ],
+    "faces": 42,
+    "solids": 1,
+    "valid": true,
+    "volume": 157084.60201746895
+   }
+  },
+  "verify_detail": "min is identical to original; original SLOWER in compare + 3/3 reruns (19.2-22.4 s kern vs 3.5-5.5 s FC); min reruns 1/4 SLOWER (6.2-10.5 s vs 2.2-4.2 s, load-dependent borderline ~2.5-5.5x)",
+  "verify_status": "SLOWER (borderline timing)"
+ },
+ "mp_06": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\mp_06.json",
+  "ops_after": 3,
+  "ops_before": 3,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\recipes\\mp_06.json",
+  "status": "REFUSED",
+  "steps": [
+   "scale x0.5",
+   "scale x0.5"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "NOT_IMPLEMENTED: the pattern cannot rotate or mirror a 'box' tool, because a rotated axis-aligned box needs a shape t; FC: built volume 82",
+   "fc": {
+    "area": 164.0,
+    "bbox": [
+     -0.5,
+     0.0,
+     0.0,
+     10.5,
+     5.0,
+     2.5
+    ],
+    "build_s": 0.37601390000781976,
+    "faces": 18,
+    "solids": 1,
+    "valid": true,
+    "volume": 81.99999999999997
+   },
+   "kern": {
+    "error": {
+     "code": "NOT_IMPLEMENTED",
+     "line": 2,
+     "message": "the pattern cannot rotate or mirror a 'box' tool, because a rotated axis-aligned box needs a shape type this build does not have. Pattern a cylinder or prism instead, or write the copies out as separate operations.",
+     "op": "h"
+    },
+    "exit": 1,
+    "refused": true
+   },
+   "kern_s": 0.1312,
+   "name": "mp_06",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\mp_06.json",
+   "status": "REFUSED"
+  },
+  "verify_detail": "NOT_IMPLEMENTED: the pattern cannot rotate or mirror a 'box' tool, because a rotated axis-aligned box needs a shape t; FC: built volume 82",
+  "verify_status": "REFUSED"
+ },
+ "na_01": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\na_01.json",
+  "ops_after": 3,
+  "ops_before": 3,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\recipes\\na_01.json",
+  "status": "WRONG",
+  "steps": [
+   "scale x0.5",
+   "scale x0.5",
+   "scale x0.5"
+  ],
+  "still_fails": true,
+  "verify": {
+   "bbox_rel": 1.020603648071,
+   "detail": "bbox kern [0.0, 0.0, -1.020604, 7.5, 7.5, 3.520604] vs FC [0.0, 0.0, 0.0, 7.5, 7.5, 2.5] (rel 1.02e+00)",
+   "fc": {
+    "area": 200.2532767797527,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     7.5,
+     7.5,
+     2.5000000000000027
+    ],
+    "build_s": 0.2898773000051733,
+    "faces": 7,
+    "solids": 1,
+    "valid": true,
+    "volume": 135.31113467509937
+   },
+   "kern": {
+    "area": 200.25327677977182,
+    "bbox": {
+     "max": [
+      7.5,
+      7.5,
+      3.520603648070897
+     ],
+     "min": [
+      0.0,
+      0.0,
+      -1.020603648070895
+     ]
+    },
+    "faces": 7,
+    "measure_s": 0.3674,
+    "solids": 1,
+    "valid": true,
+    "volume": 135.3111346750951
+   },
+   "kern_s": 0.3674,
+   "name": "na_01",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\na_01.json",
+   "status": "WRONG",
+   "step": {
+    "area": 200.25327677977185,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     7.5,
+     7.5,
+     2.5000000000000044
+    ],
+    "faces": 7,
+    "solids": 1,
+    "valid": true,
+    "volume": 135.31113467509505
+   }
+  },
+  "verify_detail": "bbox kern [0.0, 0.0, -1.020604, 7.5, 7.5, 3.520604] vs FC [0.0, 0.0, 0.0, 7.5, 7.5, 2.5] (rel 1.02e+00)",
+  "verify_status": "WRONG"
+ },
+ "na_04": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\na_04.json",
+  "ops_after": 2,
+  "ops_before": 2,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\recipes\\na_04.json",
+  "status": "WRONG",
+  "steps": [
+   "scale x0.5",
+   "scale x0.5"
+  ],
+  "still_fails": true,
+  "verify": {
+   "bbox_rel": 0.339180118529,
+   "detail": "volume kern 372.942067 vs FC 372.942822 (rel 2.02e-06); area kern 432.300943 vs FC 432.308984 (rel 1.86e-05); bbox kern [0.0, 0.0, -0.33918, 15.0, 10.0, 2.671411] vs FC [0.0, 0.0, -0.0, 15.0, 10.0, 2.5] (rel 3.39e-01)",
+   "fc": {
+    "area": 432.3089839226889,
+    "bbox": [
+     0.0,
+     0.0,
+     -4.440892098500626e-16,
+     15.0,
+     10.0,
+     2.5
+    ],
+    "build_s": 0.2506063000037102,
+    "faces": 8,
+    "solids": 1,
+    "valid": true,
+    "volume": 372.9428220196851
+   },
+   "kern": {
+    "area": 432.30094283719217,
+    "bbox": {
+     "max": [
+      15.0,
+      10.0,
+      2.6714108938151244
+     ],
+     "min": [
+      0.0,
+      0.0,
+      -0.3391801185287209
+     ]
+    },
+    "faces": 8,
+    "measure_s": 0.3671,
+    "solids": 1,
+    "valid": true,
+    "volume": 372.9420674407724
+   },
+   "kern_s": 0.3671,
+   "name": "na_04",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\na_04.json",
+   "status": "WRONG",
+   "step": {
+    "area": 432.30094012986166,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     15.0,
+     10.0,
+     2.5000000000000004
+    ],
+    "faces": 8,
+    "solids": 1,
+    "valid": true,
+    "volume": 372.94206753059837
+   }
+  },
+  "verify_detail": "volume kern 372.942067 vs FC 372.942822 (rel 2.02e-06); area kern 432.300943 vs FC 432.308984 (rel 1.86e-05); bbox kern [0.0, 0.0, -0.33918, 15.0, 10.0, 2.671411] vs FC [0.0, 0.0, -0.0, 15.0, 10.0, 2.5] (rel 3.39e-01)",
+  "verify_status": "WRONG"
+ },
+ "na_05": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\na_05.json",
+  "ops_after": 2,
+  "ops_before": 2,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\recipes\\na_05.json",
+  "status": "REFUSED",
+  "steps": [
+   "scale x0.5",
+   "scale x0.5"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "NOT_IMPLEMENTED: the 'u' (slot) has a 'dir' that is not square to the entry face. A slanted slot has elliptic end wal; FC: built volume 356.756998",
+   "fc": {
+    "area": 455.76854095703607,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     15.0,
+     10.0,
+     2.5
+    ],
+    "build_s": 0.6274472999939462,
+    "faces": 15,
+    "solids": 1,
+    "valid": true,
+    "volume": 356.7569981293147
+   },
+   "kern": {
+    "error": {
+     "code": "NOT_IMPLEMENTED",
+     "line": 2,
+     "message": "the 'u' (slot) has a 'dir' that is not square to the entry face. A slanted slot has elliptic end walls, which are not built: give the face normal, or omit 'dir'.",
+     "op": "u"
+    },
+    "exit": 1,
+    "refused": true
+   },
+   "kern_s": 0.1789,
+   "name": "na_05",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\na_05.json",
+   "status": "REFUSED"
+  },
+  "verify_detail": "NOT_IMPLEMENTED: the 'u' (slot) has a 'dir' that is not square to the entry face. A slanted slot has elliptic end wal; FC: built volume 356.756998",
+  "verify_status": "REFUSED"
+ },
+ "na_06": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\na_06.json",
+  "ops_after": 3,
+  "ops_before": 3,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\recipes\\na_06.json",
+  "status": "WRONG",
+  "steps": [
+   "scale x0.5",
+   "scale x0.5",
+   "scale x0.5",
+   "round 3 sig"
+  ],
+  "still_fails": true,
+  "verify": {
+   "bbox_rel": 0.122031866788,
+   "detail": "bbox kern [-1.401269, -1.772481, -1.401269, 4.734603, 3.413113, 4.682533] vs FC [-1.401269, -1.772481, -1.401269, 4.734603, 3.041904, 4.538721] (rel 1.22e-01); solids kern 1 vs FC 2; STEP volume 31.487737 vs measure 31.4878019 (rel 2.06e-06)",
+   "fc": {
+    "area": 64.06967815515513,
+    "bbox": [
+     -1.4012692658998682,
+     -1.772480998174279,
+     -1.4012692658998682,
+     4.7346025992332015,
+     3.041903898849802,
+     4.5387214972614185
+    ],
+    "build_s": 0.313205200000084,
+    "faces": 6,
+    "solids": 2,
+    "valid": true,
+    "volume": 31.487801916662583
+   },
+   "kern": {
+    "area": 64.06967813689165,
+    "bbox": {
+     "max": [
+      4.734602599233201,
+      3.413113110215245,
+      4.6825334899818
+     ],
+     "min": [
+      -1.4012692658998682,
+      -1.7724809981742788,
+      -1.4012692658998682
+     ]
+    },
+    "faces": 6,
+    "measure_s": 3.1673,
+    "solids": 1,
+    "valid": true,
+    "volume": 31.487801891343693
+   },
+   "kern_s": 3.1673,
+   "name": "na_06",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\na_06.json",
+   "status": "WRONG",
+   "step": {
+    "area": 64.06944159207222,
+    "bbox": [
+     -1.4012692658998682,
+     -1.7724809981742788,
+     -1.4012692658998682,
+     4.734602599233201,
+     3.0419038988498017,
+     4.5387214972614185
+    ],
+    "faces": 6,
+    "solids": 2,
+    "valid": true,
+    "volume": 31.487736966901206
+   }
+  },
+  "verify_detail": "bbox kern [-1.401269, -1.772481, -1.401269, 4.734603, 3.413113, 4.682533] vs FC [-1.401269, -1.772481, -1.401269, 4.734603, 3.041904, 4.538721] (rel 1.22e-01); solids kern 1 vs FC 2; STEP volume 31.487737 vs measure 31.4878019 (rel 2.06e-06)",
+  "verify_status": "WRONG"
+ },
+ "na_08": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\na_08.json",
+  "ops_after": 4,
+  "ops_before": 4,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\recipes\\na_08.json",
+  "status": "REFUSED",
+  "steps": [
+   "scale x0.5",
+   "scale x0.5"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "NOT_IMPLEMENTED: 'u' (cut) cannot be built by this kernel yet: the kept region of the cone face is the complement of ; FC: built volume 975.261211",
+   "fc": {
+    "area": 794.9359976336974,
+    "bbox": [
+     0.0,
+     0.0,
+     -8.881784197001252e-16,
+     15.0,
+     15.0,
+     5.000000000000002
+    ],
+    "build_s": 0.27276740000525024,
+    "faces": 8,
+    "solids": 1,
+    "valid": true,
+    "volume": 975.2612112312685
+   },
+   "kern": {
+    "error": {
+     "code": "NOT_IMPLEMENTED",
+     "line": 4,
+     "message": "'u' (cut) cannot be built by this kernel yet: the kept region of the cone face is the complement of its boundary loop; it needs the surface's pole or seam edges, which this build does not emit.",
+     "op": "u"
+    },
+    "exit": 1,
+    "refused": true
+   },
+   "kern_s": 1.3741,
+   "name": "na_08",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\na_08.json",
+   "status": "REFUSED"
+  },
+  "verify_detail": "NOT_IMPLEMENTED: 'u' (cut) cannot be built by this kernel yet: the kept region of the cone face is the complement of ; FC: built volume 975.261211",
+  "verify_status": "REFUSED"
+ },
+ "pp_01": {
+  "flaky": false,
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\pp_01.json",
+  "ops_after": 3,
+  "ops_before": 3,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\recipes\\pp_01.json",
+  "status": "SLOWER",
+  "steps": [
+   "original kept: x0.5 scaled candidate flipped between SLOWER and OK at full verification (borderline timing)"
+  ],
+  "still_fails": true,
+  "verify": {
+   "bbox_rel": 0.0,
+   "detail": "kern 1.710 s > 3 x FC build 0.437 s",
+   "fc": {
+    "area": 15122.123859659492,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     80.0,
+     80.0,
+     6.0
+    ],
+    "build_s": 0.436577300002682,
+    "faces": 14,
+    "solids": 1,
+    "valid": true,
+    "volume": 37796.81421051077
+   },
+   "kern": {
+    "area": 15122.1238596595,
+    "bbox": {
+     "max": [
+      80.0,
+      80.0,
+      6.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "faces": 14,
+    "measure_s": 1.7105,
+    "solids": 1,
+    "valid": true,
+    "volume": 37796.81421051078
+   },
+   "kern_s": 1.7105,
+   "name": "pp_01",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\pp_01.json",
+   "status": "SLOWER",
+   "step": {
+    "area": 15122.123859659496,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     80.0,
+     80.0,
+     6.0
+    ],
+    "faces": 14,
+    "solids": 1,
+    "valid": true,
+    "volume": 37796.81421051077
+   }
+  },
+  "verify_detail": "kern 1.710 s > 3 x FC build 0.437 s",
+  "verify_status": "SLOWER"
+ },
+ "pp_02": {
+  "flaky": false,
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\pp_02.json",
+  "ops_after": 3,
+  "ops_before": 3,
+  "reruns": {
+   "note": "x0.5 scaled min: verify reruns 3/3 SLOWER (kern 2.22-2.54 s vs FC 0.55-0.73 s, 3.1-4.6x; orig 3/3 SLOWER)",
+   "slower": 6,
+   "total": 6
+  },
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\recipes\\pp_02.json",
+  "status": "SLOWER",
+  "steps": [
+   "scale x0.5"
+  ],
+  "still_fails": true,
+  "verify": {
+   "bbox_rel": 0.0,
+   "detail": "",
+   "fc": {
+    "area": 2972.732048459344,
+    "bbox": [
+     -20.0,
+     -20.0,
+     0.0,
+     20.0,
+     20.0,
+     3.0
+    ],
+    "build_s": 0.6812520999956178,
+    "faces": 9,
+    "solids": 1,
+    "valid": true,
+    "volume": 3681.5538909255392
+   },
+   "kern": {
+    "area": 2972.7320484593447,
+    "bbox": {
+     "max": [
+      20.0,
+      20.0,
+      3.0
+     ],
+     "min": [
+      -20.0,
+      -20.0,
+      0.0
+     ]
+    },
+    "faces": 9,
+    "measure_s": 1.9294,
+    "solids": 1,
+    "valid": true,
+    "volume": 3681.55389092554
+   },
+   "kern_s": 1.9294,
+   "name": "pp_02",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\pp_02.json",
+   "status": "OK",
+   "step": {
+    "area": 2972.732048459344,
+    "bbox": [
+     -20.0,
+     -20.0,
+     0.0,
+     20.0,
+     20.0,
+     3.0
+    ],
+    "faces": 9,
+    "solids": 1,
+    "valid": true,
+    "volume": 3681.5538909255392
+   }
+  },
+  "verify_detail": "x0.5 scaled min: verify reruns 3/3 SLOWER (kern 2.22-2.54 s vs FC 0.55-0.73 s, 3.1-4.6x; orig 3/3 SLOWER)",
+  "verify_status": "SLOWER"
+ },
+ "pp_03": {
+  "flaky": false,
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\pp_03.json",
+  "ops_after": 3,
+  "ops_before": 3,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\recipes\\pp_03.json",
+  "status": "SLOWER",
+  "steps": [
+   "original kept: x0.5 scaled candidate flipped between SLOWER and OK at full verification (borderline timing)"
+  ],
+  "still_fails": true,
+  "verify": {
+   "bbox_rel": 0.0,
+   "detail": "kern 1.184 s > 3 x FC build 0.386 s",
+   "fc": {
+    "area": 7162.83125018473,
+    "bbox": [
+     -30.0,
+     -30.0,
+     0.0,
+     30.0,
+     30.0,
+     10.0
+    ],
+    "build_s": 0.38586470000154804,
+    "faces": 15,
+    "solids": 1,
+    "valid": true,
+    "volume": 14985.396957623318
+   },
+   "kern": {
+    "area": 7162.831250184729,
+    "bbox": {
+     "max": [
+      30.0,
+      30.0,
+      10.0
+     ],
+     "min": [
+      -30.0,
+      -30.0,
+      0.0
+     ]
+    },
+    "faces": 15,
+    "measure_s": 1.184,
+    "solids": 1,
+    "valid": true,
+    "volume": 14985.396957623321
+   },
+   "kern_s": 1.184,
+   "name": "pp_03",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\pp_03.json",
+   "status": "SLOWER",
+   "step": {
+    "area": 7162.83125018473,
+    "bbox": [
+     -30.0,
+     -30.0,
+     0.0,
+     30.0,
+     30.0,
+     10.0
+    ],
+    "faces": 15,
+    "solids": 1,
+    "valid": true,
+    "volume": 14985.396957623318
+   }
+  },
+  "verify_detail": "kern 1.184 s > 3 x FC build 0.386 s",
+  "verify_status": "SLOWER"
+ },
+ "pp_04": {
+  "flaky": false,
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\pp_04.json",
+  "ops_after": 3,
+  "ops_before": 3,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\recipes\\pp_04.json",
+  "status": "SLOWER",
+  "steps": [
+   "original kept: x0.5 scaled candidate flipped between SLOWER and OK at full verification (borderline timing)"
+  ],
+  "still_fails": true,
+  "verify": {
+   "bbox_rel": 0.0,
+   "detail": "kern 1.138 s > 3 x FC build 0.313 s",
+   "fc": {
+    "area": 22651.32741228719,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     100.0,
+     100.0,
+     6.0
+    ],
+    "build_s": 0.3127734000008786,
+    "faces": 11,
+    "solids": 1,
+    "valid": true,
+    "volume": 59623.008881569236
+   },
+   "kern": {
+    "area": 22651.32741228719,
+    "bbox": {
+     "max": [
+      100.0,
+      100.0,
+      6.0
+     ],
+     "min": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "faces": 11,
+    "measure_s": 1.1383,
+    "solids": 1,
+    "valid": true,
+    "volume": 59623.00888156925
+   },
+   "kern_s": 1.1383,
+   "name": "pp_04",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\pp_04.json",
+   "status": "SLOWER",
+   "step": {
+    "area": 22651.32741228719,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     100.0,
+     100.0,
+     6.0
+    ],
+    "faces": 11,
+    "solids": 1,
+    "valid": true,
+    "volume": 59623.008881569236
+   }
+  },
+  "verify_detail": "kern 1.138 s > 3 x FC build 0.313 s",
+  "verify_status": "SLOWER"
+ },
+ "pp_05": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\pp_05.json",
+  "ops_after": 3,
+  "ops_before": 3,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\recipes\\pp_05.json",
+  "status": "SLOWER",
+  "steps": [
+   "original kept: SLOWER margin is thin (3.56x vs 3x threshold); shrinking or rounding can flip timing to OK"
+  ],
+  "still_fails": true,
+  "verify": {
+   "bbox_rel": 0.0,
+   "detail": "kern 1.804 s > 3 x FC build 0.515 s",
+   "fc": {
+    "area": 7539.822368615503,
+    "bbox": [
+     -30.0,
+     -30.0,
+     0.0,
+     30.0,
+     30.0,
+     8.0
+    ],
+    "build_s": 0.5150026000046637,
+    "faces": 8,
+    "solids": 1,
+    "valid": true,
+    "volume": 22116.812281272152
+   },
+   "kern": {
+    "area": 7539.822368615502,
+    "bbox": {
+     "max": [
+      30.0,
+      30.0,
+      8.0
+     ],
+     "min": [
+      -30.0,
+      -30.0,
+      0.0
+     ]
+    },
+    "faces": 8,
+    "measure_s": 1.8039,
+    "solids": 1,
+    "valid": true,
+    "volume": 22116.812281272152
+   },
+   "kern_s": 1.8039,
+   "name": "pp_05",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\pp_05.json",
+   "status": "SLOWER",
+   "step": {
+    "area": 7539.822368615503,
+    "bbox": [
+     -30.0,
+     -30.0,
+     0.0,
+     30.0,
+     30.0,
+     8.0
+    ],
+    "faces": 8,
+    "solids": 1,
+    "valid": true,
+    "volume": 22116.812281272152
+   }
+  },
+  "verify_detail": "kern 1.804 s > 3 x FC build 0.515 s",
+  "verify_status": "SLOWER"
+ },
+ "pp_06": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\pp_06.json",
+  "ops_after": 3,
+  "ops_before": 3,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\recipes\\pp_06.json",
+  "status": "WRONG",
+  "steps": [
+   "scale x0.5"
+  ],
+  "still_fails": true,
+  "verify": {
+   "bbox_rel": 1e-07,
+   "detail": "volume kern 1790.94373 vs FC 1791.12048 (rel 9.87e-05); area kern 1192.83731 vs FC 1192.89051 (rel 4.46e-05)",
+   "fc": {
+    "area": 1192.8905061110477,
+    "bbox": [
+     -1e-07,
+     -10.0000001,
+     -10.0000001,
+     6.0000001,
+     10.0000001,
+     10.0000001
+    ],
+    "build_s": 1.1152195000031497,
+    "faces": 15,
+    "solids": 1,
+    "valid": true,
+    "volume": 1791.1204762903053
+   },
+   "kern": {
+    "area": 1192.8373052681206,
+    "bbox": {
+     "max": [
+      6.0,
+      10.000000000000002,
+      10.0
+     ],
+     "min": [
+      0.0,
+      -10.000000000000002,
+      -10.0
+     ]
+    },
+    "faces": 15,
+    "measure_s": 5.7262,
+    "solids": 1,
+    "valid": true,
+    "volume": 1790.943727501573
+   },
+   "kern_s": 5.7262,
+   "name": "pp_06",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\pp_06.json",
+   "status": "WRONG",
+   "step": {
+    "area": 1192.8372998309048,
+    "bbox": [
+     -1e-07,
+     -10.000000100000001,
+     -10.0000001,
+     6.0000001,
+     10.000000100000001,
+     10.0000001
+    ],
+    "faces": 15,
+    "solids": 1,
+    "valid": true,
+    "volume": 1790.9437109499636
+   }
+  },
+  "verify_detail": "volume kern 1790.94373 vs FC 1791.12048 (rel 9.87e-05); area kern 1192.83731 vs FC 1192.89051 (rel 4.46e-05)",
+  "verify_status": "WRONG"
+ },
+ "pp_07": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\pp_07.json",
+  "ops_after": 3,
+  "ops_before": 3,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\recipes\\pp_07.json",
+  "status": "REFUSED",
+  "steps": [
+   "scale x0.5"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "NOT_IMPLEMENTED: the pattern cannot rotate or mirror a 'box' tool, because a rotated axis-aligned box needs a shape t; FC: built volume 1644.60245",
+   "fc": {
+    "area": 1030.8194920347755,
+    "bbox": [
+     -11.5,
+     -11.5,
+     0.0,
+     11.5,
+     11.5,
+     5.0
+    ],
+    "build_s": 0.809332999997423,
+    "faces": 23,
+    "solids": 1,
+    "valid": true,
+    "volume": 1644.6024511527762
+   },
+   "kern": {
+    "error": {
+     "code": "NOT_IMPLEMENTED",
+     "line": 2,
+     "message": "the pattern cannot rotate or mirror a 'box' tool, because a rotated axis-aligned box needs a shape type this build does not have. Pattern a cylinder or prism instead, or write the copies out as separate operations.",
+     "op": "h"
+    },
+    "exit": 1,
+    "refused": true
+   },
+   "kern_s": 0.1286,
+   "name": "pp_07",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\pp_07.json",
+   "status": "REFUSED"
+  },
+  "verify_detail": "NOT_IMPLEMENTED: the pattern cannot rotate or mirror a 'box' tool, because a rotated axis-aligned box needs a shape t; FC: built volume 1644.60245",
+  "verify_status": "REFUSED"
+ },
+ "pp_08": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\pp_08.json",
+  "ops_after": 3,
+  "ops_before": 3,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\recipes\\pp_08.json",
+  "status": "REFUSED",
+  "steps": [
+   "scale x0.5"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "NOT_IMPLEMENTED: the pattern cannot rotate or mirror a 'box' tool, because a rotated axis-aligned box needs a shape t; FC: built volume 2683.58344",
+   "fc": {
+    "area": 1910.172453960071,
+    "bbox": [
+     -14.981238266578634,
+     -14.981238266578634,
+     0.0,
+     14.981238266578634,
+     14.981238266578634,
+     4.0
+    ],
+    "build_s": 0.5628761000116356,
+    "faces": 18,
+    "solids": 1,
+    "valid": true,
+    "volume": 2683.5834445310975
+   },
+   "kern": {
+    "error": {
+     "code": "NOT_IMPLEMENTED",
+     "line": 2,
+     "message": "the pattern cannot rotate or mirror a 'box' tool, because a rotated axis-aligned box needs a shape type this build does not have. Pattern a cylinder or prism instead, or write the copies out as separate operations.",
+     "op": "h"
+    },
+    "exit": 1,
+    "refused": true
+   },
+   "kern_s": 0.1283,
+   "name": "pp_08",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\pp_08.json",
+   "status": "REFUSED"
+  },
+  "verify_detail": "NOT_IMPLEMENTED: the pattern cannot rotate or mirror a 'box' tool, because a rotated axis-aligned box needs a shape t; FC: built volume 2683.58344",
+  "verify_status": "REFUSED"
+ },
+ "pp_09": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\pp_09.json",
+  "ops_after": 3,
+  "ops_before": 3,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\recipes\\pp_09.json",
+  "status": "REFUSED",
+  "steps": [
+   "scale x0.5",
+   "scale x0.5",
+   "scale x0.5"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "NOT_IMPLEMENTED: 'u' (polar) cannot be built by this kernel yet: the kept region of the cone face is bounded by a num; FC: built volume 99.5582135",
+   "fc": {
+    "area": 241.76714586764416,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     10.0,
+     10.0,
+     1.0
+    ],
+    "build_s": 0.5959481999889249,
+    "faces": 12,
+    "solids": 1,
+    "valid": true,
+    "volume": 99.55821353308892
+   },
+   "kern": {
+    "error": {
+     "code": "NOT_IMPLEMENTED",
+     "line": 3,
+     "message": "'u' (polar) cannot be built by this kernel yet: the kept region of the cone face is bounded by a number of latitude circles this build does not chain.",
+     "op": "u"
+    },
+    "exit": 1,
+    "refused": true
+   },
+   "kern_s": 2.9295,
+   "name": "pp_09",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\pp_09.json",
+   "status": "REFUSED"
+  },
+  "verify_detail": "NOT_IMPLEMENTED: 'u' (polar) cannot be built by this kernel yet: the kept region of the cone face is bounded by a num; FC: built volume 99.5582135",
+  "verify_status": "REFUSED"
+ },
+ "pp_10": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\pp_10.json",
+  "ops_after": 3,
+  "ops_before": 3,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\recipes\\pp_10.json",
+  "status": "SLOWER",
+  "steps": [
+   "original kept: SLOWER margin is thin (3.67x vs 3x threshold); shrinking or rounding can flip timing to OK"
+  ],
+  "still_fails": true,
+  "verify": {
+   "bbox_rel": 0.0,
+   "detail": "kern 5.773 s > 3 x FC build 1.687 s",
+   "fc": {
+    "area": 7389.025921243192,
+    "bbox": [
+     -30.0,
+     -30.0,
+     0.0,
+     30.0,
+     30.0,
+     6.0
+    ],
+    "build_s": 1.6865284999948926,
+    "faces": 15,
+    "solids": 1,
+    "valid": true,
+    "volume": 16059.821645151018
+   },
+   "kern": {
+    "area": 7389.02592124319,
+    "bbox": {
+     "max": [
+      30.0,
+      30.0,
+      6.0
+     ],
+     "min": [
+      -30.0,
+      -30.0,
+      0.0
+     ]
+    },
+    "faces": 15,
+    "measure_s": 5.7733,
+    "solids": 1,
+    "valid": true,
+    "volume": 16059.821645151014
+   },
+   "kern_s": 5.7733,
+   "name": "pp_10",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\pp_10.json",
+   "status": "SLOWER",
+   "step": {
+    "area": 7389.025921243192,
+    "bbox": [
+     -30.0,
+     -30.0,
+     0.0,
+     30.0,
+     30.0,
+     6.0
+    ],
+    "faces": 15,
+    "solids": 1,
+    "valid": true,
+    "volume": 16059.821645151018
+   }
+  },
+  "verify_detail": "kern 5.773 s > 3 x FC build 1.687 s",
+  "verify_status": "SLOWER"
+ },
+ "rv_03": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\rv_03.json",
+  "ops_after": 1,
+  "ops_before": 1,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\recipes\\rv_03.json",
+  "status": "REFUSED",
+  "steps": [
+   "scale x0.5"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "NOT_IMPLEMENTED: 'b' (revolve) cannot be built by this kernel yet: this solid type is not supported yet.; FC: built volume 296.088132",
+   "fc": {
+    "area": 321.2208732613991,
+    "bbox": [
+     -9.5,
+     0.0,
+     0.4999999,
+     9.5,
+     9.5,
+     4.5000001
+    ],
+    "build_s": 0.8983676999923773,
+    "faces": 4,
+    "solids": 1,
+    "valid": true,
+    "volume": 296.0881320326806
+   },
+   "kern": {
+    "error": {
+     "code": "NOT_IMPLEMENTED",
+     "line": 1,
+     "message": "'b' (revolve) cannot be built by this kernel yet: this solid type is not supported yet.",
+     "op": "b"
+    },
+    "exit": 1,
+    "refused": true
+   },
+   "kern_s": 0.1828,
+   "name": "rv_03",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\rv_03.json",
+   "status": "REFUSED"
+  },
+  "verify_detail": "NOT_IMPLEMENTED: 'b' (revolve) cannot be built by this kernel yet: this solid type is not supported yet.; FC: built volume 296.088132",
+  "verify_status": "REFUSED"
+ },
+ "rv_05": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\rv_05.json",
+  "ops_after": 2,
+  "ops_before": 2,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\recipes\\rv_05.json",
+  "status": "SLOWER",
+  "steps": [
+   "scale x0.5",
+   "round 4 sig",
+   "round 3 sig"
+  ],
+  "still_fails": true,
+  "verify": {
+   "bbox_rel": 0.0,
+   "detail": "kern 6.143 s > 3 x FC build 0.836 s",
+   "fc": {
+    "area": 892.6345016255696,
+    "bbox": [
+     -10.0,
+     -10.0,
+     0.0,
+     10.0,
+     10.0,
+     4.0
+    ],
+    "build_s": 0.8357641000038711,
+    "faces": 9,
+    "solids": 1,
+    "valid": true,
+    "volume": 1141.556215652901
+   },
+   "kern": {
+    "area": 892.6345016255658,
+    "bbox": {
+     "max": [
+      10.0,
+      10.0,
+      4.0
+     ],
+     "min": [
+      -10.0,
+      -10.0,
+      0.0
+     ]
+    },
+    "faces": 9,
+    "measure_s": 6.1426,
+    "solids": 1,
+    "valid": true,
+    "volume": 1141.5562156528877
+   },
+   "kern_s": 6.1426,
+   "name": "rv_05",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\rv_05.json",
+   "status": "SLOWER",
+   "step": {
+    "area": 892.6345016255693,
+    "bbox": [
+     -10.0000001,
+     -10.0000001,
+     0.0,
+     10.0000001,
+     10.0000001,
+     4.0000001
+    ],
+    "faces": 9,
+    "solids": 1,
+    "valid": true,
+    "volume": 1141.5562156529006
+   }
+  },
+  "verify_detail": "kern 6.143 s > 3 x FC build 0.836 s",
+  "verify_status": "SLOWER"
+ },
+ "rv_07": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\rv_07.json",
+  "ops_after": 2,
+  "ops_before": 2,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\recipes\\rv_07.json",
+  "status": "REFUSED",
+  "steps": [
+   "scale x0.5"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "NOT_IMPLEMENTED: 'u' (hole) cannot be built by this kernel yet: the torus and cylinder pair has a tangency or an open; FC: built volume 1192.54484",
+   "fc": {
+    "area": 867.9136040069109,
+    "bbox": [
+     -10.0,
+     -10.0,
+     0.0,
+     10.0,
+     10.0,
+     4.0
+    ],
+    "build_s": 0.8278139000030933,
+    "faces": 8,
+    "solids": 1,
+    "valid": true,
+    "volume": 1192.544840283536
+   },
+   "kern": {
+    "error": {
+     "code": "NOT_IMPLEMENTED",
+     "line": 2,
+     "message": "'u' (hole) cannot be built by this kernel yet: the torus and cylinder pair has a tangency or an open intersection this build cannot follow.",
+     "op": "u"
+    },
+    "exit": 1,
+    "refused": true
+   },
+   "kern_s": 0.3386,
+   "name": "rv_07",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\rv_07.json",
+   "status": "REFUSED"
+  },
+  "verify_detail": "NOT_IMPLEMENTED: 'u' (hole) cannot be built by this kernel yet: the torus and cylinder pair has a tangency or an open; FC: built volume 1192.54484",
+  "verify_status": "REFUSED"
+ },
+ "rv_08": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\rv_08.json",
+  "ops_after": 1,
+  "ops_before": 1,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\recipes\\rv_08.json",
+  "status": "REFUSED",
+  "steps": [
+   "scale x0.5",
+   "round 6 sig",
+   "round 5 sig",
+   "round 4 sig",
+   "round 3 sig"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "NOT_IMPLEMENTED: 'b' (revolve) cannot be built by this kernel yet: this solid type is not supported yet.; FC: built volume 288.530647",
+   "fc": {
+    "area": 274.42156007710656,
+    "bbox": [
+     1.2246467991473532e-16,
+     0.0,
+     0.0,
+     10.0,
+     10.0,
+     4.0
+    ],
+    "build_s": 0.47009699999762233,
+    "faces": 7,
+    "solids": 1,
+    "valid": true,
+    "volume": 288.530646566815
+   },
+   "kern": {
+    "error": {
+     "code": "NOT_IMPLEMENTED",
+     "line": 1,
+     "message": "'b' (revolve) cannot be built by this kernel yet: this solid type is not supported yet.",
+     "op": "b"
+    },
+    "exit": 1,
+    "refused": true
+   },
+   "kern_s": 0.1755,
+   "name": "rv_08",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\rv_08.json",
+   "status": "REFUSED"
+  },
+  "verify_detail": "NOT_IMPLEMENTED: 'b' (revolve) cannot be built by this kernel yet: this solid type is not supported yet.; FC: built volume 288.530647",
+  "verify_status": "REFUSED"
+ },
+ "rv_09": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\rv_09.json",
+  "ops_after": 1,
+  "ops_before": 2,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\recipes\\rv_09.json",
+  "status": "REFUSED",
+  "steps": [
+   "drop op u",
+   "scale x0.5",
+   "round 6 sig",
+   "round 5 sig",
+   "round 4 sig",
+   "round 3 sig"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "NOT_IMPLEMENTED: 'b' (revolve) cannot be built by this kernel yet: this solid type is not supported yet.; FC: built volume 577.061293",
+   "fc": {
+    "area": 486.5846111959348,
+    "bbox": [
+     -10.0,
+     0.0,
+     0.0,
+     10.0,
+     10.0,
+     4.0
+    ],
+    "build_s": 0.4133871999947587,
+    "faces": 7,
+    "solids": 1,
+    "valid": true,
+    "volume": 577.0612931336301
+   },
+   "kern": {
+    "error": {
+     "code": "NOT_IMPLEMENTED",
+     "line": 1,
+     "message": "'b' (revolve) cannot be built by this kernel yet: this solid type is not supported yet.",
+     "op": "b"
+    },
+    "exit": 1,
+    "refused": true
+   },
+   "kern_s": 0.1835,
+   "name": "rv_09",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\rv_09.json",
+   "status": "REFUSED"
+  },
+  "verify_detail": "NOT_IMPLEMENTED: 'b' (revolve) cannot be built by this kernel yet: this solid type is not supported yet.; FC: built volume 577.061293",
+  "verify_status": "REFUSED"
+ },
+ "rv_10": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\rv_10.json",
+  "ops_after": 3,
+  "ops_before": 3,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\recipes\\rv_10.json",
+  "status": "REFUSED",
+  "steps": [
+   "scale x0.5",
+   "round 4 sig",
+   "round 3 sig"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "NOT_IMPLEMENTED: 'u' (cut) cannot be built by this kernel yet: the kept region of the torus face is bounded by a loop; FC: built volume 1098.4367",
+   "fc": {
+    "area": 879.0572716800211,
+    "bbox": [
+     -10.0000001,
+     -10.0000001,
+     0.0,
+     10.0,
+     10.0000001,
+     4.0000001
+    ],
+    "build_s": 0.6929168000060599,
+    "faces": 9,
+    "solids": 1,
+    "valid": true,
+    "volume": 1098.4367027433364
+   },
+   "kern": {
+    "error": {
+     "code": "NOT_IMPLEMENTED",
+     "line": 3,
+     "message": "'u' (cut) cannot be built by this kernel yet: the kept region of the torus face is bounded by a loop that winds around the torus, crosses a chart seam or spans a whole turn, without being a latitude circle or one side of a band between two such loops, which this build does not trim.",
+     "op": "u"
+    },
+    "exit": 1,
+    "refused": true
+   },
+   "kern_s": 1.9985,
+   "name": "rv_10",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\rv_10.json",
+   "status": "REFUSED"
+  },
+  "verify_detail": "NOT_IMPLEMENTED: 'u' (cut) cannot be built by this kernel yet: the kept region of the torus face is bounded by a loop; FC: built volume 1098.4367",
+  "verify_status": "REFUSED"
+ },
+ "ub_01": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\ub_01.json",
+  "ops_after": 1,
+  "ops_before": 1,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\recipes\\ub_01.json",
+  "status": "REFUSED",
+  "steps": [],
+  "still_fails": true,
+  "verify": {
+   "detail": "NOT_IMPLEMENTED: the 'loft' operation is not built by this kernel yet: a loft blends a surface between two or more pr; FC: built volume 653.333333",
+   "fc": {
+    "area": 462.3372488699382,
+    "bbox": [
+     -1e-07,
+     -1e-07,
+     -1e-07,
+     10.0000001,
+     10.0000001,
+     10.0000001
+    ],
+    "build_s": 0.06754750000254717,
+    "faces": 6,
+    "solids": 1,
+    "valid": true,
+    "volume": 653.3333333333334
+   },
+   "kern": {
+    "error": {
+     "code": "NOT_IMPLEMENTED",
+     "line": 1,
+     "message": "the 'loft' operation is not built by this kernel yet: a loft blends a surface between two or more profiles (a circle into a square, for example), and such a face is not a plane, cylinder, cone, sphere or torus, which are the only surfaces this kernel builds.",
+     "op": "b"
+    },
+    "exit": 1,
+    "refused": true
+   },
+   "kern_s": 0.1347,
+   "name": "ub_01",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\ub_01.json",
+   "status": "REFUSED"
+  },
+  "verify_detail": "NOT_IMPLEMENTED: the 'loft' operation is not built by this kernel yet: a loft blends a surface between two or more pr; FC: built volume 653.333333",
+  "verify_status": "REFUSED"
+ },
+ "ub_02": {
+  "min_path": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\ub_02.json",
+  "ops_after": 1,
+  "ops_before": 1,
+  "source": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\recipes\\ub_02.json",
+  "status": "REFUSED",
+  "steps": [
+   "scale x0.5"
+  ],
+  "still_fails": true,
+  "verify": {
+   "detail": "NOT_IMPLEMENTED: the 'sweep' operation is not built by this kernel yet: carrying a profile along a 3D path needs a pi; FC: built volume 40",
+   "fc": {
+    "area": 88.0,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     2.0,
+     2.0,
+     10.0
+    ],
+    "build_s": 0.07337830000324175,
+    "faces": 6,
+    "solids": 1,
+    "valid": true,
+    "volume": 39.99999999999999
+   },
+   "kern": {
+    "error": {
+     "code": "NOT_IMPLEMENTED",
+     "line": 1,
+     "message": "the 'sweep' operation is not built by this kernel yet: carrying a profile along a 3D path needs a pipe surface with mitred or blended corners, which this kernel does not build. A prism sweeps along a straight line and a revolve sweeps about an axis; both are built.",
+     "op": "b"
+    },
+    "exit": 1,
+    "refused": true
+   },
+   "kern_s": 0.1795,
+   "name": "ub_02",
+   "recipe": "C:\\Users\\user\\Desktop\\opencode-test\\kern-workers\\w6\\code\\evidence\\round4\\min\\ub_02.json",
+   "status": "REFUSED"
+  },
+  "verify_detail": "NOT_IMPLEMENTED: the 'sweep' operation is not built by this kernel yet: carrying a profile along a 3D path needs a pi; FC: built volume 40",
+  "verify_status": "REFUSED"
+ }
+}

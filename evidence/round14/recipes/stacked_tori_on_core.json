@@ -1,0 +1,114 @@
+{
+ "ops": [
+  {
+   "id": "core",
+   "op": "cylinder",
+   "radius": 10,
+   "height": 50
+  },
+  {
+   "id": "ring0",
+   "op": "torus",
+   "radius1": 12,
+   "radius2": 3,
+   "at": [
+    0,
+    0,
+    4.0
+   ]
+  },
+  {
+   "id": "ring1",
+   "op": "torus",
+   "radius1": 12,
+   "radius2": 3,
+   "at": [
+    0,
+    0,
+    10.2
+   ]
+  },
+  {
+   "id": "ring2",
+   "op": "torus",
+   "radius1": 12,
+   "radius2": 3,
+   "at": [
+    0,
+    0,
+    16.4
+   ]
+  },
+  {
+   "id": "ring3",
+   "op": "torus",
+   "radius1": 12,
+   "radius2": 3,
+   "at": [
+    0,
+    0,
+    22.6
+   ]
+  },
+  {
+   "id": "ring4",
+   "op": "torus",
+   "radius1": 12,
+   "radius2": 3,
+   "at": [
+    0,
+    0,
+    28.8
+   ]
+  },
+  {
+   "id": "ring5",
+   "op": "torus",
+   "radius1": 12,
+   "radius2": 3,
+   "at": [
+    0,
+    0,
+    35.0
+   ]
+  },
+  {
+   "id": "ring6",
+   "op": "torus",
+   "radius1": 12,
+   "radius2": 3,
+   "at": [
+    0,
+    0,
+    41.2
+   ]
+  },
+  {
+   "id": "ring7",
+   "op": "torus",
+   "radius1": 12,
+   "radius2": 3,
+   "at": [
+    0,
+    0,
+    47.4
+   ]
+  },
+  {
+   "id": "stack",
+   "op": "fuse",
+   "base": "core",
+   "tools": [
+    "ring0",
+    "ring1",
+    "ring2",
+    "ring3",
+    "ring4",
+    "ring5",
+    "ring6",
+    "ring7"
+   ]
+  }
+ ],
+ "result": "stack"
+}

@@ -1,0 +1,70 @@
+{
+ "ops": [
+  {
+   "id": "spine",
+   "op": "box",
+   "size": [
+    8,
+    30,
+    36
+   ],
+   "line": 1
+  },
+  {
+   "id": "bottom",
+   "op": "box",
+   "size": [
+    32,
+    30,
+    6
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "line": 2
+  },
+  {
+   "id": "top",
+   "op": "box",
+   "size": [
+    32,
+    30,
+    6
+   ],
+   "at": [
+    0,
+    0,
+    30
+   ],
+   "line": 3
+  },
+  {
+   "id": "clamp",
+   "op": "fuse",
+   "base": "spine",
+   "tools": [
+    "bottom",
+    "top"
+   ],
+   "line": 4
+  },
+  {
+   "id": "screw",
+   "op": "hole",
+   "base": "clamp",
+   "diameter": 6,
+   "depth": 6,
+   "positions": [
+    [
+     24,
+     15,
+     36
+    ]
+   ],
+   "line": 5
+  }
+ ],
+ "result": "screw"
+}

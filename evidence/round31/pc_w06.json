@@ -1,0 +1,153 @@
+{
+ "machine": "laptop (13th Gen Intel Core i7-13620H, 16 threads; FreeCAD 1.1 / OCCT 7.8.1)",
+ "method": {
+  "kern_measure_s": "one subprocess wall time: kern measure RECIPE --json (timeout 60.0 s)",
+  "kern_build_s": "one subprocess wall time: kern build RECIPE -o tmp.step --json (timeout 60.0 s)",
+  "fc_build_s": "one fc31.build(recipe) call in a separate FreeCAD bundled-Python process (hard timeout 60.0 s)",
+  "kern_mesh": "kern mesh --out tmp.stl --json --deflection <recipe deflection, default 0.05>, ASCII STL audited with tools/mesh_audit.py",
+  "fc_mesh": "MeshPart.meshFromShape(LinearDeflection=<same>, AngularDeflection=<recipe angular, default 0.5>) closed and no non-manifolds",
+  "timeout_s": 60.0,
+  "fc_builder": "evidence/round31/fc31.py executes evidence/round22/fc22.py unchanged"
+ },
+ "round31": [
+  {
+   "name": "w06_round_tight_s_bend",
+   "category": "sweep_bends",
+   "title": "Round profile r=3 swept along a tight S-bend of two tangent R=5 arcs",
+   "why": "Two opposite tangent arcs; the tube touches itself across the shared tangent point.",
+   "expected": "S-shaped rod; exact match to FreeCAD.",
+   "deflection": 0.05,
+   "angular": 0.5,
+   "recipe": "evidence/round31/recipes/w06_round_tight_s_bend.json",
+   "kern_measure_timeout": false,
+   "kern_measure_rc": 0,
+   "kern_measure_s": 0.059521,
+   "kern_measure_ok": true,
+   "kern_volume": 444.13219755739885,
+   "kern_area": 352.6367994695489,
+   "kern_bbox": {
+    "min": [
+     -3.0,
+     -3.0,
+     -1.2153380386129738e-08
+    ],
+    "max": [
+     13.0,
+     3.0,
+     10.000000012153379
+    ],
+    "size": [
+     16.0,
+     6.0,
+     10.00000002430676
+    ]
+   },
+   "kern_center": [
+    5.000000000000001,
+    1.1142598157526934e-16,
+    5.0
+   ],
+   "kern_measure_error": null,
+   "kern_measure_stderr": "",
+   "kern_inspect_ok": true,
+   "kern_inspect_timeout": false,
+   "kern_inspect_s": 0.03468,
+   "kern_solids": 1,
+   "kern_valid": true,
+   "kern_faces": 4,
+   "kern_edges": 5,
+   "kern_build_ok": true,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 11620,
+     "file_bytes": 3721341,
+     "bytes_per_triangle": 320.25309810671257,
+     "vertices": 5812,
+     "min_area": 0.000635177729748145,
+     "max_area": 10.986289005828004,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 17430,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 443.78577120322126,
+     "exact_volume": 444.13219755739885,
+     "volume_rel_error": 0.000780007295311715,
+     "bbox_max_abs_delta": 7.922844704729057e-12,
+     "bbox_max_rel_delta": 7.922844685471189e-13
+    },
+    "seconds": 0.1847,
+    "stl_bytes": 3721341
+   },
+   "kern_build_timeout": false,
+   "kern_build_rc": 0,
+   "kern_build_s": 0.034248,
+   "kern_step_bytes": 4930,
+   "kern_mesh_timeout": false,
+   "kern_mesh_s": 0.1847,
+   "kern_step_read_by_fc": {
+    "volume": 444.13219755739874,
+    "area": 352.63679946954875,
+    "solids": 1,
+    "valid": true,
+    "faces": 4,
+    "bbox": [
+     -3.0,
+     -3.0000001,
+     -1.2153380386129738e-08,
+     13.0,
+     3.0000001,
+     10.000000012153379
+    ],
+    "center": [
+     5.0,
+     5.573648815269979e-17,
+     4.999999999999999
+    ]
+   },
+   "fc_build_s": 0.165299,
+   "fc": {
+    "volume": 444.13219725910983,
+    "area": 352.63679946954875,
+    "solids": 1,
+    "valid": true,
+    "faces": 6,
+    "bbox": [
+     -3.0,
+     -3.0000001,
+     0.0,
+     12.999999999999998,
+     3.0000001,
+     10.000000012153377
+    ],
+    "center": [
+     5.000000005565057,
+     -3.848108146826784e-10,
+     5.000000004658367
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 1268,
+    "mesh_volume": 438.197021484375
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "volume_rel": 6.716221556203059e-10,
+   "area_rel": 4.835861057012283e-16,
+   "bbox_max_abs": 9.999999983634211e-08,
+   "center_max_abs": 5.565055971601396e-09,
+   "kern_step_reimport_volume_rel": 2.559752216724241e-16,
+   "kern_step_reimport_area_rel": 4.835861057012281e-16,
+   "kern_fc_build_ratio": 0.2072
+  }
+ ]
+}

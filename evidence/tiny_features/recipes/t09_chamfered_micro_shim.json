@@ -1,0 +1,78 @@
+{
+ "ops": [
+  {
+   "id": "shim",
+   "op": "box",
+   "size": [
+    10,
+    3,
+    1
+   ]
+  },
+  {
+   "base": "shim",
+   "distance": 0.1,
+   "edges": [
+    {
+     "near": [
+      5.0,
+      0,
+      1
+     ]
+    },
+    {
+     "near": [
+      10,
+      1.5,
+      1
+     ]
+    },
+    {
+     "near": [
+      5.0,
+      3,
+      1
+     ]
+    },
+    {
+     "near": [
+      0,
+      1.5,
+      1
+     ]
+    }
+   ],
+   "id": "bevel",
+   "op": "chamfer"
+  },
+  {
+   "base": "bevel",
+   "diameter": 0.05,
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "face": [
+    5,
+    1.5,
+    1
+   ],
+   "id": "pin_holes",
+   "op": "hole",
+   "positions": [
+    [
+     2,
+     1.5,
+     1
+    ],
+    [
+     8,
+     1.5,
+     1
+    ]
+   ]
+  }
+ ],
+ "result": "pin_holes"
+}

@@ -1,0 +1,199 @@
+{
+ "name": "p30_00025",
+ "case": 25,
+ "family": "stacked_chain",
+ "recipe": {
+  "ops": [
+   {
+    "id": "plate",
+    "op": "box",
+    "size": [
+     120,
+     95,
+     7.5
+    ],
+    "at": [
+     -60.0,
+     -47.5,
+     0
+    ],
+    "line": 1
+   },
+   {
+    "id": "b0",
+    "op": "cylinder",
+    "radius": 5.5,
+    "height": 17.0,
+    "at": [
+     30.0,
+     19.0,
+     7.5
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 2
+   },
+   {
+    "id": "b1",
+    "op": "cylinder",
+    "radius": 5.0,
+    "height": 11.0,
+    "at": [
+     30.0,
+     -19.0,
+     7.5
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 3
+   },
+   {
+    "id": "body",
+    "op": "fuse",
+    "base": "plate",
+    "tools": [
+     "b0",
+     "b1"
+    ],
+    "line": 4
+   },
+   {
+    "id": "h0",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 26.5,
+    "at": [
+     30.0,
+     19.0,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 5
+   },
+   {
+    "id": "s0",
+    "op": "prism",
+    "polygon": [
+     [
+      -35.0,
+      -8.5,
+      -1
+     ],
+     [
+      -25.0,
+      -8.5,
+      -1
+     ],
+     [
+      -25.0,
+      8.5,
+      -1
+     ],
+     [
+      -35.0,
+      8.5,
+      -1
+     ]
+    ],
+    "vector": [
+     0,
+     0,
+     9.5
+    ],
+    "line": 6
+   },
+   {
+    "id": "s1",
+    "op": "cylinder",
+    "radius": 5.0,
+    "height": 9.5,
+    "at": [
+     -30.0,
+     -8.5,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 7
+   },
+   {
+    "id": "s2",
+    "op": "cylinder",
+    "radius": 5.0,
+    "height": 9.5,
+    "at": [
+     -30.0,
+     8.5,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 8
+   },
+   {
+    "id": "part",
+    "op": "cut",
+    "base": "body",
+    "tools": [
+     "h0",
+     "s0",
+     "s1",
+     "s2"
+    ],
+    "line": 9
+   },
+   {
+    "id": "b2",
+    "op": "cylinder",
+    "radius": 3.5,
+    "height": 9.5,
+    "at": [
+     0,
+     -23.75,
+     7.5
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 10
+   },
+   {
+    "id": "done",
+    "op": "fuse",
+    "base": "part",
+    "tools": [
+     "b2"
+    ],
+    "line": 11
+   }
+  ],
+  "result": "done"
+ },
+ "expected_volume": 85999.99984927823,
+ "occt": "ok",
+ "kern": "crash",
+ "class": "HANG",
+ "problems": [
+  "no answer after 20 s"
+ ],
+ "seed": 30,
+ "note": "kern did not answer within the per-case timeout while OpenCASCADE built the same recipe quickly. A printable part must not hang the caller."
+}

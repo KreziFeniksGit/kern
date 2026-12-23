@@ -1,0 +1,102 @@
+{
+ "name": "p74_00301",
+ "case": 301,
+ "family": "h6_import_feature",
+ "recipe": {
+  "ops": [
+   {
+    "id": "raw",
+    "op": "import",
+    "path": "@SOURCE@",
+    "line": 1
+   },
+   {
+    "id": "tool1",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 31.5,
+    "at": [
+     2.5,
+     9.0,
+     -2
+    ],
+    "line": 2
+   },
+   {
+    "id": "cut1",
+    "op": "cut",
+    "base": "raw",
+    "tools": [
+     "tool1"
+    ],
+    "line": 3
+   },
+   {
+    "id": "part",
+    "op": "chamfer",
+    "base": "cut1",
+    "edges": [
+     {
+      "near": [
+       -19.0,
+       0.0,
+       27.5
+      ]
+     }
+    ],
+    "distance": 1.5,
+    "line": 4
+   }
+  ],
+  "result": "part",
+  "import_source": {
+   "ops": [
+    {
+     "id": "body",
+     "op": "cylinder",
+     "radius": 21.0,
+     "height": 27.5,
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "dir": [
+      0,
+      0,
+      1
+     ],
+     "line": 1
+    },
+    {
+     "id": "blended",
+     "op": "chamfer",
+     "base": "body",
+     "edges": [
+      {
+       "near": [
+        0.0,
+        21.0,
+        27.5
+       ]
+      }
+     ],
+     "distance": 2.0,
+     "line": 2
+    }
+   ],
+   "result": "blended"
+  }
+ },
+ "expected_volume": null,
+ "occt": "error",
+ "kern": "step",
+ "kern_seconds": 0.125,
+ "kern_volume": 37209.95281956444,
+ "class": "KERN_ONLY",
+ "problems": [
+  "OCCT: {'op': 'part', 'message': 'class StdFail_NotDone BRep_API: command not done'}"
+ ],
+ "seed": 74,
+ "note": "OpenCASCADE's makeFillet fails with StdFail_NotDone on this imported part + fillet recipe, while kern builds a STEP that OCCT reads as valid (no BOP errors) and measures consistently. This is a KERN_ONLY case: there is no OCCT reference volume to compare, so the shape is recorded for review rather than claimed exact."
+}

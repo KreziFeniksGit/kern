@@ -1,0 +1,43 @@
+{
+ "ops": [
+  {
+   "id": "block",
+   "op": "box",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    20.0,
+    20.0,
+    10.0
+   ]
+  },
+  {
+   "id": "rod",
+   "op": "cylinder",
+   "at": [
+    -5.0,
+    10.0,
+    5.0
+   ],
+   "radius": 3.0,
+   "height": 30.0,
+   "dir": [
+    1.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "body",
+   "op": "fuse",
+   "base": "block",
+   "tools": [
+    "rod"
+   ]
+  }
+ ],
+ "result": "body"
+}

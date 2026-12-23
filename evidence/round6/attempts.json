@@ -1,0 +1,550 @@
+{
+ "thread_button_screw_m5": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "thread_hex_bolt_flange_m10": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "thread_hex_bolt_m8": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "thread_hex_nut_m10_lock": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "REFUSED",
+    "errors": [
+     "NOT_IMPLEMENTED",
+     "NOT_IMPLEMENTED",
+     "NOT_IMPLEMENTED"
+    ]
+   }
+  ]
+ },
+ "thread_hex_nut_m6": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "thread_hex_nut_m8_flanged": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "thread_socket_cap_m6": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "thread_square_nut_m8": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "thread_stud_double_nut_m8": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "thread_wing_nut_m8": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "pipe_loft_hex_taper_tube": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "pipe_loft_round_taper_tube": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "pipe_loft_square_taper_tube": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "pipe_sweep_diagonal_round": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "REFUSED",
+    "errors": [
+     "BAD_INPUT",
+     "BAD_INPUT",
+     "BAD_INPUT"
+    ]
+   }
+  ]
+ },
+ "pipe_sweep_hex_tube": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "pipe_sweep_l_junction": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "pipe_sweep_round_flange": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "pipe_sweep_round_straight": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "pipe_sweep_square_straight": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "pipe_sweep_t_branch": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "taper_funnel_cone": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "taper_hex_cap": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "taper_oct_cap": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "taper_pyramid_square": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "taper_rect_hopper": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "taper_rect_hopper_tube": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "taper_round_nozzle": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "taper_round_post": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "taper_tube_round_flange": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "taper_two_stage_rect": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "brk_corner_gusset_2ribs": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "brk_gusset_slot_adjust": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "brk_l_bracket_2gussets": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "brk_ribbed_linear_pattern": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "brk_shelf_bracket_rib": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "brk_t_bracket_rib": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "brk_wall_mount_gusset": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "encl_base_4boss": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "encl_base_4boss_cbore": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "encl_base_4boss_lid": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "encl_base_4boss_lid_recess": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "encl_base_6boss": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "encl_round_4boss_lid": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "encl_shell_lid_side_port": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "encl_shell_lid_vents": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "holes_flange_60_polar": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "holes_grid_56_through": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "holes_grid_60_countersink": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "holes_grid_64_blind": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "holes_hex_packed_61": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "holes_plate_76_grid_corner": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "holes_staggered_55_cbore": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "holes_two_faces_52": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "gear_m1_25_t12_t6_b4": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "gear_m1_5_t18_t6": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "gear_m1_5_t9_t8_b5": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "gear_m1_t10_t4_b3": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "gear_m1_t14_t5": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "gear_m2_t10_t7_b6": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ },
+ "gear_m2_t16_hub_keyway": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "result": "BUILT",
+    "errors": []
+   }
+  ]
+ }
+}

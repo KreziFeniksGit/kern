@@ -1,0 +1,151 @@
+{
+ "ops": [
+  {
+   "id": "block",
+   "op": "box",
+   "size": [
+    120,
+    22,
+    12
+   ],
+   "line": 1
+  },
+  {
+   "id": "c1",
+   "op": "cylinder",
+   "radius": 3.5,
+   "height": 24,
+   "at": [
+    15,
+    -1,
+    6
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "line": 2
+  },
+  {
+   "id": "c2",
+   "op": "cylinder",
+   "radius": 3.5,
+   "height": 24,
+   "at": [
+    33,
+    -1,
+    6
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "line": 3
+  },
+  {
+   "id": "c3",
+   "op": "cylinder",
+   "radius": 3.5,
+   "height": 24,
+   "at": [
+    51,
+    -1,
+    6
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "line": 4
+  },
+  {
+   "id": "c4",
+   "op": "cylinder",
+   "radius": 3.5,
+   "height": 24,
+   "at": [
+    69,
+    -1,
+    6
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "line": 5
+  },
+  {
+   "id": "c5",
+   "op": "cylinder",
+   "radius": 3.5,
+   "height": 24,
+   "at": [
+    87,
+    -1,
+    6
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "line": 6
+  },
+  {
+   "id": "c6",
+   "op": "cylinder",
+   "radius": 3.5,
+   "height": 24,
+   "at": [
+    105,
+    -1,
+    6
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "line": 7
+  },
+  {
+   "id": "combed",
+   "op": "cut",
+   "base": "block",
+   "tools": [
+    "c1",
+    "c2",
+    "c3",
+    "c4",
+    "c5",
+    "c6"
+   ],
+   "line": 8
+  },
+  {
+   "id": "mounts",
+   "op": "hole",
+   "base": "combed",
+   "diameter": 3.2,
+   "depth": 12,
+   "positions": [
+    [
+     6,
+     17,
+     12
+    ],
+    [
+     114,
+     17,
+     12
+    ]
+   ],
+   "line": 9
+  }
+ ],
+ "result": "mounts"
+}

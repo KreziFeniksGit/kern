@@ -1,0 +1,32 @@
+{
+ "ops": [
+  {
+   "id": "body",
+   "op": "import",
+   "path": "evidence/round31/step/sewn_tube.step"
+  },
+  {
+   "id": "cutter",
+   "op": "box",
+   "size": [
+    30,
+    6,
+    6
+   ],
+   "at": [
+    -15,
+    -3,
+    10
+   ]
+  },
+  {
+   "id": "part",
+   "op": "cut",
+   "base": "body",
+   "tools": [
+    "cutter"
+   ]
+  }
+ ],
+ "result": "part"
+}

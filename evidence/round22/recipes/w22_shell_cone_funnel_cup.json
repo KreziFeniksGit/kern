@@ -1,0 +1,29 @@
+{
+ "ops": [
+  {
+   "id": "block",
+   "line": 1,
+   "op": "cone",
+   "radius1": 30,
+   "radius2": 12,
+   "height": 40
+  },
+  {
+   "id": "cup",
+   "line": 2,
+   "op": "shell",
+   "base": "block",
+   "thickness": 2,
+   "open_faces": [
+    {
+     "near": [
+      0,
+      0,
+      40
+     ]
+    }
+   ]
+  }
+ ],
+ "result": "cup"
+}

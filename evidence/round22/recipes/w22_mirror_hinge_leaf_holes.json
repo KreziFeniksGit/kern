@@ -1,0 +1,45 @@
+{
+ "ops": [
+  {
+   "id": "plate",
+   "line": 1,
+   "op": "box",
+   "size": [
+    40,
+    60,
+    5
+   ]
+  },
+  {
+   "id": "hole",
+   "line": 2,
+   "op": "cylinder",
+   "radius": 3,
+   "height": 7,
+   "at": [
+    20,
+    15,
+    -1
+   ]
+  },
+  {
+   "id": "leaf",
+   "line": 3,
+   "op": "mirror",
+   "base": "plate",
+   "tool": "hole",
+   "at": [
+    0,
+    10,
+    0
+   ],
+   "normal": [
+    0,
+    1,
+    0
+   ],
+   "mode": "cut"
+  }
+ ],
+ "result": "leaf"
+}

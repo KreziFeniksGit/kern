@@ -1,0 +1,570 @@
+{
+ "camera_mount": {
+  "family": "frame",
+  "original_step": "camera_mount",
+  "kind": "printed",
+  "volume": 55403.31838483748,
+  "area": 17621.303117339732,
+  "solids": 1
+ },
+ "camera_stand_base": {
+  "family": "stands",
+  "original_step": "camera_stand_base",
+  "volume": 52673.966855311846,
+  "area": 22450.711563655914,
+  "solids": 1,
+  "valid": true,
+  "bbox": [
+   -57.5000001,
+   -40.0,
+   0.0,
+   57.50000010000501,
+   40.0,
+   20.000000100001973
+  ],
+  "kind": "step",
+  "step_path": "C:\\Users\\user\\Desktop\\etz-plotter\\camera_stand\\out\\camera_stand_base.step"
+ },
+ "camera_stand_post": {
+  "family": "stands",
+  "original_step": "camera_stand_post",
+  "volume": 19028.423792147743,
+  "area": 8188.531082860432,
+  "solids": 1,
+  "valid": true,
+  "bbox": [
+   -55.0,
+   -10.0,
+   0.0,
+   55.0,
+   10.0,
+   10.000000000000012
+  ],
+  "kind": "step",
+  "step_path": "C:\\Users\\user\\Desktop\\etz-plotter\\camera_stand\\out\\camera_stand_post.step"
+ },
+ "camera_stand_slider": {
+  "family": "stands",
+  "original_step": "camera_stand_slider",
+  "volume": 22801.608433654837,
+  "area": 14100.158230656027,
+  "solids": 1,
+  "valid": true,
+  "bbox": [
+   -64.70598050073,
+   -25.0,
+   0.0,
+   64.294019499269,
+   25.0,
+   35.0
+  ],
+  "kind": "step",
+  "step_path": "C:\\Users\\user\\Desktop\\etz-plotter\\camera_stand\\out\\camera_stand_slider.step"
+ },
+ "foot": {
+  "family": "frame",
+  "original_step": "foot_x4",
+  "kind": "printed",
+  "volume": 2709.0934551166206,
+  "area": 1222.352456917296,
+  "solids": 1
+ },
+ "led_diffuser": {
+  "family": "frame",
+  "original_step": "led_diffuser_x2",
+  "kind": "printed",
+  "volume": 3266.449348600755,
+  "area": 2790.0887521978266,
+  "solids": 1
+ },
+ "led_holder_mx": {
+  "family": "frame",
+  "original_step": "led_holder_mx",
+  "kind": "printed",
+  "volume": 19809.170444577132,
+  "area": 6365.766031173506,
+  "solids": 1
+ },
+ "led_holder_px": {
+  "family": "frame",
+  "original_step": "led_holder_px",
+  "kind": "printed",
+  "volume": 27706.010736257525,
+  "area": 7310.456419245533,
+  "solids": 1
+ },
+ "post_cap": {
+  "family": "frame",
+  "original_step": "post_cap",
+  "kind": "printed",
+  "volume": 1762.7392727337062,
+  "area": 1204.5344877437005,
+  "solids": 1
+ },
+ "post_foot": {
+  "family": "frame",
+  "original_step": "post_foot",
+  "kind": "printed",
+  "volume": 28282.689360939,
+  "area": 11922.738367147796,
+  "solids": 1
+ },
+ "tol_A_bolt_holes_vertical": {
+  "family": "coupons",
+  "original_step": "tol_A_bolt_holes_vertical",
+  "volume": 16203.731280775013,
+  "area": 9874.328554176305,
+  "solids": 1,
+  "valid": true,
+  "bbox": [
+   -1e-07,
+   -4.440892098501e-16,
+   -1.110223024625e-16,
+   58.0,
+   73.0,
+   4.0000001
+  ],
+  "kind": "step",
+  "step_path": "C:\\Users\\user\\Desktop\\etz-plotter\\tolerance\\out\\tol_A_bolt_holes_vertical.step"
+ },
+ "tol_B_bolt_holes_horizontal": {
+  "family": "coupons",
+  "original_step": "tol_B_bolt_holes_horizontal",
+  "volume": 12040.625585942122,
+  "area": 6029.190006192335,
+  "solids": 1,
+  "valid": true,
+  "bbox": [
+   -1.110223024625e-16,
+   -1.000000001110223e-07,
+   -1.110223024625e-16,
+   109.5,
+   8.0,
+   15.0000001
+  ],
+  "kind": "step",
+  "step_path": "C:\\Users\\user\\Desktop\\etz-plotter\\tolerance\\out\\tol_B_bolt_holes_horizontal.step"
+ },
+ "tol_C_inserts": {
+  "family": "coupons",
+  "original_step": "tol_C_inserts",
+  "volume": 9188.018687378988,
+  "area": 3752.982467787508,
+  "solids": 1,
+  "valid": true,
+  "bbox": [
+   -4.440892098501e-16,
+   -4.440892098501e-16,
+   -1.110223024625e-16,
+   56.0,
+   19.0,
+   9.0000001
+  ],
+  "kind": "step",
+  "step_path": "C:\\Users\\user\\Desktop\\etz-plotter\\tolerance\\out\\tol_C_inserts.step"
+ },
+ "tol_D1_press_bearing": {
+  "family": "coupons",
+  "original_step": "tol_D1_press_bearing",
+  "volume": 10220.126257020249,
+  "area": 4502.082110271478,
+  "solids": 1,
+  "valid": true,
+  "bbox": [
+   -1e-07,
+   -4.440892098501e-16,
+   -1.110223024625e-16,
+   56.0,
+   26.0,
+   8.0000001
+  ],
+  "kind": "step",
+  "step_path": "C:\\Users\\user\\Desktop\\etz-plotter\\tolerance\\out\\tol_D1_press_bearing.step"
+ },
+ "tol_D2_press_dbore_pins": {
+  "family": "coupons",
+  "original_step": "tol_D2_press_dbore_pins",
+  "volume": 11922.577643203495,
+  "area": 7901.118974198949,
+  "solids": 1,
+  "valid": true,
+  "bbox": [
+   -1e-07,
+   -4.440892098501e-16,
+   -1.110223024625e-16,
+   60.0,
+   44.0,
+   13.0
+  ],
+  "kind": "step",
+  "step_path": "C:\\Users\\user\\Desktop\\etz-plotter\\tolerance\\out\\tol_D2_press_dbore_pins.step"
+ },
+ "tol_E1_nema17": {
+  "family": "coupons",
+  "original_step": "tol_E1_nema17",
+  "volume": 16989.619678498562,
+  "area": 13325.178573870156,
+  "solids": 1,
+  "valid": true,
+  "bbox": [
+   -1e-07,
+   -4.440892098501e-16,
+   -1.110223024625e-16,
+   136.0,
+   51.0,
+   3.0000001
+  ],
+  "kind": "step",
+  "step_path": "C:\\Users\\user\\Desktop\\etz-plotter\\tolerance\\out\\tol_E1_nema17.step"
+ },
+ "tol_E2_nema17_pancake": {
+  "family": "coupons",
+  "original_step": "tol_E2_nema17_pancake",
+  "volume": 16989.619678498562,
+  "area": 13325.178573870156,
+  "solids": 1,
+  "valid": true,
+  "bbox": [
+   -1e-07,
+   -4.440892098501e-16,
+   -1.110223024625e-16,
+   136.0,
+   51.0,
+   3.0000001
+  ],
+  "kind": "step",
+  "step_path": "C:\\Users\\user\\Desktop\\etz-plotter\\tolerance\\out\\tol_E2_nema17_pancake.step"
+ },
+ "tol_F2_tongue_gap_0.1": {
+  "family": "coupons",
+  "original_step": null,
+  "kind": "none",
+  "note": "F2 tongue/gap coupon has no single matching original STEP (the original tol_F2 STEP holds the family)"
+ },
+ "tol_F2_tongue_gap_0.2": {
+  "family": "coupons",
+  "original_step": null,
+  "kind": "none",
+  "note": "F2 tongue/gap coupon has no single matching original STEP (the original tol_F2 STEP holds the family)"
+ },
+ "tol_F2_tongue_gap_0.3": {
+  "family": "coupons",
+  "original_step": null,
+  "kind": "none",
+  "note": "F2 tongue/gap coupon has no single matching original STEP (the original tol_F2 STEP holds the family)"
+ },
+ "tol_F3_spacer_ziptie_pilot": {
+  "family": "coupons",
+  "original_step": "tol_F3_spacer_ziptie_pilot",
+  "volume": 17298.090811881597,
+  "area": 6923.131222546187,
+  "solids": 1,
+  "valid": true,
+  "bbox": [
+   -1e-07,
+   -4.440892098501e-16,
+   -1.110223024625e-16,
+   62.0,
+   40.0,
+   7.5000001
+  ],
+  "kind": "step",
+  "step_path": "C:\\Users\\user\\Desktop\\etz-plotter\\tolerance\\out\\tol_F3_spacer_ziptie_pilot.step"
+ },
+ "tol_G_panel_holes": {
+  "family": "coupons",
+  "original_step": "tol_G_panel_holes",
+  "volume": 16546.719867957236,
+  "area": 13248.4172126889,
+  "solids": 1,
+  "valid": true,
+  "bbox": [
+   -1e-07,
+   -1e-07,
+   -1.110223024625e-16,
+   94.0,
+   79.0,
+   3.0000001
+  ],
+  "kind": "step",
+  "step_path": "C:\\Users\\user\\Desktop\\etz-plotter\\tolerance\\out\\tol_G_panel_holes.step"
+ },
+ "wrist_arm_bottom": {
+  "family": "wrist",
+  "original_step": "wrist_arm_bottom",
+  "kind": "printed",
+  "volume": 6309.740817993858,
+  "area": 4188.112925437987,
+  "solids": 1
+ },
+ "wrist_arm_brace": {
+  "family": "wrist",
+  "original_step": "wrist_arm_brace",
+  "kind": "printed",
+  "volume": 13914.674143189233,
+  "area": 6541.441025087329,
+  "solids": 1
+ },
+ "wrist_arm_top": {
+  "family": "wrist",
+  "original_step": "wrist_arm_top",
+  "kind": "printed",
+  "volume": 12314.576187493629,
+  "area": 6014.494778828053,
+  "solids": 1
+ },
+ "wrist_chain_post": {
+  "family": "wrist",
+  "original_step": "wrist_chain_post",
+  "kind": "printed",
+  "volume": 10104.37447044261,
+  "area": 5515.0341486613725,
+  "solids": 1
+ },
+ "wrist_end_plate": {
+  "family": "wrist",
+  "original_step": "wrist_end_plate",
+  "kind": "printed",
+  "volume": 6124.876230555789,
+  "area": 3603.498565178835,
+  "solids": 1
+ },
+ "wrist_idler_ring": {
+  "family": "wrist",
+  "original_step": "wrist_idler_ring_x4",
+  "kind": "printed",
+  "volume": 15.305839408289472,
+  "area": 72.8849495632832,
+  "solids": 1
+ },
+ "wrist_lift_sector": {
+  "family": "wrist",
+  "original_step": "wrist_lift_sector",
+  "kind": "printed",
+  "volume": 10844.955600070523,
+  "area": 4383.855318796358,
+  "solids": 1
+ },
+ "wrist_lift_shim": {
+  "family": "wrist",
+  "original_step": "wrist_lift_shim_x3",
+  "kind": "printed",
+  "volume": 96.0573369761615,
+  "area": 186.48493991709012,
+  "solids": 1
+ },
+ "wrist_pivot_shim": {
+  "family": "wrist",
+  "original_step": "wrist_pivot_shim_x6",
+  "kind": "printed",
+  "volume": 19.704069123315186,
+  "area": 77.4088429844525,
+  "solids": 1
+ },
+ "wrist_pivot_spacer": {
+  "family": "wrist",
+  "original_step": "wrist_pivot_spacer_x7",
+  "kind": "printed",
+  "volume": 73.89025921243194,
+  "area": 154.817685968905,
+  "solids": 1
+ },
+ "wrist_shelf": {
+  "family": "wrist",
+  "original_step": "wrist_shelf",
+  "kind": "printed",
+  "volume": 11710.796901410462,
+  "area": 7463.395144527374,
+  "solids": 1
+ },
+ "wrist_stand_base": {
+  "family": "stands",
+  "original_step": "wrist_stand_base",
+  "volume": 97412.7363436228,
+  "area": 42478.49859943288,
+  "solids": 1,
+  "valid": true,
+  "bbox": [
+   -105.0,
+   -70.0000001,
+   0.0,
+   105.0000001,
+   70.0,
+   20.000000100002534
+  ],
+  "kind": "step",
+  "step_path": "C:\\Users\\user\\Desktop\\etz-plotter\\wrist_stand\\out\\wrist_stand_base.step"
+ },
+ "wrist_stand_head": {
+  "family": "stands",
+  "original_step": "wrist_stand_head",
+  "volume": 69240.93064272901,
+  "area": 17461.09465030956,
+  "solids": 1,
+  "valid": true,
+  "bbox": [
+   -60.45,
+   -17.0000001,
+   -7.77650717458345e-16,
+   60.45,
+   17.0000001,
+   32.00000010000001
+  ],
+  "kind": "step",
+  "step_path": "C:\\Users\\user\\Desktop\\etz-plotter\\wrist_stand\\out\\wrist_stand_head.step"
+ },
+ "wrist_stand_post": {
+  "family": "stands",
+  "original_step": "wrist_stand_post",
+  "volume": 55701.45813447049,
+  "area": 12915.002363850428,
+  "solids": 1,
+  "valid": true,
+  "bbox": [
+   -70.5,
+   -10.0,
+   -6.66133814775e-17,
+   70.5,
+   10.0,
+   20.000000000000014
+  ],
+  "kind": "step",
+  "step_path": "C:\\Users\\user\\Desktop\\etz-plotter\\wrist_stand\\out\\wrist_stand_post.step"
+ },
+ "wrist_wrist_carriage": {
+  "family": "wrist",
+  "original_step": "wrist_wrist_carriage",
+  "kind": "printed",
+  "volume": 45577.555809671365,
+  "area": 21302.145584632573,
+  "solids": 1
+ },
+ "wrist_wrist_hub": {
+  "family": "wrist",
+  "original_step": "wrist_wrist_hub",
+  "kind": "printed",
+  "volume": 4374.899696858235,
+  "area": 2145.5897224641035,
+  "solids": 1
+ },
+ "wrist_x_belt_clamp": {
+  "family": "wrist",
+  "original_step": "wrist_x_belt_clamp",
+  "kind": "printed",
+  "volume": 1801.3176009630743,
+  "area": 1546.2605820377787,
+  "solids": 1
+ },
+ "wrist_x_belt_riser": {
+  "family": "wrist",
+  "original_step": "wrist_x_belt_riser",
+  "kind": "printed",
+  "volume": 8546.741381030655,
+  "area": 3196.9847957865104,
+  "solids": 1
+ },
+ "x_idler_bracket": {
+  "family": "frame",
+  "original_step": "x_idler_bracket",
+  "kind": "printed",
+  "volume": 26373.112210996984,
+  "area": 10132.606088067143,
+  "solids": 1
+ },
+ "x_idler_slider": {
+  "family": "frame",
+  "original_step": "x_idler_slider",
+  "kind": "printed",
+  "volume": 2249.1958771445943,
+  "area": 1201.941705968749,
+  "solids": 1
+ },
+ "x_idler_spacer_A": {
+  "family": "frame",
+  "original_step": "x_idler_spacer_A",
+  "kind": "printed",
+  "volume": 373.6924461445058,
+  "area": 523.7034953534184,
+  "solids": 1
+ },
+ "x_idler_spacer_B": {
+  "family": "frame",
+  "original_step": "x_idler_spacer_B",
+  "kind": "printed",
+  "volume": 101.31636307827084,
+  "area": 240.01767873426022,
+  "solids": 1
+ },
+ "x_motor_mount": {
+  "family": "frame",
+  "original_step": "x_motor_mount",
+  "kind": "printed",
+  "volume": 51802.68784804159,
+  "area": 19462.196714826987,
+  "solids": 1
+ },
+ "y_beam_riser": {
+  "family": "frame",
+  "original_step": "y_beam_riser_x4",
+  "kind": "printed",
+  "volume": 5718.020565736643,
+  "area": 2256.8778891492007,
+  "solids": 1
+ },
+ "y_belt_clamp": {
+  "family": "frame",
+  "original_step": "y_belt_clamp",
+  "kind": "printed",
+  "volume": 1509.519500312398,
+  "area": 1324.1423788407176,
+  "solids": 1
+ },
+ "y_belt_spacer": {
+  "family": "frame",
+  "original_step": "y_belt_spacer",
+  "kind": "printed",
+  "volume": 1983.158087625728,
+  "area": 1365.207534387455,
+  "solids": 1
+ },
+ "y_carriage": {
+  "family": "frame",
+  "original_step": "y_carriage",
+  "kind": "printed",
+  "volume": 45966.574697302334,
+  "area": 13694.791362379614,
+  "solids": 1
+ },
+ "y_chain_guide": {
+  "family": "frame",
+  "original_step": "y_chain_guide",
+  "kind": "printed",
+  "volume": 92414.75718893064,
+  "area": 36719.9515809916,
+  "solids": 1
+ },
+ "y_idler_bracket": {
+  "family": "frame",
+  "original_step": "y_idler_bracket",
+  "kind": "printed",
+  "volume": 23050.731031387568,
+  "area": 10931.759165422081,
+  "solids": 1
+ },
+ "y_idler_slider": {
+  "family": "frame",
+  "original_step": "y_idler_slider",
+  "kind": "printed",
+  "volume": 1482.9697626557481,
+  "area": 973.7477645355175,
+  "solids": 1
+ },
+ "y_motor_mount": {
+  "family": "frame",
+  "original_step": "y_motor_mount",
+  "kind": "printed",
+  "volume": 32418.479301785123,
+  "area": 14188.778447340223,
+  "solids": 1
+ }
+}

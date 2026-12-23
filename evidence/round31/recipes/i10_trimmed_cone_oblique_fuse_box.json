@@ -1,0 +1,32 @@
+{
+ "ops": [
+  {
+   "id": "body",
+   "op": "import",
+   "path": "evidence/round31/step/trimmed_cone_oblique.step"
+  },
+  {
+   "id": "boss",
+   "op": "box",
+   "size": [
+    10,
+    12,
+    8
+   ],
+   "at": [
+    8,
+    -6,
+    0
+   ]
+  },
+  {
+   "id": "part",
+   "op": "fuse",
+   "base": "body",
+   "tools": [
+    "boss"
+   ]
+  }
+ ],
+ "result": "part"
+}

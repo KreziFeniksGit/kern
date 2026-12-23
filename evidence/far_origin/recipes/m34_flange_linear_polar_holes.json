@@ -1,0 +1,108 @@
+{
+ "ops": [
+  {
+   "at": [
+    -10081.0,
+    10136.25,
+    10059.25
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "height": 10,
+   "id": "flange",
+   "op": "cylinder",
+   "radius": 40
+  },
+  {
+   "at": [
+    -10081.0,
+    10136.25,
+    10054.25
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "height": 20,
+   "id": "bore",
+   "op": "cylinder",
+   "radius": 12
+  },
+  {
+   "base": "flange",
+   "id": "ring",
+   "op": "cut",
+   "tools": [
+    "bore"
+   ]
+  },
+  {
+   "at": [
+    -10101.0,
+    10121.25,
+    10054.25
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "height": 20,
+   "id": "lin_tool",
+   "op": "cylinder",
+   "radius": 2.5
+  },
+  {
+   "base": "ring",
+   "count": 5,
+   "id": "lin",
+   "mode": "cut",
+   "op": "linear",
+   "step": [
+    10,
+    0,
+    0
+   ],
+   "tool": "lin_tool"
+  },
+  {
+   "at": [
+    -10051.0,
+    10136.25,
+    10054.25
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "height": 20,
+   "id": "pol_tool",
+   "op": "cylinder",
+   "radius": 2.5
+  },
+  {
+   "at": [
+    -10081.0,
+    10136.25,
+    10059.25
+   ],
+   "base": "lin",
+   "count": 8,
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "id": "body",
+   "mode": "cut",
+   "op": "polar",
+   "tool": "pol_tool"
+  }
+ ],
+ "result": "body"
+}

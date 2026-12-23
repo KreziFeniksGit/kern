@@ -1,0 +1,18 @@
+[package]
+name = "kern-topo"
+description = "Boundary representation: vertices, edges, faces, solids, validity and mass properties."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+kern-math.workspace = true
+rayon.workspace = true
+
+[dev-dependencies]
+serde.workspace = true
+serde_json.workspace = true
+
+[lints]
+workspace = true

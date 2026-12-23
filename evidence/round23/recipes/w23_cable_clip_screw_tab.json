@@ -1,0 +1,118 @@
+{
+ "ops": [
+  {
+   "id": "base",
+   "op": "box",
+   "size": [
+    36,
+    16,
+    3
+   ],
+   "line": 1
+  },
+  {
+   "id": "jaw1",
+   "op": "box",
+   "size": [
+    4,
+    16,
+    14
+   ],
+   "at": [
+    1,
+    0,
+    2
+   ],
+   "line": 2
+  },
+  {
+   "id": "jaw2",
+   "op": "box",
+   "size": [
+    4,
+    16,
+    14
+   ],
+   "at": [
+    31,
+    0,
+    2
+   ],
+   "line": 3
+  },
+  {
+   "id": "lip1",
+   "op": "box",
+   "size": [
+    10,
+    16,
+    3
+   ],
+   "at": [
+    5,
+    0,
+    13
+   ],
+   "line": 4
+  },
+  {
+   "id": "lip2",
+   "op": "box",
+   "size": [
+    10,
+    16,
+    3
+   ],
+   "at": [
+    21,
+    0,
+    13
+   ],
+   "line": 5
+  },
+  {
+   "id": "tab",
+   "op": "box",
+   "size": [
+    16,
+    16,
+    3
+   ],
+   "at": [
+    36,
+    0,
+    0
+   ],
+   "line": 6
+  },
+  {
+   "id": "clip",
+   "op": "fuse",
+   "base": "base",
+   "tools": [
+    "jaw1",
+    "jaw2",
+    "lip1",
+    "lip2",
+    "tab"
+   ],
+   "line": 7
+  },
+  {
+   "id": "mount",
+   "op": "hole",
+   "base": "clip",
+   "diameter": 4,
+   "depth": 3,
+   "positions": [
+    [
+     44,
+     8,
+     3
+    ]
+   ],
+   "line": 8
+  }
+ ],
+ "result": "mount"
+}

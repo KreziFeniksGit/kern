@@ -1,0 +1,127 @@
+{
+ "name": "p74_00064",
+ "case": 64,
+ "family": "h6_import_feature",
+ "recipe": {
+  "ops": [
+   {
+    "id": "raw",
+    "op": "import",
+    "path": "@SOURCE@",
+    "line": 1
+   },
+   {
+    "id": "blend0",
+    "op": "fillet",
+    "base": "raw",
+    "edges": [
+     {
+      "near": [
+       22.5,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "near": [
+       44.707106781,
+       0.292893219,
+       0.0
+      ]
+     }
+    ],
+    "radius": 1.0,
+    "line": 2
+   },
+   {
+    "id": "tool1",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 21.0,
+    "at": [
+     16.5,
+     13.5,
+     -2
+    ],
+    "line": 3
+   },
+   {
+    "id": "cut1",
+    "op": "cut",
+    "base": "blend0",
+    "tools": [
+     "tool1"
+    ],
+    "line": 4
+   }
+  ],
+  "result": "cut1",
+  "import_source": {
+   "ops": [
+    {
+     "id": "body",
+     "op": "box",
+     "size": [
+      45,
+      30,
+      17.0
+     ],
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "line": 1
+    },
+    {
+     "id": "blended",
+     "op": "fillet",
+     "base": "body",
+     "edges": [
+      {
+       "near": [
+        45,
+        0.0,
+        8.5
+       ]
+      },
+      {
+       "near": [
+        0.0,
+        30,
+        8.5
+       ]
+      },
+      {
+       "near": [
+        0.0,
+        0.0,
+        8.5
+       ]
+      },
+      {
+       "near": [
+        45,
+        30,
+        8.5
+       ]
+      }
+     ],
+     "radius": 1.0,
+     "line": 2
+    }
+   ],
+   "result": "blended"
+  }
+ },
+ "expected_volume": null,
+ "occt": "ok",
+ "kern": "error",
+ "kern_seconds": 0.031,
+ "class": "REFUSED",
+ "problems": [
+  "NOT_IMPLEMENTED: 'blend0' (fillet) cannot be built by this kernel yet: the blend of the edge through (0.293, 29.707, 0.000) is not built: the radius is not smaller than the rim arc, so the shrunk planar face would have no width."
+ ],
+ "seed": 74,
+ "note": "A fillet on a tangent-rounded prism rim with radius at least the rim arc would leave the shrunk planar face with no width, so kern refuses. Direct build without import refuses identically. 2 REFUSED cases in h6_import."
+}

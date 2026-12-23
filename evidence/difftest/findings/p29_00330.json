@@ -1,0 +1,394 @@
+{
+ "name": "p29_00330",
+ "case": 330,
+ "family": "feature_after_boolean",
+ "recipe": {
+  "ops": [
+   {
+    "id": "plate",
+    "op": "box",
+    "size": [
+     95,
+     65,
+     5.0
+    ],
+    "at": [
+     -47.5,
+     -32.5,
+     0
+    ],
+    "line": 1
+   },
+   {
+    "id": "b0",
+    "op": "cylinder",
+    "radius": 5.5,
+    "height": 14.5,
+    "at": [
+     -15.0,
+     -15.0,
+     5.0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 2
+   },
+   {
+    "id": "b1",
+    "op": "cylinder",
+    "radius": 5.5,
+    "height": 14.5,
+    "at": [
+     -15.0,
+     0.0,
+     5.0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 3
+   },
+   {
+    "id": "b2",
+    "op": "cylinder",
+    "radius": 5.5,
+    "height": 14.5,
+    "at": [
+     -15.0,
+     15.0,
+     5.0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 4
+   },
+   {
+    "id": "b3",
+    "op": "cylinder",
+    "radius": 5.5,
+    "height": 14.5,
+    "at": [
+     0.0,
+     -15.0,
+     5.0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 5
+   },
+   {
+    "id": "b4",
+    "op": "cylinder",
+    "radius": 5.5,
+    "height": 14.5,
+    "at": [
+     0.0,
+     0.0,
+     5.0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 6
+   },
+   {
+    "id": "b5",
+    "op": "cylinder",
+    "radius": 5.5,
+    "height": 14.5,
+    "at": [
+     0.0,
+     15.0,
+     5.0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 7
+   },
+   {
+    "id": "b6",
+    "op": "cylinder",
+    "radius": 5.5,
+    "height": 14.5,
+    "at": [
+     15.0,
+     -15.0,
+     5.0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 8
+   },
+   {
+    "id": "b7",
+    "op": "cylinder",
+    "radius": 5.5,
+    "height": 14.5,
+    "at": [
+     15.0,
+     0.0,
+     5.0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 9
+   },
+   {
+    "id": "b8",
+    "op": "cylinder",
+    "radius": 5.5,
+    "height": 14.5,
+    "at": [
+     15.0,
+     15.0,
+     5.0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 10
+   },
+   {
+    "id": "body",
+    "op": "fuse",
+    "base": "plate",
+    "tools": [
+     "b0",
+     "b1",
+     "b2",
+     "b3",
+     "b4",
+     "b5",
+     "b6",
+     "b7",
+     "b8"
+    ],
+    "line": 11
+   },
+   {
+    "id": "h1",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 21.5,
+    "at": [
+     -15.0,
+     0.0,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 12
+   },
+   {
+    "id": "c1",
+    "op": "cylinder",
+    "radius": 4.5,
+    "height": 6.0,
+    "at": [
+     -15.0,
+     0.0,
+     14.5
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 13
+   },
+   {
+    "id": "h2",
+    "op": "cylinder",
+    "radius": 3.0,
+    "height": 21.5,
+    "at": [
+     -15.0,
+     15.0,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 14
+   },
+   {
+    "id": "c2",
+    "op": "cylinder",
+    "radius": 4.5,
+    "height": 7.5,
+    "at": [
+     -15.0,
+     15.0,
+     13.0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 15
+   },
+   {
+    "id": "h3",
+    "op": "cylinder",
+    "radius": 3.0,
+    "height": 21.5,
+    "at": [
+     0.0,
+     -15.0,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 16
+   },
+   {
+    "id": "c3",
+    "op": "cylinder",
+    "radius": 4.5,
+    "height": 6.5,
+    "at": [
+     0.0,
+     -15.0,
+     14.0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 17
+   },
+   {
+    "id": "h4",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 21.5,
+    "at": [
+     0.0,
+     0.0,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 18
+   },
+   {
+    "id": "h5",
+    "op": "cylinder",
+    "radius": 3.0,
+    "height": 21.5,
+    "at": [
+     0.0,
+     15.0,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 19
+   },
+   {
+    "id": "h6",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 21.5,
+    "at": [
+     15.0,
+     -15.0,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 20
+   },
+   {
+    "id": "part",
+    "op": "cut",
+    "base": "body",
+    "tools": [
+     "h1",
+     "c1",
+     "h2",
+     "c2",
+     "h3",
+     "c3",
+     "h4",
+     "h5",
+     "h6"
+    ],
+    "line": 21
+   },
+   {
+    "id": "featured",
+    "op": "fillet",
+    "base": "part",
+    "radius": 1.5,
+    "edges": [
+     {
+      "near": [
+       -4.5,
+       -15.0,
+       19.5
+      ]
+     }
+    ],
+    "line": 22
+   }
+  ],
+  "result": "featured"
+ },
+ "expected_volume": null,
+ "occt": "error",
+ "kern": "step",
+ "kern_volume": 39815.440978853396,
+ "class": "WRONG",
+ "problems": [
+  "self-check failed: BOP check found the following errors:\nError in Edge: BOPAlgo SelfIntersect\nError in Edge: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\nError in Face: BOPAlgo SelfIntersect\n",
+  "OCCT: {'op': 'featured', 'message': 'class StdFail_NotDone BRep_API: command not done'}"
+ ],
+ "seed": 29,
+ "note": "kern wrote a shape that disagrees with OpenCASCADE. A STEP file was written, so a user would print the wrong part; the volume and point checks above say where the material went.",
+ "status": "features.rs only: blend opening leaves the face it rounds (still WRONG)",
+ "diagnosis": " NOTE 2026-12-18: validate.rs now checks wire clearance but this shape is not a wire-contact defect: the blend trim runs outside the face it rounds (boss top outer r6 from a trim at r6.5), so the face/face self-intersection is features.rs work."
+}

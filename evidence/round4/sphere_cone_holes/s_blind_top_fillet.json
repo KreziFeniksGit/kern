@@ -1,0 +1,1 @@
+{"ops": [{"id": "s", "op": "sphere", "radius": 10, "at": [0, 0, 0], "line": 1}, {"id": "c", "op": "cylinder", "radius": 2, "height": 10, "at": [0, 0, 5], "dir": [0, 0, 1], "line": 2}, {"id": "u", "op": "cut", "base": "s", "tools": ["c"], "line": 3}, {"id": "f", "op": "fillet", "base": "u", "radius": 0.5, "edges": [{"near": [2, 0, 9.797958971]}], "line": 4}], "result": "f"}

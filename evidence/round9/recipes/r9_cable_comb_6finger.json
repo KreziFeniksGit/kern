@@ -1,0 +1,119 @@
+{
+ "ops": [
+  {
+   "id": "spine",
+   "op": "box",
+   "size": [
+    94,
+    10,
+    10
+   ],
+   "line": 1
+  },
+  {
+   "id": "finger_tool",
+   "op": "box",
+   "size": [
+    5,
+    34,
+    10
+   ],
+   "at": [
+    5,
+    10,
+    0
+   ],
+   "line": 2
+  },
+  {
+   "id": "combed",
+   "op": "linear",
+   "base": "spine",
+   "tool": "finger_tool",
+   "count": 6,
+   "step": [
+    15,
+    0,
+    0
+   ],
+   "mode": "fuse",
+   "line": 3
+  },
+  {
+   "id": "tips",
+   "op": "chamfer",
+   "base": "combed",
+   "distance": 2,
+   "edges": [
+    {
+     "near": [
+      7.5,
+      44,
+      10
+     ]
+    },
+    {
+     "near": [
+      22.5,
+      44,
+      10
+     ]
+    },
+    {
+     "near": [
+      37.5,
+      44,
+      10
+     ]
+    },
+    {
+     "near": [
+      52.5,
+      44,
+      10
+     ]
+    },
+    {
+     "near": [
+      67.5,
+      44,
+      10
+     ]
+    },
+    {
+     "near": [
+      82.5,
+      44,
+      10
+     ]
+    }
+   ],
+   "line": 4
+  },
+  {
+   "id": "mount",
+   "op": "hole",
+   "base": "tips",
+   "diameter": 4,
+   "positions": [
+    [
+     15,
+     5,
+     10
+    ],
+    [
+     45,
+     5,
+     10
+    ],
+    [
+     75,
+     5,
+     10
+    ]
+   ],
+   "line": 5
+  }
+ ],
+ "result": "mount"
+}

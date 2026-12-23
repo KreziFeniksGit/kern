@@ -1,0 +1,365 @@
+{
+ "round": 22,
+ "recipes": [
+  {
+   "name": "w22_exhaust_pipe_mitred_elbow",
+   "title": "Exhaust pipe elbow: hollow round pipe with a 90 degree mitred bend",
+   "category": "sweep",
+   "prompt": "Hollow pipe elbow, outer radius 8 mm and 2 mm wall, rising 50 mm then turning 90 degrees along +X for 40 mm with a sharp mitred elbow."
+  },
+  {
+   "name": "w22_twin_bend_pipe",
+   "title": "Twin-bend pipe: round pipe with two square mitred bends",
+   "category": "sweep",
+   "prompt": "Solid round pipe radius 4 mm with two sharp 90 degree bends: up 30, right 25, up 25."
+  },
+  {
+   "name": "w22_handle_s_bend",
+   "title": "S-bend grab handle: round bar with two tangent quarter arcs",
+   "category": "sweep",
+   "prompt": "Round bar radius 3 mm bent into an S: straight up 20 mm, a quarter arc curving toward +X with 10 mm centre-line radius, an opposite quarter arc, then straight up 30 mm."
+  },
+  {
+   "name": "w22_quarter_arc_hollow_spout",
+   "title": "Quarter-arc hollow spout: bent tube with a tangent circular arc",
+   "category": "sweep",
+   "prompt": "Hollow tube with outer radius 6 mm and 2 mm wall following a quarter circle of 15 mm centre-line radius in the XZ plane."
+  },
+  {
+   "name": "w22_rectangular_loop_pull",
+   "title": "Rectangular loop drawer pull: closed round bar ring with mitred corners",
+   "category": "sweep",
+   "prompt": "Closed rectangular loop of 4 mm diameter round bar, 40 mm wide and 30 mm tall in the XZ plane, with sharp mitred corners and no end caps."
+  },
+  {
+   "name": "w22_wall_coat_hook_arc",
+   "title": "Wall coat hook: straight shank, quarter arc, straight arm",
+   "category": "sweep",
+   "prompt": "Wall hook made of 5 mm diameter round bar: rises 15 mm, bends through a tangent quarter arc of 8 mm radius toward +X, then runs straight 15 mm horizontally."
+  },
+  {
+   "name": "w22_twisted_handle_bar",
+   "title": "Twisted handle bar: rectangular bar swept with a 90 degree twist",
+   "category": "sweep",
+   "prompt": "Rectangular bar 8 by 4 mm, 40 mm long, extruded straight along +Z with a linear 90 degree twist."
+  },
+  {
+   "name": "w22_torus_ring_handle",
+   "title": "Ring handle: rectangular profile swept round a full-circle path",
+   "category": "sweep",
+   "prompt": "Drawer ring handle: a 4 by 4 mm rectangular section swept once around a full circle of 20 mm radius in the XZ plane, giving a 40 mm outside diameter ring 4 mm thick."
+  },
+  {
+   "name": "w22_mitred_hex_drain_spout",
+   "title": "Hexagonal drain spout: hexagonal profile along a mitred polyline",
+   "category": "sweep",
+   "prompt": "Hexagonal spout with 10 mm circumradius, extruded 30 mm along +Z and then mitred 90 degrees along +X for 20 mm."
+  },
+  {
+   "name": "w22_twisted_hex_lamp_stem",
+   "title": "Twisted hexagonal lamp stem: hexagonal bar with a 60 degree twist",
+   "category": "sweep",
+   "prompt": "Hexagonal bar with 8 mm circumradius and 30 mm length along +Z with a linear 60 degree twist."
+  },
+  {
+   "name": "w22_square_to_round_duct",
+   "title": "Square-to-round duct adapter: loft from a square to a circle",
+   "category": "loft",
+   "prompt": "Adapter lofting from a 40 mm square at z=0 to a 30 mm diameter circle centred over it at z=40."
+  },
+  {
+   "name": "w22_round_to_square_adapter",
+   "title": "Round-to-square adapter: circle at the bottom, square at the top",
+   "category": "loft",
+   "prompt": "Adapter lofting from a 36 mm diameter circle at z=0 to a 30 mm square at z=30."
+  },
+  {
+   "name": "w22_solid_funnel_blank",
+   "title": "Funnel blank: ruled loft through three coaxial circles",
+   "category": "loft",
+   "prompt": "Solid funnel-shaped blank: 50 mm diameter at z=0, 16 mm at z=35, 12 mm at z=50, ruled bands."
+  },
+  {
+   "name": "w22_vase_smooth_round_loft",
+   "title": "Smooth round vase: four-circle smooth loft",
+   "category": "loft",
+   "prompt": "Solid vase profile lofted smoothly through circles: radius 20 at z=0, 28 at z=20, 14 at z=55, and 18 at z=80."
+  },
+  {
+   "name": "w22_pendant_lamp_smooth_square",
+   "title": "Pendant lamp shade: smooth loft through four square sections",
+   "category": "loft",
+   "prompt": "Smooth lofted square lamp shade: 30 mm square at z=0, 45 mm at z=15, 20 mm at z=45, and 35 mm at z=70."
+  },
+  {
+   "name": "w22_offset_circle_transition_loft",
+   "title": "Offset transition duct: shifted circles in a ruled loft",
+   "category": "loft",
+   "prompt": "Transition duct lofted through three circles: radius 12 centred at (0,0,0), radius 8 centred at (10,5,25), radius 6 centred at (10,5,50)."
+  },
+  {
+   "name": "w22_square_twist_loft",
+   "title": "Twisted square column: loft through three rotated squares",
+   "category": "loft",
+   "prompt": "20 mm square column lofted ruled through a square at z=0, the same square turned 30 degrees at z=20, and turned 60 degrees at z=40."
+  },
+  {
+   "name": "w22_rectangular_hopper_loft",
+   "title": "Rectangular hopper: ruled loft through three shrinking rectangles",
+   "category": "loft",
+   "prompt": "Hopper lofted through three rectangles: 60x40 at z=0, 50x30 shifted to centre (5,0) at z=20, and 40x20 centred at (5,0) at z=40."
+  },
+  {
+   "name": "w22_stepped_post_loft",
+   "title": "Stepped round post: coaxial circle loft with a cone and a cylinder band",
+   "category": "loft",
+   "prompt": "Solid post: 24 mm diameter at z=0 tapering to 18 mm at z=15, then straight at 18 mm to z=30."
+  },
+  {
+   "name": "w22_hex_tower_smooth_loft",
+   "title": "Hexagonal tower: smooth loft through three hexagonal sections",
+   "category": "loft",
+   "prompt": "Smooth lofted hexagonal tower: 20 mm circumradius at z=0, 12 mm at z=30, and 15 mm at z=50."
+  },
+  {
+   "name": "w22_arc_dome_cover",
+   "title": "Arc dome cover: revolved profile with a circular-arc dome",
+   "category": "revolve_arc",
+   "prompt": "Dome cover: 40 mm diameter base, a straight 6 mm wall, then a quarter-circle dome of radius 20 to the axis at height 26."
+  },
+  {
+   "name": "w22_arc_bowl_thick_wall",
+   "title": "Arc bowl: revolved bowl with circular-arc outer and inner walls",
+   "category": "revolve_arc",
+   "prompt": "Thick-walled bowl 56 mm across and 20 mm high: 40 mm foot, an arc outer wall, a 3 mm rim, and an arc inner wall down to a 4 mm floor."
+  },
+  {
+   "name": "w22_arc_bulge_lamp_base",
+   "title": "Bulged lamp base: revolved profile with a convex arc side",
+   "category": "revolve_arc",
+   "prompt": "Lamp base: 44 mm diameter flat foot with a straight 12 mm wall, an arc bulge then taper to 16 mm diameter at height 45, and a 20 mm top collar 5 mm tall."
+  },
+  {
+   "name": "w22_partial_revolve_arc_handle",
+   "title": "Half-ring handle: 180 degree revolve of a rounded ring section",
+   "category": "revolve_arc",
+   "prompt": "Half ring handle: a section from radius 20 to 30 mm, 8 mm tall with a bulging circular outer side, revolved 180 degrees about the Z axis."
+  },
+  {
+   "name": "w22_revolve_arc_knob_grip",
+   "title": "Arc-profile knob: revolved knob with a flared arc grip",
+   "category": "revolve_arc",
+   "prompt": "Knob: 32 mm diameter flat base 5 mm tall, an arc bulge swelling to 38 mm and back to 32 mm diameter at height 15, and a hemispherical dome of radius 16 to the axis at height 31."
+  },
+  {
+   "name": "w22_revolve_arc_pulley_groove",
+   "title": "Semicircular-groove pulley: revolved profile with an arc belt groove and bore",
+   "category": "revolve_arc",
+   "prompt": "Pulley 60 mm diameter and 28 mm tall with a 16 mm central bore and a semicircular belt groove of radius 6 mm cut around the middle of the rim at radius 24 mm."
+  },
+  {
+   "name": "w22_revolve_arc_spun_cup",
+   "title": "Spun cup: revolved thick cup with arc outer and inner walls",
+   "category": "revolve_arc",
+   "prompt": "Thick cup 48 mm across and 34 mm tall: a rounded outer bottom arc, straight 2 mm wall, a flared rounded lip arc to 48 mm, and a 4 mm floor."
+  },
+  {
+   "name": "w22_revolve_arc_finial",
+   "title": "Decorative finial: revolved lamp finial with stacked arcs",
+   "category": "revolve_arc",
+   "prompt": "Lamp finial: 20 mm diameter base 4 mm tall, an arc swelling to 26 mm and narrowing back to 20 mm at height 12, then a hemispherical cap of radius 10 to the axis at height 22."
+  },
+  {
+   "name": "w22_vent_grille_linear_holes",
+   "title": "Vent grille strip: linear pattern of eight through holes",
+   "category": "pattern",
+   "prompt": "Vent strip 90x40x6 mm with eight 5 mm through holes in a row at y=20, from x=10 to x=80 in 10 mm steps."
+  },
+  {
+   "name": "w22_boss_row_linear_fuse",
+   "title": "Standoff rail: linear pattern of six fused cylindrical bosses",
+   "category": "pattern",
+   "prompt": "Rail 80x30x5 mm with six 7 mm diameter bosses 7 mm tall in a row at y=15, from x=10 to x=70 in 12 mm steps."
+  },
+  {
+   "name": "w22_polar_holes_flange",
+   "title": "Bolt-circle flange: polar pattern of six through holes",
+   "category": "pattern",
+   "prompt": "Flange disc 80 mm diameter and 8 mm thick with six 6 mm through holes on a 56 mm bolt circle, equally spaced all the way round."
+  },
+  {
+   "name": "w22_polar_bosses_hub",
+   "title": "Clutch hub: polar pattern of eight fused bosses on a disc",
+   "category": "pattern",
+   "prompt": "Clutch plate 70 mm diameter and 8 mm thick with eight 8 mm diameter bosses 10 mm tall on a 50 mm bolt circle, equally spaced all the way round."
+  },
+  {
+   "name": "w22_polar_partial_arc_levers",
+   "title": "Indexing plate: polar pattern of five holes over 180 degrees",
+   "category": "pattern",
+   "prompt": "Indexing plate 60 mm diameter and 5 mm thick with five 5 mm through holes on a 40 mm bolt circle over a 180 degree arc, including both ends."
+  },
+  {
+   "name": "w22_dual_pattern_filter_plate",
+   "title": "Dual-pattern filter plate: linear centre holes and a polar outer ring",
+   "category": "pattern",
+   "prompt": "Filter plate 80 mm diameter and 6 mm thick with three 8 mm centre holes at x=-10, 0, 10 and six 4 mm holes on a 56 mm bolt circle equally spaced all the way round."
+  },
+  {
+   "name": "w22_linear_square_pockets",
+   "title": "Cable raceway cover: linear pattern of six square through pockets",
+   "category": "pattern",
+   "prompt": "Cover plate 100x30x10 mm with six 8x14 mm rectangular through openings at y=8 to 22, starting at x=8 and stepping 15 mm along X."
+  },
+  {
+   "name": "w22_polar_radial_ribs_vase",
+   "title": "Ribbed grip sleeve: polar pattern of twelve radial box ribs",
+   "category": "pattern",
+   "prompt": "Grip sleeve: a 56 mm diameter cylinder 40 mm tall with twelve 3 mm wide ribs 6 mm out from radius 25 mm, equally spaced all the way round."
+  },
+  {
+   "name": "w22_linear_prism_fins_heatsink",
+   "title": "Heat sink: linear pattern of trapezoidal prism fins",
+   "category": "pattern",
+   "prompt": "Heat sink base 90x40x5 mm with six trapezoidal fins 2 mm thick, 12 mm apart, rising from z=5 to z=20 and tapering from 36 mm to 30 mm wide."
+  },
+  {
+   "name": "w22_linear_countersunk_strip",
+   "title": "Countersunk rail: linear patterns of pilot holes and conical countersinks",
+   "category": "pattern",
+   "prompt": "Rail 100x30x8 mm with six 4 mm through holes every 14 mm from x=12, each with a 8 mm diameter 90 degree countersink from the top face."
+  },
+  {
+   "name": "w22_mirror_left_bracket_hand",
+   "title": "Left-hand L bracket: mirrored whole shape",
+   "category": "mirror",
+   "prompt": "L bracket 30 mm wide: a 5x20x30 upright, a 20x20x5 foot at its base, mirrored across the YZ plane to make the opposite hand."
+  },
+  {
+   "name": "w22_mirror_tool_bosses_dual",
+   "title": "Dual-post plate: mirrored pair of fused bosses",
+   "category": "mirror",
+   "prompt": "Plate 100x40x6 mm with two 10 mm diameter bosses 10 mm tall at y=20, mirrored across the plane x=50 so they sit at x=20 and x=80."
+  },
+  {
+   "name": "w22_mirror_angled_gusset",
+   "title": "Angle gusset: whole-shape mirror across the XZ plane",
+   "category": "mirror",
+   "prompt": "Angle bracket: a 24x8x6 horizontal leg and a 6x8x18 upright at its end, mirrored across the plane y=0 to make the left-hand version."
+  },
+  {
+   "name": "w22_mirror_v_notch_bar",
+   "title": "Twin V-notch bar: mirrored pair of prism cuts",
+   "category": "mirror",
+   "prompt": "Bar 90x30x8 mm with two V notches 10 mm wide and 6 mm deep in its top face at x=25 and x=65."
+  },
+  {
+   "name": "w22_mirror_hinge_leaf_holes",
+   "title": "Hinge leaf: mirrored pair of mounting holes",
+   "category": "mirror",
+   "prompt": "Hinge leaf plate 40x60x5 mm with two 6 mm mounting holes at x=20, y=5 and y=15, mirrored across y=10."
+  },
+  {
+   "name": "w22_mirror_tool_box_pockets",
+   "title": "Paired pocket block: mirrored pair of rectangular cuts",
+   "category": "mirror",
+   "prompt": "Block 80x40x10 mm with two 10x10 mm square through pockets at x=10 to 20 and x=60 to 70, y=15 to 25."
+  },
+  {
+   "name": "w22_thread_m10_bolt_shaft",
+   "title": "M10 bolt shaft: 25 mm plain cylinder with an ISO V thread",
+   "category": "thread",
+   "prompt": "Plain 10 mm diameter cylinder 25 mm tall, threaded over its full height with a 1.5 mm pitch ISO 60 degree V thread 0.92 mm deep."
+  },
+  {
+   "name": "w22_thread_square_lead_screw",
+   "title": "Square-thread lead screw: 12 mm shaft with a square helical groove",
+   "category": "thread",
+   "prompt": "Plain 12 mm diameter cylinder 40 mm tall with a square-profile thread, 4 mm pitch and 1.2 mm deep."
+  },
+  {
+   "name": "w22_thread_left_hand_spindle",
+   "title": "Left-hand spindle: 8 mm shaft with a left-hand ISO thread",
+   "category": "thread",
+   "prompt": "Plain 8 mm diameter cylinder 20 mm tall with a left-hand ISO 60 degree V thread, 1 mm pitch and 0.54 mm deep."
+  },
+  {
+   "name": "w22_thread_internal_nut_sleeve",
+   "title": "Threaded nut sleeve: internal ISO thread in a 20 mm tube bore",
+   "category": "thread",
+   "prompt": "Tube 20 mm outside diameter, 12 mm tall and 12 mm bore diameter, with an internal ISO 60 degree thread of 1.25 mm pitch and 0.7 mm depth."
+  },
+  {
+   "name": "w22_thread_partial_length_shoulder",
+   "title": "Shouldered stud: 18 mm of ISO thread on a 30 mm plain shaft",
+   "category": "thread",
+   "prompt": "Plain 10 mm diameter cylinder 30 mm tall, threaded from the low end over the first 18 mm only, with 1.25 mm pitch and 0.72 mm depth ISO 60 degree V thread."
+  },
+  {
+   "name": "w22_thread_internal_coupling_long",
+   "title": "Long threaded coupling: internal thread through a 28 mm tube",
+   "category": "thread",
+   "prompt": "Coupling 28 mm outside diameter, 25 mm tall and 16 mm bore diameter, with an internal ISO 60 degree thread of 1.75 mm pitch and 0.95 mm depth over its full height."
+  },
+  {
+   "name": "w22_blend_rounded_box_chamfer_rim",
+   "title": "Rounded box with a chamfered top rim: fillet vertical edges then chamfer",
+   "category": "blend",
+   "prompt": "Block 40x30x20 mm with its four vertical edges rounded at 4 mm and then every edge of the top face chamfered 2 mm."
+  },
+  {
+   "name": "w22_blend_base_fillet_top_chamfer_plate",
+   "title": "Plate with a filleted base and chamfered top edge",
+   "category": "blend",
+   "prompt": "Plate 60x40x12 mm with all four bottom edges rounded at 5 mm and all four top edges chamfered 1.5 mm."
+  },
+  {
+   "name": "w22_blend_stepped_shaft_fillet_chamfer",
+   "title": "Stepped shaft: filleted neck and chamfered top rim",
+   "category": "blend",
+   "prompt": "Stepped shaft: a 20 mm diameter, 20 mm long lower cylinder with a coaxial 12 mm diameter, 30 mm long upper cylinder; fillet the concave neck circle at radius 2 mm and chamfer the top rim 1 mm."
+  },
+  {
+   "name": "w22_blend_hex_prism_fillet_chamfer",
+   "title": "Hexagonal post: filleted vertical edges and chamfered top rim",
+   "category": "blend",
+   "prompt": "Hexagonal prism 24 mm across corners and 15 mm tall with all six vertical edges rounded at 1.5 mm and then the whole top rim chamfered 1 mm."
+  },
+  {
+   "name": "w22_blend_l_bracket_fillet_chamfer",
+   "title": "L bracket: filleted inside corner and chamfered upright top",
+   "category": "blend",
+   "prompt": "L bracket with a 40x30x6 mm base and a 6x30x35 mm upright at one end, its inside concave corner rounded at 3 mm and every edge of the upright top chamfered 1 mm."
+  },
+  {
+   "name": "w22_shell_open_tray",
+   "title": "Open-top tray: shelled box with the top face open",
+   "category": "shell",
+   "prompt": "Open-top tray 60x40x20 mm with 2 mm walls and floor."
+  },
+  {
+   "name": "w22_shell_cylindrical_cup",
+   "title": "Cylindrical cup: shelled cylinder with the top open",
+   "category": "shell",
+   "prompt": "Cup 50 mm diameter and 50 mm tall with 2.5 mm walls and a solid floor."
+  },
+  {
+   "name": "w22_shell_cone_funnel_cup",
+   "title": "Conical funnel cup: shelled cone with the top open",
+   "category": "shell",
+   "prompt": "Conical cup 60 mm diameter at the bottom, 24 mm at the top and 40 mm tall, with 2 mm walls and a closed bottom."
+  },
+  {
+   "name": "w22_shell_rounded_tray",
+   "title": "Rounded-corner tray: shelled arc-outline prism",
+   "category": "shell",
+   "prompt": "Open-top tray 50x30x18 mm with 10 mm rounded corners and 2 mm walls."
+  },
+  {
+   "name": "w22_shell_prism_boss_hole",
+   "title": "Bossed mounting tray: shelled prism with a through-hole boss",
+   "category": "shell",
+   "prompt": "Open-top mounting tray 60x40x25 mm with 2 mm walls and a 10 mm through-hole at (30,20) that keeps a 2 mm round boss through the cavity."
+  }
+ ]
+}

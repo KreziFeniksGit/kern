@@ -1,0 +1,76 @@
+{
+ "ops": [
+  {
+   "id": "block",
+   "op": "box",
+   "size": [
+    50,
+    40,
+    15
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "pocket",
+   "op": "cone",
+   "radius1": 12,
+   "radius2": 5,
+   "height": 15,
+   "at": [
+    25,
+    20,
+    15
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "through",
+   "op": "cylinder",
+   "radius": 2.5,
+   "height": 25,
+   "at": [
+    25,
+    20,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "notch",
+   "op": "box",
+   "size": [
+    15,
+    20,
+    8
+   ],
+   "at": [
+    40,
+    10,
+    2
+   ]
+  },
+  {
+   "id": "body",
+   "op": "cut",
+   "base": "block",
+   "tools": [
+    "pocket",
+    "through",
+    "notch"
+   ]
+  }
+ ],
+ "result": "body"
+}

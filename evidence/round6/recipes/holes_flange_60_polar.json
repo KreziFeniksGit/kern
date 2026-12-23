@@ -1,0 +1,79 @@
+{
+ "ops": [
+  {
+   "id": "flange",
+   "op": "cylinder",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 60.0,
+   "height": 8.0,
+   "dir": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "id": "bore",
+   "op": "cylinder",
+   "at": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "radius": 25.0,
+   "height": 10.0,
+   "dir": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "id": "ring",
+   "op": "cut",
+   "base": "flange",
+   "tools": [
+    "bore"
+   ]
+  },
+  {
+   "id": "bolt",
+   "op": "cylinder",
+   "at": [
+    48.0,
+    0.0,
+    -1.0
+   ],
+   "radius": 2.0,
+   "height": 10.0,
+   "dir": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "id": "flange60",
+   "op": "polar",
+   "base": "ring",
+   "tool": "bolt",
+   "count": 60,
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "mode": "cut"
+  }
+ ],
+ "result": "flange60"
+}

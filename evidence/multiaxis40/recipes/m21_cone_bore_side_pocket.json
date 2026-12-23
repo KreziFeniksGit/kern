@@ -1,0 +1,78 @@
+{
+ "ops": [
+  {
+   "id": "cone",
+   "op": "cone",
+   "radius1": 20,
+   "radius2": 10,
+   "height": 30,
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "bore",
+   "op": "cylinder",
+   "radius": 4,
+   "height": 40,
+   "at": [
+    0,
+    0,
+    -5
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "pocket",
+   "op": "box",
+   "size": [
+    18,
+    12,
+    14
+   ],
+   "at": [
+    10,
+    -6,
+    8
+   ]
+  },
+  {
+   "id": "radial",
+   "op": "cylinder",
+   "radius": 2.0,
+   "height": 50,
+   "at": [
+    0.0,
+    -25.0,
+    15.0
+   ],
+   "dir": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "id": "body",
+   "op": "cut",
+   "base": "cone",
+   "tools": [
+    "bore",
+    "pocket",
+    "radial"
+   ]
+  }
+ ],
+ "result": "body"
+}

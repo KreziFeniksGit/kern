@@ -1,0 +1,53 @@
+{
+ "name": "s7_0156",
+ "recipe": {
+  "ops": [
+   {
+    "id": "a",
+    "op": "sphere",
+    "radius": 9.638,
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "line": 1
+   },
+   {
+    "id": "b",
+    "op": "cylinder",
+    "radius": 7.5,
+    "height": 16.5,
+    "at": [
+     0.5,
+     1.25,
+     -1.5
+    ],
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "line": 2
+   },
+   {
+    "id": "u",
+    "op": "cut",
+    "base": "a",
+    "tools": [
+     "b"
+    ],
+    "line": 3
+   }
+  ],
+  "result": "u"
+ },
+ "occt": "ok",
+ "kern": "step",
+ "class": "WRONG",
+ "problems": [
+  "bounding box [-9.638, -9.638, -9.638, 9.638, 7.6064530480706765, 9.638], expected [-9.638, -9.638, -9.638, 9.638, 9.638, 9.638]"
+ ],
+ "kern_volume": 2598.555867104216,
+ "occt_volume": 2598.556577750574
+}

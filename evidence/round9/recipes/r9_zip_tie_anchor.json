@@ -1,0 +1,98 @@
+{
+ "ops": [
+  {
+   "id": "pad",
+   "op": "box",
+   "size": [
+    30,
+    18,
+    5
+   ],
+   "line": 1
+  },
+  {
+   "id": "rounded",
+   "op": "fillet",
+   "base": "pad",
+   "radius": 3,
+   "edges": [
+    {
+     "near": [
+      0,
+      0,
+      2.5
+     ]
+    },
+    {
+     "near": [
+      30,
+      0,
+      2.5
+     ]
+    },
+    {
+     "near": [
+      0,
+      18,
+      2.5
+     ]
+    },
+    {
+     "near": [
+      30,
+      18,
+      2.5
+     ]
+    }
+   ],
+   "line": 2
+  },
+  {
+   "id": "tie_l",
+   "op": "slot",
+   "base": "rounded",
+   "from": [
+    8,
+    4,
+    5
+   ],
+   "to": [
+    8,
+    14,
+    5
+   ],
+   "width": 3.2,
+   "line": 3
+  },
+  {
+   "id": "tie_r",
+   "op": "slot",
+   "base": "tie_l",
+   "from": [
+    22,
+    4,
+    5
+   ],
+   "to": [
+    22,
+    14,
+    5
+   ],
+   "width": 3.2,
+   "line": 4
+  },
+  {
+   "id": "bolt",
+   "op": "hole",
+   "base": "tie_r",
+   "diameter": 4.5,
+   "at": [
+    15,
+    9,
+    5
+   ],
+   "line": 5
+  }
+ ],
+ "result": "bolt"
+}

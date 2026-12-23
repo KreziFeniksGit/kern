@@ -1,0 +1,46 @@
+{
+ "ops": [
+  {
+   "id": "cup",
+   "op": "cylinder",
+   "radius": 20,
+   "height": 25,
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "rim",
+   "op": "fillet",
+   "base": "cup",
+   "radius": 3,
+   "edges": [
+    {
+     "near": [
+      20,
+      0,
+      25
+     ]
+    }
+   ]
+  },
+  {
+   "id": "part",
+   "op": "shell",
+   "base": "rim",
+   "thickness": 2,
+   "open_faces": [
+    {
+     "near": [
+      0,
+      0,
+      25
+     ]
+    }
+   ]
+  }
+ ],
+ "result": "part"
+}

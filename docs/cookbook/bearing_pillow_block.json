@@ -1,0 +1,62 @@
+{
+  "ops": [
+    {
+      "id": "block",
+      "op": "box",
+      "size": [
+        50,
+        32,
+        24
+      ]
+    },
+    {
+      "id": "bore",
+      "op": "cylinder",
+      "radius": 9,
+      "height": 40,
+      "at": [
+        25,
+        -4,
+        12
+      ],
+      "dir": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "hole_a",
+      "op": "cylinder",
+      "radius": 2.5,
+      "height": 28,
+      "at": [
+        8,
+        16,
+        -2
+      ]
+    },
+    {
+      "id": "hole_b",
+      "op": "cylinder",
+      "radius": 2.5,
+      "height": 28,
+      "at": [
+        42,
+        16,
+        -2
+      ]
+    },
+    {
+      "id": "pillow",
+      "op": "cut",
+      "base": "block",
+      "tools": [
+        "bore",
+        "hole_a",
+        "hole_b"
+      ]
+    }
+  ],
+  "result": "pillow"
+}

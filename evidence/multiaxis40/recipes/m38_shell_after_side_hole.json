@@ -1,0 +1,58 @@
+{
+ "ops": [
+  {
+   "id": "box",
+   "op": "box",
+   "size": [
+    60,
+    40,
+    30
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "h1",
+   "op": "cylinder",
+   "radius": 4,
+   "height": 80,
+   "at": [
+    -10,
+    20,
+    15
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "holed",
+   "op": "cut",
+   "base": "box",
+   "tools": [
+    "h1"
+   ]
+  },
+  {
+   "id": "body",
+   "op": "shell",
+   "base": "holed",
+   "thickness": 3,
+   "open_faces": [
+    {
+     "near": [
+      30,
+      20,
+      30
+     ]
+    }
+   ]
+  }
+ ],
+ "result": "body"
+}

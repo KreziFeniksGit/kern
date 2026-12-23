@@ -1,0 +1,34 @@
+{
+  "rules": [
+    {
+      "type": "valid"
+    },
+    {
+      "type": "solids",
+      "count": 1
+    },
+    {
+      "type": "volume",
+      "min": 26282.44,
+      "max": 26546.58
+    },
+    {
+      "type": "size",
+      "axis": "x",
+      "min": 55.95,
+      "max": 56.05
+    },
+    {
+      "type": "size",
+      "axis": "y",
+      "min": 55.95,
+      "max": 56.05
+    },
+    {
+      "type": "size",
+      "axis": "z",
+      "min": 21.95,
+      "max": 22.05
+    }
+  ]
+}

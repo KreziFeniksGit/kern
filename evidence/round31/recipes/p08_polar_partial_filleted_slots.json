@@ -1,0 +1,85 @@
+{
+ "ops": [
+  {
+   "id": "disc",
+   "op": "cylinder",
+   "radius": 50,
+   "height": 10,
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "tool",
+   "op": "box",
+   "size": [
+    12,
+    8,
+    14
+   ],
+   "at": [
+    28,
+    -4,
+    4
+   ]
+  },
+  {
+   "id": "tool_f",
+   "op": "fillet",
+   "base": "tool",
+   "radius": 2.5,
+   "edges": [
+    {
+     "near": [
+      28,
+      -4,
+      11.0
+     ]
+    },
+    {
+     "near": [
+      40,
+      -4,
+      11.0
+     ]
+    },
+    {
+     "near": [
+      40,
+      4,
+      11.0
+     ]
+    },
+    {
+     "near": [
+      28,
+      4,
+      11.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "part",
+   "op": "polar",
+   "base": "disc",
+   "tool": "tool_f",
+   "count": 5,
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "angle_deg": 180,
+   "mode": "cut"
+  }
+ ],
+ "result": "part"
+}

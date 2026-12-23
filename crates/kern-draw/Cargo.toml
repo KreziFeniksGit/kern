@@ -1,0 +1,15 @@
+[package]
+name = "kern-draw"
+description = "2D drawings (SVG and DXF) of a solid: face outlines, plane sections and orthographic projections."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+kern-math.workspace = true
+kern-topo.workspace = true
+kern-mesh.workspace = true
+
+[lints]
+workspace = true

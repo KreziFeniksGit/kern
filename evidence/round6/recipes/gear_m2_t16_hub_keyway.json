@@ -1,0 +1,75 @@
+{
+ "ops": [
+  {
+   "id": "g",
+   "op": "gear",
+   "module": 2.0,
+   "teeth": 16,
+   "thickness": 10
+  },
+  {
+   "id": "hub",
+   "op": "cylinder",
+   "at": [
+    0.0,
+    0.0,
+    8.0
+   ],
+   "radius": 10.0,
+   "height": 8.0,
+   "dir": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "id": "blank",
+   "op": "fuse",
+   "base": "g",
+   "tools": [
+    "hub"
+   ]
+  },
+  {
+   "id": "bore",
+   "op": "cylinder",
+   "at": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "radius": 4.0,
+   "height": 18.0,
+   "dir": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "id": "key",
+   "op": "box",
+   "at": [
+    0.0,
+    -2.0,
+    -1.0
+   ],
+   "size": [
+    6.0,
+    4.0,
+    18.0
+   ]
+  },
+  {
+   "id": "gear_hub",
+   "op": "cut",
+   "base": "blank",
+   "tools": [
+    "bore",
+    "key"
+   ]
+  }
+ ],
+ "result": "gear_hub"
+}

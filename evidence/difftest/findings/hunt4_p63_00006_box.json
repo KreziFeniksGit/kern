@@ -1,0 +1,47 @@
+{
+ "ops": [
+  {
+   "id": "plate",
+   "op": "box",
+   "size": [
+    30,
+    30,
+    13.5
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "line": 1
+  },
+  {
+   "id": "hole",
+   "op": "cone",
+   "radius1": 2,
+   "radius2": 5.5,
+   "height": 32,
+   "at": [
+    26.5,
+    -1,
+    6
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "line": 2
+  },
+  {
+   "id": "part",
+   "op": "cut",
+   "base": "plate",
+   "tools": [
+    "hole"
+   ],
+   "line": 3
+  }
+ ],
+ "result": "part"
+}

@@ -1,0 +1,1 @@
+{"ops":[{"id":"b","op":"cylinder","radius":20,"height":10,"at":[0,0,0],"line":1},{"id":"h","op":"box","size":[8,6,8],"at":[15,-3,1],"line":2},{"id":"u","op":"polar","base":"b","tool":"h","count":4,"at":[0,0,0],"angle_deg":360,"mode":"fuse","dir":[0,0,1],"line":3}],"result":"u"}

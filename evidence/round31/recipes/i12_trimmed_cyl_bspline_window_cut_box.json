@@ -1,0 +1,32 @@
+{
+ "ops": [
+  {
+   "id": "body",
+   "op": "import",
+   "path": "evidence/round31/step/trimmed_cyl_bspline_window.step"
+  },
+  {
+   "id": "cutter",
+   "op": "box",
+   "size": [
+    8,
+    30,
+    40
+   ],
+   "at": [
+    6,
+    -15,
+    -5
+   ]
+  },
+  {
+   "id": "part",
+   "op": "cut",
+   "base": "body",
+   "tools": [
+    "cutter"
+   ]
+  }
+ ],
+ "result": "part"
+}

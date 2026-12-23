@@ -1,0 +1,70 @@
+{
+ "foot": {
+  "status": "REFUSED",
+  "detail": "SELECTOR_AMBIGUOUS: 'fillet_bottom' (fillet) has near = 0: more than one edge passes through the selector point. Run ins; FC: built volume 2709.09346",
+  "kern_s": 0.0204,
+  "kern_error": {
+   "op": "fillet_bottom",
+   "line": 2,
+   "code": "SELECTOR_AMBIGUOUS",
+   "message": "'fillet_bottom' (fillet) has near = 0: more than one edge passes through the selector point. Run inspect on the base shape and copy the \"near\" point of the edge or face you meant: a point on a corner, or on the surface at large, belongs to more than one entity and selects none of them."
+  },
+  "fc_volume": 2709.0934551166206,
+  "fc_area": 1222.352456917296,
+  "fc_build_s": 0.04990929999621585,
+  "fc_error": null,
+  "kern_volume": null,
+  "kern_area": null
+ },
+ "post_foot": {
+  "status": "REFUSED",
+  "detail": "NOT_IMPLEMENTED: 'post_foot_cut' (cut) cannot be built by this kernel yet: the boundary left on the plane face does n; FC: built volume 28224.1835",
+  "kern_s": 2.1239,
+  "kern_error": {
+   "op": "post_foot_cut",
+   "line": 24,
+   "code": "NOT_IMPLEMENTED",
+   "message": "'post_foot_cut' (cut) cannot be built by this kernel yet: the boundary left on the plane face does not close into a loop, so the result cannot be sewn; a pair of surfaces that leaves an open trace on a face is not built yet."
+  },
+  "fc_volume": 28224.18349072093,
+  "fc_area": 12350.769178771743,
+  "fc_build_s": 0.2842120999994222,
+  "fc_error": null,
+  "kern_volume": null,
+  "kern_area": null
+ },
+ "y_chain_guide": {
+  "status": "REFUSED",
+  "detail": "NOT_IMPLEMENTED: 'guide_cut' (cut) cannot be built by this kernel yet: this solid type is not supported yet.; FC: built volume 92186.9746",
+  "kern_s": 3.9689,
+  "kern_error": {
+   "op": "guide_cut",
+   "line": 34,
+   "code": "NOT_IMPLEMENTED",
+   "message": "'guide_cut' (cut) cannot be built by this kernel yet: this solid type is not supported yet."
+  },
+  "fc_volume": 92186.97460512641,
+  "fc_area": 37444.926678907694,
+  "fc_build_s": 0.40449669999361504,
+  "fc_error": null,
+  "kern_volume": null,
+  "kern_area": null
+ },
+ "wrist_wrist_carriage": {
+  "status": "REFUSED",
+  "detail": "NOT_IMPLEMENTED: 'carriage_cut' (cut) cannot be built by this kernel yet: this solid type is not supported yet.; FC: built volume 45526.2673",
+  "kern_s": 12.8984,
+  "kern_error": {
+   "op": "carriage_cut",
+   "line": 70,
+   "code": "NOT_IMPLEMENTED",
+   "message": "'carriage_cut' (cut) cannot be built by this kernel yet: this solid type is not supported yet."
+  },
+  "fc_volume": 45526.267253142876,
+  "fc_area": 21764.5558227206,
+  "fc_build_s": 1.900147599997581,
+  "fc_error": null,
+  "kern_volume": null,
+  "kern_area": null
+ }
+}

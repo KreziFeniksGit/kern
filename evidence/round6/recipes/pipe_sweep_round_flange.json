@@ -1,0 +1,129 @@
+{
+ "ops": [
+  {
+   "id": "tube",
+   "op": "sweep",
+   "profile": [
+    [
+     -16.0,
+     0.0,
+     0.0
+    ],
+    {
+     "arc_through": [
+      0.0,
+      -16.0,
+      0.0
+     ]
+    },
+    [
+     16.0,
+     0.0,
+     0.0
+    ],
+    {
+     "arc_through": [
+      0.0,
+      16.0,
+      0.0
+     ]
+    }
+   ],
+   "path": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     50.0
+    ]
+   ]
+  },
+  {
+   "id": "flange",
+   "op": "cylinder",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 27.0,
+   "height": 6.0,
+   "dir": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "id": "outer",
+   "op": "fuse",
+   "base": "tube",
+   "tools": [
+    "flange"
+   ]
+  },
+  {
+   "id": "bore",
+   "op": "cylinder",
+   "at": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "radius": 11.0,
+   "height": 52.0,
+   "dir": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "id": "drilled",
+   "op": "cut",
+   "base": "outer",
+   "tools": [
+    "bore"
+   ]
+  },
+  {
+   "id": "bolt",
+   "op": "cylinder",
+   "at": [
+    20.0,
+    0.0,
+    -1.0
+   ],
+   "radius": 2.2,
+   "height": 8.0,
+   "dir": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "id": "pipe",
+   "op": "polar",
+   "base": "drilled",
+   "tool": "bolt",
+   "count": 6,
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "mode": "cut"
+  }
+ ],
+ "result": "pipe"
+}

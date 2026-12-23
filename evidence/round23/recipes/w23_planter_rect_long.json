@@ -1,0 +1,74 @@
+{
+ "ops": [
+  {
+   "id": "body",
+   "op": "box",
+   "size": [
+    120,
+    36,
+    34
+   ],
+   "line": 1
+  },
+  {
+   "id": "cavity",
+   "op": "box",
+   "size": [
+    114,
+    30,
+    32
+   ],
+   "at": [
+    3,
+    3,
+    2
+   ],
+   "line": 2
+  },
+  {
+   "id": "hollow",
+   "op": "cut",
+   "base": "body",
+   "tools": [
+    "cavity"
+   ],
+   "line": 3
+  },
+  {
+   "id": "drains",
+   "op": "hole",
+   "base": "hollow",
+   "diameter": 5,
+   "depth": 2,
+   "positions": [
+    [
+     20,
+     18,
+     0
+    ],
+    [
+     45,
+     18,
+     0
+    ],
+    [
+     75,
+     18,
+     0
+    ],
+    [
+     100,
+     18,
+     0
+    ]
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "line": 4
+  }
+ ],
+ "result": "drains"
+}

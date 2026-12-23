@@ -1,0 +1,53 @@
+{
+ "ops": [
+  {
+   "id": "plate",
+   "op": "box",
+   "size": [
+    60,
+    40,
+    8
+   ]
+  },
+  {
+   "id": "rounded",
+   "op": "fillet",
+   "base": "plate",
+   "radius": 3,
+   "edges": [
+    {
+     "near": [
+      30,
+      0,
+      8
+     ]
+    },
+    {
+     "near": [
+      30,
+      40,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "part",
+   "op": "slot",
+   "base": "rounded",
+   "from": [
+    14,
+    3.2,
+    8
+   ],
+   "to": [
+    46,
+    3.2,
+    8
+   ],
+   "width": 6.4,
+   "depth": 4
+  }
+ ],
+ "result": "part"
+}

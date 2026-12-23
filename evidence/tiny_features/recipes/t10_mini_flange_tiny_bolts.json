@@ -1,0 +1,104 @@
+{
+ "ops": [
+  {
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "height": 1,
+   "id": "flange",
+   "op": "cylinder",
+   "radius": 6
+  },
+  {
+   "at": [
+    0,
+    0,
+    1
+   ],
+   "height": 3,
+   "id": "hub",
+   "op": "cylinder",
+   "radius": 2
+  },
+  {
+   "base": "flange",
+   "id": "fused",
+   "op": "fuse",
+   "tools": [
+    "hub"
+   ]
+  },
+  {
+   "base": "fused",
+   "diameter": 0.05,
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "face": [
+    4,
+    0,
+    1
+   ],
+   "id": "bolts",
+   "op": "hole",
+   "positions": [
+    [
+     4,
+     0,
+     1
+    ],
+    [
+     -4,
+     0,
+     1
+    ],
+    [
+     0,
+     4,
+     1
+    ],
+    [
+     0,
+     -4,
+     1
+    ]
+   ]
+  },
+  {
+   "at": [
+    0,
+    0,
+    4
+   ],
+   "base": "bolts",
+   "diameter": 0.4,
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "id": "bore",
+   "op": "hole"
+  },
+  {
+   "base": "bore",
+   "distance": 0.1,
+   "edges": [
+    {
+     "near": [
+      0,
+      6,
+      1
+     ]
+    }
+   ],
+   "id": "edge",
+   "op": "chamfer"
+  }
+ ],
+ "result": "edge"
+}

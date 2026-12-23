@@ -1,0 +1,63 @@
+{
+ "name": "s1_0377",
+ "recipe": {
+  "ops": [
+   {
+    "id": "a",
+    "op": "box",
+    "size": [
+     12.138,
+     16.455,
+     9.0
+    ],
+    "at": [
+     -6.069,
+     -8.0,
+     -4.5
+    ],
+    "line": 1
+   },
+   {
+    "id": "b",
+    "op": "torus",
+    "radius1": 8.0,
+    "radius2": 4.5,
+    "at": [
+     0.0,
+     0.0,
+     0
+    ],
+    "dir": [
+     -0.9171,
+     -0.0305,
+     -0.3975
+    ],
+    "line": 2
+   },
+   {
+    "id": "u",
+    "op": "fuse",
+    "base": "a",
+    "tools": [
+     "b"
+    ],
+    "line": 3
+   }
+  ],
+  "result": "u"
+ },
+ "occt": "ok",
+ "kern": "step",
+ "class": "WRONG",
+ "problems": [
+  "OpenCASCADE says the shape is not valid",
+  "volume -321.299591, expected 4099.19497 (off by 1.1e+00, allowed 1e-06)",
+  "area 747.532881, expected 1533.18532 (off by 5.1e-01, allowed 1e-06)",
+  "centre of mass is off by 15.8",
+  "moments of inertia differ by 1.0e+00 (relative): material is in the wrong place",
+  "bounding box [-6.069000100000003, -8.000000100000003, -4.5000001000200305, 7.689333160195779, 8.455000100000003, 4.500000100028501], expected [-7.689333160192964, -12.496278267401449, -11.840823630142868, 7.689333160192964, 12.496278267401449, 11.84082363014287]",
+  "114 of 231 test points are on the wrong side of the surface"
+ ],
+ "kern_volume": -321.2995910137234,
+ "occt_volume": 4099.194971238685
+}

@@ -1,0 +1,32 @@
+{
+ "ops": [
+  {
+   "id": "ball",
+   "op": "sphere",
+   "radius": 30
+  },
+  {
+   "id": "halfspace",
+   "op": "box",
+   "size": [
+    100,
+    100,
+    100
+   ],
+   "at": [
+    -50,
+    -50,
+    0
+   ]
+  },
+  {
+   "id": "hemi",
+   "op": "common",
+   "base": "ball",
+   "tools": [
+    "halfspace"
+   ]
+  }
+ ],
+ "result": "hemi"
+}

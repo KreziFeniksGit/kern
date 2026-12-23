@@ -1,0 +1,54 @@
+{
+ "name": "print_tangent_tee",
+ "family": "elbow_flange",
+ "recipe": {
+  "ops": [
+   {
+    "id": "riser",
+    "op": "cylinder",
+    "radius": 14,
+    "height": 44,
+    "at": [
+     0,
+     0,
+     5.5
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 1
+   },
+   {
+    "id": "arm",
+    "op": "cylinder",
+    "radius": 14,
+    "height": 28,
+    "at": [
+     -1,
+     0,
+     35.5
+    ],
+    "dir": [
+     1,
+     0,
+     0
+    ],
+    "line": 2
+   },
+   {
+    "id": "body",
+    "op": "fuse",
+    "base": "riser",
+    "tools": [
+     "arm"
+    ],
+    "line": 3
+   }
+  ],
+  "result": "body"
+ },
+ "expected_volume": null,
+ "note": "equal-radius perpendicular cylinders whose axes cross"
+}

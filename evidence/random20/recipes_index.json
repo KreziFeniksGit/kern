@@ -1,0 +1,122 @@
+{
+ "r01_mounting_plate": {
+  "description": "50x30x10 plate with two r4 through holes",
+  "expect_two_solids": false,
+  "family": "random20",
+  "recipe": "evidence/random20/recipes/r01_mounting_plate.json"
+ },
+ "r02_l_bracket": {
+  "description": "L bracket from two 30-long boxes sharing an edge face",
+  "expect_two_solids": false,
+  "family": "random20",
+  "recipe": "evidence/random20/recipes/r02_l_bracket.json"
+ },
+ "r03_stepped_shaft": {
+  "description": "r5 shaft with an r8 collar",
+  "expect_two_solids": false,
+  "family": "random20",
+  "recipe": "evidence/random20/recipes/r03_stepped_shaft.json"
+ },
+ "r04_bush": {
+  "description": "r12x10 bushing with an r8 bore",
+  "expect_two_solids": false,
+  "family": "random20",
+  "recipe": "evidence/random20/recipes/r04_bush.json"
+ },
+ "r05_cone_bushing": {
+  "description": "r15->r8 frustum with an r4 bore",
+  "expect_two_solids": false,
+  "family": "random20",
+  "recipe": "evidence/random20/recipes/r05_cone_bushing.json"
+ },
+ "r06_sphere_flat_cap": {
+  "description": "r12 sphere with the top cut flat at z=8",
+  "expect_two_solids": false,
+  "family": "random20",
+  "recipe": "evidence/random20/recipes/r06_sphere_flat_cap.json"
+ },
+ "r07_dome_block": {
+  "description": "40x40x10 block fused with an r15 sphere centered on its top face",
+  "expect_two_solids": false,
+  "family": "random20",
+  "recipe": "evidence/random20/recipes/r07_dome_block.json"
+ },
+ "r08_side_drilled_cyl": {
+  "description": "r10x30 cylinder with an r4 cross hole",
+  "expect_two_solids": false,
+  "family": "random20",
+  "recipe": "evidence/random20/recipes/r08_side_drilled_cyl.json"
+ },
+ "r09_t_bar_cyl": {
+  "description": "r6x40 horizontal cylinder fused with an r4x30 vertical cylinder (axes intersect)",
+  "expect_two_solids": false,
+  "family": "random20",
+  "recipe": "evidence/random20/recipes/r09_t_bar_cyl.json"
+ },
+ "r10_cross_block": {
+  "description": "cross-shaped block from two 10-thick boxes",
+  "expect_two_solids": false,
+  "family": "random20",
+  "recipe": "evidence/random20/recipes/r10_cross_block.json"
+ },
+ "r11_drilled_sphere": {
+  "description": "r10 sphere with an r3 through hole along z",
+  "expect_two_solids": false,
+  "family": "random20",
+  "recipe": "evidence/random20/recipes/r11_drilled_sphere.json"
+ },
+ "r12_slot_block": {
+  "description": "40x30x10 block with an r5 hole and a 6-wide through slot",
+  "expect_two_solids": false,
+  "family": "random20",
+  "recipe": "evidence/random20/recipes/r12_slot_block.json"
+ },
+ "r13_funnel": {
+  "description": "r14->r4 frustum with a matching r4 bore",
+  "expect_two_solids": false,
+  "family": "random20",
+  "recipe": "evidence/random20/recipes/r13_funnel.json"
+ },
+ "r14_torus_hub": {
+  "description": "r1=10,r2=3 torus fused with an r8 hub cylinder",
+  "expect_two_solids": false,
+  "family": "random20",
+  "recipe": "evidence/random20/recipes/r14_torus_hub.json"
+ },
+ "r15_sphere_side_cut": {
+  "description": "r10 sphere with an r5 side through hole",
+  "expect_two_solids": false,
+  "family": "random20",
+  "recipe": "evidence/random20/recipes/r15_sphere_side_cut.json"
+ },
+ "r16_rocket_body": {
+  "description": "r8x10 cylinder fused with a full r8->0 cone (single-cap lateral nappe)",
+  "expect_two_solids": false,
+  "family": "random20",
+  "recipe": "evidence/random20/recipes/r16_rocket_body.json"
+ },
+ "r17_double_sphere": {
+  "description": "r10 sphere fused with an offset r7 sphere",
+  "expect_two_solids": false,
+  "family": "random20",
+  "recipe": "evidence/random20/recipes/r17_double_sphere.json"
+ },
+ "r18_half_torus": {
+  "description": "r1=10,r2=3 torus cut in half by a box",
+  "expect_two_solids": false,
+  "family": "random20",
+  "recipe": "evidence/random20/recipes/r18_half_torus.json"
+ },
+ "r19_flanged_bush": {
+  "description": "r15 flange and r8 stem fused, with an r4 bore",
+  "expect_two_solids": false,
+  "family": "random20",
+  "recipe": "evidence/random20/recipes/r19_flanged_bush.json"
+ },
+ "r20_countersunk_plate": {
+  "description": "40x40x10 plate with an r3 hole and countersunk cone",
+  "expect_two_solids": false,
+  "family": "random20",
+  "recipe": "evidence/random20/recipes/r20_countersunk_plate.json"
+ }
+}

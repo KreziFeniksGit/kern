@@ -1,0 +1,67 @@
+{
+ "ops": [
+  {
+   "id": "block",
+   "op": "box",
+   "size": [
+    40,
+    30,
+    20
+   ],
+   "line": 1
+  },
+  {
+   "id": "channel",
+   "op": "cylinder",
+   "radius": 8,
+   "height": 42,
+   "at": [
+    -1,
+    15,
+    20
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "line": 2
+  },
+  {
+   "id": "hole_a",
+   "op": "cylinder",
+   "radius": 2.5,
+   "height": 24,
+   "at": [
+    8,
+    6,
+    -2
+   ],
+   "line": 3
+  },
+  {
+   "id": "hole_b",
+   "op": "cylinder",
+   "radius": 2.5,
+   "height": 24,
+   "at": [
+    32,
+    6,
+    -2
+   ],
+   "line": 4
+  },
+  {
+   "id": "bearing",
+   "op": "cut",
+   "base": "block",
+   "tools": [
+    "channel",
+    "hole_a",
+    "hole_b"
+   ],
+   "line": 5
+  }
+ ],
+ "result": "bearing"
+}

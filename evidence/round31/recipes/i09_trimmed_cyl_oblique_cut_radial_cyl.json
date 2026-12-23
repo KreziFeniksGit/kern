@@ -1,0 +1,34 @@
+{
+ "ops": [
+  {
+   "id": "body",
+   "op": "import",
+   "path": "evidence/round31/step/trimmed_cyl_oblique.step"
+  },
+  {
+   "id": "drill",
+   "op": "cylinder",
+   "radius": 3,
+   "height": 30,
+   "at": [
+    -15,
+    0,
+    8
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "part",
+   "op": "cut",
+   "base": "body",
+   "tools": [
+    "drill"
+   ]
+  }
+ ],
+ "result": "part"
+}

@@ -1,0 +1,27 @@
+{
+ "name": "p51_00079",
+ "case": 79,
+ "family": "deg_torus",
+ "recipe": {
+  "ops": [
+   {
+    "id": "a",
+    "op": "torus",
+    "radius1": 5.0,
+    "radius2": 5.0
+   }
+  ],
+  "result": "a"
+ },
+ "expected_volume": null,
+ "occt": "ok",
+ "kern": "step",
+ "kern_volume": 2467.401100272339,
+ "occt_volume": 2467.401100272339,
+ "class": "ROUNDTRIP",
+ "problems": [
+  "kern read exited 1: {\"ok\":false,\"error\":{\"op\":\"\",\"line\":0,\"code\":\"NOT_IMPLEMENTED\",\"message\":\"the STEP file 'C:\\\\Users\\\\user\\\\AppData\\\\Local\\\\Temp\\\\tmp7judjl8n\\\\b51_75\\\\p51_00079\\\\out.step' uses face #45 uses the folded far sheet of a torus whose tube reaches its axis\"}}"
+ ],
+ "seed": 51,
+ "note": "kern wrote a STEP it cannot read back as the same shape. The file leaves the kernel correct but comes back different, so a downstream tool that re-imports it gets another part."
+}

@@ -1,0 +1,94 @@
+{
+ "ops": [
+  {
+   "at": [
+    -10108.0,
+    -10000.0,
+    10000.0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "height": 10,
+   "id": "base",
+   "op": "cylinder",
+   "radius": 35
+  },
+  {
+   "at": [
+    -10083.0,
+    -10000.0,
+    10010.0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "height": 12,
+   "id": "boss",
+   "op": "cylinder",
+   "radius": 4
+  },
+  {
+   "at": [
+    -10108.0,
+    -10000.0,
+    10000.0
+   ],
+   "base": "base",
+   "count": 6,
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "id": "bosses",
+   "mode": "fuse",
+   "op": "polar",
+   "tool": "boss"
+  },
+  {
+   "at": [
+    -10148.0,
+    -10003.0,
+    10014.0
+   ],
+   "id": "slot",
+   "op": "box",
+   "size": [
+    80,
+    6,
+    8
+   ]
+  },
+  {
+   "at": [
+    -10108.0,
+    -10000.0,
+    9995.0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "height": 20,
+   "id": "bore",
+   "op": "cylinder",
+   "radius": 10
+  },
+  {
+   "base": "bosses",
+   "id": "body",
+   "op": "cut",
+   "tools": [
+    "slot",
+    "bore"
+   ]
+  }
+ ],
+ "result": "body"
+}

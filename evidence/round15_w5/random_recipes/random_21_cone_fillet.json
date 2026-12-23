@@ -1,0 +1,70 @@
+{
+ "ops": [
+  {
+   "id": "base",
+   "op": "cone",
+   "radius1": 28.0,
+   "radius2": 16.0,
+   "height": 18.0,
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "line": 1
+  },
+  {
+   "id": "tool",
+   "op": "sphere",
+   "radius": 2.307379754,
+   "at": [
+    9.720161865,
+    -3.067172653,
+    18.692213926
+   ],
+   "line": 2
+  },
+  {
+   "id": "pattern",
+   "op": "polar",
+   "base": "base",
+   "tool": "tool",
+   "count": 8,
+   "at": [
+    0.0,
+    0.0,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "angle_deg": 360,
+   "mode": "cut",
+   "line": 3
+  },
+  {
+   "id": "finish",
+   "op": "fillet",
+   "base": "pattern",
+   "radius": 0.839,
+   "edges": [
+    {
+     "face": [
+      0.0,
+      0.0,
+      18.0
+     ]
+    }
+   ],
+   "line": 4
+  }
+ ],
+ "result": "finish"
+}

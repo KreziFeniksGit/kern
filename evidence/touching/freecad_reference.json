@@ -1,0 +1,326 @@
+{
+ "v01_cut_repro.json": {
+  "volume": 4632.0,
+  "area": 2640.866648158429,
+  "solids": 1,
+  "valid": true
+ },
+ "v02_cut_shared_face.json": {
+  "volume": 4299.999999999998,
+  "area": 2559.9999999999995,
+  "solids": 1,
+  "valid": true
+ },
+ "v03_cut_partial_face.json": {
+  "volume": 4350.0,
+  "area": 2609.9999999999995,
+  "solids": 1,
+  "valid": true
+ },
+ "v04_cut_corner_touch.json": {
+  "volume": 4449.999999999998,
+  "area": 2659.9999999999995,
+  "solids": 1,
+  "valid": true
+ },
+ "v05_cut_overlap_coplanar.json": {
+  "volume": 4320.0,
+  "area": 2567.9999999999995,
+  "solids": 1,
+  "valid": true
+ },
+ "v06_cut_v_strokes.json": {
+  "volume": 4569.999999999998,
+  "area": 2743.9674775249764,
+  "solids": 1,
+  "valid": true
+ },
+ "v07_fuse_partial_face.json": {
+  "volume": 449.9999999999999,
+  "area": 409.99999999999994,
+  "solids": 1,
+  "valid": true
+ },
+ "v08_fuse_repro_strokes.json": {
+  "volume": 167.99999999999997,
+  "area": 215.26664815842912,
+  "solids": 1,
+  "valid": true
+ },
+ "v09_fuse_letter_T.json": {
+  "volume": 4888.000000000001,
+  "area": 2655.9999999999995,
+  "solids": 1,
+  "valid": true
+ },
+ "v10_fuse_rib_wall.json": {
+  "volume": 6616.000000000001,
+  "area": 3656.0,
+  "solids": 1,
+  "valid": true
+ },
+ "v11_cut_sequential_repro.json": {
+  "volume": 4632.0,
+  "area": 2640.866648158429,
+  "solids": 1,
+  "valid": true
+ },
+ "v12_cut_letter_A_pocket.json": {
+  "volume": 4639.199999999996,
+  "area": 2728.3999999999987,
+  "solids": 1,
+  "valid": true
+ },
+ "v13_fuse_corner_touch.json": {
+  "volume": 350.0,
+  "area": 379.99999999999994,
+  "solids": 2,
+  "valid": true
+ },
+ "v14_cut_edge_notches.json": {
+  "volume": 4500.0,
+  "area": 2439.9999999999995,
+  "solids": 1,
+  "valid": true
+ },
+ "v15_cut_repro_swapped.json": {
+  "volume": 4632.0,
+  "area": 2640.866648158429,
+  "solids": 1,
+  "valid": true
+ },
+ "v16_fuse_tip_touch.json": {
+  "volume": 315.00000000000006,
+  "area": 395.6681636260984,
+  "solids": 2,
+  "valid": true
+ },
+ "v17_cut_tip_touch.json": {
+  "volume": 4485.0,
+  "area": 2703.6681636260982,
+  "solids": 1,
+  "valid": true
+ },
+ "v18_fuse_obtuse_tips.json": {
+  "volume": 1200.0,
+  "area": 957.8786111196852,
+  "solids": 2,
+  "valid": true
+ },
+ "v19_cut_obtuse_tips.json": {
+  "volume": 3599.999999999999,
+  "area": 2557.878611119685,
+  "solids": 1,
+  "valid": true
+ },
+ "v20_fuse_corner_heights.json": {
+  "volume": 350.0,
+  "area": 379.99999999999994,
+  "solids": 2,
+  "valid": true
+ },
+ "v21_cut_corner_depths.json": {
+  "volume": 9160.000000000002,
+  "area": 3505.999999999999,
+  "solids": 1,
+  "valid": true
+ },
+ "v22_fuse_point_touch.json": {
+  "volume": 249.99999999999994,
+  "area": 299.99999999999994,
+  "solids": 2,
+  "valid": true
+ },
+ "v23_cut_point_touch.json": {
+  "volume": 26749.999999999993,
+  "area": 5700.0,
+  "solids": 1,
+  "valid": true
+ },
+ "v24_fuse_checkerboard.json": {
+  "volume": 499.99999999999983,
+  "area": 599.9999999999999,
+  "solids": 4,
+  "valid": true
+ },
+ "v25_cut_checkerboard.json": {
+  "volume": 4299.999999999999,
+  "area": 2759.9999999999995,
+  "solids": 2,
+  "valid": true
+ },
+ "v26_cut_shallow_fan.json": {
+  "volume": 4655.999999999997,
+  "area": 2646.4832859382113,
+  "solids": 1,
+  "valid": true
+ },
+ "v27_fuse_shallow_fan.json": {
+  "volume": 144.00000000000003,
+  "area": 201.68328593821238,
+  "solids": 1,
+  "valid": true
+ },
+ "v28_cut_letter_V_pocket.json": {
+  "volume": 4708.0,
+  "area": 2670.3869910099907,
+  "solids": 1,
+  "valid": true
+ },
+ "v29_fuse_stair_edge.json": {
+  "volume": 499.99999999999994,
+  "area": 499.99999999999994,
+  "solids": 2,
+  "valid": true
+ },
+ "v30_fuse_stair_edge_partial.json": {
+  "volume": 499.99999999999994,
+  "area": 499.99999999999994,
+  "solids": 2,
+  "valid": true
+ },
+ "v31_cut_tip_on_side.json": {
+  "volume": 4549.999999999999,
+  "area": 2621.803398874989,
+  "solids": 1,
+  "valid": true
+ },
+ "v32_cut_corner_on_corner.json": {
+  "volume": 4609.999999999999,
+  "area": 2632.2166797744376,
+  "solids": 1,
+  "valid": true
+ },
+ "v33_cut_hole_corner.json": {
+  "volume": 4227.3009183012755,
+  "area": 2607.9999999999995,
+  "solids": 1,
+  "valid": true
+ },
+ "v34_common_corner_overlap.json": {
+  "volume": 119.99999999999997,
+  "area": 188.06664815842908,
+  "solids": 1,
+  "valid": true
+ },
+ "v35_cut_repro_rotated.json": {
+  "volume": 4632.0,
+  "area": 2640.866648158429,
+  "solids": 1,
+  "valid": true
+ },
+ "v36_fuse_partial_both.json": {
+  "volume": 1999.9999999999998,
+  "area": 1115.9999999999998,
+  "solids": 1,
+  "valid": true
+ },
+ "v37_cut_strokes_along_y.json": {
+  "volume": 19065.599999999995,
+  "area": 4598.453318526743,
+  "solids": 1,
+  "valid": true
+ },
+ "v38_cut_corner_pockets.json": {
+  "volume": 4620.000000000001,
+  "area": 2691.9999999999995,
+  "solids": 1,
+  "valid": true
+ },
+ "v39_fuse_corner_bosses.json": {
+  "volume": 5029.999999999998,
+  "area": 2721.9999999999995,
+  "solids": 1,
+  "valid": true
+ },
+ "v40_cut_with_two_solid_tool.json": {
+  "volume": 4449.999999999998,
+  "area": 2659.9999999999995,
+  "solids": 1,
+  "valid": true
+ },
+ "v41_bridge_two_solids.json": {
+  "volume": 389.9999999999998,
+  "area": 396.0,
+  "solids": 1,
+  "valid": true
+ },
+ "v42_common_corner_pair.json": {
+  "volume": 210.0,
+  "area": 283.99999999999994,
+  "solids": 2,
+  "valid": true
+ },
+ "v43_fuse_cyl_in_out.json": {
+  "volume": 405.0,
+  "area": 420.5398163397448,
+  "solids": 2,
+  "valid": true
+ },
+ "v44_cut_cyl_tip_touch.json": {
+  "volume": 4317.3009183012755,
+  "area": 2621.082039324993,
+  "solids": 1,
+  "valid": true
+ },
+ "v45_fuse_cyl_tip_touch.json": {
+  "volume": 482.6990816987241,
+  "area": 447.24130468397306,
+  "solids": 2,
+  "valid": true
+ },
+ "v46_cut_half_degree.json": {
+  "volume": 4677.0,
+  "area": 2651.3020832971647,
+  "solids": 1,
+  "valid": true
+ },
+ "v47_cut_twentieth_degree.json": {
+  "volume": 4679.7,
+  "area": 2651.9300208333293,
+  "solids": 1,
+  "valid": true
+ },
+ "v48_cut_five_thousandth_degree.json": {
+  "volume": 4679.97,
+  "area": 2651.993000208333,
+  "solids": 1,
+  "valid": true
+ },
+ "v49_fuse_star_axis.json": {
+  "volume": 584.127513462976,
+  "area": 952.8526038622269,
+  "solids": 6,
+  "valid": true
+ },
+ "v50_cut_star_axis.json": {
+  "volume": 4215.872486537026,
+  "area": 3045.550593091845,
+  "solids": 1,
+  "valid": true
+ },
+ "v51_cut_repro_far.json": {
+  "volume": 4631.9999999999945,
+  "area": 2640.8666481584282,
+  "solids": 1,
+  "valid": true
+ },
+ "v52_cut_repro_small.json": {
+  "volume": 0.004632,
+  "area": 0.2640866648158429,
+  "solids": 1,
+  "valid": true
+ },
+ "v53_cut_repro_large.json": {
+  "volume": 4632000000.0,
+  "area": 26408666.48158428,
+  "solids": 1,
+  "valid": true
+ },
+ "v54_cut_slanted_shared_edge.json": {
+  "volume": 17599.999999999996,
+  "area": 5364.474968323134,
+  "solids": 1,
+  "valid": true
+ }
+}

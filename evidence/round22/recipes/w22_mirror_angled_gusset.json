@@ -1,0 +1,55 @@
+{
+ "ops": [
+  {
+   "id": "leg",
+   "line": 1,
+   "op": "box",
+   "size": [
+    24,
+    8,
+    6
+   ]
+  },
+  {
+   "id": "web",
+   "line": 2,
+   "op": "box",
+   "size": [
+    6,
+    8,
+    18
+   ],
+   "at": [
+    0,
+    0,
+    6
+   ]
+  },
+  {
+   "id": "right",
+   "line": 3,
+   "op": "fuse",
+   "base": "leg",
+   "tools": [
+    "web"
+   ]
+  },
+  {
+   "id": "left",
+   "line": 4,
+   "op": "mirror",
+   "base": "right",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0,
+    1,
+    0
+   ]
+  }
+ ],
+ "result": "left"
+}

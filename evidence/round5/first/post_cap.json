@@ -1,0 +1,46 @@
+{
+ "ops": [
+  {
+   "id": "cap",
+   "op": "box",
+   "at": [
+    188.5,
+    29.5,
+    198.0
+   ],
+   "size": [
+    21.0,
+    21.0,
+    4.0
+   ],
+   "line": 1
+  },
+  {
+   "id": "o2",
+   "op": "cylinder",
+   "at": [
+    199.0,
+    40.0,
+    198.0
+   ],
+   "radius": 2.04,
+   "height": 6.0,
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "line": 2
+  },
+  {
+   "id": "post_cap",
+   "op": "fuse",
+   "base": "cap",
+   "tools": [
+    "o2"
+   ],
+   "line": 3
+  }
+ ],
+ "result": "post_cap"
+}

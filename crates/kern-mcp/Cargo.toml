@@ -1,0 +1,23 @@
+[package]
+name = "kern-mcp"
+description = "Model Context Protocol server for the kern kernel: run, check, measure, export, render."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "kern-mcp"
+path = "src/main.rs"
+
+[dependencies]
+kern-script = { path = "../kern-script" }
+kern-step.workspace = true
+kern-render.workspace = true
+kern-mesh.workspace = true
+kern-topo.workspace = true
+mimalloc.workspace = true
+serde_json.workspace = true
+
+[lints]
+workspace = true

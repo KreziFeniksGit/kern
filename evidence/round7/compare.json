@@ -1,0 +1,7394 @@
+{
+ "meta": {
+  "updated": "2026-12-19T23:01:02",
+  "recipes": 60,
+  "run_recipes": 60,
+  "full_run": true,
+  "builder": "FreeCAD Part API (evidence/round7/fc_ref.json) + analytic_ref.json overlays for six cylinder/cylinder recipes",
+  "heat_limit_c": 85.0,
+  "heat_wait_s": 120,
+  "limit_s": 120.0
+ },
+ "results": {
+  "box_minus_sphere_cavity": {
+   "name": "box_minus_sphere_cavity",
+   "family": "sphere",
+   "recipe": "evidence/round7/recipes/box_minus_sphere_cavity.json",
+   "description": "20 cube minus an r6 sphere fully inside (enclosed spherical cavity, 1 solid)",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 7095.221315766138,
+    "area": 2852.3893421169296,
+    "solids": 1,
+    "valid": true,
+    "faces": 7,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     20.0
+    ],
+    "center": [
+     10.0,
+     10.0,
+     10.0
+    ],
+    "inertia": [
+     520304.52028036583,
+     520304.52028036583,
+     520304.52028036583,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "build_s": 0.02633130000322126,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "ref_source": "FC",
+   "heat_before": 61.0,
+   "build_s": 0.0217,
+   "build": {
+    "faces": 7,
+    "edges": 12,
+    "vertices": 9,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 7202
+   },
+   "check_s": 0.0329,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.0198,
+   "kern": {
+    "volume": 7095.221315766143,
+    "area": 2852.38934211693,
+    "center": [
+     9.999999999999996,
+     9.999999999999996,
+     9.999999999999996
+    ],
+    "inertia": [
+     520304.520280367,
+     520304.5202803669,
+     520304.5202803669,
+     -4.656612873077393e-10,
+     -2.3283064365386963e-10,
+     -3.4924596548080444e-10
+    ]
+   },
+   "step_s": 0.6729,
+   "step": {
+    "volume": 7095.221315766138,
+    "area": 2852.3893421169296,
+    "solids": 1,
+    "valid": true,
+    "faces": 7,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     20.0
+    ],
+    "center": [
+     10.0,
+     10.0,
+     9.999999999999996
+    ],
+    "inertia": [
+     520304.52028036606,
+     520304.52028036606,
+     520304.52028036583,
+     0.0,
+     -1.1641532182693481e-10,
+     -1.1641532182693481e-10
+    ]
+   },
+   "center_abs": 3.552713678800501e-15,
+   "center_rel": 1.7763568394002506e-16,
+   "inertia_abs": 1.1641532182693481e-09,
+   "inertia_rel": 2.2374459050289335e-15,
+   "step_bbox_rel": 0.0,
+   "problems": [],
+   "status": "OK",
+   "detail": ""
+  },
+  "box_minus_sphere_corner": {
+   "name": "box_minus_sphere_corner",
+   "family": "sphere",
+   "recipe": "evidence/round7/recipes/box_minus_sphere_corner.json",
+   "description": "20 cube minus an r6 sphere centred on a corner (octant notch)",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 7886.9026644707665,
+    "area": 2371.7256661176916,
+    "solids": 1,
+    "valid": true,
+    "faces": 7,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     20.0
+    ],
+    "center": [
+     9.888865833947712,
+     9.88886583394771,
+     9.88886583394771
+    ],
+    "inertia": [
+     519069.20563346124,
+     519069.2056334615,
+     519069.2056334615,
+     6836.16303412558,
+     6836.16303412558,
+     6836.163034125464
+    ],
+    "build_s": 0.044115299999248236,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "ref_source": "FC",
+   "heat_before": 61.0,
+   "build_s": 0.0632,
+   "build": {
+    "faces": 7,
+    "edges": 15,
+    "vertices": 10,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 8227
+   },
+   "check_s": 0.055,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.0375,
+   "kern": {
+    "volume": 7886.90266447077,
+    "area": 2371.7256661176925,
+    "center": [
+     9.888865833947705,
+     9.888865833947705,
+     9.888865833947705
+    ],
+    "inertia": [
+     519069.2056334629,
+     519069.20563346264,
+     519069.2056334629,
+     6836.163034124998,
+     6836.1630341247655,
+     6836.1630341247655
+    ]
+   },
+   "step_s": 0.631,
+   "step": {
+    "volume": 7886.902664470766,
+    "area": 2371.7256661176916,
+    "solids": 1,
+    "valid": true,
+    "faces": 7,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     20.0
+    ],
+    "center": [
+     9.88886583394771,
+     9.888865833947712,
+     9.88886583394771
+    ],
+    "inertia": [
+     519069.2056334608,
+     519069.205633461,
+     519069.205633461,
+     6836.163034125697,
+     6836.163034125697,
+     6836.163034125813
+    ]
+   },
+   "center_abs": 7.105427357601002e-15,
+   "center_rel": 3.552713678800501e-16,
+   "inertia_abs": 1.6298145055770874e-09,
+   "inertia_rel": 3.1398790139902346e-15,
+   "step_bbox_rel": 0.0,
+   "problems": [],
+   "status": "OK",
+   "detail": ""
+  },
+  "box_minus_sphere_side": {
+   "name": "box_minus_sphere_side",
+   "family": "sphere",
+   "recipe": "evidence/round7/recipes/box_minus_sphere_side.json",
+   "description": "20 cube minus an r5 sphere centred on a side face centre (hemispherical notch)",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 7738.200612200849,
+    "area": 2478.539816339745,
+    "solids": 1,
+    "valid": true,
+    "faces": 7,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     20.0
+    ],
+    "center": [
+     9.725114386086831,
+     10.0,
+     10.0
+    ],
+    "inertia": [
+     530715.3394553419,
+     513768.16302371747,
+     513768.16302371747,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "build_s": 0.03578330000163987,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "ref_source": "FC",
+   "heat_before": 61.0,
+   "build_s": 0.0222,
+   "build": {
+    "faces": 7,
+    "edges": 13,
+    "vertices": 9,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 7578
+   },
+   "check_s": 0.0222,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.0214,
+   "kern": {
+    "volume": 7738.200612200854,
+    "area": 2478.5398163397454,
+    "center": [
+     9.725114386086828,
+     9.999999999999995,
+     9.999999999999996
+    ],
+    "inertia": [
+     530715.3394553427,
+     513768.1630237178,
+     513768.16302371817,
+     -3.4924596548080444e-10,
+     -2.3283064365386963e-10,
+     -4.656612873077393e-10
+    ]
+   },
+   "step_s": 0.6833,
+   "step": {
+    "volume": 7738.20061220085,
+    "area": 2478.5398163397444,
+    "solids": 1,
+    "valid": true,
+    "faces": 7,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.000000005,
+     20.0,
+     20.0
+    ],
+    "center": [
+     9.725114386086831,
+     10.000000000000002,
+     9.999999999999998
+    ],
+    "inertia": [
+     530715.3394553417,
+     513768.16302371793,
+     513768.163023717,
+     -1.1641532182693481e-10,
+     -3.4924596548080444e-10,
+     0.0
+    ]
+   },
+   "center_abs": 5.329070518200751e-15,
+   "center_rel": 2.6645352591003756e-16,
+   "inertia_abs": 8.149072527885437e-10,
+   "inertia_rel": 1.535488410086017e-15,
+   "step_bbox_rel": 2.5e-10,
+   "problems": [],
+   "status": "OK",
+   "detail": ""
+  },
+  "box_minus_sphere_top": {
+   "name": "box_minus_sphere_top",
+   "family": "sphere",
+   "recipe": "evidence/round7/recipes/box_minus_sphere_top.json",
+   "description": "20x20x12 box minus an r6 sphere centred on the top face centre (spherical dimple)",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 4347.61065788307,
+    "area": 1873.0973355292322,
+    "solids": 1,
+    "valid": true,
+    "faces": 7,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     12.0
+    ],
+    "center": [
+     9.999999999999996,
+     10.000000000000002,
+     5.609794858271756
+    ],
+    "inertia": [
+     206352.12196687446,
+     206352.12196687516,
+     313485.5934735162,
+     0.0,
+     -8.731149137020111e-11,
+     2.9103830456733704e-11
+    ],
+    "build_s": 0.025854600011371076,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "ref_source": "FC",
+   "heat_before": 61.0,
+   "build_s": 0.027,
+   "build": {
+    "faces": 7,
+    "edges": 13,
+    "vertices": 9,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 7578
+   },
+   "check_s": 0.0209,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.0198,
+   "kern": {
+    "volume": 4347.610657883071,
+    "area": 1873.0973355292329,
+    "center": [
+     10.0,
+     9.999999999999998,
+     5.609794858271754
+    ],
+    "inertia": [
+     206352.12196687487,
+     206352.12196687487,
+     313485.5934735163,
+     -5.820766091346741e-11,
+     -2.9103830456733704e-11,
+     -1.1641532182693481e-10
+    ]
+   },
+   "step_s": 0.6213,
+   "step": {
+    "volume": 4347.6106578830695,
+    "area": 1873.0973355292326,
+    "solids": 1,
+    "valid": true,
+    "faces": 7,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     12.000000006
+    ],
+    "center": [
+     9.999999999999996,
+     10.000000000000002,
+     5.609794858271756
+    ],
+    "inertia": [
+     206352.12196687434,
+     206352.12196687493,
+     313485.5934735162,
+     -5.820766091346741e-11,
+     -8.731149137020111e-11,
+     8.731149137020111e-11
+    ]
+   },
+   "center_abs": 3.552713678800501e-15,
+   "center_rel": 1.7763568394002506e-16,
+   "inertia_abs": 4.0745362639427185e-10,
+   "inertia_rel": 1.299752316779732e-15,
+   "step_bbox_rel": 5e-10,
+   "problems": [],
+   "status": "OK",
+   "detail": ""
+  },
+  "cbore_edge_breakout_x": {
+   "name": "cbore_edge_breakout_x",
+   "family": "edge_fasteners",
+   "recipe": "evidence/round7/recipes/cbore_edge_breakout_x.json",
+   "description": "20x20x8 plate, counterbored hole dia4/cb10x3 at x=4: counterbore crosses x=0 side",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 2913.8112810684656,
+    "area": 1534.6418581869727,
+    "solids": 1,
+    "valid": true,
+    "faces": 9,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     8.0
+    ],
+    "center": [
+     10.570775576439994,
+     10.0,
+     3.840708837920535
+    ],
+    "inertia": [
+     120310.81754584296,
+     109922.74835932284,
+     199919.63961742294,
+     0.0,
+     -2914.788589173433,
+     1.4551915228366852e-11
+    ],
+    "build_s": 0.06922169998870231,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "ref_source": "FC",
+   "heat_before": 61.0,
+   "build_s": 0.0441,
+   "build": {
+    "faces": 9,
+    "edges": 21,
+    "vertices": 14,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 10950
+   },
+   "check_s": 0.0479,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.0425,
+   "kern": {
+    "volume": 2913.811281068467,
+    "area": 1534.641858186973,
+    "center": [
+     10.570775576439988,
+     9.999999999999998,
+     3.8407088379205336
+    ],
+    "inertia": [
+     120310.81754584314,
+     109922.74835932307,
+     199919.6396174233,
+     -1.1641532182693481e-10,
+     -2914.7885891735204,
+     -2.9103830456733704e-11
+    ]
+   },
+   "step_s": 0.601,
+   "step": {
+    "volume": 2913.8112810684665,
+    "area": 1534.6418581869727,
+    "solids": 1,
+    "valid": true,
+    "faces": 9,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     8.0
+    ],
+    "center": [
+     10.57077557643999,
+     9.999999999999998,
+     3.8407088379205336
+    ],
+    "inertia": [
+     120310.81754584302,
+     109922.74835932296,
+     199919.63961742306,
+     -1.1641532182693481e-10,
+     -2914.7885891734913,
+     -2.9103830456733704e-11
+    ]
+   },
+   "center_abs": 5.329070518200751e-15,
+   "center_rel": 2.6645352591003756e-16,
+   "inertia_abs": 3.4924596548080444e-10,
+   "inertia_rel": 1.7469317479220174e-15,
+   "step_bbox_rel": 0.0,
+   "problems": [],
+   "status": "OK",
+   "detail": ""
+  },
+  "cbore_side_edge_breakout": {
+   "name": "cbore_side_edge_breakout",
+   "family": "edge_fasteners",
+   "recipe": "evidence/round7/recipes/cbore_side_edge_breakout.json",
+   "description": "30x20x12 plate, side-face counterbored hole dia4/cb10x3 at y=3: cb crosses y=0 edge",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 6658.635685743187,
+    "area": 2756.5881884266246,
+    "solids": 1,
+    "valid": true,
+    "faces": 9,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     30.0,
+     20.0,
+     12.0
+    ],
+    "center": [
+     14.66674282114538,
+     10.549894959358932,
+     6.000000000000001
+    ],
+    "inertia": [
+     296639.1927440687,
+     565607.6169604834,
+     692843.297563591,
+     -15025.504895379534,
+     1.1641532182693481e-10,
+     -5.820766091346741e-11
+    ],
+    "build_s": 0.0675840999756474,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "ref_source": "FC",
+   "heat_before": 61.0,
+   "build_s": 0.1172,
+   "build": {
+    "faces": 9,
+    "edges": 23,
+    "vertices": 16,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 11693
+   },
+   "check_s": 0.0417,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.0493,
+   "kern": {
+    "volume": 6658.63568574319,
+    "area": 2756.5881884266255,
+    "center": [
+     14.666742821145371,
+     10.54989495935893,
+     6.0
+    ],
+    "inertia": [
+     296639.19274406857,
+     565607.6169604847,
+     692843.2975635924,
+     -15025.50489538,
+     -3.4924596548080444e-10,
+     -1.1641532182693481e-10
+    ]
+   },
+   "step_s": 0.6364,
+   "step": {
+    "volume": 6658.635685743188,
+    "area": 2756.588188426625,
+    "solids": 1,
+    "valid": true,
+    "faces": 9,
+    "bbox": [
+     0.0,
+     -4.440892098500626e-16,
+     0.0,
+     30.0,
+     20.0,
+     12.0
+    ],
+    "center": [
+     14.66674282114538,
+     10.549894959358936,
+     6.0
+    ],
+    "inertia": [
+     296639.192744068,
+     565607.6169604836,
+     692843.2975635901,
+     -15025.504895378835,
+     3.4924596548080444e-10,
+     1.1641532182693481e-10
+    ]
+   },
+   "center_abs": 8.881784197001252e-15,
+   "center_rel": 2.9605947323337506e-16,
+   "inertia_abs": 1.3969838619232178e-09,
+   "inertia_rel": 2.016305659354378e-15,
+   "step_bbox_rel": 0.0,
+   "problems": [],
+   "status": "OK",
+   "detail": ""
+  },
+  "chamfer_cylthru_outer_vert": {
+   "name": "chamfer_cylthru_outer_vert",
+   "family": "cylbox_blend",
+   "recipe": "evidence/round7/recipes/chamfer_cylthru_outer_vert.json",
+   "description": "20x20x10 box with r3 Z through hole, one outer vertical edge chamfered 1.5",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 3706.006661176918,
+    "area": 1720.9100948863675,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     9.971161681623622,
+     10.02883831837638,
+     5.0
+    ],
+    "inertia": [
+     162560.74881884595,
+     162560.748818846,
+     263354.71995140973,
+     -1017.6914702765062,
+     0.0,
+     -2.9103830456733704e-11
+    ],
+    "build_s": 0.07546510000247508,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "ref_source": "FC",
+   "heat_before": 61.0,
+   "build_s": 0.0312,
+   "build": {
+    "faces": 8,
+    "edges": 18,
+    "vertices": 12,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 9659
+   },
+   "check_s": 0.0335,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.0295,
+   "kern": {
+    "volume": 3706.0066611769207,
+    "area": 1720.9100948863681,
+    "center": [
+     9.971161681623618,
+     10.028838318376376,
+     4.999999999999997
+    ],
+    "inertia": [
+     162560.748818846,
+     162560.74881884613,
+     263354.7199514101,
+     -1017.6914702766226,
+     -5.820766091346741e-11,
+     -2.9103830456733704e-11
+    ]
+   },
+   "step_s": 0.6658,
+   "step": {
+    "volume": 3706.0066611769184,
+    "area": 1720.9100948863677,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     0.0,
+     -2.220446049250313e-16,
+     0.0,
+     20.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     9.97116168162362,
+     10.02883831837638,
+     5.0
+    ],
+    "inertia": [
+     162560.7488188459,
+     162560.74881884595,
+     263354.71995140996,
+     -1017.691470276448,
+     0.0,
+     0.0
+    ]
+   },
+   "center_abs": 3.552713678800501e-15,
+   "center_rel": 1.7763568394002506e-16,
+   "inertia_abs": 3.4924596548080444e-10,
+   "inertia_rel": 1.326142799131309e-15,
+   "step_bbox_rel": 0.0,
+   "problems": [],
+   "status": "OK",
+   "detail": ""
+  },
+  "chamfer_cylthru_rim_bottom": {
+   "name": "chamfer_cylthru_rim_bottom",
+   "family": "cylbox_blend",
+   "recipe": "evidence/round7/recipes/chamfer_cylthru_rim_bottom.json",
+   "description": "20x20x10 box with r3 Z through hole, bottom hole rim chamfered 0.8",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 3710.688638135813,
+    "area": 1723.9462658615932,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     10.000000000000004,
+     10.0,
+     5.008387765661008
+    ],
+    "inertia": [
+     163490.91943684826,
+     163490.91943684808,
+     265323.52532372624,
+     1.1641532182693481e-10,
+     1.4551915228366852e-10,
+     2.9103830456733704e-11
+    ],
+    "build_s": 0.013933799986261874,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "ref_source": "FC",
+   "heat_before": 61.0,
+   "build_s": 0.0354,
+   "build": {
+    "faces": 8,
+    "edges": 16,
+    "vertices": 11,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 9086
+   },
+   "check_s": 0.0313,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.0326,
+   "kern": {
+    "volume": 3710.6886381358154,
+    "area": 1723.9462658615935,
+    "center": [
+     9.999999999999996,
+     9.999999999999995,
+     5.008387765661006
+    ],
+    "inertia": [
+     163490.91943684872,
+     163490.91943684855,
+     265323.5253237271,
+     -1.7462298274040222e-10,
+     -8.731149137020111e-11,
+     -1.1641532182693481e-10
+    ]
+   },
+   "step_s": 0.6578,
+   "step": {
+    "volume": 3710.688638135814,
+    "area": 1723.946265861593,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     0.0,
+     0.0,
+     -1e-07,
+     20.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     10.000000000000002,
+     9.999999999999998,
+     5.0083877656610065
+    ],
+    "inertia": [
+     163490.91943684837,
+     163490.91943684826,
+     265323.5253237266,
+     5.820766091346741e-11,
+     8.731149137020111e-11,
+     0.0
+    ]
+   },
+   "center_abs": 7.105427357601002e-15,
+   "center_rel": 3.552713678800501e-16,
+   "inertia_abs": 8.731149137020111e-10,
+   "inertia_rel": 3.2907557391931497e-15,
+   "step_bbox_rel": 1e-07,
+   "problems": [],
+   "status": "OK",
+   "detail": ""
+  },
+  "chamfer_cylthru_rim_top": {
+   "name": "chamfer_cylthru_rim_top",
+   "family": "cylbox_blend",
+   "recipe": "evidence/round7/recipes/chamfer_cylthru_rim_top.json",
+   "description": "20x20x10 box with r3 Z through hole, top hole rim chamfered 0.8",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 3710.6886381358136,
+    "area": 1723.9462658615932,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     10.0,
+     9.999999999999998,
+     4.991612234338992
+    ],
+    "inertia": [
+     163490.91943684837,
+     163490.91943684837,
+     265323.5253237267,
+     0.0,
+     -2.9103830456733704e-11,
+     -8.731149137020111e-11
+    ],
+    "build_s": 0.012868099991464987,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "ref_source": "FC",
+   "heat_before": 61.0,
+   "build_s": 0.0332,
+   "build": {
+    "faces": 8,
+    "edges": 16,
+    "vertices": 11,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 9084
+   },
+   "check_s": 0.0341,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.0387,
+   "kern": {
+    "volume": 3710.688638135816,
+    "area": 1723.9462658615935,
+    "center": [
+     9.999999999999998,
+     9.999999999999995,
+     4.991612234338991
+    ],
+    "inertia": [
+     163490.91943684872,
+     163490.9194368485,
+     265323.52532372694,
+     -1.1641532182693481e-10,
+     -2.9103830456733704e-11,
+     -5.820766091346741e-11
+    ]
+   },
+   "step_s": 0.636,
+   "step": {
+    "volume": 3710.688638135813,
+    "area": 1723.946265861593,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     10.0000001
+    ],
+    "center": [
+     10.000000000000004,
+     10.0,
+     4.991612234338993
+    ],
+    "inertia": [
+     163490.91943684843,
+     163490.91943684814,
+     265323.52532372635,
+     5.820766091346741e-11,
+     2.9103830456733704e-11,
+     0.0
+    ]
+   },
+   "center_abs": 3.552713678800501e-15,
+   "center_rel": 1.7763568394002506e-16,
+   "inertia_abs": 3.4924596548080444e-10,
+   "inertia_rel": 1.3163022956772575e-15,
+   "step_bbox_rel": 1e-08,
+   "problems": [],
+   "status": "OK",
+   "detail": ""
+  },
+  "chamfer_sidehole_outer_edge": {
+   "name": "chamfer_sidehole_outer_edge",
+   "family": "cylbox_blend",
+   "recipe": "evidence/round7/recipes/chamfer_sidehole_outer_edge.json",
+   "description": "20x20x12 box with r3 X through hole, top-front outer edge chamfered 1.0",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 4224.513322353837,
+    "area": 2067.726721913621,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     12.0
+    ],
+    "center": [
+     10.0,
+     10.022882320232052,
+     5.986586226070867
+    ],
+    "inertia": [
+     213795.6712124471,
+     196822.33893990132,
+     298607.5537628017,
+     5.820766091346741e-11,
+     2.9103830456733704e-11,
+     -548.7966648130969
+    ],
+    "build_s": 0.03349709999747574,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "ref_source": "FC",
+   "heat_before": 61.0,
+   "build_s": 0.0298,
+   "build": {
+    "faces": 8,
+    "edges": 18,
+    "vertices": 12,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 9643
+   },
+   "check_s": 0.0298,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.0368,
+   "kern": {
+    "volume": 4224.513322353839,
+    "area": 2067.726721913621,
+    "center": [
+     10.0,
+     10.022882320232046,
+     5.986586226070867
+    ],
+    "inertia": [
+     213795.67121244746,
+     196822.33893990138,
+     298607.5537628018,
+     -1.1641532182693481e-10,
+     2.9103830456733704e-11,
+     -548.7966648132715
+    ]
+   },
+   "step_s": 0.6235,
+   "step": {
+    "volume": 4224.513322353838,
+    "area": 2067.72672191362,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     0.0,
+     -2.220446049250313e-16,
+     0.0,
+     20.0,
+     20.0,
+     12.0
+    ],
+    "center": [
+     10.0,
+     10.022882320232052,
+     5.986586226070866
+    ],
+    "inertia": [
+     213795.671212447,
+     196822.33893990156,
+     298607.55376280146,
+     1.1641532182693481e-10,
+     2.9103830456733704e-11,
+     -548.7966648130969
+    ]
+   },
+   "center_abs": 5.329070518200751e-15,
+   "center_rel": 2.6645352591003756e-16,
+   "inertia_abs": 3.4924596548080444e-10,
+   "inertia_rel": 1.1695818176060853e-15,
+   "step_bbox_rel": 0.0,
+   "problems": [],
+   "status": "OK",
+   "detail": ""
+  },
+  "common_cyl_equal_cross": {
+   "name": "common_cyl_equal_cross",
+   "family": "cyl_intersect",
+   "recipe": "evidence/round7/recipes/common_cyl_equal_cross.json",
+   "description": "common of two equal r4 perpendicular cylinders crossing at the origin (Steinmetz solid)",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 341.33333333948167,
+    "area": 256.0000000038766,
+    "solids": 1,
+    "valid": true,
+    "faces": 4,
+    "bbox": [
+     -3.999999999999999,
+     -3.999999999999999,
+     -4.0,
+     3.999999999999999,
+     3.999999999999999,
+     4.0
+    ],
+    "center": [
+     -5.0252791510479655e-11,
+     -1.5678291997717896e-12,
+     -6.727650931060068e-13
+    ],
+    "inertia": [
+     2548.622222281678,
+     2548.6222222724514,
+     2912.7111111642675,
+     -7.437819249120648e-10,
+     -1.4197366110003487e-09,
+     3.1746702394149546e-09
+    ],
+    "build_s": 0.04398459999356419,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "ref_source": "FC",
+   "heat_before": 61.0,
+   "build_s": 0.0274,
+   "build": {
+    "faces": 4,
+    "edges": 4,
+    "vertices": 2,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 4467
+   },
+   "check_s": 0.0262,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.0279,
+   "kern": {
+    "volume": 341.3333333333336,
+    "area": 256.0000000000001,
+    "center": [
+     8.326672684688668e-17,
+     4.772793488552747e-16,
+     -3.4284505573065036e-16
+    ],
+    "inertia": [
+     2548.622222222224,
+     2548.622222222223,
+     2912.7111111111126,
+     3.9350612171691885e-14,
+     -1.7199972999690237e-14,
+     -1.0690911047064932e-14
+    ]
+   },
+   "step_s": 0.6541,
+   "step": {
+    "volume": 341.33305786601625,
+    "area": 255.99979339951264,
+    "solids": 1,
+    "valid": true,
+    "faces": 4,
+    "bbox": [
+     -4.000000000000001,
+     -4.000000000000001,
+     -4.0,
+     4.000000000000001,
+     4.000000000000001,
+     4.0
+    ],
+    "center": [
+     1.665335880919006e-16,
+     -6.001458438027262e-17,
+     -4.909928220169633e-16
+    ],
+    "inertia": [
+     2548.6197460247386,
+     2548.6197460247386,
+     2912.7063671926135,
+     5.684341886080803e-14,
+     1.340387863784717e-12,
+     -1.3705579262924917e-12
+    ]
+   },
+   "center_abs": 5.02528747772065e-11,
+   "center_rel": 6.281609347150813e-12,
+   "inertia_abs": 5.9454123402247205e-08,
+   "inertia_rel": 2.041195337716902e-11,
+   "step_bbox_rel": 0.0,
+   "problems": [],
+   "status": "OK",
+   "detail": ""
+  },
+  "common_cyl_oblique45": {
+   "name": "common_cyl_oblique45",
+   "family": "cyl_intersect",
+   "recipe": "evidence/round7/recipes/common_cyl_oblique45.json",
+   "description": "common of two r4 cylinders crossing at 45 degrees at the origin",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 482.71822929833803,
+    "area": 362.03867197303765,
+    "solids": 1,
+    "valid": true,
+    "faces": 4,
+    "bbox": [
+     -9.65685424949238,
+     -4.0,
+     -4.000000000000001,
+     9.656854249492376,
+     4.0,
+     4.000000000000001
+    ],
+    "center": [
+     -1.062345361252206e-10,
+     1.2490903359174586e-12,
+     -4.411204937810462e-11
+    ],
+    "inertia": [
+     3604.29611210793,
+     8238.39111345336,
+     7723.49166889429,
+     -1.82388775810271e-09,
+     -2059.5977783931703,
+     -1.4521657644915046e-09
+    ],
+    "build_s": 0.054120799992233515,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "ref_source": "FC",
+   "heat_before": 61.0,
+   "build_s": 0.0274,
+   "build": {
+    "faces": 4,
+    "edges": 7,
+    "vertices": 5,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 6221
+   },
+   "check_s": 0.0277,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.0348,
+   "kern": {
+    "volume": 482.71822929001644,
+    "area": 362.0386719675123,
+    "center": [
+     -1.6485970816179637e-15,
+     2.280760907902731e-16,
+     -8.05945681191689e-16
+    ],
+    "inertia": [
+     3604.2961120321215,
+     8238.391113216276,
+     7723.491668640259,
+     -3.243911709959269e-13,
+     -2059.5977783040685,
+     4.559534790047838e-13
+    ]
+   },
+   "step_s": 0.6843,
+   "step": {
+    "volume": 482.71803794162724,
+    "area": 362.03854776406695,
+    "solids": 1,
+    "valid": true,
+    "faces": 4,
+    "bbox": [
+     -9.65685424949238,
+     -4.0,
+     -3.999999999999999,
+     9.656854249492376,
+     4.0,
+     3.999999999999999
+    ],
+    "center": [
+     2.7757530492950017e-06,
+     5.225466035419584e-16,
+     1.1497545589363063e-06
+    ],
+    "inertia": [
+     3604.2946176152464,
+     8238.381812569216,
+     7723.483570350952,
+     -1.3818205105434611e-12,
+     -2059.5944763678526,
+     2.62076104128946e-12
+    ]
+   },
+   "center_abs": 1.0623288752813899e-10,
+   "center_rel": 5.50038784802635e-12,
+   "inertia_abs": 2.540309651521966e-07,
+   "inertia_rel": 3.0835021262508645e-11,
+   "step_bbox_rel": 0.0,
+   "problems": [],
+   "status": "OK",
+   "detail": ""
+  },
+  "common_cyl_offset_cross": {
+   "name": "common_cyl_offset_cross",
+   "family": "cyl_intersect",
+   "recipe": "evidence/round7/recipes/common_cyl_offset_cross.json",
+   "description": "common of r5 X and r4 Y cylinders whose axes are offset 2 mm in z",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 392.036890784756,
+    "area": 293.01241243333556,
+    "solids": 1,
+    "valid": true,
+    "faces": 2,
+    "bbox": [
+     -4.000000106069034,
+     -5.00000010094044,
+     -2.0000001000311665,
+     4.000000097603624,
+     5.0000001009404365,
+     5.0000001
+    ],
+    "center": [
+     0.0,
+     0.0,
+     1.3731809905904218
+    ],
+    "inertia": [
+     3765.30778780103,
+     2784.2647357814885,
+     4315.33646267001,
+     -0.0,
+     -0.0,
+     -0.0
+    ],
+    "build_s": 0.11310909999883734,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "ref_source": "analytic",
+   "stored_fc": {
+    "volume": 392.0376916185337,
+    "area": 293.0177430626147,
+    "solids": 1,
+    "valid": true,
+    "faces": 2,
+    "bbox": [
+     -4.000000106069034,
+     -5.00000010094044,
+     -2.0000001000311665,
+     4.000000097603624,
+     5.0000001009404365,
+     5.0000001
+    ],
+    "center": [
+     -3.1417673551244836e-05,
+     -2.0350346209180727e-10,
+     1.3731789897573756
+    ],
+    "inertia": [
+     3765.3285876832783,
+     2784.248294680834,
+     4315.3507888227605,
+     7.515402786090693e-08,
+     0.02452406559035434,
+     -3.961789913776854e-08
+    ],
+    "build_s": 0.11310909999883734,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "heat_before": 61.0,
+   "build_s": 0.1452,
+   "build": {
+    "faces": 2,
+    "edges": 2,
+    "vertices": 2,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 219334
+   },
+   "check_s": 0.1388,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.1348,
+   "kern": {
+    "volume": 392.0368907305332,
+    "area": 293.0124123950643,
+    "center": [
+     1.017256937305836e-09,
+     -1.2166234551454307e-10,
+     1.373180990317937
+    ],
+    "inertia": [
+     3765.307786260087,
+     2784.2647351211185,
+     4315.336461415342,
+     -5.500052155168206e-08,
+     -5.675486571535734e-07,
+     -7.797485947773082e-08
+    ]
+   },
+   "step_s": 0.7341,
+   "step": {
+    "volume": 392.03689633296585,
+    "area": 293.0124154777618,
+    "solids": 1,
+    "valid": true,
+    "faces": 2,
+    "bbox": [
+     -4.000000099989656,
+     -5.000000099990786,
+     -2.0000000999891867,
+     4.000000099996359,
+     5.000000099972686,
+     5.000000099997573
+    ],
+    "center": [
+     1.9812782186222152e-09,
+     -1.1055284531718608e-08,
+     1.3731809891577138
+    ],
+    "inertia": [
+     3765.3078074358673,
+     2784.2647806401433,
+     4315.336489626722,
+     -4.950450899975469e-06,
+     -8.069057603534908e-07,
+     -1.942060026185507e-06
+    ]
+   },
+   "center_abs": 1.017256937305836e-09,
+   "center_rel": 1.0172569167693642e-10,
+   "inertia_abs": 1.5409427760459948e-06,
+   "inertia_rel": 3.5708519819392566e-10,
+   "step_bbox_rel": 1.52e-09,
+   "problems": [],
+   "status": "OK",
+   "detail": ""
+  },
+  "common_cyl_unequal_cross": {
+   "name": "common_cyl_unequal_cross",
+   "family": "cyl_intersect",
+   "recipe": "evidence/round7/recipes/common_cyl_unequal_cross.json",
+   "description": "common of an r6 X cylinder and an r3 Y cylinder crossing at the origin",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 328.3286374453458,
+    "area": 269.8215977961896,
+    "solids": 1,
+    "valid": true,
+    "faces": 3,
+    "bbox": [
+     -3.0000000996564364,
+     -6.000000099706401,
+     -3.0000001000147978,
+     3.000000099656434,
+     6.000000099706403,
+     3.0000001000000007
+    ],
+    "center": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "inertia": [
+     4415.706975920392,
+     1460.7492389122804,
+     4449.166235103944,
+     -0.0,
+     -0.0,
+     -0.0
+    ],
+    "build_s": 0.07434320001630113,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "ref_source": "analytic",
+   "stored_fc": {
+    "volume": 328.32542920831554,
+    "area": 269.8198850742432,
+    "solids": 1,
+    "valid": true,
+    "faces": 3,
+    "bbox": [
+     -3.0000000996564364,
+     -6.000000099706401,
+     -3.0000001000147978,
+     3.000000099656434,
+     6.000000099706403,
+     3.0000001000000007
+    ],
+    "center": [
+     3.617001429265373e-06,
+     -0.00014584527310288568,
+     4.65001809398299e-05
+    ],
+    "inertia": [
+     4415.641790093007,
+     1460.7401107985338,
+     4449.08854002731,
+     -0.0034179566270508676,
+     0.0006381124042663283,
+     0.019146202047151947
+    ],
+    "build_s": 0.07434320001630113,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "heat_before": 61.0,
+   "build_s": 0.0453,
+   "build": {
+    "faces": 3,
+    "edges": 3,
+    "vertices": 2,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 61229
+   },
+   "check_s": 0.0426,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.0447,
+   "kern": {
+    "volume": 328.32863729966425,
+    "area": 269.8215976471731,
+    "center": [
+     7.193148611706573e-17,
+     2.449364212423966e-15,
+     7.565372510245925e-11
+    ],
+    "inertia": [
+     4415.706973120437,
+     1460.749237708831,
+     4449.166231831121,
+     2.1157071483171332e-15,
+     -2.3275790138607885e-13,
+     -4.480252199850478e-13
+    ]
+   },
+   "step_s": 0.6611,
+   "step": {
+    "volume": 328.32863246700725,
+    "area": 269.82159330092236,
+    "solids": 1,
+    "valid": true,
+    "faces": 3,
+    "bbox": [
+     -3.0000001,
+     -6.0000001,
+     -3.0000001,
+     3.0000000999999994,
+     6.0000001,
+     3.0000001000567185
+    ],
+    "center": [
+     8.817494332748067e-15,
+     -4.6185679186527705e-10,
+     3.2102144999613966e-08
+    ],
+    "inertia": [
+     4415.706878797219,
+     1460.7492131889505,
+     4449.166129318499,
+     -3.165150207436985e-11,
+     3.935458355611638e-12,
+     6.068524246181354e-08
+    ]
+   },
+   "center_abs": 7.565372510245925e-11,
+   "center_rel": 6.304476987105484e-12,
+   "inertia_abs": 3.2728230507927947e-06,
+   "inertia_rel": 7.356036789478002e-10,
+   "step_bbox_rel": 1.15e-10,
+   "problems": [],
+   "status": "OK",
+   "detail": ""
+  },
+  "csink_corner_breakout": {
+   "name": "csink_corner_breakout",
+   "family": "edge_fasteners",
+   "recipe": "evidence/round7/recipes/csink_corner_breakout.json",
+   "description": "20x20x6 plate, countersunk hole dia3 x 8 x 90 at (3,3): rim crosses both x=0 and y=0",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 2314.5948248794916,
+    "area": 1306.8885791260132,
+    "solids": 1,
+    "valid": true,
+    "faces": 9,
+    "bbox": [
+     0.0,
+     -1.7763568394002505e-15,
+     0.0,
+     20.0,
+     20.0,
+     6.000000000000001
+    ],
+    "center": [
+     10.25628459514126,
+     10.2562845951418,
+     2.958954382910774
+    ],
+    "inertia": [
+     82416.49936765595,
+     82416.49936766637,
+     151142.5428914238,
+     4271.903125481622,
+     -676.7315180686855,
+     -676.7315180731239
+    ],
+    "build_s": 0.0624227000225801,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "ref_source": "FC",
+   "heat_before": 61.0,
+   "build_s": 0.0356,
+   "build": {
+    "faces": 9,
+    "edges": 21,
+    "vertices": 14,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 11587
+   },
+   "check_s": 0.0339,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.035,
+   "kern": {
+    "volume": 2314.5948248767227,
+    "area": 1306.8885791241798,
+    "center": [
+     10.25628459514624,
+     10.256284595146239,
+     2.958954382914315
+    ],
+    "inertia": [
+     82416.49936773276,
+     82416.49936773276,
+     151142.54289144615,
+     4271.903125463083,
+     -676.7315179718134,
+     -676.7315179718425
+    ]
+   },
+   "step_s": 0.6747,
+   "step": {
+    "volume": 2314.59482490143,
+    "area": 1306.8885791357834,
+    "solids": 1,
+    "valid": true,
+    "faces": 9,
+    "bbox": [
+     -1.000000004440892e-07,
+     -1.0000000177635683e-07,
+     0.0,
+     20.0,
+     20.0,
+     6.0000001
+    ],
+    "center": [
+     10.256284595073454,
+     10.256284595075218,
+     2.958954382934907
+    ],
+    "inertia": [
+     82416.49936901225,
+     82416.4993690576,
+     151142.54289386136,
+     4271.9031242731435,
+     -676.7315176620614,
+     -676.7315176732227
+    ]
+   },
+   "center_abs": 4.980904577678302e-12,
+   "center_rel": 2.490452288839151e-13,
+   "inertia_abs": 1.0128132998943329e-07,
+   "inertia_rel": 6.701047107708828e-13,
+   "step_bbox_rel": 1e-07,
+   "problems": [],
+   "status": "OK",
+   "detail": ""
+  },
+  "csink_edge_breakout_x": {
+   "name": "csink_edge_breakout_x",
+   "family": "edge_fasteners",
+   "recipe": "evidence/round7/recipes/csink_edge_breakout_x.json",
+   "description": "20x20x5 plate, countersunk hole dia3.2 x 8 x 90 at x=2.5: cone breaks out of x=0 side",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 1920.1020507597295,
+    "area": 1218.8935008596295,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     -4.440892098500626e-16,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     5.0
+    ],
+    "center": [
+     10.306353351490205,
+     9.999999999999998,
+     2.4641016226832613
+    ],
+    "inertia": [
+     70448.00816687709,
+     65966.1284971468,
+     128516.73833774816,
+     -2.9103830456733704e-11,
+     -515.0103071898047,
+     -7.275957614183426e-12
+    ],
+    "build_s": 0.05354090000037104,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "ref_source": "FC",
+   "heat_before": 61.0,
+   "build_s": 0.0349,
+   "build": {
+    "faces": 8,
+    "edges": 18,
+    "vertices": 12,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 10050
+   },
+   "check_s": 0.0365,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.032,
+   "kern": {
+    "volume": 1920.1020506891075,
+    "area": 1218.8935008936776,
+    "center": [
+     10.306353351805354,
+     9.999999999999998,
+     2.464101622611646
+    ],
+    "inertia": [
+     70448.00816624638,
+     65966.12849148546,
+     128516.73833201853,
+     -2.9103830456733704e-11,
+     -515.0103084027724,
+     -7.275957614183426e-12
+    ]
+   },
+   "step_s": 0.6716,
+   "step": {
+    "volume": 1920.102050657559,
+    "area": 1218.8935010752837,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     -1.0000000088817842e-07,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     5.000000100000001
+    ],
+    "center": [
+     10.30635335199309,
+     9.999999999999998,
+     2.4641016225735886
+    ],
+    "inertia": [
+     70448.0081657723,
+     65966.12848782563,
+     128516.73832815024,
+     -8.731149137020111e-11,
+     -515.0103091789133,
+     -1.4551915228366852e-11
+    ]
+   },
+   "center_abs": 3.1514879594851664e-10,
+   "center_rel": 1.575743979742583e-11,
+   "inertia_abs": 5.729627446271479e-06,
+   "inertia_rel": 4.458273311616222e-11,
+   "step_bbox_rel": 1e-07,
+   "problems": [],
+   "status": "OK",
+   "detail": ""
+  },
+  "csink_edge_breakout_x2": {
+   "name": "csink_edge_breakout_x2",
+   "family": "edge_fasteners",
+   "recipe": "evidence/round7/recipes/csink_edge_breakout_x2.json",
+   "description": "30x20x8 plate, countersunk hole dia4 x 10 x 90 at x=4.5: 5 mm rim crosses x=0 side",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 4614.936613667241,
+    "area": 2062.980527031926,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     30.0,
+     20.0,
+     8.0
+    ],
+    "center": [
+     15.420767684210517,
+     9.999999999999998,
+     3.943570939910399
+    ],
+    "inertia": [
+     183659.5835314683,
+     362473.7004969064,
+     497717.1530563042,
+     -2.3283064365386963e-10,
+     -2838.741344731592,
+     0.0
+    ],
+    "build_s": 0.05487959997844882,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "ref_source": "FC",
+   "heat_before": 61.0,
+   "build_s": 0.0409,
+   "build": {
+    "faces": 8,
+    "edges": 18,
+    "vertices": 12,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 9990
+   },
+   "check_s": 0.0677,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.0811,
+   "kern": {
+    "volume": 4614.936613920128,
+    "area": 2062.980526271973,
+    "center": [
+     15.420767683356095,
+     10.000000000000002,
+     3.9435709400858663
+    ],
+    "inertia": [
+     183659.58353661955,
+     362473.7005545275,
+     497717.1531136861,
+     -0.0,
+     -2838.7413316895254,
+     5.820766091346741e-11
+    ]
+   },
+   "step_s": 0.6389,
+   "step": {
+    "volume": 4614.936613922254,
+    "area": 2062.9805262746518,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     -1.0000000177635683e-07,
+     0.0,
+     0.0,
+     30.0,
+     20.0,
+     8.0000001
+    ],
+    "center": [
+     15.420767683351825,
+     10.0,
+     3.9435709400866807
+    ],
+    "inertia": [
+     183659.5835365993,
+     362473.70055474737,
+     497717.15311387856,
+     -1.1641532182693481e-10,
+     -2838.7413316707243,
+     0.0
+    ]
+   },
+   "center_abs": 8.544223106810023e-10,
+   "center_rel": 2.8480743689366743e-11,
+   "inertia_abs": 5.7621102314442396e-05,
+   "inertia_rel": 1.157707785649172e-10,
+   "step_bbox_rel": 1e-07,
+   "problems": [],
+   "status": "OK",
+   "detail": ""
+  },
+  "csink_side_edge_breakout": {
+   "name": "csink_side_edge_breakout",
+   "family": "edge_fasteners",
+   "recipe": "evidence/round7/recipes/csink_side_edge_breakout.json",
+   "description": "30x20x12 plate, side-face countersunk hole dia4 x 10 x 90 at y=3: cone crosses y=0 edge",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 6746.710690963384,
+    "area": 2726.7419779658553,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     0.0,
+     -8.881784197001252e-16,
+     0.0,
+     30.0,
+     20.0,
+     12.0
+    ],
+    "center": [
+     14.841188889219746,
+     10.465774371459283,
+     6.00000000004686
+    ],
+    "inertia": [
+     301633.82233756606,
+     582067.2835304637,
+     712512.3010169873,
+     -7556.8878536678385,
+     -3.859633579850197e-06,
+     2.3673055693507195e-06
+    ],
+    "build_s": 0.046973699994850904,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "ref_source": "FC",
+   "heat_before": 61.0,
+   "build_s": 0.0345,
+   "build": {
+    "faces": 8,
+    "edges": 18,
+    "vertices": 12,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 9984
+   },
+   "check_s": 0.0355,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.0315,
+   "kern": {
+    "volume": 6746.710691270382,
+    "area": 2726.7419782909105,
+    "center": [
+     14.841188889777012,
+     10.465774371056774,
+     5.999999999999999
+    ],
+    "inertia": [
+     301633.8223650174,
+     582067.2835805675,
+     712512.3010895043,
+     -7556.887819493539,
+     -1.1641532182693481e-10,
+     -1.1641532182693481e-10
+    ]
+   },
+   "step_s": 0.6531,
+   "step": {
+    "volume": 6746.710691190836,
+    "area": 2726.7419781852004,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     0.0,
+     -1e-07,
+     0.0,
+     30.0000001,
+     20.0,
+     12.0
+    ],
+    "center": [
+     14.841188889636477,
+     10.46577437117068,
+     6.0000000000038165
+    ],
+    "inertia": [
+     301633.8223574044,
+     582067.2835689846,
+     712512.3010704434,
+     -7556.8878288266715,
+     -2.73226760327816e-07,
+     2.2887252271175385e-07
+    ]
+   },
+   "center_abs": 5.572662331587708e-10,
+   "center_rel": 1.857554110529236e-11,
+   "inertia_abs": 7.251696661114693e-05,
+   "inertia_rel": 1.0177644162443452e-10,
+   "step_bbox_rel": 1e-07,
+   "problems": [],
+   "status": "OK",
+   "detail": ""
+  },
+  "cut_box_split_two": {
+   "name": "cut_box_split_two",
+   "family": "two_solids",
+   "recipe": "evidence/round7/recipes/cut_box_split_two.json",
+   "description": "30x20x10 box cut by a 2 mm full-height slab: two separate 14x20x10 and 14x20x10 solids",
+   "expect_two_solids": true,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 5599.999999999999,
+    "area": 2479.9999999999995,
+    "solids": 2,
+    "valid": true,
+    "faces": 12,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     30.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     15.0,
+     10.0,
+     5.0
+    ],
+    "inertia": [
+     233333.3333333332,
+     496533.3333333333,
+     636533.3333333335,
+     7.730704965069877e-12,
+     3.8653524825349385e-12,
+     -1.0879969604808195e-26
+    ],
+    "build_s": 0.03790080000180751,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "ref_source": "FC",
+   "heat_before": 61.0,
+   "build_s": 0.0212,
+   "build": {
+    "faces": 12,
+    "edges": 24,
+    "vertices": 16,
+    "solids": 2,
+    "result": "body",
+    "step_bytes": 12343
+   },
+   "check_s": 0.0335,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules_two.json"
+   },
+   "measure_s": 0.0181,
+   "kern": {
+    "volume": 5600.000000000003,
+    "area": 2480.0000000000005,
+    "center": [
+     14.999999999999993,
+     9.999999999999998,
+     4.999999999999997
+    ],
+    "inertia": [
+     233333.3333333335,
+     496533.33333333465,
+     636533.3333333347,
+     -3.4924596548080444e-10,
+     -2.9103830456733704e-10,
+     -1.1641532182693481e-10
+    ]
+   },
+   "step_s": 0.6258,
+   "step": {
+    "volume": 5600.000000000001,
+    "area": 2479.9999999999995,
+    "solids": 2,
+    "valid": true,
+    "faces": 12,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     30.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     15.000000000000002,
+     9.999999999999998,
+     5.000000000000002
+    ],
+    "inertia": [
+     233333.33333333372,
+     496533.33333333326,
+     636533.3333333335,
+     -2.3283064365386963e-10,
+     8.731149137020111e-11,
+     0.0
+    ]
+   },
+   "center_abs": 7.105427357601002e-15,
+   "center_rel": 2.3684757858670006e-16,
+   "inertia_abs": 1.3387762010097504e-09,
+   "inertia_rel": 2.1032303115988952e-15,
+   "step_bbox_rel": 0.0,
+   "problems": [],
+   "status": "OK",
+   "detail": ""
+  },
+  "cut_cyl_cross_notch": {
+   "name": "cut_cyl_cross_notch",
+   "family": "cyl_intersect",
+   "recipe": "evidence/round7/recipes/cut_cyl_cross_notch.json",
+   "description": "vertical r5 cylinder with an r3 X cross hole through its middle",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 1301.4259992668276,
+    "area": 896.0479786147657,
+    "solids": 1,
+    "valid": true,
+    "faces": 4,
+    "bbox": [
+     -5.000000105670924,
+     -5.0000001,
+     5.9999999,
+     5.0000001,
+     5.0000001,
+     26.0000001
+    ],
+    "center": [
+     0.0,
+     0.0,
+     16.827923608963772
+    ],
+    "inertia": [
+     55783.776420855414,
+     54305.96317855505,
+     17006.73161198551,
+     -0.0,
+     -0.0,
+     -0.0
+    ],
+    "build_s": 0.11580030000186525,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "ref_source": "analytic",
+   "stored_fc": {
+    "volume": 1301.4284920615917,
+    "area": 896.0490871327988,
+    "solids": 1,
+    "valid": true,
+    "faces": 4,
+    "bbox": [
+     -5.000000105670924,
+     -5.0000001,
+     5.9999999,
+     5.0000001,
+     5.0000001,
+     26.0000001
+    ],
+    "center": [
+     8.400496060478774e-08,
+     -2.6938181460715614e-07,
+     16.827916125172734
+    ],
+    "inertia": [
+     55783.84396283346,
+     54306.02160064195,
+     17006.770128840326,
+     0.0012903518796273069,
+     0.005171557374639631,
+     0.00011687355968925412
+    ],
+    "build_s": 0.11580030000186525,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "heat_before": 61.0,
+   "build_s": 0.0647,
+   "build": {
+    "faces": 4,
+    "edges": 8,
+    "vertices": 5,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 62664
+   },
+   "check_s": 0.0612,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.059,
+   "kern": {
+    "volume": 1301.4259993838377,
+    "area": 896.0479787361276,
+    "center": [
+     -5.647374849547538e-11,
+     -2.127924331973388e-16,
+     16.827923608349813
+    ],
+    "inertia": [
+     55783.77642773257,
+     54305.963185790926,
+     17006.73161372452,
+     -1.8502975193858403e-13,
+     -6.560993685534052e-07,
+     -2.1212222820524145e-12
+    ]
+   },
+   "step_s": 0.6998,
+   "step": {
+    "volume": 1301.425994140816,
+    "area": 896.047980038753,
+    "solids": 1,
+    "valid": true,
+    "faces": 4,
+    "bbox": [
+     -5.000000100119517,
+     -5.0000001,
+     5.9999999,
+     5.000000100119517,
+     5.0000001,
+     26.0000001
+    ],
+    "center": [
+     -4.808011756179064e-09,
+     2.3594506451416155e-15,
+     16.827923626996842
+    ],
+    "inertia": [
+     55783.776235483354,
+     54305.96302260959,
+     17006.731525785068,
+     1.84529818924776e-11,
+     -2.488062014445916e-05,
+     1.5160904163750387e-12
+    ]
+   },
+   "center_abs": 6.139586616882298e-10,
+   "center_rel": 3.069793277743216e-11,
+   "inertia_abs": 7.235874363686889e-06,
+   "inertia_rel": 1.2971288119858579e-10,
+   "step_bbox_rel": 1.11e-09,
+   "problems": [],
+   "status": "OK",
+   "detail": ""
+  },
+  "cut_cyl_from_side_blind": {
+   "name": "cut_cyl_from_side_blind",
+   "family": "cyl_intersect",
+   "recipe": "evidence/round7/recipes/cut_cyl_from_side_blind.json",
+   "description": "vertical r6 cylinder cut by an r3 X blind hole reaching past its axis",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 2493.6230662142857,
+    "area": 1273.3505602650323,
+    "solids": 1,
+    "valid": true,
+    "faces": 5,
+    "bbox": [
+     -6.0000001,
+     -6.0000001,
+     -1e-07,
+     6.0000001,
+     6.0000001,
+     24.0000001
+    ],
+    "center": [
+     0.1686625064540547,
+     4.800952468355529e-19,
+     12.0
+    ],
+    "inertia": [
+     153732.3113795933,
+     152219.00296247058,
+     46376.62653670067,
+     1.3407126723545453e-15,
+     -0.0,
+     2.5197945390653128e-14
+    ],
+    "build_s": 0.055774300009943545,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "ref_source": "analytic",
+   "stored_fc": {
+    "volume": 2493.6298460624703,
+    "area": 1273.3563701859819,
+    "solids": 1,
+    "valid": true,
+    "faces": 5,
+    "bbox": [
+     -6.0000001,
+     -6.0000001,
+     -1e-07,
+     6.0000001,
+     6.0000001,
+     24.0000001
+    ],
+    "center": [
+     0.1686648429737235,
+     1.0944915087081084e-05,
+     11.999995678219376
+    ],
+    "inertia": [
+     153732.4341915183,
+     152219.08448869165,
+     46376.774159467495,
+     0.012739148256117699,
+     0.005997067763928499,
+     0.04481437563564167
+    ],
+    "build_s": 0.055774300009943545,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "heat_before": 61.0,
+   "build_s": 0.0509,
+   "build": {
+    "faces": 5,
+    "edges": 6,
+    "vertices": 4,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 33767
+   },
+   "check_s": 0.0581,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.0497,
+   "kern": {
+    "volume": 2493.623066147915,
+    "area": 1273.3505603177477,
+    "center": [
+     0.1686625065787182,
+     -6.001712952393952e-18,
+     12.000000000041727
+    ],
+    "inertia": [
+     153732.31137891806,
+     152219.0029603591,
+     46376.62653505028,
+     -2.1853338100345968e-12,
+     2.782226147246547e-07,
+     1.920247968909819e-11
+    ]
+   },
+   "step_s": 0.6288,
+   "step": {
+    "volume": 2493.623066880618,
+    "area": 1273.3505646754231,
+    "solids": 1,
+    "valid": true,
+    "faces": 5,
+    "bbox": [
+     -6.000000100094763,
+     -6.0000001,
+     -1e-07,
+     6.0000001,
+     6.0000001,
+     24.0000001
+    ],
+    "center": [
+     0.1686625051561673,
+     -1.0228691420658196e-15,
+     12.000000000880751
+    ],
+    "inertia": [
+     153732.31137287332,
+     152219.00297443924,
+     46376.626551935595,
+     1.8013044099894322e-11,
+     8.296597115986515e-06,
+     4.790963984184091e-12
+    ]
+   },
+   "center_abs": 1.246635017437825e-10,
+   "center_rel": 5.194312529371666e-12,
+   "inertia_abs": 2.11148289963603e-06,
+   "inertia_rel": 1.373480227212867e-11,
+   "step_bbox_rel": 1.6e-11,
+   "problems": [],
+   "status": "OK",
+   "detail": ""
+  },
+  "cut_cyl_split_two": {
+   "name": "cut_cyl_split_two",
+   "family": "two_solids",
+   "recipe": "evidence/round7/recipes/cut_cyl_split_two.json",
+   "description": "r5 x 30 X cylinder cut by a 2 mm slab across its middle: two separate cylinder pieces",
+   "expect_two_solids": true,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 2199.1148575128555,
+    "area": 1193.8052083641217,
+    "solids": 2,
+    "valid": true,
+    "faces": 6,
+    "bbox": [
+     0.0,
+     5.0,
+     5.0,
+     30.0,
+     15.0,
+     15.0
+    ],
+    "center": [
+     15.0,
+     9.999999999999998,
+     9.999999999999998
+    ],
+    "inertia": [
+     27488.935718910885,
+     190406.6947463214,
+     190406.69474632165,
+     -7.275957614183426e-11,
+     -2.9103830456733704e-11,
+     -2.9103830456733704e-11
+    ],
+    "build_s": 0.02699029998620972,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "ref_source": "FC",
+   "heat_before": 61.0,
+   "build_s": 0.0529,
+   "build": {
+    "faces": 6,
+    "edges": 6,
+    "vertices": 4,
+    "solids": 2,
+    "result": "body",
+    "step_bytes": 5338
+   },
+   "check_s": 0.0681,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules_two.json"
+   },
+   "measure_s": 0.0636,
+   "kern": {
+    "volume": 2199.114857512854,
+    "area": 1193.8052083641219,
+    "center": [
+     15.000000000000007,
+     10.000000000000002,
+     10.000000000000002
+    ],
+    "inertia": [
+     27488.935718910652,
+     190406.69474632086,
+     190406.69474632104,
+     1.7462298274040222e-10,
+     1.1641532182693481e-10,
+     8.731149137020111e-11
+    ]
+   },
+   "step_s": 0.6237,
+   "step": {
+    "volume": 2199.114857512855,
+    "area": 1193.8052083641217,
+    "solids": 2,
+    "valid": true,
+    "faces": 6,
+    "bbox": [
+     0.0,
+     5.0,
+     5.0,
+     30.0,
+     15.0,
+     15.0
+    ],
+    "center": [
+     14.999999999999998,
+     9.999999999999998,
+     9.999999999999998
+    ],
+    "inertia": [
+     27488.935718910943,
+     190406.6947463215,
+     190406.69474632162,
+     -5.820766091346741e-11,
+     -5.820766091346741e-11,
+     -2.9103830456733704e-11
+    ]
+   },
+   "center_abs": 7.105427357601002e-15,
+   "center_rel": 2.3684757858670006e-16,
+   "inertia_abs": 6.111804395914078e-10,
+   "inertia_rel": 3.209868436641274e-15,
+   "step_bbox_rel": 0.0,
+   "problems": [],
+   "status": "OK",
+   "detail": ""
+  },
+  "fillet_cylthru_outer_vert": {
+   "name": "fillet_cylthru_outer_vert",
+   "family": "cylbox_blend",
+   "recipe": "evidence/round7/recipes/fillet_cylthru_outer_vert.json",
+   "description": "20x20x10 box with r3 Z through hole, one outer vertical edge filleted r2",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 3708.672587712817,
+    "area": 1721.6460032938487,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     0.0,
+     -4.440892098500626e-16,
+     0.0,
+     20.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     9.977888066658178,
+     10.022111933341822,
+     4.999999999999999
+    ],
+    "inertia": [
+     162816.32096729492,
+     162816.3209672952,
+     263821.4321393765,
+     -784.5273444956401,
+     -5.820766091346741e-11,
+     0.0
+    ],
+    "build_s": 0.051769600016996264,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "ref_source": "FC",
+   "heat_before": 61.0,
+   "build_s": 0.0449,
+   "build": {
+    "faces": 8,
+    "edges": 18,
+    "vertices": 12,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 9655
+   },
+   "check_s": 0.0432,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.0402,
+   "kern": {
+    "volume": 3708.6725877128183,
+    "area": 1721.6460032938492,
+    "center": [
+     9.977888066658176,
+     10.022111933341819,
+     4.999999999999999
+    ],
+    "inertia": [
+     162816.32096729544,
+     162816.32096729515,
+     263821.43213937694,
+     -784.5273444957566,
+     -0.0,
+     -2.9103830456733704e-11
+    ]
+   },
+   "step_s": 0.6553,
+   "step": {
+    "volume": 3708.6725877128165,
+    "area": 1721.6460032938485,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     9.97788806665818,
+     10.02211193334182,
+     4.999999999999999
+    ],
+    "inertia": [
+     162816.3209672952,
+     162816.3209672952,
+     263821.43213937664,
+     -784.5273444956983,
+     0.0,
+     -5.820766091346741e-11
+    ]
+   },
+   "center_abs": 3.552713678800501e-15,
+   "center_rel": 1.7763568394002506e-16,
+   "inertia_abs": 5.238689482212067e-10,
+   "inertia_rel": 1.9856951877376187e-15,
+   "step_bbox_rel": 0.0,
+   "problems": [],
+   "status": "OK",
+   "detail": ""
+  },
+  "fillet_cylthru_rim_both": {
+   "name": "fillet_cylthru_rim_both",
+   "family": "cylbox_blend",
+   "recipe": "evidence/round7/recipes/fillet_cylthru_rim_both.json",
+   "description": "20x20x10 box with r3 Z through hole, both hole rims filleted r1",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 3708.5639914262315,
+    "area": 1716.655947051792,
+    "solids": 1,
+    "valid": true,
+    "faces": 9,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     10.000000000000002,
+     10.000000000000002,
+     5.000000000000001
+    ],
+    "inertia": [
+     163429.50742338377,
+     163429.507423384,
+     265303.0689765456,
+     1.1641532182693481e-10,
+     2.9103830456733704e-11,
+     5.820766091346741e-11
+    ],
+    "build_s": 0.04811560001689941,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "ref_source": "FC",
+   "heat_before": 61.0,
+   "build_s": 0.0458,
+   "build": {
+    "faces": 9,
+    "edges": 17,
+    "vertices": 12,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 9816
+   },
+   "check_s": 0.0471,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.0494,
+   "kern": {
+    "volume": 3708.563991426234,
+    "area": 1716.6559470517925,
+    "center": [
+     9.999999999999996,
+     9.999999999999998,
+     4.999999999999997
+    ],
+    "inertia": [
+     163429.50742338423,
+     163429.5074233844,
+     265303.0689765461,
+     -2.3283064365386963e-10,
+     -1.4551915228366852e-10,
+     -1.4551915228366852e-10
+    ]
+   },
+   "step_s": 0.6743,
+   "step": {
+    "volume": 3708.5639914262315,
+    "area": 1716.6559470517923,
+    "solids": 1,
+    "valid": true,
+    "faces": 9,
+    "bbox": [
+     0.0,
+     0.0,
+     -1e-07,
+     20.0,
+     20.0,
+     10.0000001
+    ],
+    "center": [
+     10.0,
+     10.0,
+     5.000000000000001
+    ],
+    "inertia": [
+     163429.50742338394,
+     163429.50742338406,
+     265303.0689765462,
+     -1.1641532182693481e-10,
+     0.0,
+     -2.9103830456733704e-11
+    ]
+   },
+   "center_abs": 5.329070518200751e-15,
+   "center_rel": 2.6645352591003756e-16,
+   "inertia_abs": 5.238689482212067e-10,
+   "inertia_rel": 1.974605684895111e-15,
+   "step_bbox_rel": 1e-07,
+   "problems": [],
+   "status": "OK",
+   "detail": ""
+  },
+  "fillet_cylthru_rim_top": {
+   "name": "fillet_cylthru_rim_top",
+   "family": "cylbox_blend",
+   "recipe": "evidence/round7/recipes/fillet_cylthru_rim_top.json",
+   "description": "20x20x10 box with r3 Z through hole, top hole rim filleted r1",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 3712.910326301575,
+    "area": 1724.3014192512817,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     9.999999999999998,
+     10.0,
+     4.9944009605092
+    ],
+    "inertia": [
+     163551.78714682447,
+     163551.78714682447,
+     265348.6953092546,
+     0.0,
+     -2.9103830456733704e-11,
+     -2.9103830456733704e-11
+    ],
+    "build_s": 0.028901200013933703,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "ref_source": "FC",
+   "heat_before": 61.0,
+   "build_s": 0.0508,
+   "build": {
+    "faces": 8,
+    "edges": 16,
+    "vertices": 11,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 9055
+   },
+   "check_s": 0.0422,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.0415,
+   "kern": {
+    "volume": 3712.9103263015777,
+    "area": 1724.3014192512821,
+    "center": [
+     9.999999999999996,
+     9.999999999999998,
+     4.994400960509197
+    ],
+    "inertia": [
+     163551.78714682447,
+     163551.78714682464,
+     265348.6953092545,
+     -5.820766091346741e-11,
+     -1.1641532182693481e-10,
+     -8.731149137020111e-11
+    ]
+   },
+   "step_s": 0.6591,
+   "step": {
+    "volume": 3712.910326301575,
+    "area": 1724.301419251282,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     10.0000001
+    ],
+    "center": [
+     9.999999999999998,
+     10.000000000000002,
+     4.994400960509201
+    ],
+    "inertia": [
+     163551.78714682435,
+     163551.78714682453,
+     265348.69530925446,
+     0.0,
+     -2.9103830456733704e-11,
+     2.9103830456733704e-11
+    ]
+   },
+   "center_abs": 2.6645352591003757e-15,
+   "center_rel": 1.3322676295501878e-16,
+   "inertia_abs": 1.7462298274040222e-10,
+   "inertia_rel": 6.580887180805064e-16,
+   "step_bbox_rel": 1e-08,
+   "problems": [],
+   "status": "OK",
+   "detail": ""
+  },
+  "fillet_sidehole_outer_edge": {
+   "name": "fillet_sidehole_outer_edge",
+   "family": "cylbox_blend",
+   "recipe": "evidence/round7/recipes/fillet_sidehole_outer_edge.json",
+   "description": "20x20x12 box with r3 X through hole, top-front outer edge filleted r1.5",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 4224.856239706722,
+    "area": 2066.6006322052945,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     0.0,
+     -2.220446049250313e-16,
+     0.0,
+     20.0,
+     20.0,
+     12.0
+    ],
+    "center": [
+     10.000000000000002,
+     10.022091923891585,
+     5.9870511873521615
+    ],
+    "inertia": [
+     213839.02024453098,
+     196844.8123772255,
+     298651.29051442025,
+     5.820766091346741e-11,
+     5.820766091346741e-11,
+     -529.4982413026446
+    ],
+    "build_s": 0.03885379998246208,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "ref_source": "FC",
+   "heat_before": 61.0,
+   "build_s": 0.0429,
+   "build": {
+    "faces": 8,
+    "edges": 18,
+    "vertices": 12,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 9638
+   },
+   "check_s": 0.0419,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.0411,
+   "kern": {
+    "volume": 4224.8562397067235,
+    "area": 2066.6006322052945,
+    "center": [
+     10.000000000000002,
+     10.02209192389158,
+     5.987051187352162
+    ],
+    "inertia": [
+     213839.02024453116,
+     196844.81237722526,
+     298651.29051442037,
+     5.820766091346741e-11,
+     5.820766091346741e-11,
+     -529.498241302761
+    ]
+   },
+   "step_s": 0.6069,
+   "step": {
+    "volume": 4224.856239706723,
+    "area": 2066.600632205294,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     12.0
+    ],
+    "center": [
+     9.999999999999998,
+     10.022091923891582,
+     5.987051187352159
+    ],
+    "inertia": [
+     213839.02024453133,
+     196844.81237722572,
+     298651.2905144205,
+     -5.820766091346741e-11,
+     -5.820766091346741e-11,
+     -529.4982413028483
+    ]
+   },
+   "center_abs": 5.329070518200751e-15,
+   "center_rel": 2.6645352591003756e-16,
+   "inertia_abs": 2.3283064365386963e-10,
+   "inertia_rel": 7.796070234715007e-16,
+   "step_bbox_rel": 0.0,
+   "problems": [],
+   "status": "OK",
+   "detail": ""
+  },
+  "fuse_L_box_box": {
+   "name": "fuse_L_box_box",
+   "family": "fuse_tl",
+   "recipe": "evidence/round7/recipes/fuse_L_box_box.json",
+   "description": "L junction: 8x12x24 post fused with 24x12x8 foot at the top overlapping 8 mm",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 3840.0,
+    "area": 1792.0,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     24.0,
+     12.0,
+     24.0
+    ],
+    "center": [
+     8.8,
+     6.0,
+     15.2
+    ],
+    "inertia": [
+     223846.40000000014,
+     355532.80000000005,
+     223846.39999999997,
+     2.9103830456733704e-11,
+     -88473.60000000015,
+     -5.820766091346741e-11
+    ],
+    "build_s": 0.0508251000137534,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "ref_source": "FC",
+   "heat_before": 61.0,
+   "build_s": 0.023,
+   "build": {
+    "faces": 8,
+    "edges": 18,
+    "vertices": 12,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 9265
+   },
+   "check_s": 0.0208,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.0205,
+   "kern": {
+    "volume": 3840.000000000001,
+    "area": 1792.0000000000002,
+    "center": [
+     8.8,
+     5.999999999999998,
+     15.200000000000001
+    ],
+    "inertia": [
+     223846.39999999967,
+     355532.7999999997,
+     223846.40000000002,
+     -5.820766091346741e-11,
+     -88473.59999999998,
+     -5.820766091346741e-11
+    ]
+   },
+   "step_s": 0.7373,
+   "step": {
+    "volume": 3840.0,
+    "area": 1792.0,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     24.0,
+     12.0,
+     24.0
+    ],
+    "center": [
+     8.8,
+     6.0,
+     15.2
+    ],
+    "inertia": [
+     223846.40000000014,
+     355532.80000000005,
+     223846.39999999997,
+     0.0,
+     -88473.60000000003,
+     -5.820766091346741e-11
+    ]
+   },
+   "center_abs": 1.7763568394002505e-15,
+   "center_rel": 7.401486830834377e-17,
+   "inertia_abs": 4.656612873077393e-10,
+   "inertia_rel": 1.3097561949494933e-15,
+   "step_bbox_rel": 0.0,
+   "problems": [],
+   "status": "OK",
+   "detail": ""
+  },
+  "fuse_L_cyl_box": {
+   "name": "fuse_L_cyl_box",
+   "family": "fuse_tl",
+   "recipe": "evidence/round7/recipes/fuse_L_cyl_box.json",
+   "description": "L junction: vertical r4 cylinder fused with a box foot extending in +X",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 2495.57513160617,
+    "area": 1394.0530482605218,
+    "solids": 1,
+    "valid": true,
+    "faces": 9,
+    "bbox": [
+     6.0,
+     4.0,
+     0.0,
+     30.0,
+     16.0,
+     24.0
+    ],
+    "center": [
+     15.667631409236243,
+     10.000000000000002,
+     7.350638084704131
+    ],
+    "inertia": [
+     133755.4696502557,
+     228312.49099801842,
+     137561.62240061187,
+     -5.820766091346741e-11,
+     61535.42507005518,
+     8.731149137020111e-11
+    ],
+    "build_s": 0.04096640000352636,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "ref_source": "FC",
+   "heat_before": 61.0,
+   "build_s": 0.0416,
+   "build": {
+    "faces": 9,
+    "edges": 21,
+    "vertices": 14,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 10748
+   },
+   "check_s": 0.0331,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.0354,
+   "kern": {
+    "volume": 2495.5751316061696,
+    "area": 1394.0530482605216,
+    "center": [
+     15.667631409236249,
+     10.000000000000004,
+     7.350638084704131
+    ],
+    "inertia": [
+     133755.46965025572,
+     228312.4909980182,
+     137561.6224006117,
+     1.1641532182693481e-10,
+     61535.425070055324,
+     5.820766091346741e-11
+    ]
+   },
+   "step_s": 0.6933,
+   "step": {
+    "volume": 2495.5751316061705,
+    "area": 1394.0530482605218,
+    "solids": 1,
+    "valid": true,
+    "faces": 9,
+    "bbox": [
+     6.0,
+     4.0,
+     0.0,
+     30.0,
+     16.0,
+     24.0
+    ],
+    "center": [
+     15.66763140923624,
+     10.000000000000002,
+     7.350638084704128
+    ],
+    "inertia": [
+     133755.46965025587,
+     228312.49099801865,
+     137561.6224006121,
+     0.0,
+     61535.42507005518,
+     5.820766091346741e-11
+    ]
+   },
+   "center_abs": 5.329070518200751e-15,
+   "center_rel": 2.220446049250313e-16,
+   "inertia_abs": 2.0372681319713593e-10,
+   "inertia_rel": 8.92315669224178e-16,
+   "step_bbox_rel": 0.0,
+   "problems": [],
+   "status": "OK",
+   "detail": ""
+  },
+  "fuse_L_cyl_cyl": {
+   "name": "fuse_L_cyl_cyl",
+   "family": "fuse_tl",
+   "recipe": "evidence/round7/recipes/fuse_L_cyl_cyl.json",
+   "description": "L junction: r4 X cylinder x0..24 fused with r4 Z riser at x=20..24",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 1839.9526316011275,
+    "area": 1028.1060964206686,
+    "solids": 1,
+    "valid": true,
+    "faces": 5,
+    "bbox": [
+     0.0,
+     6.0,
+     6.0,
+     24.0,
+     14.0,
+     26.0
+    ],
+    "center": [
+     14.75477114668728,
+     9.999999999827832,
+     13.3329058335229
+    ],
+    "inertia": [
+     59784.11651066068,
+     139268.6424831521,
+     94477.21369156102,
+     2.0798761397600174e-06,
+     -32165.782984407793,
+     -7.419439498335123e-07
+    ],
+    "build_s": 0.039157899998826906,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "ref_source": "FC",
+   "heat_before": 64.0,
+   "build_s": 0.0485,
+   "build": {
+    "faces": 5,
+    "edges": 11,
+    "vertices": 8,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 7236
+   },
+   "check_s": 0.047,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.0449,
+   "kern": {
+    "volume": 1839.9526316308004,
+    "area": 1028.1060965210438,
+    "center": [
+     14.754771146867013,
+     10.0,
+     13.332905833761583
+    ],
+    "inertia": [
+     59784.11650746685,
+     139268.64248343807,
+     94477.21369568448,
+     -0.0,
+     -32165.782986092556,
+     -1.1641532182693481e-10
+    ]
+   },
+   "step_s": 0.6532,
+   "step": {
+    "volume": 1839.9526403046013,
+    "area": 1028.1061022883994,
+    "solids": 1,
+    "valid": true,
+    "faces": 5,
+    "bbox": [
+     0.0,
+     6.0,
+     6.0,
+     24.0,
+     14.0,
+     26.0
+    ],
+    "center": [
+     14.754771170229626,
+     10.0,
+     13.332905822911846
+    ],
+    "inertia": [
+     59784.11665889656,
+     139268.64287013665,
+     94477.2140401554,
+     -5.820766091346741e-11,
+     -32165.78288426652,
+     0.0
+    ]
+   },
+   "center_abs": 2.3868196308285405e-10,
+   "center_rel": 9.945081795118918e-12,
+   "inertia_abs": 4.123459802940488e-06,
+   "inertia_rel": 2.960795574236548e-11,
+   "step_bbox_rel": 0.0,
+   "problems": [],
+   "status": "OK",
+   "detail": ""
+  },
+  "fuse_T_box_box": {
+   "name": "fuse_T_box_box",
+   "family": "fuse_tl",
+   "recipe": "evidence/round7/recipes/fuse_T_box_box.json",
+   "description": "T junction: 30x12x8 base box fused with an 8x12x18 stem overlapping 2 mm",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 4416.0,
+    "area": 2032.0,
+    "solids": 1,
+    "valid": true,
+    "faces": 10,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     30.0,
+     12.0,
+     24.0
+    ],
+    "center": [
+     15.0,
+     6.0,
+     8.173913043478262
+    ],
+    "inertia": [
+     245370.43478260865,
+     416570.43478260865,
+     277184.00000000023,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "build_s": 0.040848400007234886,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "ref_source": "FC",
+   "heat_before": 64.0,
+   "build_s": 0.0204,
+   "build": {
+    "faces": 10,
+    "edges": 24,
+    "vertices": 16,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 11706
+   },
+   "check_s": 0.0204,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.0174,
+   "kern": {
+    "volume": 4416.0,
+    "area": 2032.0000000000005,
+    "center": [
+     15.0,
+     6.000000000000001,
+     8.173913043478263
+    ],
+    "inertia": [
+     245370.4347826086,
+     416570.4347826088,
+     277184.00000000023,
+     -0.0,
+     1.1641532182693481e-10,
+     8.731149137020111e-11
+    ]
+   },
+   "step_s": 0.5878,
+   "step": {
+    "volume": 4416.0,
+    "area": 2032.0,
+    "solids": 1,
+    "valid": true,
+    "faces": 10,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     30.0,
+     12.0,
+     24.0
+    ],
+    "center": [
+     15.0,
+     6.0,
+     8.173913043478262
+    ],
+    "inertia": [
+     245370.43478260865,
+     416570.43478260865,
+     277184.00000000023,
+     0.0,
+     0.0,
+     2.9103830456733704e-11
+    ]
+   },
+   "center_abs": 1.7763568394002505e-15,
+   "center_rel": 5.921189464667501e-17,
+   "inertia_abs": 1.7462298274040222e-10,
+   "inertia_rel": 4.1919197369715145e-16,
+   "step_bbox_rel": 0.0,
+   "problems": [],
+   "status": "OK",
+   "detail": ""
+  },
+  "fuse_T_cyl_box": {
+   "name": "fuse_T_cyl_box",
+   "family": "fuse_tl",
+   "recipe": "evidence/round7/recipes/fuse_T_cyl_box.json",
+   "description": "T junction: r5 X cylinder crossbar fused with a box stem underneath",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 3002.0352248333656,
+    "area": 1407.353906273091,
+    "solids": 1,
+    "valid": true,
+    "faces": 10,
+    "bbox": [
+     0.0,
+     0.0,
+     2.0,
+     30.0,
+     12.0,
+     17.0
+    ],
+    "center": [
+     14.999999999999998,
+     5.999999999999999,
+     10.623156284396105
+    ],
+    "inertia": [
+     63354.4862859213,
+     219230.8368132239,
+     204441.79083772015,
+     -5.820766091346741e-11,
+     -1.7462298274040222e-10,
+     -1.1641532182693481e-10
+    ],
+    "build_s": 0.03224460000637919,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "ref_source": "FC",
+   "heat_before": 64.0,
+   "build_s": 0.1087,
+   "build": {
+    "faces": 10,
+    "edges": 21,
+    "vertices": 14,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 11105
+   },
+   "check_s": 0.0403,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.0405,
+   "kern": {
+    "volume": 3002.0352248333647,
+    "area": 1407.3539062730913,
+    "center": [
+     15.000000000000005,
+     6.000000000000001,
+     10.62315628439611
+    ],
+    "inertia": [
+     63354.48628592104,
+     219230.8368132235,
+     204441.79083771948,
+     -0.0,
+     1.1641532182693481e-10,
+     -5.820766091346741e-11
+    ]
+   },
+   "step_s": 0.6681,
+   "step": {
+    "volume": 3002.0352248333656,
+    "area": 1407.353906273091,
+    "solids": 1,
+    "valid": true,
+    "faces": 10,
+    "bbox": [
+     0.0,
+     0.0,
+     2.0,
+     30.0,
+     12.0,
+     17.0
+    ],
+    "center": [
+     14.999999999999998,
+     6.0,
+     10.623156284396105
+    ],
+    "inertia": [
+     63354.48628592136,
+     219230.8368132239,
+     204441.79083772015,
+     0.0,
+     -1.7462298274040222e-10,
+     -5.820766091346741e-11
+    ]
+   },
+   "center_abs": 7.105427357601002e-15,
+   "center_rel": 2.3684757858670006e-16,
+   "inertia_abs": 6.693881005048752e-10,
+   "inertia_rel": 3.053348289114855e-15,
+   "step_bbox_rel": 0.0,
+   "problems": [],
+   "status": "OK",
+   "detail": ""
+  },
+  "fuse_T_cyl_cyl": {
+   "name": "fuse_T_cyl_cyl",
+   "family": "fuse_tl",
+   "recipe": "evidence/round7/recipes/fuse_T_cyl_cyl.json",
+   "description": "T junction: r4 X cylinder x0..24 fused with r4 Z stem from the middle going up",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 1839.9526316022398,
+    "area": 1028.1060964206274,
+    "solids": 1,
+    "valid": true,
+    "faces": 5,
+    "bbox": [
+     0.0,
+     6.0,
+     6.0,
+     24.0,
+     14.0,
+     26.0
+    ],
+    "center": [
+     13.033039180039586,
+     9.999999999858975,
+     13.332905833519982
+    ],
+    "inertia": [
+     59784.11651068,
+     116421.1088606203,
+     71629.68006901693,
+     9.210489224642515e-07,
+     -12062.168618942786,
+     -6.046902853995562e-07
+    ],
+    "build_s": 0.034800599998561665,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "ref_source": "FC",
+   "heat_before": 64.0,
+   "build_s": 0.0548,
+   "build": {
+    "faces": 5,
+    "edges": 10,
+    "vertices": 7,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 6790
+   },
+   "check_s": 0.0751,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.0776,
+   "kern": {
+    "volume": 1839.9526316308004,
+    "area": 1028.106096521044,
+    "center": [
+     13.033039180075132,
+     9.999999999999998,
+     13.332905833761586
+    ],
+    "inertia": [
+     59784.116507466824,
+     116421.10885851685,
+     71629.68007076345,
+     -8.731149137020111e-11,
+     -12062.168619784701,
+     -5.820766091346741e-11
+    ]
+   },
+   "step_s": 0.6813,
+   "step": {
+    "volume": 1839.9526404971214,
+    "area": 1028.1061022883994,
+    "solids": 1,
+    "valid": true,
+    "faces": 5,
+    "bbox": [
+     0.0,
+     6.0,
+     6.0,
+     24.0,
+     14.0,
+     26.0
+    ],
+    "center": [
+     13.033039189425814,
+     10.0,
+     13.332905823267135
+    ],
+    "inertia": [
+     59784.11665976717,
+     116421.10907308431,
+     71629.6802384528,
+     0.0,
+     -12062.168582016078,
+     0.0
+    ]
+   },
+   "center_abs": 2.4160407008366747e-10,
+   "center_rel": 1.0066836253486144e-11,
+   "inertia_abs": 3.213179297745228e-06,
+   "inertia_rel": 2.759962801584424e-11,
+   "step_bbox_rel": 0.0,
+   "problems": [],
+   "status": "OK",
+   "detail": ""
+  },
+  "fuse_T_three_cyl": {
+   "name": "fuse_T_three_cyl",
+   "family": "fuse_tl",
+   "recipe": "evidence/round7/recipes/fuse_T_three_cyl.json",
+   "description": "T node: three r4 cylinders along X, Y and Z meeting at (15,10,10), fused",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 2784.816503692509,
+    "area": 1510.559329552635,
+    "solids": 1,
+    "valid": true,
+    "faces": 10,
+    "bbox": [
+     0.0,
+     0.0,
+     6.0,
+     30.0,
+     20.0,
+     26.0
+    ],
+    "center": [
+     14.999999999987274,
+     10.000000000000338,
+     12.179098282422517
+    ],
+    "inertia": [
+     103982.8069595372,
+     181559.2015520928,
+     158677.70805320167,
+     4.0745362639427185e-10,
+     -1.2363307178020477e-07,
+     2.5029294192790985e-09
+    ],
+    "build_s": 0.09979210002347827,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "ref_source": "FC",
+   "heat_before": 64.0,
+   "build_s": 0.0812,
+   "build": {
+    "faces": 10,
+    "edges": 26,
+    "vertices": 18,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 15227
+   },
+   "check_s": 0.0712,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.0931,
+   "kern": {
+    "volume": 2784.816503556642,
+    "area": 1510.5593294069602,
+    "center": [
+     14.999999999999998,
+     10.000000000000002,
+     12.179098282438721
+    ],
+    "inertia": [
+     103982.80695816717,
+     181559.20155081095,
+     158677.70805169496,
+     5.820766091346741e-11,
+     5.820766091346741e-11,
+     1.7462298274040222e-10
+    ]
+   },
+   "step_s": 0.7734,
+   "step": {
+    "volume": 2784.816514383354,
+    "area": 1510.5593333059005,
+    "solids": 1,
+    "valid": true,
+    "faces": 10,
+    "bbox": [
+     0.0,
+     0.0,
+     6.0,
+     30.0,
+     20.0,
+     26.0
+    ],
+    "center": [
+     15.000000000307972,
+     9.999999999999998,
+     12.179098264919345
+    ],
+    "inertia": [
+     103982.80722058308,
+     181559.2018133324,
+     158677.7081492243,
+     -5.820766091346741e-11,
+     1.8258579075336456e-06,
+     -5.820766091346741e-11
+    ]
+   },
+   "center_abs": 1.6203927089009085e-11,
+   "center_rel": 5.401309029669695e-13,
+   "inertia_abs": 1.5067053027451038e-06,
+   "inertia_rel": 8.298699762197409e-12,
+   "step_bbox_rel": 0.0,
+   "problems": [],
+   "status": "OK",
+   "detail": ""
+  },
+  "fuse_cross_cyl_box_protrude": {
+   "name": "fuse_cross_cyl_box_protrude",
+   "family": "fuse_tl",
+   "recipe": "evidence/round7/recipes/fuse_cross_cyl_box_protrude.json",
+   "description": "20x20x10 box fused with an r3 X cylinder protruding 5 mm at both sides",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 4282.743338823081,
+    "area": 1788.4955592153874,
+    "solids": 1,
+    "valid": true,
+    "faces": 10,
+    "bbox": [
+     -5.0,
+     0.0,
+     0.0,
+     25.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     9.999999999999998,
+     9.999999999999998,
+     5.0
+    ],
+    "inertia": [
+     167939.01169137075,
+     212070.53449267324,
+     312070.53449267335,
+     -5.820766091346741e-11,
+     2.9103830456733704e-11,
+     0.0
+    ],
+    "build_s": 0.025872700003674254,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "ref_source": "FC",
+   "heat_before": 64.0,
+   "build_s": 0.0566,
+   "build": {
+    "faces": 10,
+    "edges": 18,
+    "vertices": 12,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 10214
+   },
+   "check_s": 0.0451,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.0471,
+   "kern": {
+    "volume": 4282.743338823083,
+    "area": 1788.4955592153876,
+    "center": [
+     9.999999999999998,
+     9.999999999999998,
+     4.999999999999999
+    ],
+    "inertia": [
+     167939.0116913708,
+     212070.5344926733,
+     312070.53449267347,
+     -5.820766091346741e-11,
+     -5.820766091346741e-11,
+     -2.9103830456733704e-11
+    ]
+   },
+   "step_s": 0.7401,
+   "step": {
+    "volume": 4282.743338823081,
+    "area": 1788.4955592153872,
+    "solids": 1,
+    "valid": true,
+    "faces": 10,
+    "bbox": [
+     -5.0,
+     0.0,
+     0.0,
+     25.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     9.999999999999998,
+     9.999999999999996,
+     4.999999999999999
+    ],
+    "inertia": [
+     167939.01169137098,
+     212070.53449267324,
+     312070.5344926738,
+     -2.3283064365386963e-10,
+     -2.9103830456733704e-11,
+     -1.1641532182693481e-10
+    ]
+   },
+   "center_abs": 8.881784197001252e-16,
+   "center_rel": 2.960594732333751e-17,
+   "inertia_abs": 1.1641532182693481e-10,
+   "inertia_rel": 3.7304169717973794e-16,
+   "step_bbox_rel": 0.0,
+   "problems": [],
+   "status": "OK",
+   "detail": ""
+  },
+  "hole_side_meets_blind_floor_rim": {
+   "name": "hole_side_meets_blind_floor_rim",
+   "family": "hole_on_hole",
+   "recipe": "evidence/round7/recipes/hole_side_meets_blind_floor_rim.json",
+   "description": "blind dia8 x 5 top hole, side dia4 X hole at z=6 crosses the blind floor rim at z=5",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 5449.716419128228,
+    "area": 2568.0425298634723,
+    "solids": 1,
+    "valid": true,
+    "faces": 10,
+    "bbox": [
+     -1e-07,
+     0.0,
+     0.0,
+     30.0000001,
+     20.0,
+     10.0000001
+    ],
+    "center": [
+     14.999999999817593,
+     10.00000000704875,
+     4.834836762828315
+    ],
+    "inertia": [
+     245893.51776931284,
+     468303.2915998264,
+     619808.776499196,
+     -8.568167686462402e-08,
+     1.3932585716247559e-05,
+     -6.434693932533264e-05
+    ],
+    "build_s": 0.13808109998353757,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "ref_source": "FC",
+   "heat_before": 64.0,
+   "build_s": 0.0715,
+   "build": {
+    "faces": 10,
+    "edges": 26,
+    "vertices": 17,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 51204
+   },
+   "check_s": 0.0712,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.0897,
+   "kern": {
+    "volume": 5449.716647539816,
+    "area": 2568.042323299011,
+    "center": [
+     14.99999999997622,
+     10.000000000018295,
+     4.83483686245697
+    ],
+    "inertia": [
+     245893.5202236924,
+     468303.2942332424,
+     619808.7787411707,
+     3.993045538663864e-08,
+     8.533243089914322e-08,
+     4.417961463332176e-08
+    ]
+   },
+   "step_s": 0.8469,
+   "step": {
+    "volume": 5449.716645784053,
+    "area": 2568.0423260758607,
+    "solids": 1,
+    "valid": true,
+    "faces": 10,
+    "bbox": [
+     -1e-07,
+     0.0,
+     0.0,
+     30.0000001,
+     20.0,
+     10.0000001
+    ],
+    "center": [
+     15.000000000024118,
+     10.0,
+     4.834836862401394
+    ],
+    "inertia": [
+     245893.520222381,
+     468303.2942159148,
+     619808.7787251456,
+     -1.1641532182693481e-10,
+     -4.685716703534126e-08,
+     5.820766091346741e-11
+    ]
+   },
+   "center_abs": 9.962865465951154e-08,
+   "center_rel": 3.32095513317735e-09,
+   "inertia_abs": 0.0026334159774705768,
+   "inertia_rel": 4.2487555473877565e-09,
+   "step_bbox_rel": 0.0,
+   "problems": [],
+   "status": "OK",
+   "detail": ""
+  },
+  "hole_side_tangent_top": {
+   "name": "hole_side_tangent_top",
+   "family": "hole_tangent",
+   "recipe": "evidence/round7/recipes/hole_side_tangent_top.json",
+   "description": "20x20x10 plate, side dia6 Y through hole at z=7: wall tangent to top z=10 face",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 3434.5133223538364,
+    "area": 1920.442450666159,
+    "solids": 1,
+    "valid": true,
+    "faces": 7,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     10.0,
+     10.0,
+     4.6707034595174575
+    ],
+    "inertia": [
+     143910.3933965636,
+     161487.60429339844,
+     246544.76572042413,
+     0.0,
+     2.9103830456733704e-11,
+     2.9103830456733704e-11
+    ],
+    "build_s": 0.027082499989774078,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "ref_source": "FC",
+   "heat_before": 64.0,
+   "build_s": 0.0581,
+   "build": {
+    "faces": 8,
+    "edges": 17,
+    "vertices": 10,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 9191
+   },
+   "check_s": 0.0991,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.045,
+   "kern": {
+    "volume": 3434.513322353839,
+    "area": 1920.442450666159,
+    "center": [
+     9.999999999999996,
+     9.999999999999995,
+     4.670703459517455
+    ],
+    "inertia": [
+     143910.39339656406,
+     161487.6042933988,
+     246544.7657204245,
+     -2.3283064365386963e-10,
+     -8.731149137020111e-11,
+     -2.9103830456733704e-11
+    ]
+   },
+   "step_s": 0.7037,
+   "step": {
+    "volume": 3434.5133223538364,
+    "area": 1920.4424506661585,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     10.000000000000004,
+     10.000000000000004,
+     4.670703459517456
+    ],
+    "inertia": [
+     143910.39339656342,
+     161487.60429339838,
+     246544.76572042366,
+     2.3283064365386963e-10,
+     2.9103830456733704e-11,
+     8.731149137020111e-11
+    ]
+   },
+   "center_abs": 5.329070518200751e-15,
+   "center_rel": 2.6645352591003756e-16,
+   "inertia_abs": 4.656612873077393e-10,
+   "inertia_rel": 1.8887494364240043e-15,
+   "step_bbox_rel": 0.0,
+   "problems": [],
+   "status": "OK",
+   "detail": ""
+  },
+  "hole_tangent_side_x": {
+   "name": "hole_tangent_side_x",
+   "family": "hole_tangent",
+   "recipe": "evidence/round7/recipes/hole_tangent_side_x.json",
+   "description": "20x20x10 plate, vertical dia6 through hole at x=3: wall tangent to x=0 face",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 3717.256661176918,
+    "area": 1731.946891450771,
+    "solids": 1,
+    "valid": true,
+    "faces": 7,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     10.532436566038713,
+     9.999999999999998,
+     4.999999999999999
+    ],
+    "inertia": [
+     163674.2996641224,
+     148766.07581503846,
+     250486.0977928791,
+     -5.820766091346741e-11,
+     -2.9103830456733704e-11,
+     -5.820766091346741e-11
+    ],
+    "build_s": 0.038552100013475865,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "ref_source": "FC",
+   "heat_before": 64.0,
+   "build_s": 0.0503,
+   "build": {
+    "faces": 8,
+    "edges": 17,
+    "vertices": 10,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 9188
+   },
+   "check_s": 0.049,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.0429,
+   "kern": {
+    "volume": 3717.2566611769203,
+    "area": 1731.9468914507715,
+    "center": [
+     10.532436566038708,
+     9.999999999999996,
+     4.999999999999999
+    ],
+    "inertia": [
+     163674.2996641227,
+     148766.0758150388,
+     250486.09779287947,
+     -2.3283064365386963e-10,
+     -5.820766091346741e-11,
+     -5.820766091346741e-11
+    ]
+   },
+   "step_s": 0.7079,
+   "step": {
+    "volume": 3717.256661176918,
+    "area": 1731.946891450771,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     10.532436566038713,
+     10.0,
+     5.0
+    ],
+    "inertia": [
+     163674.29966412229,
+     148766.07581503835,
+     250486.09779287898,
+     0.0,
+     -2.9103830456733704e-11,
+     0.0
+    ]
+   },
+   "center_abs": 5.329070518200751e-15,
+   "center_rel": 2.6645352591003756e-16,
+   "inertia_abs": 3.7834979593753815e-10,
+   "inertia_rel": 1.5104622542780257e-15,
+   "step_bbox_rel": 0.0,
+   "problems": [],
+   "status": "OK",
+   "detail": ""
+  },
+  "hole_tangent_side_y": {
+   "name": "hole_tangent_side_y",
+   "family": "hole_tangent",
+   "recipe": "evidence/round7/recipes/hole_tangent_side_y.json",
+   "description": "20x20x10 plate, vertical dia6 through hole at y=3: wall tangent to y=0 face",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 3717.256661176918,
+    "area": 1731.946891450771,
+    "solids": 1,
+    "valid": true,
+    "faces": 7,
+    "bbox": [
+     0.0,
+     -1e-07,
+     -1.0000011368683772e-07,
+     20.0,
+     20.0,
+     10.0000001
+    ],
+    "center": [
+     10.0,
+     10.532436566038712,
+     5.0
+    ],
+    "inertia": [
+     148766.07581503846,
+     163674.2996641224,
+     250486.09779287863,
+     -5.820766091346741e-11,
+     2.9103830456733704e-11,
+     0.0
+    ],
+    "build_s": 0.04697440000018105,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "ref_source": "FC",
+   "heat_before": 64.0,
+   "build_s": 0.0523,
+   "build": {
+    "faces": 8,
+    "edges": 19,
+    "vertices": 12,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 9968
+   },
+   "check_s": 0.0517,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.0604,
+   "kern": {
+    "volume": 3717.2566611769203,
+    "area": 1731.9468914507715,
+    "center": [
+     9.999999999999996,
+     10.53243656603871,
+     4.999999999999999
+    ],
+    "inertia": [
+     148766.07581503846,
+     163674.29966412263,
+     250486.09779287913,
+     -2.3283064365386963e-10,
+     -5.820766091346741e-11,
+     -0.0
+    ]
+   },
+   "step_s": 0.7381,
+   "step": {
+    "volume": 3717.256661176919,
+    "area": 1731.946891450771,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     10.0,
+     10.532436566038713,
+     4.999999999999999
+    ],
+    "inertia": [
+     148766.07581503835,
+     163674.29966412252,
+     250486.09779287875,
+     5.820766091346741e-11,
+     2.9103830456733704e-11,
+     0.0
+    ]
+   },
+   "center_abs": 3.552713678800501e-15,
+   "center_rel": 1.7763568305184661e-16,
+   "inertia_abs": 4.94765117764473e-10,
+   "inertia_rel": 1.9752198709789604e-15,
+   "step_bbox_rel": 1e-07,
+   "problems": [],
+   "status": "OK",
+   "detail": ""
+  },
+  "hole_tangent_two_sides": {
+   "name": "hole_tangent_two_sides",
+   "family": "hole_tangent",
+   "recipe": "evidence/round7/recipes/hole_tangent_two_sides.json",
+   "description": "20x20x10 plate, vertical dia6 through hole at (3,3): wall tangent to x=0 and y=0 together (FreeCAD gives 2 solids: the corner sliver separates)",
+   "expect_two_solids": true,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 3717.2566611769184,
+    "area": 1731.946891450771,
+    "solids": 2,
+    "valid": true,
+    "faces": 12,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     10.53243656603871,
+     10.532436566038712,
+     5.0
+    ],
+    "inertia": [
+     148766.07581503835,
+     148766.07581503846,
+     235577.87394379478,
+     14908.223849083877,
+     -1.5497179087089417e-13,
+     2.8906226101717204e-11
+    ],
+    "build_s": 0.020074599975487217,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "ref_source": "FC",
+   "heat_before": 64.0,
+   "build_s": 0.0333,
+   "build": {
+    "faces": 12,
+    "edges": 22,
+    "vertices": 12,
+    "solids": 2,
+    "result": "body",
+    "step_bytes": 11930
+   },
+   "check_s": 0.0312,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules_two.json"
+   },
+   "measure_s": 0.0346,
+   "kern": {
+    "volume": 3717.256661176921,
+    "area": 1731.9468914507722,
+    "center": [
+     10.532436566038708,
+     10.532436566038706,
+     4.999999999999998
+    ],
+    "inertia": [
+     148766.0758150388,
+     148766.0758150387,
+     235577.87394379557,
+     14908.223849083704,
+     -5.820766091346741e-11,
+     -8.731149137020111e-11
+    ]
+   },
+   "step_s": 0.6878,
+   "step": {
+    "volume": 3717.256661176919,
+    "area": 1731.946891450771,
+    "solids": 2,
+    "valid": true,
+    "faces": 12,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     10.532436566038712,
+     10.532436566038713,
+     4.999999999999999
+    ],
+    "inertia": [
+     148766.07581503844,
+     148766.07581503832,
+     235577.87394379493,
+     14908.223849083937,
+     1.6918264558609062e-13,
+     2.927301310231979e-11
+    ]
+   },
+   "center_abs": 5.329070518200751e-15,
+   "center_rel": 2.6645352591003756e-16,
+   "inertia_abs": 7.8580342233181e-10,
+   "inertia_rel": 3.3356418800149733e-15,
+   "step_bbox_rel": 0.0,
+   "problems": [],
+   "status": "OK",
+   "detail": ""
+  },
+  "holes_rims_cross": {
+   "name": "holes_rims_cross",
+   "family": "hole_on_hole",
+   "recipe": "evidence/round7/recipes/holes_rims_cross.json",
+   "description": "dia8 and dia6 vertical through holes 5 apart: rims cross at two points on both faces",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 5281.018583629621,
+    "area": 2388.9088864449354,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     30.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     15.1788500434413,
+     10.0,
+     5.000000000000002
+    ],
+    "inertia": [
+     241441.71437753714,
+     485553.5897495935,
+     638978.3277333032,
+     -1.1641532182693481e-10,
+     1.1641532182693481e-10,
+     5.820766091346741e-11
+    ],
+    "build_s": 0.059121400001458824,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "ref_source": "FC",
+   "heat_before": 64.0,
+   "build_s": 0.0394,
+   "build": {
+    "faces": 8,
+    "edges": 20,
+    "vertices": 14,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 10582
+   },
+   "check_s": 0.0383,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.0461,
+   "kern": {
+    "volume": 5281.018583629623,
+    "area": 2388.908886444936,
+    "center": [
+     15.178850043441296,
+     10.0,
+     5.0
+    ],
+    "inertia": [
+     241441.7143775375,
+     485553.5897495941,
+     638978.3277333046,
+     -1.1641532182693481e-10,
+     -5.820766091346741e-11,
+     -5.820766091346741e-11
+    ]
+   },
+   "step_s": 0.6697,
+   "step": {
+    "volume": 5281.018583629621,
+    "area": 2388.9088864449354,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     30.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     15.1788500434413,
+     10.0,
+     5.0
+    ],
+    "inertia": [
+     241441.71437753725,
+     485553.5897495935,
+     638978.3277333032,
+     1.1641532182693481e-10,
+     5.820766091346741e-11,
+     0.0
+    ]
+   },
+   "center_abs": 3.552713678800501e-15,
+   "center_rel": 1.1842378929335003e-16,
+   "inertia_abs": 1.3969838619232178e-09,
+   "inertia_rel": 2.186277376384338e-15,
+   "step_bbox_rel": 0.0,
+   "problems": [],
+   "status": "OK",
+   "detail": ""
+  },
+  "holes_rims_tangent": {
+   "name": "holes_rims_tangent",
+   "family": "hole_on_hole",
+   "recipe": "evidence/round7/recipes/holes_rims_tangent.json",
+   "description": "dia8 and dia6 vertical through holes 7 apart: rims touch at one point on both faces",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 5214.601836602552,
+    "area": 2482.743338823081,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     0.0,
+     0.0,
+     -1.0000011368683772e-07,
+     30.0,
+     20.0,
+     10.0000001
+    ],
+    "center": [
+     15.373525631727755,
+     10.000000000000002,
+     4.999999999999999
+    ],
+    "inertia": [
+     240808.22349437175,
+     476383.33098877105,
+     630281.5238731003,
+     1.1641532182693481e-10,
+     -5.820766091346741e-11,
+     0.0
+    ],
+    "build_s": 0.06234040000708774,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "ref_source": "FC",
+   "heat_before": 64.0,
+   "build_s": 0.0541,
+   "build": {
+    "faces": 8,
+    "edges": 20,
+    "vertices": 12,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 10472
+   },
+   "check_s": 0.0558,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.0501,
+   "kern": {
+    "volume": 5214.601836602553,
+    "area": 2482.7433388230816,
+    "center": [
+     15.373525631727752,
+     10.0,
+     5.000000000000001
+    ],
+    "inertia": [
+     240808.22349437198,
+     476383.3309887714,
+     630281.523873101,
+     -1.1641532182693481e-10,
+     5.820766091346741e-11,
+     5.820766091346741e-11
+    ]
+   },
+   "step_s": 0.6798,
+   "step": {
+    "volume": 5214.601836602552,
+    "area": 2482.743338823081,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     30.0,
+     20.0,
+     10.0
+    ],
+    "center": [
+     15.373525631727755,
+     9.999999999999998,
+     4.999999999999999
+    ],
+    "inertia": [
+     240808.2234943721,
+     476383.33098877105,
+     630281.523873101,
+     -1.1641532182693481e-10,
+     -5.820766091346741e-11,
+     -5.820766091346741e-11
+    ]
+   },
+   "center_abs": 3.552713678800501e-15,
+   "center_rel": 1.1842378929335003e-16,
+   "inertia_abs": 6.984919309616089e-10,
+   "inertia_rel": 1.1082221269463103e-15,
+   "step_bbox_rel": 1e-07,
+   "problems": [],
+   "status": "OK",
+   "detail": ""
+  },
+  "slot_blind_cross_hole": {
+   "name": "slot_blind_cross_hole",
+   "family": "slot_hole",
+   "recipe": "evidence/round7/recipes/slot_blind_cross_hole.json",
+   "description": "40x30x10 plate, dia6 through hole first, then a 6-wide x 4-deep blind slot across it",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 11237.256661176918,
+    "area": 4091.9468914507706,
+    "solids": 1,
+    "valid": true,
+    "faces": 13,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     40.0,
+     30.0,
+     10.0
+    ],
+    "center": [
+     20.0,
+     15.000000000000004,
+     4.871854844699329
+    ],
+    "inertia": [
+     990423.1039738222,
+     1661673.3704208992,
+     2467097.9214223735,
+     9.313225746154785e-10,
+     -2.3283064365386963e-10,
+     -1.1641532182693481e-10
+    ],
+    "build_s": 0.04727090001688339,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "ref_source": "FC",
+   "heat_before": 64.0,
+   "build_s": 0.0968,
+   "build": {
+    "faces": 14,
+    "edges": 35,
+    "vertices": 22,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 17501
+   },
+   "check_s": 0.0829,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.0793,
+   "kern": {
+    "volume": 11237.25666117692,
+    "area": 4091.9468914507715,
+    "center": [
+     20.000000000000007,
+     14.999999999999998,
+     4.871854844699332
+    ],
+    "inertia": [
+     990423.1039738241,
+     1661673.3704208988,
+     2467097.9214223735,
+     4.656612873077393e-10,
+     2.3283064365386963e-10,
+     -0.0
+    ]
+   },
+   "step_s": 0.7763,
+   "step": {
+    "volume": 11237.25666117692,
+    "area": 4091.9468914507706,
+    "solids": 1,
+    "valid": true,
+    "faces": 14,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     40.0,
+     30.0,
+     10.0
+    ],
+    "center": [
+     19.999999999999996,
+     15.0,
+     4.871854844699329
+    ],
+    "inertia": [
+     990423.1039738217,
+     1661673.370420901,
+     2467097.9214223726,
+     -4.656612873077393e-10,
+     0.0,
+     0.0
+    ]
+   },
+   "center_abs": 7.105427357601002e-15,
+   "center_rel": 1.7763568394002506e-16,
+   "inertia_abs": 1.862645149230957e-09,
+   "inertia_rel": 7.549944139051736e-16,
+   "step_bbox_rel": 0.0,
+   "problems": [],
+   "status": "OK",
+   "detail": ""
+  },
+  "slot_diagonal_cross_hole": {
+   "name": "slot_diagonal_cross_hole",
+   "family": "slot_hole",
+   "recipe": "evidence/round7/recipes/slot_diagonal_cross_hole.json",
+   "description": "40x40x8 plate, dia6 through hole first, then a 5-wide diagonal through slot across it",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 11493.543294971314,
+    "area": 4734.7576853720075,
+    "solids": 1,
+    "valid": true,
+    "faces": 14,
+    "bbox": [
+     0.0,
+     0.0,
+     -1.1368683772161603e-13,
+     40.0,
+     40.0,
+     8.0
+    ],
+    "center": [
+     19.99999999999999,
+     19.999999999999993,
+     4.0
+    ],
+    "inertia": [
+     1710693.3520821976,
+     1710693.3520821994,
+     3298788.909018038,
+     54538.03144538123,
+     -3.4924596548080444e-10,
+     -3.4924596548080444e-10
+    ],
+    "build_s": 0.045096099987858906,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "ref_source": "FC",
+   "heat_before": 64.0,
+   "build_s": 0.0474,
+   "build": {
+    "faces": 14,
+    "edges": 36,
+    "vertices": 24,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 19162
+   },
+   "check_s": 0.0456,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.0413,
+   "kern": {
+    "volume": 11493.54329497131,
+    "area": 4734.75768537201,
+    "center": [
+     20.000000000000007,
+     20.000000000000007,
+     4.000000000000003
+    ],
+    "inertia": [
+     1710693.3520821952,
+     1710693.3520821952,
+     3298788.9090180304,
+     54538.03144538775,
+     4.656612873077393e-10,
+     5.820766091346741e-10
+    ]
+   },
+   "step_s": 0.6688,
+   "step": {
+    "volume": 11493.543294971307,
+    "area": 4734.757685372008,
+    "solids": 1,
+    "valid": true,
+    "faces": 14,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     40.0,
+     40.0,
+     8.0
+    ],
+    "center": [
+     20.000000000000004,
+     20.00000000000002,
+     4.0
+    ],
+    "inertia": [
+     1710693.3520821873,
+     1710693.3520821948,
+     3298788.909018021,
+     54538.031445390545,
+     -4.656612873077393e-10,
+     4.656612873077393e-10
+    ]
+   },
+   "center_abs": 1.7763568394002505e-14,
+   "center_rel": 4.440892098500626e-16,
+   "inertia_abs": 7.450580596923828e-09,
+   "inertia_rel": 2.2585805889415546e-15,
+   "step_bbox_rel": 0.0,
+   "problems": [],
+   "status": "OK",
+   "detail": ""
+  },
+  "slot_thru_cross_hole": {
+   "name": "slot_thru_cross_hole",
+   "family": "slot_hole",
+   "recipe": "evidence/round7/recipes/slot_thru_cross_hole.json",
+   "description": "40x20x8 plate, dia6 through hole first, then a 4-wide through slot across its middle",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 5609.909321803337,
+    "area": 2792.196712460236,
+    "solids": 1,
+    "valid": true,
+    "faces": 14,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     40.0,
+     20.0,
+     8.0
+    ],
+    "center": [
+     20.000000000000007,
+     10.000000000000004,
+     4.0
+    ],
+    "inertia": [
+     242008.59062495187,
+     850007.3413843955,
+     1032176.8992434451,
+     9.313225746154785e-10,
+     1.7462298274040222e-10,
+     2.9103830456733704e-11
+    ],
+    "build_s": 0.047097900009248406,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "ref_source": "FC",
+   "heat_before": 64.0,
+   "build_s": 0.0504,
+   "build": {
+    "faces": 14,
+    "edges": 36,
+    "vertices": 24,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 17721
+   },
+   "check_s": 0.051,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.1085,
+   "kern": {
+    "volume": 5609.9093218033395,
+    "area": 2792.1967124602365,
+    "center": [
+     19.999999999999996,
+     9.999999999999998,
+     4.0
+    ],
+    "inertia": [
+     242008.59062495246,
+     850007.3413843991,
+     1032176.8992434492,
+     -0.0,
+     -1.1641532182693481e-10,
+     -0.0
+    ]
+   },
+   "step_s": 0.6267,
+   "step": {
+    "volume": 5609.909321803338,
+    "area": 2792.196712460236,
+    "solids": 1,
+    "valid": true,
+    "faces": 14,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     40.0,
+     20.0,
+     8.0
+    ],
+    "center": [
+     19.999999999999993,
+     9.999999999999995,
+     4.0
+    ],
+    "inertia": [
+     242008.59062495292,
+     850007.3413843992,
+     1032176.8992434493,
+     -9.313225746154785e-10,
+     -5.820766091346741e-11,
+     -8.731149137020111e-11
+    ]
+   },
+   "center_abs": 1.0658141036401503e-14,
+   "center_rel": 2.6645352591003756e-16,
+   "inertia_abs": 4.0745362639427185e-09,
+   "inertia_rel": 3.947517394478826e-15,
+   "step_bbox_rel": 0.0,
+   "problems": [],
+   "status": "OK",
+   "detail": ""
+  },
+  "slot_thru_ends_holes": {
+   "name": "slot_thru_ends_holes",
+   "family": "slot_hole",
+   "recipe": "evidence/round7/recipes/slot_thru_ends_holes.json",
+   "description": "40x20x8 plate with dia6 holes at x=10 and x=30, 4-wide through slot from x=5 to x=35 across both",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 5240.349608521547,
+    "area": 2868.9952012343165,
+    "solids": 1,
+    "valid": true,
+    "faces": 18,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     40.0,
+     20.0,
+     8.0
+    ],
+    "center": [
+     19.999999999999996,
+     10.000000000000004,
+     4.000000000000001
+    ],
+    "inertia": [
+     239320.54402769858,
+     773986.1621006946,
+     957409.6436374974,
+     1.1641532182693481e-10,
+     1.1641532182693481e-10,
+     8.731149137020111e-11
+    ],
+    "build_s": 0.0539330999890808,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "ref_source": "FC",
+   "heat_before": 64.0,
+   "build_s": 0.0566,
+   "build": {
+    "faces": 18,
+    "edges": 48,
+    "vertices": 32,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 23185
+   },
+   "check_s": 0.0535,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.0669,
+   "kern": {
+    "volume": 5240.349608521551,
+    "area": 2868.9952012343174,
+    "center": [
+     20.0,
+     10.000000000000002,
+     4.0
+    ],
+    "inertia": [
+     239320.54402769858,
+     773986.1621006951,
+     957409.6436374972,
+     6.984919309616089e-10,
+     -0.0,
+     8.731149137020111e-11
+    ]
+   },
+   "step_s": 0.7228,
+   "step": {
+    "volume": 5240.3496085215465,
+    "area": 2868.995201234317,
+    "solids": 1,
+    "valid": true,
+    "faces": 18,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     40.0,
+     20.0,
+     8.0
+    ],
+    "center": [
+     20.00000000000001,
+     10.000000000000004,
+     4.0
+    ],
+    "inertia": [
+     239320.5440276988,
+     773986.1621006937,
+     957409.6436374956,
+     3.4924596548080444e-10,
+     5.820766091346741e-11,
+     0.0
+    ]
+   },
+   "center_abs": 3.552713678800501e-15,
+   "center_rel": 8.881784197001253e-17,
+   "inertia_abs": 5.820766091346741e-10,
+   "inertia_rel": 6.079702800184712e-16,
+   "step_bbox_rel": 0.0,
+   "problems": [],
+   "status": "OK",
+   "detail": ""
+  },
+  "slot_top_cross_side_hole": {
+   "name": "slot_top_cross_side_hole",
+   "family": "slot_hole",
+   "recipe": "evidence/round7/recipes/slot_top_cross_side_hole.json",
+   "description": "30x20x12 plate, blind top slot 6 wide x 6 deep crossed by a side dia6 Y hole at z=6",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 6045.690320706911,
+    "area": 2880.7167845484673,
+    "solids": 1,
+    "valid": true,
+    "faces": 13,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     30.0,
+     20.0,
+     12.0
+    ],
+    "center": [
+     15.0,
+     9.999999999999998,
+     5.6835865040375
+    ],
+    "inertia": [
+     296140.6848622003,
+     595597.6243464006,
+     738479.3586361837,
+     -4.656612873077393e-10,
+     2.3283064365386963e-10,
+     1.1641532182693481e-10
+    ],
+    "build_s": 0.05268290001549758,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "ref_source": "FC",
+   "heat_before": 64.0,
+   "build_s": 0.0536,
+   "build": {
+    "faces": 13,
+    "edges": 36,
+    "vertices": 24,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 17310
+   },
+   "check_s": 0.0519,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.0497,
+   "kern": {
+    "volume": 6045.690320706915,
+    "area": 2880.716784548468,
+    "center": [
+     14.999999999999996,
+     10.0,
+     5.683586504037498
+    ],
+    "inertia": [
+     296140.6848621998,
+     595597.6243464018,
+     738479.3586361831,
+     -1.1641532182693481e-10,
+     -0.0,
+     -5.820766091346741e-11
+    ]
+   },
+   "step_s": 0.7011,
+   "step": {
+    "volume": 6045.690320706913,
+    "area": 2880.716784548467,
+    "solids": 1,
+    "valid": true,
+    "faces": 13,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     30.0,
+     20.0,
+     12.0
+    ],
+    "center": [
+     15.0,
+     9.999999999999998,
+     5.683586504037495
+    ],
+    "inertia": [
+     296140.6848622004,
+     595597.6243464015,
+     738479.3586361825,
+     -1.1641532182693481e-10,
+     -5.820766091346741e-11,
+     -5.820766091346741e-11
+    ]
+   },
+   "center_abs": 3.552713678800501e-15,
+   "center_rel": 1.1842378929335003e-16,
+   "inertia_abs": 1.1641532182693481e-09,
+   "inertia_rel": 1.5764194417286013e-15,
+   "step_bbox_rel": 0.0,
+   "problems": [],
+   "status": "OK",
+   "detail": ""
+  },
+  "sphere_common_cyl_through": {
+   "name": "sphere_common_cyl_through",
+   "family": "sphere",
+   "recipe": "evidence/round7/recipes/sphere_common_cyl_through.json",
+   "description": "common of an r8 sphere and an r4 Z cylinder through its centre (spherically capped peg)",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 751.6626731187582,
+    "area": 455.9982413860179,
+    "solids": 1,
+    "valid": true,
+    "faces": 3,
+    "bbox": [
+     -4.0,
+     -4.0,
+     -8.0,
+     4.000000000000058,
+     4.0,
+     8.0
+    ],
+    "center": [
+     6.163321397793965e-15,
+     -8.045352573193461e-17,
+     3.0249430173221916e-16
+    ],
+    "inertia": [
+     17013.76777306925,
+     17013.767773069256,
+     5869.784479214091,
+     1.4859897822673936e-13,
+     -1.1368683772161589e-12,
+     3.503875960228518e-14
+    ],
+    "build_s": 0.023691299982601777,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "ref_source": "FC",
+   "heat_before": 64.0,
+   "build_s": 0.0292,
+   "build": {
+    "faces": 3,
+    "edges": 3,
+    "vertices": 2,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 3461
+   },
+   "check_s": 0.0317,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.035,
+   "kern": {
+    "volume": 751.6626731187529,
+    "area": 455.9982413860171,
+    "center": [
+     -1.0000792404787853e-16,
+     6.899332613234284e-17,
+     8.507652236218724e-17
+    ],
+    "inertia": [
+     17013.76777306905,
+     17013.76777306905,
+     5869.784479214028,
+     -2.169599545482291e-13,
+     -1.2175956897121493e-13,
+     -2.840730339527571e-13
+    ]
+   },
+   "step_s": 0.6201,
+   "step": {
+    "volume": 751.662673118753,
+    "area": 455.99824138601724,
+    "solids": 1,
+    "valid": true,
+    "faces": 3,
+    "bbox": [
+     -4.000000006928205,
+     -4.000000006928205,
+     -8.0,
+     4.000000006928205,
+     4.000000006928205,
+     8.0
+    ],
+    "center": [
+     2.2687072629916595e-16,
+     -1.4877912613012464e-17,
+     -3.0908232884793507e-16
+    ],
+    "inertia": [
+     17013.76777306907,
+     17013.767773069074,
+     5869.784479214033,
+     4.908561794378587e-13,
+     3.178429684924456e-13,
+     -1.7821438073576198e-14
+    ]
+   },
+   "center_abs": 6.2633293218418436e-15,
+   "center_rel": 3.914580826151152e-16,
+   "inertia_abs": 2.0736479200422764e-10,
+   "inertia_rel": 1.218805821086033e-14,
+   "step_bbox_rel": 1.732e-09,
+   "problems": [],
+   "status": "OK",
+   "detail": ""
+  },
+  "sphere_minus_cyl_through": {
+   "name": "sphere_minus_cyl_through",
+   "family": "sphere",
+   "recipe": "evidence/round7/recipes/sphere_minus_cyl_through.json",
+   "description": "r8 sphere minus an r3 Z cylinder through it (bead with a through hole)",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 1708.5694768723997,
+    "area": 1025.1416861234425,
+    "solids": 1,
+    "valid": true,
+    "faces": 2,
+    "bbox": [
+     -8.0,
+     -8.0,
+     -7.416198487095765,
+     8.0,
+     8.0,
+     7.4161984870957625
+    ],
+    "center": [
+     5.780592572181949e-15,
+     -4.48200519335254e-17,
+     4.0913225159426476e-16
+    ],
+    "inertia": [
+     45277.091137118696,
+     45277.0911371187,
+     52965.65378304412,
+     3.0316696039298756e-12,
+     -1.2733548959305222e-12,
+     1.1656527157212898e-13
+    ],
+    "build_s": 0.01803840001230128,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "ref_source": "FC",
+   "heat_before": 64.0,
+   "build_s": 0.0387,
+   "build": {
+    "faces": 2,
+    "edges": 3,
+    "vertices": 2,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 3238
+   },
+   "check_s": 0.0351,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.0309,
+   "kern": {
+    "volume": 1708.5694768723877,
+    "area": 1025.1416861234336,
+    "center": [
+     6.363163218955146e-16,
+     -6.54094155962681e-16,
+     -2.417244196101282e-16
+    ],
+    "inertia": [
+     45277.09113711832,
+     45277.0911371183,
+     52965.653783044036,
+     1.0768533387115412e-12,
+     -2.6045699146885293e-13,
+     -3.0561351076635854e-13
+    ]
+   },
+   "step_s": 0.6765,
+   "step": {
+    "volume": 1708.5694768723883,
+    "area": 1025.141686123433,
+    "solids": 1,
+    "valid": true,
+    "faces": 2,
+    "bbox": [
+     -8.0,
+     -8.0,
+     -7.416198490095664,
+     8.0,
+     8.0,
+     7.416198490095663
+    ],
+    "center": [
+     6.653919507547612e-17,
+     3.8395400586167214e-17,
+     -5.530988743508054e-16
+    ],
+    "inertia": [
+     45277.09113711829,
+     45277.0911371183,
+     52965.653783044036,
+     1.1511609112883852e-12,
+     1.7265119620868124e-12,
+     -1.131669222167763e-14
+    ]
+   },
+   "center_abs": 5.1442762502864345e-15,
+   "center_rel": 3.2151726564290216e-16,
+   "inertia_abs": 4.001776687800884e-10,
+   "inertia_rel": 7.555418279537921e-15,
+   "step_bbox_rel": 4.05e-10,
+   "problems": [],
+   "status": "OK",
+   "detail": ""
+  },
+  "xholes_2axis_30deg_thru": {
+   "name": "xholes_2axis_30deg_thru",
+   "family": "crossing_holes",
+   "recipe": "evidence/round7/recipes/xholes_2axis_30deg_thru.json",
+   "description": "24x24x16 box, X through hole and a 30-degree XY through hole crossing at (12,12,8)",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 8376.674968180463,
+    "area": 3240.3958581064444,
+    "solids": 1,
+    "valid": true,
+    "faces": 12,
+    "bbox": [
+     -1.6653345369377348e-16,
+     0.0,
+     0.0,
+     24.0,
+     24.0,
+     16.0
+    ],
+    "center": [
+     11.999999928591407,
+     11.99999981230399,
+     8.000000000000039
+    ],
+    "inertia": [
+     627999.3732202097,
+     592093.9801811252,
+     829611.7437168136,
+     13662.307855646592,
+     -9.313225746154785e-10,
+     -5.820766091346741e-10
+    ],
+    "build_s": 0.026968499994836748,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "ref_source": "FC",
+   "heat_before": 64.0,
+   "build_s": 0.0677,
+   "build": {
+    "faces": 12,
+    "edges": 32,
+    "vertices": 20,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 17331
+   },
+   "check_s": 0.0623,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.0656,
+   "kern": {
+    "volume": 8376.67496819444,
+    "area": 3240.3958580896324,
+    "center": [
+     11.999999928590926,
+     11.999999812303773,
+     8.000000000000004
+    ],
+    "inertia": [
+     627999.3732202491,
+     592093.980181186,
+     829611.743716876,
+     13662.307855654042,
+     3.4924596548080444e-10,
+     5.820766091346741e-10
+    ]
+   },
+   "step_s": 0.6476,
+   "step": {
+    "volume": 8376.674885698776,
+    "area": 3240.3959509442393,
+    "solids": 1,
+    "valid": true,
+    "faces": 12,
+    "bbox": [
+     -6.938893903907228e-16,
+     0.0,
+     0.0,
+     24.000000000000004,
+     24.0,
+     16.0
+    ],
+    "center": [
+     11.999999866754427,
+     11.999999796484753,
+     7.999999999421353
+    ],
+    "inertia": [
+     627999.3728083931,
+     592093.9765723946,
+     829611.7397553045,
+     13662.30896017747,
+     1.2001837603747845e-05,
+     4.602712579071522e-06
+    ]
+   },
+   "center_abs": 4.813927034774679e-13,
+   "center_rel": 2.005802931156116e-14,
+   "inertia_abs": 6.239861249923706e-08,
+   "inertia_rel": 7.521423481745783e-14,
+   "step_bbox_rel": 0.0,
+   "problems": [],
+   "status": "OK",
+   "detail": ""
+  },
+  "xholes_2axis_45deg_thru": {
+   "name": "xholes_2axis_45deg_thru",
+   "family": "crossing_holes",
+   "recipe": "evidence/round7/recipes/xholes_2axis_45deg_thru.json",
+   "description": "24x24x16 box, X through hole and a 45-degree XZ through hole crossing at (12,12,8)",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 8418.323938323152,
+    "area": 3184.1944523739717,
+    "solids": 1,
+    "valid": true,
+    "faces": 10,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     24.0,
+     24.0,
+     16.000000000000007
+    ],
+    "center": [
+     12.000000000000025,
+     12.000000000000021,
+     8.000000000001013
+    ],
+    "inertia": [
+     627674.7601786314,
+     596061.1948624295,
+     850556.0400346718,
+     -2.600718289613724e-07,
+     9281.731717973133,
+     -2.5995541363954544e-07
+    ],
+    "build_s": 0.025187899998854846,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "ref_source": "FC",
+   "heat_before": 64.0,
+   "build_s": 0.0639,
+   "build": {
+    "faces": 10,
+    "edges": 27,
+    "vertices": 17,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 14631
+   },
+   "check_s": 0.0936,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.09,
+   "kern": {
+    "volume": 8418.323938343456,
+    "area": 3184.1944523492834,
+    "center": [
+     11.999999999999998,
+     11.999999999999998,
+     8.000000000000002
+    ],
+    "inertia": [
+     627674.7601795485,
+     596061.1948629702,
+     850556.0400343728,
+     -0.0,
+     9281.731717741699,
+     -1.1641532182693481e-10
+    ]
+   },
+   "step_s": 0.6679,
+   "step": {
+    "volume": 8418.323887767674,
+    "area": 3184.1945053373656,
+    "solids": 1,
+    "valid": true,
+    "faces": 10,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     24.0,
+     24.0,
+     16.000000000000007
+    ],
+    "center": [
+     11.999999369145572,
+     11.999999999999998,
+     7.999999355926103
+    ],
+    "inertia": [
+     627674.7554713306,
+     596061.1730332379,
+     850556.0228708624,
+     0.0,
+     9281.742468450684,
+     -2.3283064365386963e-10
+    ]
+   },
+   "center_abs": 1.0107470416187425e-12,
+   "center_rel": 4.21144600674476e-14,
+   "inertia_abs": 9.171199053525925e-07,
+   "inertia_rel": 1.0782592353529197e-12,
+   "step_bbox_rel": 0.0,
+   "problems": [],
+   "status": "OK",
+   "detail": ""
+  },
+  "xholes_2axis_60deg_thru": {
+   "name": "xholes_2axis_60deg_thru",
+   "family": "crossing_holes",
+   "recipe": "evidence/round7/recipes/xholes_2axis_60deg_thru.json",
+   "description": "24x24x18 box, Y through hole and a 60-degree YZ through hole crossing at (12,12,9)",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 9528.739952492042,
+    "area": 3430.0617127477167,
+    "solids": 1,
+    "valid": true,
+    "faces": 12,
+    "bbox": [
+     0.0,
+     -1.6653345369377348e-16,
+     -4.440892098500626e-16,
+     24.0,
+     24.0,
+     18.0
+    ],
+    "center": [
+     12.00000000000002,
+     11.99999993994259,
+     8.999999837285225
+    ],
+    "inertia": [
+     722488.6898353384,
+     766628.701081296,
+     948453.6157162176,
+     0.0,
+     -1.1641532182693481e-10,
+     13655.938637840212
+    ],
+    "build_s": 0.02925130000221543,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "ref_source": "FC",
+   "heat_before": 64.0,
+   "build_s": 0.0716,
+   "build": {
+    "faces": 12,
+    "edges": 39,
+    "vertices": 25,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 20337
+   },
+   "check_s": 0.063,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.0808,
+   "kern": {
+    "volume": 9528.739952501459,
+    "area": 3430.06171273736,
+    "center": [
+     11.999999999999998,
+     11.999999939938286,
+     8.999999837281653
+    ],
+    "inertia": [
+     722488.6898348443,
+     766628.7010811067,
+     948453.6157159519,
+     -0.0,
+     -1.1641532182693481e-10,
+     13655.938638120773
+    ]
+   },
+   "step_s": 0.8164,
+   "step": {
+    "volume": 9528.739933074228,
+    "area": 3430.0617332392662,
+    "solids": 1,
+    "valid": true,
+    "faces": 12,
+    "bbox": [
+     0.0,
+     -1.6653345369377348e-16,
+     -3.9968028886505635e-15,
+     24.0,
+     24.000000000000004,
+     18.000000000000004
+    ],
+    "center": [
+     12.0,
+     11.999999931635498,
+     8.999999836952561
+    ],
+    "inertia": [
+     722488.6887849504,
+     766628.7008851934,
+     948453.6148072691,
+     -6.984919309616089e-10,
+     -5.820766091346741e-10,
+     13655.938941727276
+    ]
+   },
+   "center_abs": 4.304112621866807e-12,
+   "center_rel": 1.7933802591111694e-13,
+   "inertia_abs": 4.940666258335114e-07,
+   "inertia_rel": 5.20918068787603e-13,
+   "step_bbox_rel": 0.0,
+   "problems": [],
+   "status": "OK",
+   "detail": ""
+  },
+  "xholes_2axis_center_xy_thru": {
+   "name": "xholes_2axis_center_xy_thru",
+   "family": "crossing_holes",
+   "recipe": "evidence/round7/recipes/xholes_2axis_center_xy_thru.json",
+   "description": "20 cube, two r3 through holes along X and Y crossing at the centre",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 7013.026644709912,
+    "area": 2896.8849013301337,
+    "solids": 1,
+    "valid": true,
+    "faces": 10,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     20.0
+    ],
+    "center": [
+     9.999999999999174,
+     9.999999999999954,
+     9.999999999999993
+    ],
+    "inertia": [
+     511271.5423376947,
+     511271.5423376942,
+     493780.73144085775,
+     3.4924596548080444e-10,
+     1.6298145055770874e-09,
+     5.820766091346741e-10
+    ],
+    "build_s": 0.02601239999057725,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "ref_source": "FC",
+   "heat_before": 64.0,
+   "build_s": 0.0758,
+   "build": {
+    "faces": 10,
+    "edges": 24,
+    "vertices": 14,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 12701
+   },
+   "check_s": 0.0661,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.0668,
+   "kern": {
+    "volume": 7013.026644707679,
+    "area": 2896.884901332319,
+    "center": [
+     9.999999999999995,
+     9.999999999999995,
+     9.999999999999993
+    ],
+    "inertia": [
+     511271.54233768396,
+     511271.54233768396,
+     493780.73144084914,
+     -4.656612873077393e-10,
+     -5.820766091346741e-10,
+     -5.820766091346741e-10
+    ]
+   },
+   "step_s": 0.6472,
+   "step": {
+    "volume": 7013.026528494898,
+    "area": 2896.885017545092,
+    "solids": 1,
+    "valid": true,
+    "faces": 10,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     20.0
+    ],
+    "center": [
+     10.000000000000002,
+     10.0,
+     9.999999996347137
+    ],
+    "inertia": [
+     511271.54173982283,
+     511271.54173982306,
+     493780.7303150934,
+     1.1641532182693481e-10,
+     -3.4924596548080444e-10,
+     -3.4924596548080444e-10
+    ]
+   },
+   "center_abs": 8.206768598029157e-13,
+   "center_rel": 4.103384299014579e-14,
+   "inertia_abs": 1.0710209608078003e-08,
+   "inertia_rel": 2.094818256284625e-14,
+   "step_bbox_rel": 0.0,
+   "problems": [],
+   "status": "OK",
+   "detail": ""
+  },
+  "xholes_2axis_center_xz_thru": {
+   "name": "xholes_2axis_center_xz_thru",
+   "family": "crossing_holes",
+   "recipe": "evidence/round7/recipes/xholes_2axis_center_xz_thru.json",
+   "description": "20 cube, two r3 through holes along X and Z crossing at the centre",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 7013.026644708936,
+    "area": 2896.884901331283,
+    "solids": 1,
+    "valid": true,
+    "faces": 10,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     20.0
+    ],
+    "center": [
+     9.999999999999552,
+     10.000000000000002,
+     9.999999999999533
+    ],
+    "inertia": [
+     511271.54233768955,
+     493780.73144084634,
+     511271.54233769,
+     -1.1641532182693481e-10,
+     -7.450580596923828e-09,
+     -5.820766091346741e-10
+    ],
+    "build_s": 0.026657599984901026,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "ref_source": "FC",
+   "heat_before": 64.0,
+   "build_s": 0.0592,
+   "build": {
+    "faces": 10,
+    "edges": 27,
+    "vertices": 17,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 14125
+   },
+   "check_s": 0.0605,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.0628,
+   "kern": {
+    "volume": 7013.026644707679,
+    "area": 2896.8849013323193,
+    "center": [
+     9.999999999999993,
+     9.999999999999993,
+     9.999999999999993
+    ],
+    "inertia": [
+     511271.5423376842,
+     493780.73144084937,
+     511271.5423376842,
+     -5.820766091346741e-10,
+     -5.820766091346741e-10,
+     -5.820766091346741e-10
+    ]
+   },
+   "step_s": 0.7025,
+   "step": {
+    "volume": 7013.026605525792,
+    "area": 2896.884934682638,
+    "solids": 1,
+    "valid": true,
+    "faces": 10,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     20.0
+    ],
+    "center": [
+     10.000000010739681,
+     9.999999999999998,
+     10.000000010739681
+    ],
+    "inertia": [
+     511271.54214575794,
+     493780.7311227231,
+     511271.54214575794,
+     -3.4924596548080444e-10,
+     0.00015382166020572186,
+     -3.4924596548080444e-10
+    ]
+   },
+   "center_abs": 4.600764214046649e-13,
+   "center_rel": 2.3003821070233242e-14,
+   "inertia_abs": 6.868503987789154e-09,
+   "inertia_rel": 1.3434160556608043e-14,
+   "step_bbox_rel": 0.0,
+   "problems": [],
+   "status": "OK",
+   "detail": ""
+  },
+  "xholes_2axis_center_yz_thru": {
+   "name": "xholes_2axis_center_yz_thru",
+   "family": "crossing_holes",
+   "recipe": "evidence/round7/recipes/xholes_2axis_center_yz_thru.json",
+   "description": "20 cube, two r3 through holes along Y and Z crossing at the centre",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 7013.026644708827,
+    "area": 2896.884901331293,
+    "solids": 1,
+    "valid": true,
+    "faces": 10,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     20.0
+    ],
+    "center": [
+     9.999999999999984,
+     9.999999999999519,
+     9.99999999999957
+    ],
+    "inertia": [
+     493780.7314408452,
+     511271.5423376879,
+     511271.5423376884,
+     4.656612873077393e-10,
+     6.984919309616089e-10,
+     -6.6356733441352844e-09
+    ],
+    "build_s": 0.021589500014670193,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "ref_source": "FC",
+   "heat_before": 64.0,
+   "build_s": 0.0644,
+   "build": {
+    "faces": 10,
+    "edges": 26,
+    "vertices": 16,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 13651
+   },
+   "check_s": 0.0697,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.0769,
+   "kern": {
+    "volume": 7013.026644707679,
+    "area": 2896.8849013323193,
+    "center": [
+     9.999999999999993,
+     9.999999999999995,
+     9.999999999999995
+    ],
+    "inertia": [
+     493780.73144084914,
+     511271.54233768396,
+     511271.54233768396,
+     -4.656612873077393e-10,
+     -4.656612873077393e-10,
+     -4.656612873077393e-10
+    ]
+   },
+   "step_s": 0.6958,
+   "step": {
+    "volume": 7013.026577228285,
+    "area": 2896.8849615446834,
+    "solids": 1,
+    "valid": true,
+    "faces": 10,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     20.0
+    ],
+    "center": [
+     9.999999999114115,
+     9.999999999999998,
+     10.000000020184222
+    ],
+    "inertia": [
+     493780.73084996827,
+     511271.5420331585,
+     511271.5419866345,
+     -1.1641532182693481e-10,
+     -3.2297102734446526e-06,
+     0.0
+    ]
+   },
+   "center_abs": 4.760636329592671e-13,
+   "center_rel": 2.3803181647963357e-14,
+   "inertia_abs": 6.170012056827545e-09,
+   "inertia_rel": 1.2067974737292009e-14,
+   "step_bbox_rel": 0.0,
+   "problems": [],
+   "status": "OK",
+   "detail": ""
+  },
+  "xholes_2axis_offcenter_xy_thru": {
+   "name": "xholes_2axis_offcenter_xy_thru",
+   "family": "crossing_holes",
+   "recipe": "evidence/round7/recipes/xholes_2axis_offcenter_xy_thru.json",
+   "description": "24x20x16 box, r2.5 X and Y through holes crossing off-centre at (16,10,6)",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 6899.3953535969085,
+    "area": 2880.6105674482887,
+    "solids": 1,
+    "valid": true,
+    "faces": 10,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     24.0,
+     20.0,
+     16.0
+    ],
+    "center": [
+     11.820641820037714,
+     9.999999999999982,
+     8.226282045424703
+    ],
+    "inertia": [
+     401431.18007635465,
+     499492.5997393625,
+     582686.6371045017,
+     6.984919309616089e-10,
+     -2754.941644217819,
+     -3.4924596548080444e-10
+    ],
+    "build_s": 0.02901299999211915,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "ref_source": "FC",
+   "heat_before": 64.0,
+   "build_s": 0.0705,
+   "build": {
+    "faces": 10,
+    "edges": 24,
+    "vertices": 14,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 12657
+   },
+   "check_s": 0.0654,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.069,
+   "kern": {
+    "volume": 6899.395353596142,
+    "area": 2880.610567450011,
+    "center": [
+     11.820641820037668,
+     10.0,
+     8.226282045425034
+    ],
+    "inertia": [
+     401431.1800763452,
+     499492.5997393634,
+     582686.6371045107,
+     -4.656612873077393e-10,
+     -2754.9416442215443,
+     -0.0
+    ]
+   },
+   "step_s": 0.7584,
+   "step": {
+    "volume": 6899.395286343376,
+    "area": 2880.610648153325,
+    "solids": 1,
+    "valid": true,
+    "faces": 10,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     24.0,
+     20.0,
+     16.0
+    ],
+    "center": [
+     11.820641776612904,
+     10.0,
+     8.226282063186659
+    ],
+    "inertia": [
+     401431.17960795504,
+     499492.59795989934,
+     582686.6353410222,
+     1.1641532182693481e-10,
+     -2754.942204428953,
+     1.1641532182693481e-10
+    ]
+   },
+   "center_abs": 3.304023721284466e-13,
+   "center_rel": 1.3766765505351941e-14,
+   "inertia_abs": 9.42964106798172e-09,
+   "inertia_rel": 1.6183039849411485e-14,
+   "step_bbox_rel": 0.0,
+   "problems": [],
+   "status": "OK",
+   "detail": ""
+  },
+  "xholes_2axis_offcenter_xz_thru": {
+   "name": "xholes_2axis_offcenter_xz_thru",
+   "family": "crossing_holes",
+   "recipe": "evidence/round7/recipes/xholes_2axis_offcenter_xz_thru.json",
+   "description": "24x20x16 box, r2 X and r3 Z through holes crossing off-centre at (6,14,4)",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 6996.953872860586,
+    "area": 2796.5186076956625,
+    "solids": 1,
+    "valid": true,
+    "faces": 9,
+    "bbox": [
+     -1e-07,
+     0.0,
+     -1e-07,
+     24.0000001,
+     20.0,
+     16.0000001
+    ],
+    "center": [
+     12.32710225563243,
+     9.609518004805619,
+     8.131861258035238
+    ],
+    "inertia": [
+     392898.98822988453,
+     489003.1449168932,
+     581606.651331618,
+     -10048.581293028197,
+     -1400.6732147001894,
+     -4050.777846842655
+    ],
+    "build_s": 0.054420300002675503,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "ref_source": "analytic",
+   "stored_fc": {
+    "volume": 6996.949523793984,
+    "area": 2796.521406715093,
+    "solids": 1,
+    "valid": true,
+    "faces": 9,
+    "bbox": [
+     -1e-07,
+     0.0,
+     -1e-07,
+     24.0000001,
+     20.0,
+     16.0000001
+    ],
+    "center": [
+     12.327106150995656,
+     9.609514719278677,
+     8.131863424638604
+    ],
+    "inertia": [
+     392898.8027911433,
+     489002.90868790564,
+     581606.3413662515,
+     -10048.725328389322,
+     -1400.5762128386414,
+     -4050.8626556404633
+    ],
+    "build_s": 0.054420300002675503,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "heat_before": 64.0,
+   "build_s": 0.0876,
+   "build": {
+    "faces": 9,
+    "edges": 23,
+    "vertices": 15,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 68663
+   },
+   "check_s": 0.0756,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.0756,
+   "kern": {
+    "volume": 6996.953872878335,
+    "area": 2796.5186078053407,
+    "center": [
+     12.32710225559442,
+     9.609518004809825,
+     8.13186125801953
+    ],
+    "inertia": [
+     392898.9882307395,
+     489003.1449206938,
+     581606.6513349314,
+     -10048.581292663817,
+     -1400.673216195195,
+     -4050.777846701676
+    ]
+   },
+   "step_s": 0.8191,
+   "step": {
+    "volume": 6996.953873882468,
+    "area": 2796.5186054671726,
+    "solids": 1,
+    "valid": true,
+    "faces": 9,
+    "bbox": [
+     -1e-07,
+     0.0,
+     -1e-07,
+     24.0000001,
+     20.0,
+     16.0000001
+    ],
+    "center": [
+     12.327102254994184,
+     9.609518005715431,
+     8.131861257510707
+    ],
+    "inertia": [
+     392898.9882863993,
+     489003.14495181665,
+     581606.6513916217,
+     -10048.581262250082,
+     -1400.6732305814512,
+     -4050.7778238628525
+    ]
+   },
+   "center_abs": 3.801048364948656e-11,
+   "center_rel": 1.5837701388638553e-12,
+   "inertia_abs": 3.800611011683941e-06,
+   "inertia_rel": 6.534675975562262e-12,
+   "step_bbox_rel": 0.0,
+   "problems": [],
+   "status": "OK",
+   "detail": ""
+  },
+  "xholes_3axis_center_thru": {
+   "name": "xholes_3axis_center_thru",
+   "family": "crossing_holes",
+   "recipe": "evidence/round7/recipes/xholes_3axis_center_thru.json",
+   "description": "22 cube, three r3 through holes along X, Y and Z all meeting at the centre",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 9087.364093103159,
+    "area": 3672.9545581922157,
+    "solids": 1,
+    "valid": true,
+    "faces": 12,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     22.0,
+     22.0,
+     22.0
+    ],
+    "center": [
+     10.999999999999785,
+     10.999999999999849,
+     10.999999999999737
+    ],
+    "inertia": [
+     804567.9932896621,
+     804567.9932896611,
+     804567.993289663,
+     -4.656612873077393e-10,
+     -1.862645149230957e-09,
+     -9.313225746154785e-10
+    ],
+    "build_s": 0.04492949999985285,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "ref_source": "FC",
+   "heat_before": 64.0,
+   "build_s": 0.1042,
+   "build": {
+    "faces": 12,
+    "edges": 41,
+    "vertices": 27,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 21050
+   },
+   "check_s": 0.1029,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.1104,
+   "kern": {
+    "volume": 9087.364093240249,
+    "area": 3672.954558055121,
+    "center": [
+     11.000000000000002,
+     11.000000000000005,
+     11.000000000000005
+    ],
+    "inertia": [
+     804567.9932904071,
+     804567.9932904076,
+     804567.9932904076,
+     4.656612873077393e-10,
+     4.656612873077393e-10,
+     6.984919309616089e-10
+    ]
+   },
+   "step_s": 0.7391,
+   "step": {
+    "volume": 9087.364090449562,
+    "area": 3672.9545605901103,
+    "solids": 1,
+    "valid": true,
+    "faces": 12,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     22.0,
+     22.0,
+     22.0
+    ],
+    "center": [
+     11.000000000165235,
+     11.000000000000004,
+     11.000000000338645
+    ],
+    "inertia": [
+     804567.9932625545,
+     804567.9932689075,
+     804567.9932518373,
+     4.656612873077393e-10,
+     3.847526386380196e-06,
+     6.984919309616089e-10
+    ]
+   },
+   "center_abs": 2.682298827494378e-13,
+   "center_rel": 1.2192267397701719e-14,
+   "inertia_abs": 7.46455043554306e-07,
+   "inertia_rel": 9.277712384533857e-13,
+   "step_bbox_rel": 0.0,
+   "problems": [],
+   "status": "OK",
+   "detail": ""
+  },
+  "xholes_blind_two_ends": {
+   "name": "xholes_blind_two_ends",
+   "family": "crossing_holes",
+   "recipe": "evidence/round7/recipes/xholes_blind_two_ends.json",
+   "description": "20 cube, blind X hole from the left and blind Y hole from the front crossing inside",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 7602.6819630147265,
+    "area": 2683.0773323944404,
+    "solids": 1,
+    "valid": true,
+    "faces": 18,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     20.0
+    ],
+    "center": [
+     10.122662506300237,
+     10.122662506300236,
+     10.000000000001197
+    ],
+    "inertia": [
+     525724.5676701565,
+     525724.5676701558,
+     519388.46670610644,
+     112.36564052675385,
+     1.862645149230957e-09,
+     1.862645149230957e-09
+    ],
+    "build_s": 0.03082330001052469,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "ref_source": "FC",
+   "heat_before": 64.0,
+   "build_s": 0.0657,
+   "build": {
+    "faces": 18,
+    "edges": 36,
+    "vertices": 20,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 19296
+   },
+   "check_s": 0.0525,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.064,
+   "kern": {
+    "volume": 7602.681963014701,
+    "area": 2683.0773323949934,
+    "center": [
+     10.122662506297143,
+     10.122662506297143,
+     9.999999999999995
+    ],
+    "inertia": [
+     525724.5676701614,
+     525724.5676701614,
+     519388.4667058999,
+     112.36564048554283,
+     -6.984919309616089e-10,
+     -8.149072527885437e-10
+    ]
+   },
+   "step_s": 0.7053,
+   "step": {
+    "volume": 7602.681945585768,
+    "area": 2683.077352588315,
+    "solids": 1,
+    "valid": true,
+    "faces": 18,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     20.0
+    ],
+    "center": [
+     10.12266251097272,
+     10.12266251097272,
+     9.999999999791585
+    ],
+    "inertia": [
+     525724.5676012968,
+     525724.5676012961,
+     519388.4665750761,
+     112.36570643540472,
+     -8.757924661040306e-07,
+     -8.757924661040306e-07
+    ]
+   },
+   "center_abs": 3.0944136142352363e-12,
+   "center_rel": 1.547206807117618e-13,
+   "inertia_abs": 2.0652078092098236e-07,
+   "inertia_rel": 3.928307589584724e-13,
+   "step_bbox_rel": 0.0,
+   "problems": [],
+   "status": "OK",
+   "detail": ""
+  },
+  "xholes_blind_x_z": {
+   "name": "xholes_blind_x_z",
+   "family": "crossing_holes",
+   "recipe": "evidence/round7/recipes/xholes_blind_x_z.json",
+   "description": "20x20x16 box, blind X hole from the left and blind Z hole from the top crossing inside",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 6007.181963018075,
+    "area": 2360.0773323951275,
+    "solids": 1,
+    "valid": true,
+    "faces": 13,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     16.0
+    ],
+    "center": [
+     10.155089400993766,
+     10.0,
+     7.921554082939093
+    ],
+    "inertia": [
+     345186.7016272618,
+     338825.95886150317,
+     419037.30920186033,
+     2.3283064365386963e-10,
+     -73.08415842108661,
+     1.7462298274040222e-10
+    ],
+    "build_s": 0.023026199982268736,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "ref_source": "FC",
+   "heat_before": 64.0,
+   "build_s": 0.0616,
+   "build": {
+    "faces": 13,
+    "edges": 30,
+    "vertices": 19,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 16008
+   },
+   "check_s": 0.0577,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.0611,
+   "kern": {
+    "volume": 6007.181963014698,
+    "area": 2360.077332394994,
+    "center": [
+     10.155089400984703,
+     9.999999999999996,
+     7.9215540829394175
+    ],
+    "inertia": [
+     345186.70162725064,
+     338825.9588613758,
+     419037.3092018804,
+     -4.656612873077393e-10,
+     -73.08415841771057,
+     -2.9103830456733704e-10
+    ]
+   },
+   "step_s": 0.6953,
+   "step": {
+    "volume": 6007.181961098954,
+    "area": 2360.077334635714,
+    "solids": 1,
+    "valid": true,
+    "faces": 13,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     20.0,
+     16.0
+    ],
+    "center": [
+     10.155089401166226,
+     10.000000000000004,
+     7.921554082882704
+    ],
+    "inertia": [
+     345186.7016159239,
+     338825.95885287155,
+     419037.30919259554,
+     0.0,
+     -73.08415868220618,
+     0.0
+    ]
+   },
+   "center_abs": 9.062972594620078e-12,
+   "center_rel": 4.531486297310039e-13,
+   "inertia_abs": 1.273583620786667e-07,
+   "inertia_rel": 3.0393084167432715e-13,
+   "step_bbox_rel": 0.0,
+   "problems": [],
+   "status": "OK",
+   "detail": ""
+  },
+  "xholes_unequal_oblique_30": {
+   "name": "xholes_unequal_oblique_30",
+   "family": "crossing_holes",
+   "recipe": "evidence/round7/recipes/xholes_unequal_oblique_30.json",
+   "description": "26x22x18 box, r4 X hole and r2 30-degree XY through hole crossing off-centre at (13,11,9)",
+   "expect_two_solids": false,
+   "tries": 1,
+   "error_codes": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "result": "BUILT",
+     "errors": []
+    }
+   ],
+   "fc": {
+    "volume": 8806.39219481946,
+    "area": 3533.3284890202185,
+    "solids": 1,
+    "valid": true,
+    "faces": 9,
+    "bbox": [
+     -1e-07,
+     0.0,
+     0.0,
+     26.0000001,
+     22.0,
+     18.0
+    ],
+    "center": [
+     12.999999779063835,
+     10.999999752660099,
+     9.0
+    ],
+    "inertia": [
+     676007.161602116,
+     761420.1586885476,
+     892277.1696325263,
+     10581.5721051055,
+     1.1641532182693481e-10,
+     1.1641532182693481e-10
+    ],
+    "build_s": 0.047278599988203496,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "ref_source": "analytic",
+   "stored_fc": {
+    "volume": 8805.984337527083,
+    "area": 3533.5559278267497,
+    "solids": 1,
+    "valid": true,
+    "faces": 9,
+    "bbox": [
+     -1e-07,
+     0.0,
+     0.0,
+     26.0000001,
+     22.0,
+     18.0
+    ],
+    "center": [
+     12.999641068013355,
+     11.000056760814411,
+     9.00003783927261
+    ],
+    "inertia": [
+     676003.9019353394,
+     761391.2549700877,
+     892249.1837966619,
+     10577.553325403016,
+     -2.9904137612320483,
+     -0.6767598979640752
+    ],
+    "build_s": 0.047278599988203496,
+    "part_api": "FreeCAD Part API via tools/fc_props.py (fc2.build)"
+   },
+   "heat_before": 64.0,
+   "build_s": 0.0679,
+   "build": {
+    "faces": 9,
+    "edges": 21,
+    "vertices": 14,
+    "solids": 1,
+    "result": "body",
+    "step_bytes": 68361
+   },
+   "check_s": 0.0857,
+   "check": {
+    "ok": true,
+    "passed": 2,
+    "total": 2,
+    "summary": "OK 2 checks",
+    "rules": "rules.json"
+   },
+   "measure_s": 0.0824,
+   "kern": {
+    "volume": 8806.392195814782,
+    "area": 3533.328487437565,
+    "center": [
+     12.99999977787293,
+     10.99999975206939,
+     9.000000000212033
+    ],
+    "inertia": [
+     676007.1616307728,
+     761420.1587901555,
+     892277.1697727136,
+     10581.572044881294,
+     1.1548865586519241e-05,
+     9.508104994893074e-06
+    ]
+   },
+   "step_s": 0.7737,
+   "step": {
+    "volume": 8806.391231642752,
+    "area": 3533.329413669111,
+    "solids": 1,
+    "valid": true,
+    "faces": 9,
+    "bbox": [
+     -1e-07,
+     0.0,
+     0.0,
+     26.00000010000001,
+     22.0,
+     18.0
+    ],
+    "center": [
+     12.99999859976801,
+     10.999999256211577,
+     8.999999983518892
+    ],
+    "inertia": [
+     676007.1499393578,
+     761420.0860012989,
+     892277.0851392187,
+     10581.6006090343,
+     0.0011262387270107865,
+     0.00046435766853392124
+    ]
+   },
+   "center_abs": 1.190905152270716e-09,
+   "center_rel": 4.580404396576565e-11,
+   "inertia_abs": 0.00014018721412867308,
+   "inertia_rel": 1.5711173489556782e-10,
+   "step_bbox_rel": 0.0,
+   "problems": [],
+   "status": "OK",
+   "detail": ""
+  }
+ }
+}

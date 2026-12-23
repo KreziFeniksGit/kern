@@ -1,0 +1,92 @@
+{
+ "ops": [
+  {
+   "id": "ball",
+   "op": "sphere",
+   "radius": 20.0,
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "line": 1
+  },
+  {
+   "id": "neck",
+   "op": "cylinder",
+   "radius": 13.5958,
+   "height": 23.0021,
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "line": 2
+  },
+  {
+   "id": "base",
+   "op": "fuse",
+   "base": "ball",
+   "tools": [
+    "neck"
+   ],
+   "line": 3
+  },
+  {
+   "id": "tool",
+   "op": "sphere",
+   "radius": 1.952640165,
+   "at": [
+    -8.185,
+    0.0,
+    22.41630795
+   ],
+   "line": 4
+  },
+  {
+   "id": "pattern",
+   "op": "linear",
+   "base": "base",
+   "tool": "tool",
+   "count": 3,
+   "step": [
+    8.185,
+    0,
+    0
+   ],
+   "mode": "fuse",
+   "line": 5
+  },
+  {
+   "id": "finish",
+   "op": "fillet",
+   "base": "pattern",
+   "radius": 0.78,
+   "edges": [
+    {
+     "near": [
+      10.131242139,
+      9.066626184,
+      23.0021
+     ]
+    },
+    {
+     "near": [
+      -6.559338806,
+      0.909327758,
+      23.0021
+     ]
+    },
+    {
+     "near": [
+      1.494063768,
+      1.112395949,
+      23.0021
+     ]
+    }
+   ],
+   "line": 6
+  }
+ ],
+ "result": "finish"
+}

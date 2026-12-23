@@ -1,0 +1,45 @@
+{
+  "ops": [
+    {
+      "id": "ring",
+      "op": "cylinder",
+      "radius": 16,
+      "height": 14
+    },
+    {
+      "id": "bore",
+      "op": "cylinder",
+      "radius": 10.5,
+      "height": 18,
+      "at": [
+        0,
+        0,
+        -2
+      ]
+    },
+    {
+      "id": "slit",
+      "op": "box",
+      "size": [
+        12,
+        4,
+        18
+      ],
+      "at": [
+        10,
+        -2,
+        -2
+      ]
+    },
+    {
+      "id": "collar",
+      "op": "cut",
+      "base": "ring",
+      "tools": [
+        "bore",
+        "slit"
+      ]
+    }
+  ],
+  "result": "collar"
+}

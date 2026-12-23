@@ -1,0 +1,92 @@
+{
+ "ops": [
+  {
+   "id": "shelf",
+   "op": "box",
+   "size": [
+    50,
+    40,
+    4
+   ],
+   "line": 1
+  },
+  {
+   "id": "back",
+   "op": "box",
+   "size": [
+    50,
+    4,
+    30
+   ],
+   "at": [
+    0,
+    0,
+    4
+   ],
+   "line": 2
+  },
+  {
+   "id": "brace",
+   "op": "prism",
+   "polygon": [
+    [
+     0,
+     4,
+     4
+    ],
+    [
+     0,
+     30,
+     4
+    ],
+    [
+     0,
+     4,
+     20
+    ]
+   ],
+   "vector": [
+    50,
+    0,
+    0
+   ],
+   "line": 3
+  },
+  {
+   "id": "body",
+   "op": "fuse",
+   "base": "shelf",
+   "tools": [
+    "back",
+    "brace"
+   ],
+   "line": 4
+  },
+  {
+   "id": "holes",
+   "op": "hole",
+   "base": "body",
+   "diameter": 4,
+   "depth": 4,
+   "positions": [
+    [
+     10,
+     0,
+     26
+    ],
+    [
+     40,
+     0,
+     26
+    ]
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "line": 5
+  }
+ ],
+ "result": "holes"
+}

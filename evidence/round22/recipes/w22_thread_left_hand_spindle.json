@@ -1,0 +1,22 @@
+{
+ "ops": [
+  {
+   "id": "blank",
+   "line": 1,
+   "op": "cylinder",
+   "radius": 4,
+   "height": 20
+  },
+  {
+   "id": "spindle",
+   "line": 2,
+   "op": "thread",
+   "base": "blank",
+   "pitch": 1.0,
+   "depth": 0.54,
+   "hand": "left",
+   "profile": "iso"
+  }
+ ],
+ "result": "spindle"
+}

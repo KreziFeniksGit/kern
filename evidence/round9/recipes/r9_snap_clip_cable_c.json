@@ -1,0 +1,85 @@
+{
+ "ops": [
+  {
+   "id": "outer",
+   "op": "cylinder",
+   "radius": 11,
+   "height": 12,
+   "line": 1
+  },
+  {
+   "id": "inner",
+   "op": "cylinder",
+   "radius": 7.5,
+   "height": 20,
+   "at": [
+    0,
+    0,
+    -4
+   ],
+   "line": 2
+  },
+  {
+   "id": "mouth",
+   "op": "box",
+   "size": [
+    7,
+    14,
+    20
+   ],
+   "at": [
+    -3.5,
+    4,
+    -4
+   ],
+   "line": 3
+  },
+  {
+   "id": "clip",
+   "op": "cut",
+   "base": "outer",
+   "tools": [
+    "inner",
+    "mouth"
+   ],
+   "line": 4
+  },
+  {
+   "id": "tab",
+   "op": "box",
+   "size": [
+    20,
+    10,
+    4
+   ],
+   "at": [
+    8,
+    -5,
+    0
+   ],
+   "line": 5
+  },
+  {
+   "id": "body",
+   "op": "fuse",
+   "base": "clip",
+   "tools": [
+    "tab"
+   ],
+   "line": 6
+  },
+  {
+   "id": "bolt",
+   "op": "hole",
+   "base": "body",
+   "diameter": 3.2,
+   "at": [
+    21,
+    0,
+    4
+   ],
+   "line": 7
+  }
+ ],
+ "result": "bolt"
+}

@@ -1,0 +1,122 @@
+{
+ "ops": [
+  {
+   "id": "base",
+   "op": "box",
+   "size": [
+    60,
+    20,
+    4
+   ],
+   "line": 1
+  },
+  {
+   "id": "arch_a",
+   "op": "cylinder",
+   "radius": 7,
+   "height": 14,
+   "at": [
+    14,
+    3,
+    8
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "line": 2
+  },
+  {
+   "id": "arch_b",
+   "op": "cylinder",
+   "radius": 7,
+   "height": 14,
+   "at": [
+    44,
+    3,
+    8
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "line": 3
+  },
+  {
+   "id": "arches",
+   "op": "fuse",
+   "base": "base",
+   "tools": [
+    "arch_a",
+    "arch_b"
+   ],
+   "line": 4
+  },
+  {
+   "id": "bore_a",
+   "op": "cylinder",
+   "radius": 4.8,
+   "height": 20,
+   "at": [
+    14,
+    0,
+    8
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "line": 5
+  },
+  {
+   "id": "bore_b",
+   "op": "cylinder",
+   "radius": 4.8,
+   "height": 20,
+   "at": [
+    44,
+    0,
+    8
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "line": 6
+  },
+  {
+   "id": "bored",
+   "op": "cut",
+   "base": "arches",
+   "tools": [
+    "bore_a",
+    "bore_b"
+   ],
+   "line": 7
+  },
+  {
+   "id": "mount",
+   "op": "hole",
+   "base": "bored",
+   "diameter": 4,
+   "positions": [
+    [
+     29,
+     4,
+     4
+    ],
+    [
+     29,
+     16,
+     4
+    ]
+   ],
+   "line": 8
+  }
+ ],
+ "result": "mount"
+}

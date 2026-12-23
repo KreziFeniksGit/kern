@@ -1,0 +1,946 @@
+{
+ "name": "p41_00105",
+ "case": 105,
+ "family": "feature_after_boolean",
+ "recipe": {
+  "ops": [
+   {
+    "id": "plate",
+    "op": "box",
+    "size": [
+     140,
+     75,
+     6.0
+    ],
+    "at": [
+     -70.0,
+     -37.5,
+     0
+    ],
+    "line": 1
+   },
+   {
+    "id": "b0",
+    "op": "cylinder",
+    "radius": 4.5,
+    "height": 9.5,
+    "at": [
+     -26.0,
+     -26.0,
+     6.0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 2
+   },
+   {
+    "id": "b1",
+    "op": "cylinder",
+    "radius": 4.5,
+    "height": 9.5,
+    "at": [
+     -26.0,
+     -13.0,
+     6.0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 3
+   },
+   {
+    "id": "b2",
+    "op": "cylinder",
+    "radius": 4.5,
+    "height": 9.5,
+    "at": [
+     -26.0,
+     0.0,
+     6.0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 4
+   },
+   {
+    "id": "b3",
+    "op": "cylinder",
+    "radius": 4.5,
+    "height": 9.5,
+    "at": [
+     -26.0,
+     13.0,
+     6.0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 5
+   },
+   {
+    "id": "b4",
+    "op": "cylinder",
+    "radius": 4.5,
+    "height": 9.5,
+    "at": [
+     -26.0,
+     26.0,
+     6.0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 6
+   },
+   {
+    "id": "b5",
+    "op": "cylinder",
+    "radius": 4.5,
+    "height": 9.5,
+    "at": [
+     -13.0,
+     -26.0,
+     6.0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 7
+   },
+   {
+    "id": "b6",
+    "op": "cylinder",
+    "radius": 4.5,
+    "height": 9.5,
+    "at": [
+     -13.0,
+     -13.0,
+     6.0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 8
+   },
+   {
+    "id": "b7",
+    "op": "cylinder",
+    "radius": 4.5,
+    "height": 9.5,
+    "at": [
+     -13.0,
+     0.0,
+     6.0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 9
+   },
+   {
+    "id": "b8",
+    "op": "cylinder",
+    "radius": 4.5,
+    "height": 9.5,
+    "at": [
+     -13.0,
+     13.0,
+     6.0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 10
+   },
+   {
+    "id": "b9",
+    "op": "cylinder",
+    "radius": 4.5,
+    "height": 9.5,
+    "at": [
+     -13.0,
+     26.0,
+     6.0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 11
+   },
+   {
+    "id": "b10",
+    "op": "cylinder",
+    "radius": 4.5,
+    "height": 9.5,
+    "at": [
+     0.0,
+     -26.0,
+     6.0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 12
+   },
+   {
+    "id": "b11",
+    "op": "cylinder",
+    "radius": 4.5,
+    "height": 9.5,
+    "at": [
+     0.0,
+     -13.0,
+     6.0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 13
+   },
+   {
+    "id": "b12",
+    "op": "cylinder",
+    "radius": 4.5,
+    "height": 9.5,
+    "at": [
+     0.0,
+     0.0,
+     6.0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 14
+   },
+   {
+    "id": "b13",
+    "op": "cylinder",
+    "radius": 4.5,
+    "height": 9.5,
+    "at": [
+     0.0,
+     13.0,
+     6.0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 15
+   },
+   {
+    "id": "b14",
+    "op": "cylinder",
+    "radius": 4.5,
+    "height": 9.5,
+    "at": [
+     0.0,
+     26.0,
+     6.0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 16
+   },
+   {
+    "id": "b15",
+    "op": "cylinder",
+    "radius": 4.5,
+    "height": 9.5,
+    "at": [
+     13.0,
+     -26.0,
+     6.0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 17
+   },
+   {
+    "id": "b16",
+    "op": "cylinder",
+    "radius": 4.5,
+    "height": 9.5,
+    "at": [
+     13.0,
+     -13.0,
+     6.0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 18
+   },
+   {
+    "id": "b17",
+    "op": "cylinder",
+    "radius": 4.5,
+    "height": 9.5,
+    "at": [
+     13.0,
+     0.0,
+     6.0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 19
+   },
+   {
+    "id": "b18",
+    "op": "cylinder",
+    "radius": 4.5,
+    "height": 9.5,
+    "at": [
+     13.0,
+     13.0,
+     6.0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 20
+   },
+   {
+    "id": "b19",
+    "op": "cylinder",
+    "radius": 4.5,
+    "height": 9.5,
+    "at": [
+     13.0,
+     26.0,
+     6.0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 21
+   },
+   {
+    "id": "b20",
+    "op": "cylinder",
+    "radius": 4.5,
+    "height": 9.5,
+    "at": [
+     26.0,
+     -26.0,
+     6.0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 22
+   },
+   {
+    "id": "b21",
+    "op": "cylinder",
+    "radius": 4.5,
+    "height": 9.5,
+    "at": [
+     26.0,
+     -13.0,
+     6.0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 23
+   },
+   {
+    "id": "b22",
+    "op": "cylinder",
+    "radius": 4.5,
+    "height": 9.5,
+    "at": [
+     26.0,
+     0.0,
+     6.0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 24
+   },
+   {
+    "id": "b23",
+    "op": "cylinder",
+    "radius": 4.5,
+    "height": 9.5,
+    "at": [
+     26.0,
+     13.0,
+     6.0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 25
+   },
+   {
+    "id": "b24",
+    "op": "cylinder",
+    "radius": 4.5,
+    "height": 9.5,
+    "at": [
+     26.0,
+     26.0,
+     6.0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 26
+   },
+   {
+    "id": "body",
+    "op": "fuse",
+    "base": "plate",
+    "tools": [
+     "b0",
+     "b1",
+     "b2",
+     "b3",
+     "b4",
+     "b5",
+     "b6",
+     "b7",
+     "b8",
+     "b9",
+     "b10",
+     "b11",
+     "b12",
+     "b13",
+     "b14",
+     "b15",
+     "b16",
+     "b17",
+     "b18",
+     "b19",
+     "b20",
+     "b21",
+     "b22",
+     "b23",
+     "b24"
+    ],
+    "line": 27
+   },
+   {
+    "id": "h0",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 17.5,
+    "at": [
+     -26.0,
+     -26.0,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 28
+   },
+   {
+    "id": "h1",
+    "op": "cylinder",
+    "radius": 2.0,
+    "height": 17.5,
+    "at": [
+     -26.0,
+     -13.0,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 29
+   },
+   {
+    "id": "h2",
+    "op": "cylinder",
+    "radius": 2.0,
+    "height": 17.5,
+    "at": [
+     -26.0,
+     0.0,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 30
+   },
+   {
+    "id": "c2",
+    "op": "cylinder",
+    "radius": 3.0,
+    "height": 4.0,
+    "at": [
+     -26.0,
+     0.0,
+     12.5
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 31
+   },
+   {
+    "id": "h3",
+    "op": "cylinder",
+    "radius": 2.0,
+    "height": 17.5,
+    "at": [
+     -26.0,
+     13.0,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 32
+   },
+   {
+    "id": "h4",
+    "op": "cylinder",
+    "radius": 1.5,
+    "height": 17.5,
+    "at": [
+     -26.0,
+     26.0,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 33
+   },
+   {
+    "id": "c4",
+    "op": "cylinder",
+    "radius": 3.0,
+    "height": 3.5,
+    "at": [
+     -26.0,
+     26.0,
+     13.0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 34
+   },
+   {
+    "id": "h6",
+    "op": "cylinder",
+    "radius": 1.5,
+    "height": 17.5,
+    "at": [
+     -13.0,
+     -13.0,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 35
+   },
+   {
+    "id": "h7",
+    "op": "cylinder",
+    "radius": 1.5,
+    "height": 17.5,
+    "at": [
+     -13.0,
+     0.0,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 36
+   },
+   {
+    "id": "c7",
+    "op": "cylinder",
+    "radius": 3.0,
+    "height": 4.0,
+    "at": [
+     -13.0,
+     0.0,
+     12.5
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 37
+   },
+   {
+    "id": "h9",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 17.5,
+    "at": [
+     -13.0,
+     26.0,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 38
+   },
+   {
+    "id": "h10",
+    "op": "cylinder",
+    "radius": 1.5,
+    "height": 17.5,
+    "at": [
+     0.0,
+     -26.0,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 39
+   },
+   {
+    "id": "h11",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 17.5,
+    "at": [
+     0.0,
+     -13.0,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 40
+   },
+   {
+    "id": "h13",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 17.5,
+    "at": [
+     0.0,
+     13.0,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 41
+   },
+   {
+    "id": "h14",
+    "op": "cylinder",
+    "radius": 1.5,
+    "height": 17.5,
+    "at": [
+     0.0,
+     26.0,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 42
+   },
+   {
+    "id": "c14",
+    "op": "cylinder",
+    "radius": 3.5,
+    "height": 5.0,
+    "at": [
+     0.0,
+     26.0,
+     11.5
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 43
+   },
+   {
+    "id": "h17",
+    "op": "cylinder",
+    "radius": 2.0,
+    "height": 17.5,
+    "at": [
+     13.0,
+     0.0,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 44
+   },
+   {
+    "id": "h18",
+    "op": "cylinder",
+    "radius": 2.0,
+    "height": 17.5,
+    "at": [
+     13.0,
+     13.0,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 45
+   },
+   {
+    "id": "h22",
+    "op": "cylinder",
+    "radius": 2.0,
+    "height": 17.5,
+    "at": [
+     26.0,
+     0.0,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 46
+   },
+   {
+    "id": "h23",
+    "op": "cylinder",
+    "radius": 1.5,
+    "height": 17.5,
+    "at": [
+     26.0,
+     13.0,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 47
+   },
+   {
+    "id": "c23",
+    "op": "cylinder",
+    "radius": 3.5,
+    "height": 5.0,
+    "at": [
+     26.0,
+     13.0,
+     11.5
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 48
+   },
+   {
+    "id": "h24",
+    "op": "cylinder",
+    "radius": 2.0,
+    "height": 17.5,
+    "at": [
+     26.0,
+     26.0,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 49
+   },
+   {
+    "id": "c24",
+    "op": "cylinder",
+    "radius": 3.5,
+    "height": 4.0,
+    "at": [
+     26.0,
+     26.0,
+     12.5
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 50
+   },
+   {
+    "id": "part",
+    "op": "cut",
+    "base": "body",
+    "tools": [
+     "h0",
+     "h1",
+     "h2",
+     "c2",
+     "h3",
+     "h4",
+     "c4",
+     "h6",
+     "h7",
+     "c7",
+     "h9",
+     "h10",
+     "h11",
+     "h13",
+     "h14",
+     "c14",
+     "h17",
+     "h18",
+     "h22",
+     "h23",
+     "c23",
+     "h24",
+     "c24"
+    ],
+    "line": 51
+   },
+   {
+    "id": "featured",
+    "op": "fillet",
+    "base": "part",
+    "radius": 1.5,
+    "edges": [
+     {
+      "near": [
+       17.5,
+       -0.0,
+       10.75
+      ]
+     },
+     {
+      "near": [
+       -29.0,
+       0.0,
+       12.5
+      ]
+     },
+     {
+      "near": [
+       -17.5,
+       26.0,
+       6.0
+      ]
+     }
+    ],
+    "line": 52
+   }
+  ],
+  "result": "featured"
+ },
+ "expected_volume": null,
+ "occt": "error",
+ "kern": "crash",
+ "class": "HANG",
+ "problems": [
+  "no answer after 90 s"
+ ],
+ "seed": 41,
+ "note": "kern did not answer within the per-case timeout while OpenCASCADE built the same recipe quickly. A printable part must not hang the caller.",
+ "status": "replay KERN_ONLY (74 s): OCCT cannot finish; no kern defect",
+ "diagnosis": "Replayed alone at 240 s: the 48-cylinder plate builds in 74 s and OCCT fails with StdFail_NotDone BRep_API: command not done. Slow under parallel load, not stuck."
+}

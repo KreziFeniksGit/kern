@@ -1,0 +1,43 @@
+{
+ "ops": [
+  {
+   "id": "post",
+   "op": "cylinder",
+   "at": [
+    10.0,
+    10.0,
+    0.0
+   ],
+   "radius": 4.0,
+   "height": 24.0,
+   "dir": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "id": "foot",
+   "op": "box",
+   "at": [
+    10.0,
+    4.0,
+    0.0
+   ],
+   "size": [
+    20.0,
+    12.0,
+    6.0
+   ]
+  },
+  {
+   "id": "body",
+   "op": "fuse",
+   "base": "post",
+   "tools": [
+    "foot"
+   ]
+  }
+ ],
+ "result": "body"
+}

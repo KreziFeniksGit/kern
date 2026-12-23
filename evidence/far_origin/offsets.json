@@ -1,0 +1,204 @@
+{
+ "offsets": {
+  "m01_angle_plate_oblique_cross": [
+   10000.0,
+   10000.0,
+   10000.0
+  ],
+  "m02_bracket_angle_holes": [
+   -10013.5,
+   10027.25,
+   10019.75
+  ],
+  "m03_block_three_oblique_holes": [
+   10027.0,
+   -10054.5,
+   10039.5
+  ],
+  "m04_cyl_multi_axis_ports": [
+   -10040.5,
+   -10081.75,
+   10059.25
+  ],
+  "m05_cross_angle_unequal_ports": [
+   10054.0,
+   10109.0,
+   -10079.0
+  ],
+  "m06_plate_tilted_nozzle": [
+   -10067.5,
+   10136.25,
+   -10000.0
+  ],
+  "m07_cube_three_spatial_ports": [
+   10081.0,
+   -10163.5,
+   -10019.75
+  ],
+  "m08_sloped_plate_two_holes": [
+   -10094.5,
+   -10000.0,
+   -10039.5
+  ],
+  "m09_wedge_cbore_pair_pocket": [
+   10108.0,
+   10027.25,
+   10059.25
+  ],
+  "m10_wedge_csink_and_hole": [
+   -10000.0,
+   10054.5,
+   10079.0
+  ],
+  "m11_wedge_vertical_cbore_on_slope": [
+   10013.5,
+   -10081.75,
+   10000.0
+  ],
+  "m12_wedge_csink_grid": [
+   -10027.0,
+   -10109.0,
+   10019.75
+  ],
+  "m13_bracket_sloped_and_flat_cbore": [
+   10040.5,
+   10136.25,
+   -10039.5
+  ],
+  "m14_chamfered_block_csink": [
+   -10054.0,
+   10163.5,
+   -10059.25
+  ],
+  "m15_shaft_keyway_cross_hole": [
+   10067.5,
+   -10000.0,
+   -10079.0
+  ],
+  "m16_shaft_cross_slot_bore": [
+   -10081.0,
+   -10027.25,
+   -10000.0
+  ],
+  "m17_plate_two_bosses_cross_slot": [
+   10094.5,
+   10054.5,
+   10019.75
+  ],
+  "m18_plate_slot_between_holes": [
+   -10108.0,
+   10081.75,
+   10039.5
+  ],
+  "m19_hub_cross_slot_and_bore": [
+   10000.0,
+   -10109.0,
+   10059.25
+  ],
+  "m20_slotted_collar_shaft": [
+   -10013.5,
+   -10136.25,
+   10079.0
+  ],
+  "m21_cone_bore_side_pocket": [
+   10027.0,
+   10163.5,
+   -10000.0
+  ],
+  "m22_sphere_top_pocket_plate": [
+   -10040.5,
+   10000.0,
+   -10019.75
+  ],
+  "m23_cone_curved_face_hole": [
+   10054.0,
+   -10027.25,
+   -10039.5
+  ],
+  "m24_sphere_curved_cbore_holes": [
+   -10067.5,
+   -10054.5,
+   -10059.25
+  ],
+  "m25_block_conical_pocket": [
+   10081.0,
+   10081.75,
+   10079.0
+  ],
+  "m26_ball_socket_cross_holes": [
+   -10094.5,
+   10109.0,
+   10000.0
+  ],
+  "m27_equal_oblique_cyl_fuse_cut": [
+   10108.0,
+   -10136.25,
+   10019.75
+  ],
+  "m28_unequal_oblique_cyl_fuse_cut": [
+   -10000.0,
+   -10163.5,
+   10039.5
+  ],
+  "m29_t_y_cyl_fuse_cut": [
+   10013.5,
+   10000.0,
+   -10059.25
+  ],
+  "m30_bracket_two_tilted_bosses": [
+   -10027.0,
+   10027.25,
+   -10079.0
+  ],
+  "m31_plate_crossing_cylinders_cut": [
+   10040.5,
+   -10054.5,
+   -10000.0
+  ],
+  "m32_skew_equal_cyl_fuse_cut": [
+   -10054.0,
+   -10081.75,
+   -10019.75
+  ],
+  "m33_plate_linear_then_polar_holes": [
+   10067.5,
+   10109.0,
+   10039.5
+  ],
+  "m34_flange_linear_polar_holes": [
+   -10081.0,
+   10136.25,
+   10059.25
+  ],
+  "m35_plate_cross_groove_patterns": [
+   10094.5,
+   -10163.5,
+   10079.0
+  ],
+  "m36_polar_bosses_linear_slot": [
+   -10108.0,
+   -10000.0,
+   10000.0
+  ],
+  "m37_shell_after_floor_holes": [
+   10000.0,
+   10027.25,
+   -10019.75
+  ],
+  "m38_shell_after_side_hole": [
+   -10013.5,
+   10054.5,
+   -10039.5
+  ],
+  "m39_plate_fillet_after_holes": [
+   10027.0,
+   -10081.75,
+   -10059.25
+  ],
+  "m40_plate_fillet_after_cbore": [
+   -10040.5,
+   -10109.0,
+   -10079.0
+  ]
+ }
+}

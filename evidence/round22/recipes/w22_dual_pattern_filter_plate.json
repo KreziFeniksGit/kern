@@ -1,0 +1,70 @@
+{
+ "ops": [
+  {
+   "id": "disc",
+   "line": 1,
+   "op": "cylinder",
+   "radius": 40,
+   "height": 6
+  },
+  {
+   "id": "centre_hole",
+   "line": 2,
+   "op": "cylinder",
+   "radius": 4,
+   "height": 8,
+   "at": [
+    -10,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "centre_row",
+   "line": 3,
+   "op": "linear",
+   "base": "disc",
+   "tool": "centre_hole",
+   "count": 3,
+   "step": [
+    10,
+    0,
+    0
+   ],
+   "mode": "cut"
+  },
+  {
+   "id": "ring_hole",
+   "line": 4,
+   "op": "cylinder",
+   "radius": 2,
+   "height": 8,
+   "at": [
+    28,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "plate",
+   "line": 5,
+   "op": "polar",
+   "base": "centre_row",
+   "tool": "ring_hole",
+   "count": 6,
+   "angle_deg": 360,
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "mode": "cut"
+  }
+ ],
+ "result": "plate"
+}

@@ -1,0 +1,113 @@
+  e01_mount_plate_4holes               step      0.1s 
+  e02_spacer_tube                      step      0.1s 
+  e03_flanged_bushing                  step      0.1s 
+  e04_l_bracket                        step      0.1s 
+  e05_u_channel                        step      0.1s 
+  e06_slotted_plate                    step      0.1s 
+  e07_pcb_standoff_plate               step      0.2s 
+  e08_stepped_shaft                    step      0.1s 
+  e09_rounded_plate                    step      0.1s 
+  e10_chamfered_bar                    step      0.0s 
+  e11_hex_spacer                       step      0.0s 
+  e12_knob_basic                       step      0.1s 
+  e13_cable_clip_ring                  step      0.1s 
+  e14_pocket_plate                     step      0.0s 
+  e15_vpulley_keyway                   step      0.1s 
+  m01_nema17_mount                     step      0.1s 
+  m02_l_bracket_filleted               step      0.1s 
+  m03_enclosure_shell_port             step      0.1s 
+  m04_enclosure_lid                    step      0.1s 
+  m05_pipe_flange                      step      0.1s 
+  m06_countersunk_plate                step      0.1s 
+  m07_counterbored_plate               step      0.1s 
+  m08_bearing_block                    step      0.1s 
+  m09_clevis                           step      0.1s 
+  m10_heatsink_comb                    step      0.0s 
+  m11_hinge_knuckle                    step      0.1s 
+  m12_cable_guide                      step      0.2s 
+  m13_shaft_chamfered                  step      0.1s 
+  m14_spacer_chamfered                 step      0.1s 
+  m15_vpulley_setscrew                 step      0.2s 
+  m16_ribbed_bracket                   step      0.1s 
+  m17_drawer_handle                    step      0.2s 
+  m18_ball_knob                        step      0.1s 
+  m19_dome_cap                         step      0.1s 
+  m20_tapered_pin                      step      0.1s 
+  h01_esp32_case                       step      0.2s 
+  h02_arduino_case_rounded             step      0.2s 
+  h03_lid_rim_top_rounded              step      0.1s 
+  h04_plate_holes_chamfer_fillet       step      0.1s 
+  h05_bearing_block_full               step      0.2s 
+  h06_clevis_filleted                  step      2.2s 
+  h07_gusset_fillet                    step      0.1s 
+  h08_tube_clamp                       step      0.1s 
+  h09_pulley_fillet_setscrew           step      0.2s 
+  h10_heatsink_rounded                 step      0.1s 
+  h11_shaft_keyway_crosshole           step      0.2s 
+  h12_flange_neck_fillet               step      0.3s 
+  h13_mug_torus_handle                 step      0.9s 
+  h14_grip_knob_dbore                  step      1.7s 
+  h15_pcb_sleeve                       step      0.1s 
+# Real-parts benchmark
+
+kern: `C:\Users\user\Desktop\opencode-test\kern-workers\w6\code\target\release\kern.exe` worker6_round14
+
+**50 of 50 PASS**  PASS 50, REFUSED 0, WRONG 0, CRASH 0, TOO_SLOW 0
+
+- easy: 15/15 pass
+- medium: 20/20 pass
+- hard: 15/15 pass
+
+| part | diff | class | s | detail |
+|---|---|---|---|---|
+| e01_mount_plate_4holes | easy | PASS | 0.09 |  |
+| e02_spacer_tube | easy | PASS | 0.07 |  |
+| e03_flanged_bushing | easy | PASS | 0.08 |  |
+| e04_l_bracket | easy | PASS | 0.09 |  |
+| e05_u_channel | easy | PASS | 0.06 |  |
+| e06_slotted_plate | easy | PASS | 0.06 |  |
+| e07_pcb_standoff_plate | easy | PASS | 0.24 |  |
+| e08_stepped_shaft | easy | PASS | 0.08 |  |
+| e09_rounded_plate | easy | PASS | 0.05 |  |
+| e10_chamfered_bar | easy | PASS | 0.04 |  |
+| e11_hex_spacer | easy | PASS | 0.04 |  |
+| e12_knob_basic | easy | PASS | 0.09 |  |
+| e13_cable_clip_ring | easy | PASS | 0.06 |  |
+| e14_pocket_plate | easy | PASS | 0.03 |  |
+| e15_vpulley_keyway | easy | PASS | 0.14 |  |
+| m01_nema17_mount | medium | PASS | 0.14 |  |
+| m02_l_bracket_filleted | medium | PASS | 0.12 |  |
+| m03_enclosure_shell_port | medium | PASS | 0.11 |  |
+| m04_enclosure_lid | medium | PASS | 0.12 |  |
+| m05_pipe_flange | medium | PASS | 0.15 |  |
+| m06_countersunk_plate | medium | PASS | 0.07 |  |
+| m07_counterbored_plate | medium | PASS | 0.11 |  |
+| m08_bearing_block | medium | PASS | 0.09 |  |
+| m09_clevis | medium | PASS | 0.08 |  |
+| m10_heatsink_comb | medium | PASS | 0.04 |  |
+| m11_hinge_knuckle | medium | PASS | 0.07 |  |
+| m12_cable_guide | medium | PASS | 0.2 |  |
+| m13_shaft_chamfered | medium | PASS | 0.1 |  |
+| m14_spacer_chamfered | medium | PASS | 0.06 |  |
+| m15_vpulley_setscrew | medium | PASS | 0.19 |  |
+| m16_ribbed_bracket | medium | PASS | 0.09 |  |
+| m17_drawer_handle | medium | PASS | 0.19 |  |
+| m18_ball_knob | medium | PASS | 0.07 |  |
+| m19_dome_cap | medium | PASS | 0.06 |  |
+| m20_tapered_pin | medium | PASS | 0.05 |  |
+| h01_esp32_case | hard | PASS | 0.2 |  |
+| h02_arduino_case_rounded | hard | PASS | 0.19 |  |
+| h03_lid_rim_top_rounded | hard | PASS | 0.08 |  |
+| h04_plate_holes_chamfer_fillet | hard | PASS | 0.15 |  |
+| h05_bearing_block_full | hard | PASS | 0.17 |  |
+| h06_clevis_filleted | hard | PASS | 2.21 |  |
+| h07_gusset_fillet | hard | PASS | 0.13 |  |
+| h08_tube_clamp | hard | PASS | 0.12 |  |
+| h09_pulley_fillet_setscrew | hard | PASS | 0.23 |  |
+| h10_heatsink_rounded | hard | PASS | 0.06 |  |
+| h11_shaft_keyway_crosshole | hard | PASS | 0.18 |  |
+| h12_flange_neck_fillet | hard | PASS | 0.34 |  |
+| h13_mug_torus_handle | hard | PASS | 0.92 |  |
+| h14_grip_knob_dbore | hard | PASS | 1.66 |  |
+| h15_pcb_sleeve | hard | PASS | 0.05 |  |
+

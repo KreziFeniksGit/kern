@@ -1,0 +1,56 @@
+{
+ "ops": [
+  {
+   "id": "hub",
+   "op": "cylinder",
+   "radius": 10,
+   "height": 14,
+   "line": 1
+  },
+  {
+   "id": "wing",
+   "op": "box",
+   "size": [
+    34,
+    5,
+    12
+   ],
+   "at": [
+    -17,
+    -2.5,
+    2
+   ],
+   "line": 2
+  },
+  {
+   "id": "knob",
+   "op": "fuse",
+   "base": "hub",
+   "tools": [
+    "wing"
+   ],
+   "line": 3
+  },
+  {
+   "id": "bore",
+   "op": "hole",
+   "base": "knob",
+   "diameter": 7,
+   "depth": 12,
+   "positions": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "line": 4
+  }
+ ],
+ "result": "bore"
+}

@@ -1,0 +1,49 @@
+{
+ "ops": [
+  {
+   "id": "lid",
+   "op": "box",
+   "size": [
+    90,
+    65,
+    4
+   ],
+   "line": 1
+  },
+  {
+   "id": "screws",
+   "op": "hole",
+   "base": "lid",
+   "diameter": 3,
+   "depth": 4,
+   "positions": [
+    [
+     9,
+     9,
+     4
+    ],
+    [
+     81,
+     9,
+     4
+    ],
+    [
+     9,
+     56,
+     4
+    ],
+    [
+     81,
+     56,
+     4
+    ]
+   ],
+   "counterbore": {
+    "diameter": 6,
+    "depth": 2
+   },
+   "line": 2
+  }
+ ],
+ "result": "screws"
+}

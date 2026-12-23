@@ -1,0 +1,38 @@
+{
+ "ops": [
+  {
+   "id": "strip",
+   "op": "box",
+   "size": [
+    500,
+    20,
+    5
+   ]
+  },
+  {
+   "id": "tool",
+   "op": "cylinder",
+   "radius": 0.5,
+   "height": 6,
+   "at": [
+    2,
+    10,
+    -0.5
+   ]
+  },
+  {
+   "id": "drilled",
+   "op": "linear",
+   "base": "strip",
+   "tool": "tool",
+   "count": 220,
+   "step": [
+    2,
+    0,
+    0
+   ],
+   "mode": "cut"
+  }
+ ],
+ "result": "drilled"
+}

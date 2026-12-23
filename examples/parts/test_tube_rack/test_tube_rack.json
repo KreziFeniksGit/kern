@@ -1,0 +1,157 @@
+{
+ "ops": [
+  {
+   "id": "base",
+   "op": "box",
+   "size": [
+    110,
+    60,
+    10
+   ],
+   "line": 1
+  },
+  {
+   "id": "wall_a",
+   "op": "box",
+   "size": [
+    10,
+    60,
+    40
+   ],
+   "at": [
+    0,
+    0,
+    10
+   ],
+   "line": 2
+  },
+  {
+   "id": "wall_b",
+   "op": "box",
+   "size": [
+    10,
+    60,
+    40
+   ],
+   "at": [
+    100,
+    0,
+    10
+   ],
+   "line": 3
+  },
+  {
+   "id": "top",
+   "op": "box",
+   "size": [
+    110,
+    60,
+    8
+   ],
+   "at": [
+    0,
+    0,
+    42
+   ],
+   "line": 4
+  },
+  {
+   "id": "body",
+   "op": "fuse",
+   "base": "base",
+   "tools": [
+    "wall_a",
+    "wall_b",
+    "top"
+   ],
+   "line": 5
+  },
+  {
+   "id": "hole_a",
+   "op": "cylinder",
+   "radius": 7,
+   "height": 12,
+   "at": [
+    25,
+    18,
+    41
+   ],
+   "line": 6
+  },
+  {
+   "id": "hole_b",
+   "op": "cylinder",
+   "radius": 7,
+   "height": 12,
+   "at": [
+    55,
+    18,
+    41
+   ],
+   "line": 7
+  },
+  {
+   "id": "hole_c",
+   "op": "cylinder",
+   "radius": 7,
+   "height": 12,
+   "at": [
+    85,
+    18,
+    41
+   ],
+   "line": 8
+  },
+  {
+   "id": "hole_d",
+   "op": "cylinder",
+   "radius": 7,
+   "height": 12,
+   "at": [
+    25,
+    42,
+    41
+   ],
+   "line": 9
+  },
+  {
+   "id": "hole_e",
+   "op": "cylinder",
+   "radius": 7,
+   "height": 12,
+   "at": [
+    55,
+    42,
+    41
+   ],
+   "line": 10
+  },
+  {
+   "id": "hole_f",
+   "op": "cylinder",
+   "radius": 7,
+   "height": 12,
+   "at": [
+    85,
+    42,
+    41
+   ],
+   "line": 11
+  },
+  {
+   "id": "rack",
+   "op": "cut",
+   "base": "body",
+   "tools": [
+    "hole_a",
+    "hole_b",
+    "hole_c",
+    "hole_d",
+    "hole_e",
+    "hole_f"
+   ],
+   "line": 12
+  }
+ ],
+ "result": "rack"
+}

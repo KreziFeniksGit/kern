@@ -1,0 +1,80 @@
+{
+ "ops": [
+  {
+   "id": "drum",
+   "op": "cylinder",
+   "radius": 18,
+   "height": 1,
+   "line": 1
+  },
+  {
+   "id": "flange1",
+   "op": "cylinder",
+   "radius": 22,
+   "height": 2,
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "line": 2
+  },
+  {
+   "id": "flange2",
+   "op": "cylinder",
+   "radius": 22,
+   "height": 2,
+   "at": [
+    0,
+    0,
+    -1
+   ],
+   "line": 3
+  },
+  {
+   "id": "blank",
+   "op": "fuse",
+   "base": "drum",
+   "tools": [
+    "flange1",
+    "flange2"
+   ],
+   "line": 4
+  },
+  {
+   "id": "bore",
+   "op": "cylinder",
+   "radius": 4.5,
+   "height": 5,
+   "at": [
+    0,
+    0,
+    -2
+   ],
+   "line": 5
+  },
+  {
+   "id": "groove",
+   "op": "torus",
+   "radius1": 16.5,
+   "radius2": 2.5,
+   "at": [
+    0,
+    0,
+    0.5
+   ],
+   "line": 6
+  },
+  {
+   "id": "pulley",
+   "op": "cut",
+   "base": "blank",
+   "tools": [
+    "bore",
+    "groove"
+   ],
+   "line": 7
+  }
+ ],
+ "result": "pulley"
+}

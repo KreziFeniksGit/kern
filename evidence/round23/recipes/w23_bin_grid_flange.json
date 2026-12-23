@@ -1,0 +1,63 @@
+{
+ "ops": [
+  {
+   "id": "body",
+   "op": "box",
+   "size": [
+    80,
+    60,
+    24
+   ],
+   "line": 1
+  },
+  {
+   "id": "flange",
+   "op": "box",
+   "size": [
+    88,
+    68,
+    4
+   ],
+   "at": [
+    -4,
+    -4,
+    0
+   ],
+   "line": 2
+  },
+  {
+   "id": "blank",
+   "op": "fuse",
+   "base": "body",
+   "tools": [
+    "flange"
+   ],
+   "line": 3
+  },
+  {
+   "id": "cavity",
+   "op": "box",
+   "size": [
+    74,
+    54,
+    22
+   ],
+   "at": [
+    3,
+    3,
+    2
+   ],
+   "line": 4
+  },
+  {
+   "id": "bin",
+   "op": "cut",
+   "base": "blank",
+   "tools": [
+    "cavity"
+   ],
+   "line": 5
+  }
+ ],
+ "result": "bin"
+}

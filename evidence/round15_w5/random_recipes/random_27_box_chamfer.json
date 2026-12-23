@@ -1,0 +1,58 @@
+{
+ "ops": [
+  {
+   "id": "base",
+   "op": "box",
+   "size": [
+    54.0,
+    38.0,
+    10.0
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "line": 1
+  },
+  {
+   "id": "tool",
+   "op": "cylinder",
+   "radius": 1.4533,
+   "height": 14.0,
+   "at": [
+    20.2563,
+    19.0,
+    -2
+   ],
+   "line": 2
+  },
+  {
+   "id": "pattern",
+   "op": "linear",
+   "base": "base",
+   "tool": "tool",
+   "count": 3,
+   "step": [
+    6.7437,
+    0,
+    0
+   ],
+   "mode": "cut",
+   "line": 3
+  },
+  {
+   "id": "finish",
+   "op": "chamfer",
+   "base": "pattern",
+   "distance": 0.783,
+   "edges": [
+    {
+     "all_edges": true
+    }
+   ],
+   "line": 4
+  }
+ ],
+ "result": "finish"
+}

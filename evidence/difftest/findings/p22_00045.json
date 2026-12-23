@@ -1,0 +1,224 @@
+{
+ "name": "p22_00045",
+ "seed": 22,
+ "case": 45,
+ "family": "feature_after_boolean",
+ "recipe": {
+  "ops": [
+   {
+    "id": "plate",
+    "op": "box",
+    "size": [
+     75,
+     85,
+     9.5
+    ],
+    "at": [
+     -37.5,
+     -42.5,
+     0
+    ],
+    "line": 1
+   },
+   {
+    "id": "h0",
+    "op": "cylinder",
+    "radius": 3.0,
+    "height": 11.5,
+    "at": [
+     -12.294229,
+     3.294229,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 2
+   },
+   {
+    "id": "h1",
+    "op": "cylinder",
+    "radius": 3.0,
+    "height": 11.5,
+    "at": [
+     -7.794229,
+     -4.5,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 3
+   },
+   {
+    "id": "h2",
+    "op": "cylinder",
+    "radius": 3.0,
+    "height": 11.5,
+    "at": [
+     -4.5,
+     7.794229,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 4
+   },
+   {
+    "id": "h3",
+    "op": "cylinder",
+    "radius": 3.0,
+    "height": 11.5,
+    "at": [
+     -3.294229,
+     -12.294229,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 5
+   },
+   {
+    "id": "h4",
+    "op": "cylinder",
+    "radius": 3.0,
+    "height": 11.5,
+    "at": [
+     0.0,
+     0.0,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 6
+   },
+   {
+    "id": "h5",
+    "op": "cylinder",
+    "radius": 3.0,
+    "height": 11.5,
+    "at": [
+     3.294229,
+     12.294229,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 7
+   },
+   {
+    "id": "h6",
+    "op": "cylinder",
+    "radius": 3.0,
+    "height": 11.5,
+    "at": [
+     4.5,
+     -7.794229,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 8
+   },
+   {
+    "id": "h7",
+    "op": "cylinder",
+    "radius": 3.0,
+    "height": 11.5,
+    "at": [
+     7.794229,
+     4.5,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 9
+   },
+   {
+    "id": "h8",
+    "op": "cylinder",
+    "radius": 3.0,
+    "height": 11.5,
+    "at": [
+     12.294229,
+     -3.294229,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 10
+   },
+   {
+    "id": "part",
+    "op": "cut",
+    "base": "plate",
+    "tools": [
+     "h0",
+     "h1",
+     "h2",
+     "h3",
+     "h4",
+     "h5",
+     "h6",
+     "h7",
+     "h8"
+    ],
+    "line": 11
+   },
+   {
+    "id": "featured",
+    "op": "chamfer",
+    "base": "part",
+    "distance": 2.5,
+    "edges": [
+     {
+      "near": [
+       -6.294229,
+       -12.294229,
+       0.0
+      ]
+     }
+    ],
+    "line": 12
+   }
+  ],
+  "result": "featured"
+ },
+ "expected_volume": null,
+ "occt": "ok",
+ "kern": "step",
+ "kern_volume": 58069.7771290704,
+ "occt_volume": 58069.777129070346,
+ "class": "ROUNDTRIP",
+ "problems": [
+  "kern read exited 1: {\"ok\":false,\"error\":{\"op\":\"\",\"line\":0,\"code\":\"BAD_INPUT\",\"message\":\"the STEP file 'C:\\\\Users\\\\user\\\\AppData\\\\Local\\\\Temp\\\\tmpxmgvh7tj\\\\b22_25\\\\p22_00045\\\\out.step' could not be read: the file does not describe a valid solid: this solid type is not supported yet\"}}"
+ ],
+ "note": "kern wrote a STEP it cannot read back as the same shape. The file leaves the kernel correct but comes back different, so a downstream tool that re-imports it gets another part.",
+ "status": "fixed",
+ "fix": "crates/kern-step/src/reader.rs: a cone band bounded by two whole latitude circles is a chart rectangle, like the existing torus band case; regression a_chamfered_hole_round_trips"
+}

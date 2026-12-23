@@ -1,0 +1,65 @@
+{
+ "ops": [
+  {
+   "id": "block",
+   "op": "box",
+   "size": [
+    40,
+    30,
+    20
+   ]
+  },
+  {
+   "id": "rounded",
+   "op": "fillet",
+   "base": "block",
+   "radius": 2,
+   "edges": [
+    {
+     "near": [
+      20,
+      0,
+      20
+     ]
+    },
+    {
+     "near": [
+      40,
+      15,
+      20
+     ]
+    },
+    {
+     "near": [
+      20,
+      30,
+      20
+     ]
+    },
+    {
+     "near": [
+      0,
+      15,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hollow",
+   "op": "shell",
+   "base": "rounded",
+   "thickness": 1.5,
+   "open_faces": [
+    {
+     "near": [
+      20,
+      15,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "result": "hollow"
+}

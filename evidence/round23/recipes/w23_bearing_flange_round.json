@@ -1,0 +1,84 @@
+{
+ "ops": [
+  {
+   "id": "flange",
+   "op": "cylinder",
+   "radius": 30,
+   "height": 8,
+   "line": 1
+  },
+  {
+   "id": "boss",
+   "op": "cylinder",
+   "radius": 16,
+   "height": 6,
+   "at": [
+    0,
+    0,
+    8
+   ],
+   "line": 2
+  },
+  {
+   "id": "body",
+   "op": "fuse",
+   "base": "flange",
+   "tools": [
+    "boss"
+   ],
+   "line": 3
+  },
+  {
+   "id": "bore",
+   "op": "cylinder",
+   "radius": 11,
+   "height": 20,
+   "at": [
+    0,
+    0,
+    -2
+   ],
+   "line": 4
+  },
+  {
+   "id": "housing",
+   "op": "cut",
+   "base": "body",
+   "tools": [
+    "bore"
+   ],
+   "line": 5
+  },
+  {
+   "id": "mounts",
+   "op": "hole",
+   "base": "housing",
+   "diameter": 5,
+   "depth": 8,
+   "positions": [
+    [
+     24,
+     0,
+     8
+    ],
+    [
+     -24,
+     0,
+     8
+    ],
+    [
+     0,
+     24,
+     8
+    ],
+    [
+     0,
+     -24,
+     8
+    ]
+   ],
+   "line": 6
+  }
+ ],
+ "result": "mounts"
+}

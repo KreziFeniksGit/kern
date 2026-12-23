@@ -1,0 +1,12 @@
+{
+ "rules": [
+  {"type": "valid"},
+  {"type": "volume", "min": 18350, "max": 18480},
+  {"type": "size", "axis": "x", "min": 59.9, "max": 60.1},
+  {"type": "size", "axis": "z", "min": 5.9, "max": 6.1},
+  {"type": "solids", "count": 1},
+  {"type": "hole", "diameter": 3.2, "count": 4},
+  {"type": "hole", "diameter": 24, "at": [30, 30, 0], "count": 1},
+  {"type": "hole", "diameter": 4, "count": 2}
+ ]
+}

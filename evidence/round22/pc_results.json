@@ -1,0 +1,6936 @@
+{
+ "machine": "PC (Ryzen 5 2600, FreeCAD 1.1 / OCCT 7.8.1)",
+ "method": {
+  "kern_build_s": "one subprocess wall time: kern build RECIPE -o tmp.step --json",
+  "fc_build_s": "one in-process fc22.build(recipe) call in FreeCAD bundled Python",
+  "kern_mesh": "kern mesh --out tmp.stl --json, ASCII STL audited with tools/mesh_audit.py",
+  "fc_mesh": "MeshPart.meshFromShape(LinearDeflection=0.05, AngularDeflection=0.5) closed and no non-manifolds",
+  "thread_reference": "fc22 sweeps the helical groove as a ruled loft every 5 degrees clipped to the threaded length (FreeCAD pipe shell on a helix is wrong)"
+ },
+ "round22": [
+  {
+   "name": "w22_exhaust_pipe_mitred_elbow",
+   "category": "sweep",
+   "title": "Exhaust pipe elbow: hollow round pipe with a 90 degree mitred bend",
+   "recipe": "evidence/round22/recipes/w22_exhaust_pipe_mitred_elbow.json",
+   "kern_measure_ok": true,
+   "kern_volume": 7916.813487046281,
+   "kern_area": 8092.742675647307,
+   "kern_bbox": {
+    "min": [
+     -8.0,
+     -8.0,
+     0.0
+    ],
+    "max": [
+     40.0,
+     8.0,
+     58.0
+    ],
+    "size": [
+     48.0,
+     16.0,
+     58.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.03849,
+   "kern_build_ok": true,
+   "kern_step_bytes": 6931,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 804,
+     "file_bytes": 214783,
+     "bytes_per_triangle": 267.14303482587064,
+     "vertices": 402,
+     "min_area": 0.17242779539695924,
+     "max_area": 29.84236761468029,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 1206,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 7912.037633584531,
+     "exact_volume": 7916.813487046281,
+     "volume_rel_error": 0.0006032545126349177,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0696,
+    "stl_bytes": 214783
+   },
+   "kern_step_read_by_fc": {
+    "volume": 7916.808890691388,
+    "area": 8092.724235379639,
+    "solids": 1,
+    "valid": true,
+    "faces": 6,
+    "bbox": [
+     -8.000000000000002,
+     -8.0,
+     0.0,
+     40.0,
+     8.0,
+     58.0
+    ],
+    "center": [
+     8.472241814253348,
+     -3.292914591549429e-15,
+     36.52775540061227
+    ]
+   },
+   "fc_build_s": 0.099769,
+   "fc": {
+    "volume": 7916.813486474959,
+    "area": 8092.742675354098,
+    "solids": 1,
+    "valid": true,
+    "faces": 6,
+    "bbox": [
+     -8.0,
+     -8.0,
+     0.0,
+     40.0,
+     8.0,
+     58.00000000000008
+    ],
+    "center": [
+     8.472222222025684,
+     6.599075913469121e-10,
+     36.527777776401436
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 472,
+    "mesh_volume": 7901.603515625
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 7.216563018217523e-11,
+   "area_rel": 3.6231136980719536e-11,
+   "bbox_max_abs": 7.815970093361102e-14,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 5.805814296754209e-07,
+   "kern_step_reimport_area_rel": 2.2786178193020884e-06,
+   "kern_fc_build_ratio": 0.3858
+  },
+  {
+   "name": "w22_twin_bend_pipe",
+   "category": "sweep",
+   "title": "Twin-bend pipe: round pipe with two square mitred bends",
+   "recipe": "evidence/round22/recipes/w22_twin_bend_pipe.json",
+   "kern_measure_ok": true,
+   "kern_volume": 4272.56600888212,
+   "kern_area": 2236.8139693559333,
+   "kern_bbox": {
+    "min": [
+     -4.0,
+     -4.0,
+     0.0
+    ],
+    "max": [
+     29.0,
+     4.0,
+     60.0
+    ],
+    "size": [
+     33.0,
+     8.0,
+     60.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.028865,
+   "kern_build_ok": true,
+   "kern_step_bytes": 5386,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 924,
+     "file_bytes": 261582,
+     "bytes_per_triangle": 283.0974025974026,
+     "vertices": 464,
+     "min_area": 0.0004096503895098792,
+     "max_area": 15.867562786177631,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 1386,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 4269.8946459364115,
+     "exact_volume": 4272.56600888212,
+     "volume_rel_error": 0.0006252362023558382,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.049,
+    "stl_bytes": 261582
+   },
+   "kern_step_read_by_fc": {
+    "volume": 4272.571287625342,
+    "area": 2236.813969355933,
+    "solids": 1,
+    "valid": true,
+    "faces": 5,
+    "bbox": [
+     -4.000000000000001,
+     -4.0,
+     0.0,
+     29.0,
+     4.0,
+     60.0
+    ],
+    "center": [
+     12.500020263908725,
+     -5.648813892752646e-17,
+     29.999992765523952
+    ]
+   },
+   "fc_build_s": 0.036166,
+   "fc": {
+    "volume": 4272.566008602174,
+    "area": 2236.813969262422,
+    "solids": 1,
+    "valid": true,
+    "faces": 5,
+    "bbox": [
+     -4.000000000000076,
+     -4.0,
+     0.0,
+     29.0,
+     4.0,
+     60.0
+    ],
+    "center": [
+     12.499999998821,
+     -8.883666545965704e-11,
+     29.999999999870607
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 248,
+    "mesh_volume": 4247.74267578125
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 6.55215617795453e-11,
+   "area_rel": 4.180567451616109e-11,
+   "bbox_max_abs": 7.638334409421077e-14,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 1.2354971722754386e-06,
+   "kern_step_reimport_area_rel": 2.033013728975431e-16,
+   "kern_fc_build_ratio": 0.7981
+  },
+  {
+   "name": "w22_handle_s_bend",
+   "category": "sweep",
+   "title": "S-bend grab handle: round bar with two tangent quarter arcs",
+   "recipe": "evidence/round22/recipes/w22_handle_s_bend.json",
+   "kern_measure_ok": true,
+   "kern_volume": 2301.981090213449,
+   "kern_area": 1591.2027279069152,
+   "kern_bbox": {
+    "min": [
+     -3.0,
+     -3.0,
+     0.0
+    ],
+    "max": [
+     23.0,
+     3.0,
+     70.0
+    ],
+    "size": [
+     26.0,
+     6.0,
+     70.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.016361,
+   "kern_build_ok": true,
+   "kern_step_bytes": 6842,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 9366,
+     "file_bytes": 2939670,
+     "bytes_per_triangle": 313.86611146700835,
+     "vertices": 4685,
+     "min_area": 0.0003942235206503737,
+     "max_area": 6.645278997817407,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 14049,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 2300.0556723516825,
+     "exact_volume": 2301.981090213449,
+     "volume_rel_error": 0.0008364177577097672,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0777,
+    "stl_bytes": 2939670
+   },
+   "kern_step_read_by_fc": {
+    "volume": 2301.981090213449,
+    "area": 1591.2027279069157,
+    "solids": 1,
+    "valid": true,
+    "faces": 6,
+    "bbox": [
+     -3.0,
+     -3.0000001,
+     0.0,
+     23.0,
+     3.0000001,
+     70.0
+    ],
+    "center": [
+     11.228260909809926,
+     4.450680288382048e-17,
+     34.29891318433474
+    ]
+   },
+   "fc_build_s": 0.059458,
+   "fc": {
+    "volume": 2301.981090213449,
+    "area": 1591.2027279069157,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     -3.0,
+     -3.0000001,
+     0.0,
+     23.0,
+     3.0000001,
+     70.0
+    ],
+    "center": [
+     11.228260909809924,
+     7.117472647552708e-17,
+     34.29891318433473
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 1972,
+    "mesh_volume": 2278.051513671875
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 0.0,
+   "area_rel": 2.857884434905686e-16,
+   "bbox_max_abs": 9.999999983634211e-08,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 0.0,
+   "kern_step_reimport_area_rel": 2.8578844349056864e-16,
+   "kern_fc_build_ratio": 0.2752
+  },
+  {
+   "name": "w22_quarter_arc_hollow_spout",
+   "category": "sweep",
+   "title": "Quarter-arc hollow spout: bent tube with a tangent circular arc",
+   "recipe": "evidence/round22/recipes/w22_quarter_arc_hollow_spout.json",
+   "kern_measure_ok": true,
+   "kern_volume": 1480.4406601634034,
+   "kern_area": 1606.1043663069963,
+   "kern_bbox": {
+    "min": [
+     -6.0,
+     -6.0,
+     -2.8421709430404e-15
+    ],
+    "max": [
+     15.000000000000021,
+     6.0,
+     21.0
+    ],
+    "size": [
+     21.00000000000002,
+     12.0,
+     21.000000000000004
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.016914,
+   "kern_build_ok": true,
+   "kern_step_bytes": 5468,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 8958,
+     "file_bytes": 2883559,
+     "bytes_per_triangle": 321.89763340031254,
+     "vertices": 4479,
+     "min_area": 0.00023121595422807075,
+     "max_area": 1.2633257933134763,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 13437,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 1479.2206454303093,
+     "exact_volume": 1480.4406601634034,
+     "volume_rel_error": 0.000824088912121236,
+     "bbox_max_abs_delta": 1.7763568394002505e-14,
+     "bbox_max_rel_delta": 8.458842092382137e-16
+    },
+    "seconds": 0.0791,
+    "stl_bytes": 2883559
+   },
+   "kern_step_read_by_fc": {
+    "volume": 1480.440660163404,
+    "area": 1606.104366306995,
+    "solids": 1,
+    "valid": true,
+    "faces": 4,
+    "bbox": [
+     -6.0,
+     -6.0000001,
+     -2.842170943040399e-15,
+     15.000000000000004,
+     6.0000001,
+     21.0
+    ],
+    "center": [
+     4.8989662784343775,
+     -3.7506985576962357e-16,
+     10.101033721565626
+    ]
+   },
+   "fc_build_s": 0.014769,
+   "fc": {
+    "volume": 1480.4406601634037,
+    "area": 1606.1043663069954,
+    "solids": 1,
+    "valid": true,
+    "faces": 6,
+    "bbox": [
+     -6.0,
+     -6.0000001,
+     0.0,
+     15.000000000000004,
+     6.0000001,
+     21.0
+    ],
+    "center": [
+     4.898966278434376,
+     5.375479649170639e-16,
+     10.101033721565623
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 2792,
+    "mesh_volume": 1473.9666748046875
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 1.5358513283344683e-16,
+   "area_rel": 5.662737247045655e-16,
+   "bbox_max_abs": 1.0000000028043132e-07,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 3.071702656668937e-16,
+   "kern_step_reimport_area_rel": 8.494105870568478e-16,
+   "kern_fc_build_ratio": 1.1452
+  },
+  {
+   "name": "w22_rectangular_loop_pull",
+   "category": "sweep",
+   "title": "Rectangular loop drawer pull: closed round bar ring with mitred corners",
+   "recipe": "evidence/round22/recipes/w22_rectangular_loop_pull.json",
+   "kern_measure_ok": true,
+   "kern_volume": 1759.2918860102839,
+   "kern_area": 1759.2918860102839,
+   "kern_bbox": {
+    "min": [
+     -2.0000000000000004,
+     -2.0,
+     -2.0000000000000004
+    ],
+    "max": [
+     42.0,
+     2.0,
+     32.0
+    ],
+    "size": [
+     44.0,
+     4.0,
+     34.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.039424,
+   "kern_build_ok": true,
+   "kern_step_bytes": 5548,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 1024,
+     "file_bytes": 327890,
+     "bytes_per_triangle": 320.205078125,
+     "vertices": 512,
+     "min_area": 1.2761438831914342,
+     "max_area": 2.1596281100162815,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 1536,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 1758.5854478946655,
+     "exact_volume": 1759.2918860102839,
+     "volume_rel_error": 0.0004015468503184936,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0619,
+    "stl_bytes": 327890
+   },
+   "kern_step_read_by_fc": {
+    "volume": 1759.294986991776,
+    "area": 1759.2946800451473,
+    "solids": 1,
+    "valid": true,
+    "faces": 4,
+    "bbox": [
+     -2.0000000000000004,
+     -2.0,
+     -2.0000000000000004,
+     42.0,
+     2.0,
+     32.0
+    ],
+    "center": [
+     20.000000000000004,
+     2.9231944615708243e-06,
+     15.0
+    ]
+   },
+   "fc_build_s": 0.067559,
+   "fc": {
+    "volume": 1759.2918859394397,
+    "area": 1759.2918858638513,
+    "solids": 1,
+    "valid": true,
+    "faces": 4,
+    "bbox": [
+     -2.0000000000000773,
+     -2.0,
+     -2.0000000000000004,
+     42.00000000000008,
+     2.0,
+     32.0
+    ],
+    "center": [
+     20.00000000231458,
+     3.716151841771777e-11,
+     15.000000000801128
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 256,
+    "mesh_volume": 1746.8160400390625
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 4.0268576730273824e-11,
+   "area_rel": 8.3233779178162e-11,
+   "bbox_max_abs": 7.815970093361102e-14,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 1.762630474744632e-06,
+   "kern_step_reimport_area_rel": 1.5881587845913074e-06,
+   "kern_fc_build_ratio": 0.5835
+  },
+  {
+   "name": "w22_wall_coat_hook_arc",
+   "category": "sweep",
+   "title": "Wall coat hook: straight shank, quarter arc, straight arm",
+   "recipe": "evidence/round22/recipes/w22_wall_coat_hook_arc.json",
+   "kern_measure_ok": true,
+   "kern_volume": 835.78873257532,
+   "kern_area": 707.9008942301277,
+   "kern_bbox": {
+    "min": [
+     -2.5,
+     -2.5,
+     0.0
+    ],
+    "max": [
+     23.0,
+     2.5,
+     25.5
+    ],
+    "size": [
+     25.5,
+     5.0,
+     25.5
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.015851,
+   "kern_build_ok": true,
+   "kern_step_bytes": 5463,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 4772,
+     "file_bytes": 1476906,
+     "bytes_per_triangle": 309.49413243922885,
+     "vertices": 2388,
+     "min_area": 7.051523839963009e-05,
+     "max_area": 4.008998317906709,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 7158,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 835.1107961122043,
+     "exact_volume": 835.78873257532,
+     "volume_rel_error": 0.0008111337670546572,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0524,
+    "stl_bytes": 1476906
+   },
+   "kern_step_read_by_fc": {
+    "volume": 835.7887325753202,
+    "area": 707.9008942301286,
+    "solids": 1,
+    "valid": true,
+    "faces": 5,
+    "bbox": [
+     -2.5,
+     -2.5000001,
+     0.0,
+     23.0,
+     2.5000001,
+     25.5
+    ],
+    "center": [
+     6.283562846785126,
+     1.2684338239038878e-17,
+     16.716437153214873
+    ]
+   },
+   "fc_build_s": 0.035828,
+   "fc": {
+    "volume": 835.7887325753202,
+    "area": 707.9008942301286,
+    "solids": 1,
+    "valid": true,
+    "faces": 6,
+    "bbox": [
+     -2.5,
+     -2.5000001,
+     0.0,
+     23.0,
+     2.5000001,
+     25.5
+    ],
+    "center": [
+     6.283562846785125,
+     1.6104389275922737e-16,
+     16.716437153214876
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 962,
+    "mesh_volume": 827.11474609375
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 2.7204683023498577e-16,
+   "area_rel": 1.284776879342752e-15,
+   "bbox_max_abs": 9.999999983634211e-08,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 2.7204683023498587e-16,
+   "kern_step_reimport_area_rel": 1.2847768793427537e-15,
+   "kern_fc_build_ratio": 0.4424
+  },
+  {
+   "name": "w22_twisted_handle_bar",
+   "category": "sweep",
+   "title": "Twisted handle bar: rectangular bar swept with a 90 degree twist",
+   "recipe": "evidence/round22/recipes/w22_twisted_handle_bar.json",
+   "kern_measure_ok": true,
+   "kern_volume": 853.3333333333327,
+   "kern_area": 845.5407421541978,
+   "kern_bbox": {
+    "min": [
+     -4.0,
+     -4.000000000000001,
+     0.0
+    ],
+    "max": [
+     4.0,
+     4.000000000000001,
+     40.0
+    ],
+    "size": [
+     8.0,
+     8.000000000000002,
+     40.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.028085,
+   "kern_build_ok": true,
+   "kern_step_bytes": 7904,
+   "kern_mesh": {
+    "ok": false,
+    "seconds": 3.4917,
+    "error": {
+     "op": "bar",
+     "code": "INVALID_RESULT",
+     "message": "the shape built by 'bar' could not be meshed: face 0 could not be triangulated: a face needs triangles finer than the chart can resolve"
+    }
+   },
+   "kern_step_read_by_fc": {
+    "volume": 853.3333333333333,
+    "area": 845.5407565728324,
+    "solids": 1,
+    "valid": true,
+    "faces": 6,
+    "bbox": [
+     -4.0,
+     -4.000000000000001,
+     0.0,
+     4.0,
+     4.000000000000001,
+     40.0
+    ],
+    "center": [
+     5.765064351829589e-17,
+     1.1943571132100318e-16,
+     20.0
+    ]
+   },
+   "fc_build_s": 0.031789,
+   "fc": {
+    "volume": 853.3333333333335,
+    "area": 845.5407421541987,
+    "solids": 1,
+    "valid": true,
+    "faces": 34,
+    "bbox": [
+     -4.0000001,
+     -4.000000100000001,
+     -1e-07,
+     4.0000001,
+     4.000000100000001,
+     40.0000001
+    ],
+    "center": [
+     5.0137972817616424e-17,
+     2.3877958434033694e-16,
+     20.000000000000004
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 580,
+    "mesh_volume": 851.910888671875
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 9.325873406851313e-16,
+   "area_rel": 1.075636756965481e-15,
+   "bbox_max_abs": 1.0000000116860974e-07,
+   "mesh_watertight": false,
+   "kern_step_reimport_volume_rel": 6.661338147750944e-16,
+   "kern_step_reimport_area_rel": 1.705256040189875e-08,
+   "kern_fc_build_ratio": 0.8835
+  },
+  {
+   "name": "w22_torus_ring_handle",
+   "category": "sweep",
+   "title": "Ring handle: rectangular profile swept round a full-circle path",
+   "recipe": "evidence/round22/recipes/w22_torus_ring_handle.json",
+   "kern_measure_ok": true,
+   "kern_volume": 2010.619298297469,
+   "kern_area": 2010.6192982974676,
+   "kern_bbox": {
+    "min": [
+     -21.999999999999993,
+     -2.0,
+     -21.999999999999993
+    ],
+    "max": [
+     22.0,
+     2.0,
+     22.0
+    ],
+    "size": [
+     43.99999999999999,
+     4.0,
+     43.99999999999999
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.01653,
+   "kern_build_ok": true,
+   "kern_step_bytes": 5294,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 932,
+     "file_bytes": 221492,
+     "bytes_per_triangle": 237.65236051502146,
+     "vertices": 466,
+     "min_area": 0.5711946533686779,
+     "max_area": 2.2845379663637586,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 1398,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 2010.1831165690803,
+     "exact_volume": 2010.619298297469,
+     "volume_rel_error": 0.00021693899424818613,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0205,
+    "stl_bytes": 221492
+   },
+   "kern_step_read_by_fc": {
+    "volume": 2010.6192982974671,
+    "area": 2010.6192982974667,
+    "solids": 1,
+    "valid": true,
+    "faces": 4,
+    "bbox": [
+     -21.999999999999993,
+     -2.0,
+     -21.999999999999993,
+     22.0,
+     2.0,
+     22.0
+    ],
+    "center": [
+     -2.7140733281822015e-15,
+     1.130863886742584e-16,
+     1.512678871051776e-15
+    ]
+   },
+   "fc_build_s": 0.000855,
+   "fc": {
+    "volume": 2010.6192982974671,
+    "area": 2010.6192982974676,
+    "solids": 1,
+    "valid": true,
+    "faces": 4,
+    "bbox": [
+     -22.0,
+     -2.0,
+     -22.0,
+     22.0,
+     2.0,
+     22.0
+    ],
+    "center": [
+     -2.3521968844245747e-14,
+     1.7669748230352874e-17,
+     -3.5471625636773763e-15
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 504,
+    "mesh_volume": 2008.8861083984375
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 9.046911093940672e-16,
+   "area_rel": 0.0,
+   "bbox_max_abs": 7.105427357601002e-15,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 9.046911093940664e-16,
+   "kern_step_reimport_area_rel": 4.523455546970335e-16,
+   "kern_fc_build_ratio": 19.3333
+  },
+  {
+   "name": "w22_mitred_hex_drain_spout",
+   "category": "sweep",
+   "title": "Hexagonal drain spout: hexagonal profile along a mitred polyline",
+   "recipe": "evidence/round22/recipes/w22_mitred_hex_drain_spout.json",
+   "kern_measure_ok": true,
+   "kern_volume": 12990.381056766579,
+   "kern_area": 3519.615242270664,
+   "kern_bbox": {
+    "min": [
+     -10.0,
+     -8.660254037844386,
+     0.0
+    ],
+    "max": [
+     20.0,
+     8.660254037844387,
+     40.0
+    ],
+    "size": [
+     30.0,
+     17.32050807568877,
+     40.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.018727,
+   "kern_build_ok": true,
+   "kern_step_bytes": 17080,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 32,
+     "file_bytes": 6950,
+     "bytes_per_triangle": 217.1875,
+     "vertices": 18,
+     "min_area": 43.301270189221924,
+     "max_area": 199.99999999999997,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 48,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 12990.381056766584,
+     "exact_volume": 12990.381056766579,
+     "volume_rel_error": 4.2007760871611083e-16,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0168,
+    "stl_bytes": 6950
+   },
+   "kern_step_read_by_fc": {
+    "volume": 12990.381056766582,
+    "area": 3519.6152422706637,
+    "solids": 1,
+    "valid": true,
+    "faces": 14,
+    "bbox": [
+     -10.000000000000002,
+     -8.660254037844387,
+     0.0,
+     20.0,
+     8.660254037844387,
+     40.0
+    ],
+    "center": [
+     3.3749999999999987,
+     -1.4695514353780392e-16,
+     21.624999999999996
+    ]
+   },
+   "fc_build_s": 0.025632,
+   "fc": {
+    "volume": 12990.38105676663,
+    "area": 3519.615242270676,
+    "solids": 1,
+    "valid": true,
+    "faces": 12,
+    "bbox": [
+     -10.000000000000075,
+     -8.660254037844386,
+     0.0,
+     20.0,
+     8.660254037844652,
+     40.0
+    ],
+    "center": [
+     3.3749999999999742,
+     9.381733261326439e-15,
+     21.625000000000036
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 32,
+    "mesh_volume": 12990.3798828125
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 3.920724348017019e-15,
+   "area_rel": 3.3592964881639146e-15,
+   "bbox_max_abs": 2.646771690706373e-13,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 2.800517391440739e-16,
+   "kern_step_reimport_area_rel": 1.292037110832279e-16,
+   "kern_fc_build_ratio": 0.7306
+  },
+  {
+   "name": "w22_twisted_hex_lamp_stem",
+   "category": "sweep",
+   "title": "Twisted hexagonal lamp stem: hexagonal bar with a 60 degree twist",
+   "recipe": "evidence/round22/recipes/w22_twisted_hex_lamp_stem.json",
+   "kern_measure_ok": true,
+   "kern_volume": 4156.921938165306,
+   "kern_area": 1652.6595728494594,
+   "kern_bbox": {
+    "min": [
+     -8.0,
+     -6.928203230275512,
+     0.0
+    ],
+    "max": [
+     8.0,
+     6.9282032302755105,
+     30.0
+    ],
+    "size": [
+     16.0,
+     13.856406460551023,
+     30.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.029414,
+   "kern_build_ok": true,
+   "kern_step_bytes": 11978,
+   "kern_mesh": {
+    "ok": false,
+    "seconds": 2.1971,
+    "error": {
+     "op": "stem",
+     "code": "INVALID_RESULT",
+     "message": "the shape built by 'stem' could not be meshed: face 0 could not be triangulated: a face needs triangles finer than the chart can resolve"
+    }
+   },
+   "kern_step_read_by_fc": {
+    "volume": 4156.921938165306,
+    "area": 1652.6595728766247,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     -8.0,
+     -6.928203230275512,
+     0.0,
+     8.0,
+     6.9282032302755105,
+     30.0
+    ],
+    "center": [
+     -7.711208339847581e-17,
+     2.6444877758542527e-16,
+     15.0
+    ]
+   },
+   "fc_build_s": 0.016592,
+   "fc": {
+    "volume": 4156.9219381653065,
+    "area": 1652.65957284946,
+    "solids": 1,
+    "valid": true,
+    "faces": 50,
+    "bbox": [
+     -8.0000001,
+     -6.928203330275513,
+     -1e-07,
+     8.0000001,
+     6.928203330275511,
+     30.0000001
+    ],
+    "center": [
+     -5.5276361605791383e-17,
+     -2.81564278625543e-17,
+     15.0
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 944,
+    "mesh_volume": 4161.3779296875
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 2.1879042120630766e-16,
+   "area_rel": 2.7516093353842016e-16,
+   "bbox_max_abs": 1.0000000116860974e-07,
+   "mesh_watertight": false,
+   "kern_step_reimport_volume_rel": 0.0,
+   "kern_step_reimport_area_rel": 1.643728868678461e-11,
+   "kern_fc_build_ratio": 1.7728
+  },
+  {
+   "name": "w22_square_to_round_duct",
+   "category": "loft",
+   "title": "Square-to-round duct adapter: loft from a square to a circle",
+   "recipe": "evidence/round22/recipes/w22_square_to_round_duct.json",
+   "kern_measure_ok": true,
+   "kern_volume": 45163.17235257406,
+   "kern_area": 7395.3924887779685,
+   "kern_bbox": {
+    "min": [
+     -20.0,
+     -20.0,
+     0.0
+    ],
+    "max": [
+     20.0,
+     20.0,
+     40.0
+    ],
+    "size": [
+     40.0,
+     40.0,
+     40.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.066023,
+   "kern_build_ok": true,
+   "kern_step_bytes": 16991,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 1054,
+     "file_bytes": 311161,
+     "bytes_per_triangle": 295.219165085389,
+     "vertices": 529,
+     "min_area": 0.0247853912905176,
+     "max_area": 400.0,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 1581,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 45145.45399036716,
+     "exact_volume": 45163.17235257406,
+     "volume_rel_error": 0.0003923188138463195,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 1.4999,
+    "stl_bytes": 311161
+   },
+   "kern_step_read_by_fc": {
+    "volume": 45163.17235257403,
+    "area": 7395.39248877797,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     -20.0,
+     -20.0,
+     0.0,
+     20.0,
+     20.0,
+     40.00000000000001
+    ],
+    "center": [
+     -2.2554528677337776e-15,
+     -2.0943490914670793e-15,
+     17.363215480166588
+    ]
+   },
+   "fc_build_s": 0.005563,
+   "fc": {
+    "volume": 45163.17235109436,
+    "area": 7395.392488716982,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     -20.0000001,
+     -20.0000001,
+     -1e-07,
+     20.0000001,
+     20.0000001,
+     40.000000100000015
+    ],
+    "center": [
+     8.20622360385381e-16,
+     4.801007355283555e-16,
+     17.363215479941914
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 1888,
+    "mesh_volume": 45133.47265625
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 3.276335277287934e-11,
+   "area_rel": 8.246508528171994e-12,
+   "bbox_max_abs": 1.0000001537946446e-07,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 6.444151050667933e-16,
+   "kern_step_reimport_area_rel": 2.4596252414000415e-16,
+   "kern_fc_build_ratio": 11.8682
+  },
+  {
+   "name": "w22_round_to_square_adapter",
+   "category": "loft",
+   "title": "Round-to-square adapter: circle at the bottom, square at the top",
+   "recipe": "evidence/round22/recipes/w22_round_to_square_adapter.json",
+   "kern_measure_ok": true,
+   "kern_volume": 28902.176412083223,
+   "kern_area": 5363.144982695003,
+   "kern_bbox": {
+    "min": [
+     -18.0,
+     -18.0,
+     0.0
+    ],
+    "max": [
+     18.0,
+     18.0,
+     30.0
+    ],
+    "size": [
+     36.0,
+     36.0,
+     30.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.064814,
+   "kern_build_ok": true,
+   "kern_step_bytes": 16712,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 1170,
+     "file_bytes": 349730,
+     "bytes_per_triangle": 298.9145299145299,
+     "vertices": 587,
+     "min_area": 0.0285797761142636,
+     "max_area": 324.00000000000017,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 1755,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 28888.58757474474,
+     "exact_volume": 28902.176412083223,
+     "volume_rel_error": 0.0004701665765489905,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 1.7099,
+    "stl_bytes": 349730
+   },
+   "kern_step_read_by_fc": {
+    "volume": 28902.17641208322,
+    "area": 5363.144982695001,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     -18.0,
+     -18.0,
+     0.0,
+     18.0,
+     18.0,
+     30.000000000000004
+    ],
+    "center": [
+     2.51744280792001e-16,
+     3.1468035099000126e-16,
+     14.69411640991931
+    ]
+   },
+   "fc_build_s": 0.00424,
+   "fc": {
+    "volume": 28902.176410578548,
+    "area": 5363.144982589463,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     -18.000000100000005,
+     -18.0000001,
+     -1e-07,
+     18.0000001,
+     18.0000001,
+     30.0000001
+    ],
+    "center": [
+     2.2559344153357686e-16,
+     -2.7002811130147763e-16,
+     14.694116410078426
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 1656,
+    "mesh_volume": 28871.703125
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 5.206096901477694e-11,
+   "area_rel": 1.9678674457944064e-11,
+   "bbox_max_abs": 1.0000000472132342e-07,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 1.2587214039600048e-16,
+   "kern_step_reimport_area_rel": 3.3916468963921364e-16,
+   "kern_fc_build_ratio": 15.2863
+  },
+  {
+   "name": "w22_solid_funnel_blank",
+   "category": "loft",
+   "title": "Funnel blank: ruled loft through three coaxial circles",
+   "recipe": "evidence/round22/recipes/w22_solid_funnel_blank.json",
+   "kern_measure_ok": true,
+   "kern_volume": 34908.33036913859,
+   "kern_area": 6776.080741366629,
+   "kern_bbox": {
+    "min": [
+     -25.0,
+     -25.0,
+     0.0
+    ],
+    "max": [
+     25.0,
+     25.0,
+     50.0
+    ],
+    "size": [
+     50.0,
+     50.0,
+     50.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.015252,
+   "kern_build_ok": true,
+   "kern_step_bytes": 4366,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 532,
+     "file_bytes": 133990,
+     "bytes_per_triangle": 251.8609022556391,
+     "vertices": 268,
+     "min_area": 0.003384714259792288,
+     "max_area": 328.1791070117238,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 798,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 34890.83009949513,
+     "exact_volume": 34908.33036913859,
+     "volume_rel_error": 0.0005013207294191248,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.079,
+    "stl_bytes": 133990
+   },
+   "kern_step_read_by_fc": {
+    "volume": 34908.33036913859,
+    "area": 6776.080741366629,
+    "solids": 1,
+    "valid": true,
+    "faces": 4,
+    "bbox": [
+     -25.0,
+     -25.0,
+     0.0,
+     25.0,
+     25.0,
+     50.0
+    ],
+    "center": [
+     -4.819953233189929e-16,
+     2.383533954738726e-16,
+     13.963739313034349
+    ]
+   },
+   "fc_build_s": 0.013695,
+   "fc": {
+    "volume": 34908.33036913859,
+    "area": 6776.080741366627,
+    "solids": 1,
+    "valid": true,
+    "faces": 6,
+    "bbox": [
+     -25.000000100000005,
+     -25.0000001,
+     -1e-07,
+     25.000000100000005,
+     25.0000001,
+     50.0000001
+    ],
+    "center": [
+     -2.3398528918793006e-16,
+     8.402350905119624e-16,
+     13.963739313034347
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 996,
+    "mesh_volume": 34818.18359375
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 0.0,
+   "area_rel": 2.684426991020469e-16,
+   "bbox_max_abs": 1.0000000472132342e-07,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 0.0,
+   "kern_step_reimport_area_rel": 0.0,
+   "kern_fc_build_ratio": 1.1137
+  },
+  {
+   "name": "w22_vase_smooth_round_loft",
+   "category": "loft",
+   "title": "Smooth round vase: four-circle smooth loft",
+   "recipe": "evidence/round22/recipes/w22_vase_smooth_round_loft.json",
+   "kern_measure_ok": true,
+   "kern_volume": 110803.18058689983,
+   "kern_area": 13286.385927873798,
+   "kern_bbox": {
+    "min": [
+     -28.14736006304048,
+     -28.0,
+     0.0
+    ],
+    "max": [
+     28.14736006304048,
+     28.0,
+     80.0
+    ],
+    "size": [
+     56.29472012608096,
+     56.0,
+     80.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.050475,
+   "kern_build_ok": true,
+   "kern_step_bytes": 14389,
+   "kern_mesh": {
+    "ok": false,
+    "problems": [
+     "bbox differs: max abs 1.429e-01, rel 2.552e-03"
+    ],
+    "stats": {
+     "triangles": 9676,
+     "file_bytes": 3052098,
+     "bytes_per_triangle": 315.4297230260438,
+     "vertices": 4840,
+     "min_area": 0.01044781144836064,
+     "max_area": 400.00000000000006,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 14514,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 110715.50175720426,
+     "exact_volume": 110803.18058689983,
+     "volume_rel_error": 0.0007913024629000993,
+     "bbox_max_abs_delta": 0.14289223773050708,
+     "bbox_max_rel_delta": 0.0025516471023304837
+    },
+    "seconds": 40.2741,
+    "stl_bytes": 3052098
+   },
+   "kern_step_read_by_fc": {
+    "volume": 110803.18058672381,
+    "area": 13286.385927874266,
+    "solids": 1,
+    "valid": true,
+    "faces": 4,
+    "bbox": [
+     -28.147360163040496,
+     -28.147360150650247,
+     -9.999999289457264e-08,
+     28.14736016304049,
+     28.147360150650243,
+     80.0000001
+    ],
+    "center": [
+     -6.06955896136948e-15,
+     1.5759744604418436e-15,
+     29.708815805230206
+    ]
+   },
+   "fc_build_s": 0.01444,
+   "fc": {
+    "volume": 110802.54305670624,
+    "area": 13286.319810519555,
+    "solids": 1,
+    "valid": true,
+    "faces": 4,
+    "bbox": [
+     -28.147495050993356,
+     -28.14749504247609,
+     -1.0000002131628207e-07,
+     28.14749505099264,
+     28.147495042476095,
+     80.00000010000016
+    ],
+    "center": [
+     -1.010214675856779e-13,
+     -1.4118185772892664e-14,
+     29.709649092004415
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 10038,
+    "mesh_volume": 110678.3125
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 5.753750554850536e-06,
+   "area_rel": 4.976348242850843e-06,
+   "bbox_max_abs": 0.1474950424760948,
+   "mesh_watertight": false,
+   "kern_step_reimport_volume_rel": 1.5885822561228547e-12,
+   "kern_step_reimport_area_rel": 3.518490876669088e-14,
+   "kern_fc_build_ratio": 3.4955
+  },
+  {
+   "name": "w22_pendant_lamp_smooth_square",
+   "category": "loft",
+   "title": "Pendant lamp shade: smooth loft through four square sections",
+   "recipe": "evidence/round22/recipes/w22_pendant_lamp_smooth_square.json",
+   "kern_measure_ok": true,
+   "kern_volume": 73210.2899243821,
+   "kern_area": 11776.23431147866,
+   "kern_bbox": {
+    "min": [
+     -22.535528147761656,
+     -22.535528147761656,
+     0.0
+    ],
+    "max": [
+     22.535528147761656,
+     22.535528147761656,
+     70.0
+    ],
+    "size": [
+     45.07105629552331,
+     45.07105629552331,
+     70.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.041739,
+   "kern_build_ok": true,
+   "kern_step_bytes": 10488,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 412,
+     "file_bytes": 122597,
+     "bytes_per_triangle": 297.56553398058253,
+     "vertices": 208,
+     "min_area": 9.838290369016475,
+     "max_area": 612.5,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 618,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 73203.80891315085,
+     "exact_volume": 73210.2899243821,
+     "volume_rel_error": 8.852596046197056e-05,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.2903,
+    "stl_bytes": 122597
+   },
+   "kern_step_read_by_fc": {
+    "volume": 73210.28992438204,
+    "area": 11776.325206571797,
+    "solids": 1,
+    "valid": true,
+    "faces": 6,
+    "bbox": [
+     -22.535528247761658,
+     -22.535528247761658,
+     -1e-07,
+     22.535528247761658,
+     22.535528247761658,
+     70.0000001
+    ],
+    "center": [
+     0.0,
+     -5.956671457408565e-16,
+     25.686387949974083
+    ]
+   },
+   "fc_build_s": 0.004242,
+   "fc": {
+    "volume": 73210.28992438206,
+    "area": 11776.325206571802,
+    "solids": 1,
+    "valid": true,
+    "faces": 6,
+    "bbox": [
+     -22.535528247761658,
+     -22.535528247761658,
+     -1e-07,
+     22.535528247761658,
+     22.535528247761658,
+     70.0000001
+    ],
+    "center": [
+     2.98153071994333e-16,
+     6.896730890598081e-16,
+     25.686387949974076
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 6098,
+    "mesh_volume": 73203.6796875
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 5.96306143988666e-16,
+   "area_rel": 7.718459837692915e-06,
+   "bbox_max_abs": 1.0000000116860974e-07,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 7.950748586515542e-16,
+   "kern_step_reimport_area_rel": 7.718519412311621e-06,
+   "kern_fc_build_ratio": 9.8395
+  },
+  {
+   "name": "w22_offset_circle_transition_loft",
+   "category": "loft",
+   "title": "Offset transition duct: shifted circles in a ruled loft",
+   "recipe": "evidence/round22/recipes/w22_offset_circle_transition_loft.json",
+   "kern_measure_ok": true,
+   "kern_volume": 11833.332328682542,
+   "kern_area": 3332.6704406856106,
+   "kern_bbox": {
+    "min": [
+     -12.0,
+     -12.0,
+     0.0
+    ],
+    "max": [
+     18.0,
+     13.0,
+     50.0
+    ],
+    "size": [
+     30.0,
+     25.0,
+     50.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.064343,
+   "kern_build_ok": true,
+   "kern_step_bytes": 14084,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 456,
+     "file_bytes": 114564,
+     "bytes_per_triangle": 251.23684210526315,
+     "vertices": 230,
+     "min_area": 0.0030614155831182512,
+     "max_area": 133.51447505761746,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 684,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 11822.697236697386,
+     "exact_volume": 11833.332328682542,
+     "volume_rel_error": 0.0008987402440627408,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.451,
+    "stl_bytes": 114564
+   },
+   "kern_step_read_by_fc": {
+    "volume": 11833.332328674462,
+    "area": 3332.670440685607,
+    "solids": 1,
+    "valid": true,
+    "faces": 6,
+    "bbox": [
+     -12.0,
+     -12.0,
+     0.0,
+     18.0,
+     13.0,
+     50.0
+    ],
+    "center": [
+     6.194690265570997,
+     3.0973451327364137,
+     19.19247787620647
+    ]
+   },
+   "fc_build_s": 0.002979,
+   "fc": {
+    "volume": 11833.332333774524,
+    "area": 3332.6704416414623,
+    "solids": 1,
+    "valid": true,
+    "faces": 6,
+    "bbox": [
+     -12.0000001,
+     -12.0000001,
+     -1e-07,
+     18.0000001,
+     13.0000001,
+     50.0000001
+    ],
+    "center": [
+     6.1946902657293625,
+     3.09734513283526,
+     19.1924778742451
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 2702,
+    "mesh_volume": 11788.13671875
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 4.3030841915209467e-10,
+   "area_rel": 2.868125317100068e-10,
+   "bbox_max_abs": 1.0000000116860974e-07,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 6.828128126652784e-13,
+   "kern_step_reimport_area_rel": 1.0916107283453125e-15,
+   "kern_fc_build_ratio": 21.5989
+  },
+  {
+   "name": "w22_square_twist_loft",
+   "category": "loft",
+   "title": "Twisted square column: loft through three rotated squares",
+   "recipe": "evidence/round22/recipes/w22_square_twist_loft.json",
+   "kern_measure_ok": true,
+   "kern_volume": 15285.468820183676,
+   "kern_area": 3963.69320626738,
+   "kern_bbox": {
+    "min": [
+     -13.660254037844386,
+     -13.660254037844386,
+     0.0
+    ],
+    "max": [
+     13.660254037844386,
+     13.660254037844386,
+     40.0
+    ],
+    "size": [
+     27.32050807568877,
+     27.32050807568877,
+     40.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.053244,
+   "kern_build_ok": true,
+   "kern_step_bytes": 13459,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 1700,
+     "file_bytes": 475031,
+     "bytes_per_triangle": 279.43,
+     "vertices": 852,
+     "min_area": 0.7703073848668146,
+     "max_area": 200.0,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 2550,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 15286.769949842734,
+     "exact_volume": 15285.468820183676,
+     "volume_rel_error": 8.512199883195446e-05,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 1.5781,
+    "stl_bytes": 475031
+   },
+   "kern_step_read_by_fc": {
+    "volume": 15285.468820183674,
+    "area": 3963.6932062673777,
+    "solids": 1,
+    "valid": true,
+    "faces": 10,
+    "bbox": [
+     -13.660254037844389,
+     -13.660254037844386,
+     0.0,
+     13.660254037844386,
+     13.660254037844386,
+     40.0
+    ],
+    "center": [
+     -2.380024355084189e-16,
+     2.380024355084189e-16,
+     19.999999999999996
+    ]
+   },
+   "fc_build_s": 0.00353,
+   "fc": {
+    "volume": 15285.468820183674,
+    "area": 3963.6932062673795,
+    "solids": 1,
+    "valid": true,
+    "faces": 10,
+    "bbox": [
+     -13.660254137844385,
+     -13.660254137844385,
+     -1e-07,
+     13.660254137844385,
+     13.660254137844385,
+     40.0000001
+    ],
+    "center": [
+     -7.518924598337257e-16,
+     3.0726486302942363e-16,
+     20.0
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 1412,
+    "mesh_volume": 15294.0107421875
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 1.1900121775420945e-16,
+   "area_rel": 1.147281909123085e-16,
+   "bbox_max_abs": 1.0000000116860974e-07,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 1.1900121775420943e-16,
+   "kern_step_reimport_area_rel": 5.736409545615424e-16,
+   "kern_fc_build_ratio": 15.0833
+  },
+  {
+   "name": "w22_rectangular_hopper_loft",
+   "category": "loft",
+   "title": "Rectangular hopper: ruled loft through three shrinking rectangles",
+   "recipe": "evidence/round22/recipes/w22_rectangular_hopper_loft.json",
+   "kern_measure_ok": true,
+   "kern_volume": 61333.33333333336,
+   "kern_area": 9825.209588958787,
+   "kern_bbox": {
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max": [
+     60.0,
+     40.0,
+     40.0
+    ],
+    "size": [
+     60.0,
+     40.0,
+     40.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.015422,
+   "kern_build_ok": true,
+   "kern_step_bytes": 10973,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 20,
+     "file_bytes": 2957,
+     "bytes_per_triangle": 147.85,
+     "vertices": 12,
+     "min_area": 200.0,
+     "max_area": 1200.0,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 30,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 61333.333333333336,
+     "exact_volume": 61333.33333333336,
+     "volume_rel_error": 3.55889231128537e-16,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0173,
+    "stl_bytes": 2957
+   },
+   "kern_step_read_by_fc": {
+    "volume": 61333.33333333333,
+    "area": 9825.209588958789,
+    "solids": 1,
+    "valid": true,
+    "faces": 10,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     60.0,
+     40.0,
+     40.0
+    ],
+    "center": [
+     29.171195652173918,
+     19.999999999999996,
+     16.521739130434785
+    ]
+   },
+   "fc_build_s": 0.003452,
+   "fc": {
+    "volume": 61333.333333333336,
+    "area": 9825.209588958789,
+    "solids": 1,
+    "valid": true,
+    "faces": 10,
+    "bbox": [
+     -1e-07,
+     -1e-07,
+     -1e-07,
+     60.0000001,
+     40.0000001,
+     40.0000001
+    ],
+    "center": [
+     29.17119565217391,
+     20.0,
+     16.521739130434785
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 524,
+    "mesh_volume": 61333.30859375
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 3.558892311285371e-16,
+   "area_rel": 1.851349212529746e-16,
+   "bbox_max_abs": 1.0000000116860974e-07,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 4.745189748380494e-16,
+   "kern_step_reimport_area_rel": 1.8513492125297464e-16,
+   "kern_fc_build_ratio": 4.4676
+  },
+  {
+   "name": "w22_stepped_post_loft",
+   "category": "loft",
+   "title": "Stepped round post: coaxial circle loft with a cone and a cylinder band",
+   "recipe": "evidence/round22/recipes/w22_stepped_post_loft.json",
+   "kern_measure_ok": true,
+   "kern_volume": 9047.786842338606,
+   "kern_area": 2564.2880249250356,
+   "kern_bbox": {
+    "min": [
+     -12.0,
+     -12.0,
+     0.0
+    ],
+    "max": [
+     12.0,
+     12.0,
+     30.0
+    ],
+    "size": [
+     24.0,
+     24.0,
+     30.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.015173,
+   "kern_build_ok": true,
+   "kern_step_bytes": 4318,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 488,
+     "file_bytes": 120302,
+     "bytes_per_triangle": 246.5204918032787,
+     "vertices": 246,
+     "min_area": 0.009493310057070733,
+     "max_area": 155.9920023850304,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 732,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 9039.50683024161,
+     "exact_volume": 9047.786842338606,
+     "volume_rel_error": 0.0009151422597900984,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0188,
+    "stl_bytes": 120302
+   },
+   "kern_step_read_by_fc": {
+    "volume": 9047.786842338603,
+    "area": 2564.2880249250356,
+    "solids": 1,
+    "valid": true,
+    "faces": 4,
+    "bbox": [
+     -12.0,
+     -12.0,
+     0.0,
+     12.0,
+     12.0,
+     30.0
+    ],
+    "center": [
+     -1.5580791328453379e-15,
+     1.0645091154922539e-16,
+     13.417968750000004
+    ]
+   },
+   "fc_build_s": 0.001811,
+   "fc": {
+    "volume": 9047.786842338604,
+    "area": 2564.288024925035,
+    "solids": 1,
+    "valid": true,
+    "faces": 6,
+    "bbox": [
+     -12.0000001,
+     -12.0000001,
+     -1e-07,
+     12.0000001,
+     12.0000001,
+     30.0000001
+    ],
+    "center": [
+     -3.515706244646329e-17,
+     1.0052123438417377e-16,
+     13.417968749999996
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 476,
+    "mesh_volume": 9012.6357421875
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 2.010424687542371e-16,
+   "area_rel": 1.773386399914098e-16,
+   "bbox_max_abs": 1.0000000116860974e-07,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 4.020849375084741e-16,
+   "kern_step_reimport_area_rel": 0.0,
+   "kern_fc_build_ratio": 8.3782
+  },
+  {
+   "name": "w22_hex_tower_smooth_loft",
+   "category": "loft",
+   "title": "Hexagonal tower: smooth loft through three hexagonal sections",
+   "recipe": "evidence/round22/recipes/w22_hex_tower_smooth_loft.json",
+   "kern_measure_ok": true,
+   "kern_volume": 26078.084162200354,
+   "kern_area": 5948.912692855357,
+   "kern_bbox": {
+    "min": [
+     -20.0,
+     -17.32050807568877,
+     0.0
+    ],
+    "max": [
+     20.0,
+     17.320508075688775,
+     50.0
+    ],
+    "size": [
+     40.0,
+     34.64101615137754,
+     50.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.047266,
+   "kern_build_ok": true,
+   "kern_step_bytes": 14275,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 392,
+     "file_bytes": 123693,
+     "bytes_per_triangle": 315.5433673469388,
+     "vertices": 198,
+     "min_area": 9.41995806132908,
+     "max_area": 346.41016151377545,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 588,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 26090.50496558393,
+     "exact_volume": 26078.084162200354,
+     "volume_rel_error": 0.00047629278693633946,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.4111,
+    "stl_bytes": 123693
+   },
+   "kern_step_read_by_fc": {
+    "volume": 26078.084162200335,
+    "area": 5948.912692855197,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     -20.000000100000005,
+     -17.320508175688776,
+     -1e-07,
+     20.0000001,
+     17.320508175688776,
+     50.0000001
+    ],
+    "center": [
+     -2.790066006739016e-16,
+     -6.975165016847539e-16,
+     21.861018169025908
+    ]
+   },
+   "fc_build_s": 0.00393,
+   "fc": {
+    "volume": 26078.08416220033,
+    "area": 5948.912692855195,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     -20.00000010000001,
+     -17.320508175688772,
+     -1e-07,
+     20.0000001,
+     17.320508175688776,
+     50.0000001
+    ],
+    "center": [
+     5.328837676427647e-16,
+     4.23566532630185e-17,
+     21.861018169025908
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 932,
+    "mesh_volume": 26128.662109375
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 8.370198020217048e-16,
+   "area_rel": 2.7213385920088483e-14,
+   "bbox_max_abs": 1.000000082740371e-07,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 6.975165016847535e-16,
+   "kern_step_reimport_area_rel": 2.690761753896316e-14,
+   "kern_fc_build_ratio": 12.027
+  },
+  {
+   "name": "w22_arc_dome_cover",
+   "category": "revolve_arc",
+   "title": "Arc dome cover: revolved profile with a circular-arc dome",
+   "recipe": "evidence/round22/recipes/w22_arc_dome_cover.json",
+   "kern_measure_ok": true,
+   "kern_volume": 24294.983187761063,
+   "kern_area": 4523.893421169298,
+   "kern_bbox": {
+    "min": [
+     -20.0,
+     -20.0,
+     0.0
+    ],
+    "max": [
+     20.0,
+     20.0,
+     26.0
+    ],
+    "size": [
+     40.0,
+     40.0,
+     26.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.016903,
+   "kern_build_ok": true,
+   "kern_step_bytes": 3846,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 6630,
+     "file_bytes": 2071533,
+     "bytes_per_triangle": 312.4484162895928,
+     "vertices": 3317,
+     "min_area": 0.0028906117373094543,
+     "max_area": 205.82216001145164,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 9945,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 24275.614984522832,
+     "exact_volume": 24294.983187761063,
+     "volume_rel_error": 0.0007972099872861086,
+     "bbox_max_abs_delta": 3.552713678800501e-15,
+     "bbox_max_rel_delta": 1.3664283380001927e-16
+    },
+    "seconds": 0.0686,
+    "stl_bytes": 2071533
+   },
+   "kern_step_read_by_fc": {
+    "volume": 24294.983187761067,
+    "area": 4523.893421169301,
+    "solids": 1,
+    "valid": true,
+    "faces": 3,
+    "bbox": [
+     -20.0,
+     -20.0,
+     0.0,
+     20.0,
+     20.0,
+     25.999999999999996
+    ],
+    "center": [
+     -1.8530569620002613e-15,
+     1.5140578041359588e-16,
+     10.241379310344826
+    ]
+   },
+   "fc_build_s": 0.00069,
+   "fc": {
+    "volume": 24294.98318776108,
+    "area": 4523.893421169303,
+    "solids": 1,
+    "valid": true,
+    "faces": 3,
+    "bbox": [
+     -20.0,
+     -20.000000000000007,
+     0.0,
+     20.0,
+     20.000000000000007,
+     26.0
+    ],
+    "center": [
+     -3.968162383273284e-15,
+     -7.389793225933245e-17,
+     10.24137931034483
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 2186,
+    "mesh_volume": 24221.853515625
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 7.487098836364688e-16,
+   "area_rel": 1.2062548125254224e-15,
+   "bbox_max_abs": 7.105427357601002e-15,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 1.4974197672729386e-16,
+   "kern_step_reimport_area_rel": 8.041698750169492e-16,
+   "kern_fc_build_ratio": 24.4971
+  },
+  {
+   "name": "w22_arc_bowl_thick_wall",
+   "category": "revolve_arc",
+   "title": "Arc bowl: revolved bowl with circular-arc outer and inner walls",
+   "recipe": "evidence/round22/recipes/w22_arc_bowl_thick_wall.json",
+   "kern_measure_ok": true,
+   "kern_volume": 20080.178506307446,
+   "kern_area": 8848.946029374558,
+   "kern_bbox": {
+    "min": [
+     -28.40175425099138,
+     -28.40175425099138,
+     0.0
+    ],
+    "max": [
+     28.40175425099138,
+     28.40175425099138,
+     20.0
+    ],
+    "size": [
+     56.80350850198276,
+     56.80350850198276,
+     20.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.016165,
+   "kern_build_ok": true,
+   "kern_step_bytes": 7260,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 18608,
+     "file_bytes": 5771713,
+     "bytes_per_triangle": 310.1737424763543,
+     "vertices": 9306,
+     "min_area": 0.004400658131735839,
+     "max_area": 399.8368771312756,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 27912,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 20064.254063776178,
+     "exact_volume": 20080.178506307446,
+     "volume_rel_error": 0.0007930428768980349,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.1502,
+    "stl_bytes": 5771713
+   },
+   "kern_step_read_by_fc": {
+    "volume": 20080.17850630749,
+    "area": 8848.946029374554,
+    "solids": 1,
+    "valid": true,
+    "faces": 7,
+    "bbox": [
+     -28.401754350991382,
+     -28.401754350991382,
+     0.0,
+     28.401754350991382,
+     28.401754350991382,
+     20.0
+    ],
+    "center": [
+     -3.261107390408976e-15,
+     -4.3951021885916186e-16,
+     9.544204807650003
+    ]
+   },
+   "fc_build_s": 0.001031,
+   "fc": {
+    "volume": 20080.178506307468,
+    "area": 8848.946029374552,
+    "solids": 1,
+    "valid": true,
+    "faces": 7,
+    "bbox": [
+     -28.401754350991382,
+     -28.401754350991382,
+     0.0,
+     28.401754350991382,
+     28.401754350991382,
+     20.000000000000004
+    ],
+    "center": [
+     -3.4422800232094786e-15,
+     -3.27065788391057e-16,
+     9.544204807649999
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 4492,
+    "mesh_volume": 19979.228515625
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 1.0870357968029932e-15,
+   "area_rel": 6.166800195777972e-16,
+   "bbox_max_abs": 1.0000000116860974e-07,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 2.174071593605989e-15,
+   "kern_step_reimport_area_rel": 4.111200130518645e-16,
+   "kern_fc_build_ratio": 15.679
+  },
+  {
+   "name": "w22_arc_bulge_lamp_base",
+   "category": "revolve_arc",
+   "title": "Bulged lamp base: revolved profile with a convex arc side",
+   "recipe": "evidence/round22/recipes/w22_arc_bulge_lamp_base.json",
+   "kern_measure_ok": true,
+   "kern_volume": 53344.27911226581,
+   "kern_area": 8084.625428699376,
+   "kern_bbox": {
+    "min": [
+     -24.022135320713584,
+     -24.022135320713584,
+     0.0
+    ],
+    "max": [
+     24.022135320713584,
+     24.022135320713584,
+     50.0
+    ],
+    "size": [
+     48.04427064142717,
+     48.04427064142717,
+     50.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.01594,
+   "kern_build_ok": true,
+   "kern_step_bytes": 7183,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 5610,
+     "file_bytes": 1707194,
+     "bytes_per_triangle": 304.3126559714795,
+     "vertices": 2807,
+     "min_area": 0.014915605823212469,
+     "max_area": 480.1444415224588,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 8415,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 53301.21452541629,
+     "exact_volume": 53344.27911226581,
+     "volume_rel_error": 0.0008072953195016046,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0628,
+    "stl_bytes": 1707194
+   },
+   "kern_step_read_by_fc": {
+    "volume": 53344.2791122658,
+    "area": 8084.625428699381,
+    "solids": 1,
+    "valid": true,
+    "faces": 7,
+    "bbox": [
+     -24.022135420713585,
+     -24.022135420713585,
+     0.0,
+     24.022135420713585,
+     24.022135420713585,
+     50.0
+    ],
+    "center": [
+     -3.0689147748082397e-15,
+     -3.2969281242033395e-17,
+     18.082223878001788
+    ]
+   },
+   "fc_build_s": 0.000933,
+   "fc": {
+    "volume": 53344.2791122658,
+    "area": 8084.625428699379,
+    "solids": 1,
+    "valid": true,
+    "faces": 7,
+    "bbox": [
+     -24.02213542071358,
+     -24.02213542071358,
+     0.0,
+     24.02213532071358,
+     24.02213542071358,
+     50.0
+    ],
+    "center": [
+     -3.205310987021939e-15,
+     4.292399444007956e-16,
+     18.082223878001788
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 3288,
+    "mesh_volume": 53215.34375
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 1.3639621221369955e-16,
+   "area_rel": 3.3749047861055104e-16,
+   "bbox_max_abs": 9.999999761589606e-08,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 1.3639621221369952e-16,
+   "kern_step_reimport_area_rel": 5.624841310175853e-16,
+   "kern_fc_build_ratio": 17.0847
+  },
+  {
+   "name": "w22_partial_revolve_arc_handle",
+   "category": "revolve_arc",
+   "title": "Half-ring handle: 180 degree revolve of a rounded ring section",
+   "recipe": "evidence/round22/recipes/w22_partial_revolve_arc_handle.json",
+   "kern_measure_ok": true,
+   "kern_volume": 7365.749669063052,
+   "kern_area": 3168.039256450296,
+   "kern_bbox": {
+    "min": [
+     -32.0,
+     0.0,
+     0.0
+    ],
+    "max": [
+     32.0,
+     32.0,
+     8.0
+    ],
+    "size": [
+     64.0,
+     32.0,
+     8.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.017863,
+   "kern_build_ok": true,
+   "kern_step_bytes": 7516,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 3952,
+     "file_bytes": 1203025,
+     "bytes_per_triangle": 304.40915991902835,
+     "vertices": 1978,
+     "min_area": 0.0008188494742745264,
+     "max_area": 40.0,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 5928,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 7359.572865862342,
+     "exact_volume": 7365.749669063052,
+     "volume_rel_error": 0.000838584458911705,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0479,
+    "stl_bytes": 1203025
+   },
+   "kern_step_read_by_fc": {
+    "volume": 7365.749669063055,
+    "area": 3168.039256450296,
+    "solids": 1,
+    "valid": true,
+    "faces": 6,
+    "bbox": [
+     -32.0,
+     0.0,
+     0.0,
+     32.0,
+     32.0000001,
+     8.0
+    ],
+    "center": [
+     -9.420561933589824e-17,
+     16.6414865142586,
+     4.0
+    ]
+   },
+   "fc_build_s": 0.000771,
+   "fc": {
+    "volume": 7365.749669063055,
+    "area": 3168.0392564502963,
+    "solids": 1,
+    "valid": true,
+    "faces": 6,
+    "bbox": [
+     -32.0,
+     0.0,
+     0.0,
+     32.0,
+     32.0000001,
+     8.0
+    ],
+    "center": [
+     -1.3309647507452806e-17,
+     16.6414865142586,
+     3.999999999999999
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 1008,
+    "mesh_volume": 7347.36328125
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 3.704285684291869e-16,
+   "area_rel": 1.4354220831088956e-16,
+   "bbox_max_abs": 1.0000000116860974e-07,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 3.7042856842918703e-16,
+   "kern_step_reimport_area_rel": 0.0,
+   "kern_fc_build_ratio": 23.1686
+  },
+  {
+   "name": "w22_revolve_arc_knob_grip",
+   "category": "revolve_arc",
+   "title": "Arc-profile knob: revolved knob with a flared arc grip",
+   "recipe": "evidence/round22/recipes/w22_revolve_arc_knob_grip.json",
+   "kern_measure_ok": true,
+   "kern_volume": 22956.548093559904,
+   "kern_area": 4297.657588779575,
+   "kern_bbox": {
+    "min": [
+     -19.0,
+     -19.0,
+     0.0
+    ],
+    "max": [
+     19.0,
+     19.0,
+     31.0
+    ],
+    "size": [
+     38.0,
+     38.0,
+     31.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.017007,
+   "kern_build_ok": true,
+   "kern_step_bytes": 4908,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 14612,
+     "file_bytes": 4618702,
+     "bytes_per_triangle": 316.08965234054205,
+     "vertices": 7308,
+     "min_area": 0.005822013277256233,
+     "max_area": 256.00000000000006,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 21918,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 22938.067277479942,
+     "exact_volume": 22956.548093559904,
+     "volume_rel_error": 0.0008050346247459824,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.1136,
+    "stl_bytes": 4618702
+   },
+   "kern_step_read_by_fc": {
+    "volume": 22956.548093559915,
+    "area": 4297.657588779576,
+    "solids": 1,
+    "valid": true,
+    "faces": 4,
+    "bbox": [
+     -19.0000001,
+     -19.0000001,
+     0.0,
+     19.0,
+     19.0000001,
+     31.0
+    ],
+    "center": [
+     1.564914749971005e-15,
+     4.518303857255511e-17,
+     12.79683931561896
+    ]
+   },
+   "fc_build_s": 0.000801,
+   "fc": {
+    "volume": 22956.54809355992,
+    "area": 4297.657588779577,
+    "solids": 1,
+    "valid": true,
+    "faces": 4,
+    "bbox": [
+     -19.0000001,
+     -19.0000001,
+     0.0,
+     19.0,
+     19.0000001,
+     31.0
+    ],
+    "center": [
+     -3.4269652119618204e-15,
+     7.825716981855197e-18,
+     12.796839315618959
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 3204,
+    "mesh_volume": 22869.890625
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 6.338895189755969e-16,
+   "area_rel": 4.2325135634232836e-16,
+   "bbox_max_abs": 1.0000000116860974e-07,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 4.75417139231698e-16,
+   "kern_step_reimport_area_rel": 2.1162567817116428e-16,
+   "kern_fc_build_ratio": 21.2322
+  },
+  {
+   "name": "w22_revolve_arc_pulley_groove",
+   "category": "revolve_arc",
+   "title": "Semicircular-groove pulley: revolved profile with an arc belt groove and bore",
+   "recipe": "evidence/round22/recipes/w22_revolve_arc_pulley_groove.json",
+   "kern_measure_ok": true,
+   "kern_volume": 63784.00676628724,
+   "kern_area": 12776.773615331806,
+   "kern_bbox": {
+    "min": [
+     -30.0,
+     -30.0,
+     0.0
+    ],
+    "max": [
+     30.0,
+     30.0,
+     28.0
+    ],
+    "size": [
+     60.0,
+     60.0,
+     28.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.018292,
+   "kern_build_ok": true,
+   "kern_step_bytes": 6467,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 4642,
+     "file_bytes": 1387359,
+     "bytes_per_triangle": 298.87096079276176,
+     "vertices": 2321,
+     "min_area": 0.09501810190223546,
+     "max_area": 14.703945065070055,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 6963,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 63769.734728969255,
+     "exact_volume": 63784.00676628724,
+     "volume_rel_error": 0.0002237557350430838,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0654,
+    "stl_bytes": 1387359
+   },
+   "kern_step_read_by_fc": {
+    "volume": 63784.00676628724,
+    "area": 12776.773615331802,
+    "solids": 1,
+    "valid": true,
+    "faces": 6,
+    "bbox": [
+     -30.0000001,
+     -30.0000001,
+     0.0,
+     30.00000010000001,
+     30.0000001,
+     28.0
+    ],
+    "center": [
+     -1.3403438620579406e-15,
+     1.7642972020062172e-16,
+     14.0
+    ]
+   },
+   "fc_build_s": 0.005033,
+   "fc": {
+    "volume": 63784.00676628723,
+    "area": 12776.773615331802,
+    "solids": 1,
+    "valid": true,
+    "faces": 6,
+    "bbox": [
+     -30.0,
+     -30.0,
+     0.0,
+     30.0,
+     30.0,
+     28.0
+    ],
+    "center": [
+     -1.3688618165698119e-15,
+     -5.391487265368568e-16,
+     13.999999999999998
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 3394,
+    "mesh_volume": 63777.546875
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 1.1407181804748432e-16,
+   "area_rel": 2.847337611684871e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 0.0,
+   "kern_step_reimport_area_rel": 2.84733761168487e-16,
+   "kern_fc_build_ratio": 3.6344
+  },
+  {
+   "name": "w22_revolve_arc_spun_cup",
+   "category": "revolve_arc",
+   "title": "Spun cup: revolved thick cup with arc outer and inner walls",
+   "recipe": "evidence/round22/recipes/w22_revolve_arc_spun_cup.json",
+   "kern_measure_ok": true,
+   "kern_volume": 12996.777729853373,
+   "kern_area": 10779.499299646492,
+   "kern_bbox": {
+    "min": [
+     -24.0,
+     -24.0,
+     0.0
+    ],
+    "max": [
+     24.0,
+     24.0,
+     34.0
+    ],
+    "size": [
+     48.0,
+     48.0,
+     34.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.016511,
+   "kern_build_ok": true,
+   "kern_step_bytes": 7316,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 12024,
+     "file_bytes": 3712722,
+     "bytes_per_triangle": 308.7759481037924,
+     "vertices": 6014,
+     "min_area": 0.0007558609929673344,
+     "max_area": 323.8026279541871,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 18036,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 12985.969996299697,
+     "exact_volume": 12996.777729853373,
+     "volume_rel_error": 0.0008315702382792309,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.1112,
+    "stl_bytes": 3712722
+   },
+   "kern_step_read_by_fc": {
+    "volume": 12996.777729853393,
+    "area": 10779.499299646492,
+    "solids": 1,
+    "valid": true,
+    "faces": 7,
+    "bbox": [
+     -24.0,
+     -24.0,
+     0.0,
+     24.0,
+     24.0,
+     34.0
+    ],
+    "center": [
+     -9.517072770814671e-15,
+     -2.2063751363402284e-15,
+     15.408663693817232
+    ]
+   },
+   "fc_build_s": 0.00102,
+   "fc": {
+    "volume": 12996.777729853393,
+    "area": 10779.499299646492,
+    "solids": 1,
+    "valid": true,
+    "faces": 7,
+    "bbox": [
+     -24.0,
+     -24.0,
+     0.0,
+     24.000000000000004,
+     24.0,
+     34.0
+    ],
+    "center": [
+     -1.6235006491389733e-14,
+     -2.2076604399841107e-15,
+     15.408663693817232
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 3510,
+    "mesh_volume": 12959.8818359375
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 1.539526477631785e-15,
+   "area_rel": 0.0,
+   "bbox_max_abs": 3.552713678800501e-15,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 1.5395264776317873e-15,
+   "kern_step_reimport_area_rel": 0.0,
+   "kern_fc_build_ratio": 16.1873
+  },
+  {
+   "name": "w22_revolve_arc_finial",
+   "category": "revolve_arc",
+   "title": "Decorative finial: revolved lamp finial with stacked arcs",
+   "recipe": "evidence/round22/recipes/w22_revolve_arc_finial.json",
+   "kern_measure_ok": true,
+   "kern_volume": 7113.495110686075,
+   "kern_area": 1998.4990123033235,
+   "kern_bbox": {
+    "min": [
+     -13.0,
+     -13.0,
+     0.0
+    ],
+    "max": [
+     13.0,
+     13.0,
+     22.0
+    ],
+    "size": [
+     26.0,
+     26.0,
+     22.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.015448,
+   "kern_build_ok": true,
+   "kern_step_bytes": 4876,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 15684,
+     "file_bytes": 4944490,
+     "bytes_per_triangle": 315.2569497577149,
+     "vertices": 7844,
+     "min_area": 0.0023945729883607103,
+     "max_area": 124.44843955040025,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 23526,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 7107.719645203069,
+     "exact_volume": 7113.495110686075,
+     "volume_rel_error": 0.0008119026432350984,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.1301,
+    "stl_bytes": 4944490
+   },
+   "kern_step_read_by_fc": {
+    "volume": 7113.495110686075,
+    "area": 1998.4990123033242,
+    "solids": 1,
+    "valid": true,
+    "faces": 4,
+    "bbox": [
+     -13.0000001,
+     -13.0000001,
+     0.0,
+     13.0,
+     13.0000001,
+     22.0
+    ],
+    "center": [
+     -1.3264938520473736e-15,
+     6.115010891288191e-17,
+     9.221866261196245
+    ]
+   },
+   "fc_build_s": 0.000823,
+   "fc": {
+    "volume": 7113.495110686077,
+    "area": 1998.499012303325,
+    "solids": 1,
+    "valid": true,
+    "faces": 4,
+    "bbox": [
+     -13.0000001,
+     -13.0000001,
+     0.0,
+     13.0,
+     13.0000001,
+     22.0
+    ],
+    "center": [
+     -3.995463409781245e-16,
+     4.5232503225164655e-17,
+     9.221866261196247
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 2258,
+    "mesh_volume": 7070.32470703125
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 2.5570965822599967e-16,
+   "area_rel": 6.826333384508737e-16,
+   "bbox_max_abs": 9.99999993922529e-08,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 0.0,
+   "kern_step_reimport_area_rel": 3.413166692254371e-16,
+   "kern_fc_build_ratio": 18.7704
+  },
+  {
+   "name": "w22_vent_grille_linear_holes",
+   "category": "pattern",
+   "title": "Vent grille strip: linear pattern of eight through holes",
+   "recipe": "evidence/round22/recipes/w22_vent_grille_linear_holes.json",
+   "kern_measure_ok": true,
+   "kern_volume": 20657.52220392307,
+   "kern_area": 9199.82297150258,
+   "kern_bbox": {
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max": [
+     90.0,
+     40.0,
+     6.0
+    ],
+    "size": [
+     90.0,
+     40.0,
+     6.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.027175,
+   "kern_build_ok": true,
+   "kern_step_bytes": 18609,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 1356,
+     "file_bytes": 309528,
+     "bytes_per_triangle": 228.26548672566372,
+     "vertices": 664,
+     "min_area": 0.20829210741644322,
+     "max_area": 787.582554631784,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 2034,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 20661.20690205388,
+     "exact_volume": 20657.52220392307,
+     "volume_rel_error": 0.00017837076946779118,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.037,
+    "stl_bytes": 309528
+   },
+   "kern_step_read_by_fc": {
+    "volume": 20657.522203923072,
+    "area": 9199.822971502581,
+    "solids": 1,
+    "valid": true,
+    "faces": 14,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     90.0,
+     40.0,
+     6.0
+    ],
+    "center": [
+     44.99999999999999,
+     19.99999999999998,
+     2.9999999999999973
+    ]
+   },
+   "fc_build_s": 0.035533,
+   "fc": {
+    "volume": 20657.522203923072,
+    "area": 9199.822971502581,
+    "solids": 1,
+    "valid": true,
+    "faces": 14,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     90.0,
+     40.0,
+     6.0
+    ],
+    "center": [
+     44.99999999999998,
+     20.000000000000004,
+     2.9999999999999987
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 876,
+    "mesh_volume": 20666.662109375
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 1.7610915632470308e-16,
+   "area_rel": 1.9772004409001863e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 1.761091563247031e-16,
+   "kern_step_reimport_area_rel": 1.9772004409001868e-16,
+   "kern_fc_build_ratio": 0.7648
+  },
+  {
+   "name": "w22_boss_row_linear_fuse",
+   "category": "pattern",
+   "title": "Standoff rail: linear pattern of six fused cylindrical bosses",
+   "recipe": "evidence/round22/recipes/w22_boss_row_linear_fuse.json",
+   "kern_measure_ok": true,
+   "kern_volume": 13616.349420271948,
+   "kern_area": 6823.6282401554,
+   "kern_bbox": {
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max": [
+     80.0,
+     30.0,
+     12.0
+    ],
+    "size": [
+     80.0,
+     30.0,
+     12.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.02003,
+   "kern_build_ok": true,
+   "kern_step_bytes": 17015,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 1164,
+     "file_bytes": 257411,
+     "bytes_per_triangle": 221.14347079037802,
+     "vertices": 584,
+     "min_area": 0.013679203442690108,
+     "max_area": 1200.0,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 1746,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 13611.737421533137,
+     "exact_volume": 13616.349420271948,
+     "volume_rel_error": 0.0003387103691644137,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0335,
+    "stl_bytes": 257411
+   },
+   "kern_step_read_by_fc": {
+    "volume": 13616.349420271945,
+    "area": 6823.628240155398,
+    "solids": 1,
+    "valid": true,
+    "faces": 18,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     80.0,
+     30.0,
+     12.0
+    ],
+    "center": [
+     39.99999999999999,
+     15.000000000000002,
+     3.212239104792156
+    ]
+   },
+   "fc_build_s": 0.024284,
+   "fc": {
+    "volume": 13616.349420271945,
+    "area": 6823.628240155397,
+    "solids": 1,
+    "valid": true,
+    "faces": 18,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     80.0,
+     30.0,
+     12.0
+    ],
+    "center": [
+     40.000000000000014,
+     15.000000000000002,
+     3.2122391047921557
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 660,
+    "mesh_volume": 13601.7978515625
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 2.671772510240895e-16,
+   "area_rel": 3.99858258581896e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 2.6717725102408945e-16,
+   "kern_step_reimport_area_rel": 2.6657217238793054e-16,
+   "kern_fc_build_ratio": 0.8248
+  },
+  {
+   "name": "w22_polar_holes_flange",
+   "category": "pattern",
+   "title": "Bolt-circle flange: polar pattern of six through holes",
+   "recipe": "evidence/round22/recipes/w22_polar_holes_flange.json",
+   "kern_measure_ok": true,
+   "kern_volume": 38855.21793959856,
+   "kern_area": 12629.202467430967,
+   "kern_bbox": {
+    "min": [
+     -40.0,
+     -40.0,
+     0.0
+    ],
+    "max": [
+     40.0,
+     40.0,
+     8.0
+    ],
+    "size": [
+     80.0,
+     80.0,
+     8.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.025884,
+   "kern_build_ok": true,
+   "kern_step_bytes": 12944,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 1764,
+     "file_bytes": 435390,
+     "bytes_per_triangle": 246.81972789115648,
+     "vertices": 872,
+     "min_area": 1.5418799986524736,
+     "max_area": 811.8988160479112,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 2646,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 38849.78022488683,
+     "exact_volume": 38855.21793959856,
+     "volume_rel_error": 0.00013994812022878505,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.034,
+    "stl_bytes": 435390
+   },
+   "kern_step_read_by_fc": {
+    "volume": 38855.217939598544,
+    "area": 12629.202467430963,
+    "solids": 1,
+    "valid": true,
+    "faces": 9,
+    "bbox": [
+     -40.0,
+     -40.0,
+     0.0,
+     40.0,
+     40.0,
+     8.0
+    ],
+    "center": [
+     -1.2171782066880078e-15,
+     -3.0429455167200196e-16,
+     4.000000000000001
+    ]
+   },
+   "fc_build_s": 0.024368,
+   "fc": {
+    "volume": 38855.217939598544,
+    "area": 12629.202467430963,
+    "solids": 1,
+    "valid": true,
+    "faces": 9,
+    "bbox": [
+     -40.0,
+     -40.0,
+     0.0,
+     40.0,
+     40.0,
+     8.0
+    ],
+    "center": [
+     -5.980558304015116e-15,
+     -9.831054746326217e-16,
+     4.0
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 1000,
+    "mesh_volume": 38835.0859375
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 3.7451637128861783e-16,
+   "area_rel": 2.8806085075233984e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 3.745163712886177e-16,
+   "kern_step_reimport_area_rel": 2.880608507523398e-16,
+   "kern_fc_build_ratio": 1.0622
+  },
+  {
+   "name": "w22_polar_bosses_hub",
+   "category": "pattern",
+   "title": "Clutch hub: polar pattern of eight fused bosses on a disc",
+   "recipe": "evidence/round22/recipes/w22_polar_bosses_hub.json",
+   "kern_measure_ok": true,
+   "kern_volume": 34808.84660177492,
+   "kern_area": 11466.813185602736,
+   "kern_bbox": {
+    "min": [
+     -35.0,
+     -35.0,
+     0.0
+    ],
+    "max": [
+     35.0,
+     35.0,
+     18.0
+    ],
+    "size": [
+     70.0,
+     70.0,
+     18.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.023919,
+   "kern_build_ok": true,
+   "kern_step_bytes": 17868,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 2268,
+     "file_bytes": 546182,
+     "bytes_per_triangle": 240.820987654321,
+     "vertices": 1136,
+     "min_area": 0.01406156978470631,
+     "max_area": 1158.6261210832774,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 3402,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 34790.301539413,
+     "exact_volume": 34808.84660177492,
+     "volume_rel_error": 0.0005327686543046718,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0376,
+    "stl_bytes": 546182
+   },
+   "kern_step_read_by_fc": {
+    "volume": 34808.846601774894,
+    "area": 11466.813185602736,
+    "solids": 1,
+    "valid": true,
+    "faces": 19,
+    "bbox": [
+     -35.0,
+     -35.0,
+     0.0,
+     35.0,
+     35.0,
+     18.0
+    ],
+    "center": [
+     -1.3586696805340507e-15,
+     2.0902610469754624e-16,
+     5.0397111913357415
+    ]
+   },
+   "fc_build_s": 0.038265,
+   "fc": {
+    "volume": 34808.846601774916,
+    "area": 11466.813185602736,
+    "solids": 1,
+    "valid": true,
+    "faces": 19,
+    "bbox": [
+     -35.0,
+     -35.0,
+     0.0,
+     35.0,
+     35.0,
+     18.0
+    ],
+    "center": [
+     1.8289784161035286e-16,
+     -9.994060630851424e-16,
+     5.039711191335739
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 1260,
+    "mesh_volume": 34748.75390625
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 2.0902610469754612e-16,
+   "area_rel": 0.0,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 8.361044187901843e-16,
+   "kern_step_reimport_area_rel": 0.0,
+   "kern_fc_build_ratio": 0.6251
+  },
+  {
+   "name": "w22_polar_partial_arc_levers",
+   "category": "pattern",
+   "title": "Indexing plate: polar pattern of five holes over 180 degrees",
+   "recipe": "evidence/round22/recipes/w22_polar_partial_arc_levers.json",
+   "kern_measure_ok": true,
+   "kern_volume": 13646.293089030672,
+   "kern_area": 6793.694113387929,
+   "kern_bbox": {
+    "min": [
+     -30.0,
+     -30.0,
+     0.0
+    ],
+    "max": [
+     30.0,
+     30.0,
+     5.0
+    ],
+    "size": [
+     60.0,
+     60.0,
+     5.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.025142,
+   "kern_build_ok": true,
+   "kern_step_bytes": 11214,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 1412,
+     "file_bytes": 348546,
+     "bytes_per_triangle": 246.8456090651558,
+     "vertices": 698,
+     "min_area": 0.8355256403857018,
+     "max_area": 512.9144853757509,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 2118,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 13643.59609663013,
+     "exact_volume": 13646.293089030672,
+     "volume_rel_error": 0.00019763553244437067,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0314,
+    "stl_bytes": 348546
+   },
+   "kern_step_read_by_fc": {
+    "volume": 13646.293089030667,
+    "area": 6793.694113387931,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     -30.0,
+     -30.0,
+     0.0,
+     30.0,
+     30.0,
+     5.0
+    ],
+    "center": [
+     1.649531760898074e-15,
+     -0.34736885789540983,
+     2.5000000000000004
+    ]
+   },
+   "fc_build_s": 0.019266,
+   "fc": {
+    "volume": 13646.293089030667,
+    "area": 6793.694113387931,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     -30.0,
+     -30.0,
+     0.0,
+     30.0,
+     30.0,
+     5.0
+    ],
+    "center": [
+     8.768344335076883e-16,
+     -0.3473688578954074,
+     2.500000000000001
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 844,
+    "mesh_volume": 13635.4443359375
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 3.998864874904422e-16,
+   "area_rel": 2.677467329536197e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 3.9988648749044203e-16,
+   "kern_step_reimport_area_rel": 2.677467329536198e-16,
+   "kern_fc_build_ratio": 1.305
+  },
+  {
+   "name": "w22_dual_pattern_filter_plate",
+   "category": "pattern",
+   "title": "Dual-pattern filter plate: linear centre holes and a polar outer ring",
+   "recipe": "evidence/round22/recipes/w22_dual_pattern_filter_plate.json",
+   "kern_measure_ok": true,
+   "kern_volume": 28802.121448111215,
+   "kern_area": 12013.450307327372,
+   "kern_bbox": {
+    "min": [
+     -40.0,
+     -40.0,
+     0.0
+    ],
+    "max": [
+     40.0,
+     40.0,
+     6.0
+    ],
+    "size": [
+     80.0,
+     80.0,
+     6.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.030328,
+   "kern_build_ok": true,
+   "kern_step_bytes": 17326,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 2208,
+     "file_bytes": 542238,
+     "bytes_per_triangle": 245.5788043478261,
+     "vertices": 1088,
+     "min_area": 0.48214672102129,
+     "max_area": 236.36699247635468,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 3312,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 28799.11022757442,
+     "exact_volume": 28802.121448111215,
+     "volume_rel_error": 0.00010454856744562745,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0657,
+    "stl_bytes": 542238
+   },
+   "kern_step_read_by_fc": {
+    "volume": 28802.121448111215,
+    "area": 12013.450307327372,
+    "solids": 1,
+    "valid": true,
+    "faces": 12,
+    "bbox": [
+     -40.0,
+     -40.0,
+     0.0,
+     40.0,
+     40.0,
+     6.0
+    ],
+    "center": [
+     -2.1867315645912447e-15,
+     -2.4472447112754e-16,
+     2.9999999999999996
+    ]
+   },
+   "fc_build_s": 0.040954,
+   "fc": {
+    "volume": 28802.121448111215,
+    "area": 12013.45030732737,
+    "solids": 1,
+    "valid": true,
+    "faces": 12,
+    "bbox": [
+     -40.0,
+     -40.0,
+     0.0,
+     40.0,
+     40.0,
+     6.0
+    ],
+    "center": [
+     -2.909063471306403e-15,
+     -2.0919995112515517e-15,
+     2.9999999999999996
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 1360,
+    "mesh_volume": 28788.521484375
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 0.0,
+   "area_rel": 1.5141273797390242e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 0.0,
+   "kern_step_reimport_area_rel": 0.0,
+   "kern_fc_build_ratio": 0.7405
+  },
+  {
+   "name": "w22_linear_square_pockets",
+   "category": "pattern",
+   "title": "Cable raceway cover: linear pattern of six square through pockets",
+   "recipe": "evidence/round22/recipes/w22_linear_square_pockets.json",
+   "kern_measure_ok": true,
+   "kern_volume": 23280.000000000007,
+   "kern_area": 9896.000000000004,
+   "kern_bbox": {
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max": [
+     100.0,
+     30.0,
+     10.0
+    ],
+    "size": [
+     100.0,
+     30.0,
+     10.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.023085,
+   "kern_build_ok": true,
+   "kern_step_bytes": 36942,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 132,
+     "file_bytes": 16241,
+     "bytes_per_triangle": 123.03787878787878,
+     "vertices": 56,
+     "min_area": 28.0,
+     "max_area": 500.0,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 198,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 23280.0,
+     "exact_volume": 23280.000000000007,
+     "volume_rel_error": 3.1254113462987217e-16,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0202,
+    "stl_bytes": 16241
+   },
+   "kern_step_read_by_fc": {
+    "volume": 23280.00000000001,
+    "area": 9896.0,
+    "solids": 1,
+    "valid": true,
+    "faces": 30,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     100.0,
+     30.0,
+     10.0
+    ],
+    "center": [
+     50.14432989690717,
+     14.999999999999995,
+     4.999999999999997
+    ]
+   },
+   "fc_build_s": 0.043717,
+   "fc": {
+    "volume": 23279.999999999993,
+    "area": 9896.0,
+    "solids": 1,
+    "valid": true,
+    "faces": 30,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     100.0,
+     30.0,
+     10.0
+    ],
+    "center": [
+     50.14432989690725,
+     15.000000000000005,
+     5.000000000000002
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 132,
+    "mesh_volume": 23280.0
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 6.250822692597447e-16,
+   "area_rel": 3.6762114057111083e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 1.5627056731493609e-16,
+   "kern_step_reimport_area_rel": 3.6762114057111073e-16,
+   "kern_fc_build_ratio": 0.5281
+  },
+  {
+   "name": "w22_polar_radial_ribs_vase",
+   "category": "pattern",
+   "title": "Ribbed grip sleeve: polar pattern of twelve radial box ribs",
+   "recipe": "evidence/round22/recipes/w22_polar_radial_ribs_vase.json",
+   "kern_measure_ok": true,
+   "kern_volume": 102859.63964158767,
+   "kern_area": 15098.059001935502,
+   "kern_bbox": {
+    "min": [
+     -31.0,
+     -31.0,
+     0.0
+    ],
+    "max": [
+     31.0,
+     31.0,
+     40.0
+    ],
+    "size": [
+     62.0,
+     62.0,
+     40.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.051685,
+   "kern_build_ok": true,
+   "kern_step_bytes": 72125,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 620,
+     "file_bytes": 154186,
+     "bytes_per_triangle": 248.68709677419355,
+     "vertices": 312,
+     "min_area": 0.028290743942677055,
+     "max_area": 717.0064910900177,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 930,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 102836.99919599312,
+     "exact_volume": 102859.63964158767,
+     "volume_rel_error": 0.00022011010026318434,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0649,
+    "stl_bytes": 154186
+   },
+   "kern_step_read_by_fc": {
+    "volume": 102859.63964158762,
+    "area": 15098.05900193551,
+    "solids": 1,
+    "valid": true,
+    "faces": 50,
+    "bbox": [
+     -31.0,
+     -31.0,
+     0.0,
+     31.0,
+     31.0,
+     40.0
+    ],
+    "center": [
+     2.475786590190015e-16,
+     2.13978698152137e-15,
+     20.000000000000004
+    ]
+   },
+   "fc_build_s": 0.295482,
+   "fc": {
+    "volume": 102859.63964158866,
+    "area": 15098.05900193559,
+    "solids": 1,
+    "valid": true,
+    "faces": 50,
+    "bbox": [
+     -31.0,
+     -31.0,
+     0.0,
+     31.0,
+     31.0,
+     40.0
+    ],
+    "center": [
+     8.434994270717782e-15,
+     -2.1602250662336997e-15,
+     19.99999999999996
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 380,
+    "mesh_volume": 102769.125
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 9.620199321881105e-15,
+   "area_rel": 5.78296133026157e-15,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 4.244205583182881e-16,
+   "kern_step_reimport_area_rel": 4.81913444188467e-16,
+   "kern_fc_build_ratio": 0.1749
+  },
+  {
+   "name": "w22_linear_prism_fins_heatsink",
+   "category": "pattern",
+   "title": "Heat sink: linear pattern of trapezoidal prism fins",
+   "recipe": "evidence/round22/recipes/w22_linear_prism_fins_heatsink.json",
+   "kern_measure_ok": true,
+   "kern_volume": 23940.000000000004,
+   "kern_area": 14735.129404978683,
+   "kern_bbox": {
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max": [
+     90.0,
+     40.0,
+     20.0
+    ],
+    "size": [
+     90.0,
+     40.0,
+     20.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.02194,
+   "kern_build_ok": true,
+   "kern_step_bytes": 40266,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 108,
+     "file_bytes": 14125,
+     "bytes_per_triangle": 130.78703703703704,
+     "vertices": 56,
+     "min_area": 2.0,
+     "max_area": 1800.0,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 162,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 23940.0,
+     "exact_volume": 23940.000000000004,
+     "volume_rel_error": 1.519623561859529e-16,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0199,
+    "stl_bytes": 14125
+   },
+   "kern_step_read_by_fc": {
+    "volume": 23939.99999999997,
+    "area": 14735.129404978681,
+    "solids": 1,
+    "valid": true,
+    "faces": 36,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     90.0,
+     40.0,
+     20.000000000000004
+    ],
+    "center": [
+     43.51127819548878,
+     20.00000000000004,
+     4.924812030075198
+    ]
+   },
+   "fc_build_s": 0.05108,
+   "fc": {
+    "volume": 23939.99999999997,
+    "area": 14735.129404978681,
+    "solids": 1,
+    "valid": true,
+    "faces": 36,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     90.0,
+     40.0,
+     20.0
+    ],
+    "center": [
+     43.511278195488764,
+     20.000000000000046,
+     4.924812030075192
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 108,
+    "mesh_volume": 23940.0
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 1.367661205673578e-15,
+   "area_rel": 1.2344577054961318e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 1.3676612056735762e-15,
+   "kern_step_reimport_area_rel": 1.2344577054961316e-16,
+   "kern_fc_build_ratio": 0.4295
+  },
+  {
+   "name": "w22_linear_countersunk_strip",
+   "category": "pattern",
+   "title": "Countersunk rail: linear patterns of pilot holes and conical countersinks",
+   "recipe": "evidence/round22/recipes/w22_linear_countersunk_strip.json",
+   "kern_measure_ok": true,
+   "kern_volume": 23195.752280681005,
+   "kern_area": 8475.285795233554,
+   "kern_bbox": {
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max": [
+     100.0,
+     30.0,
+     8.0
+    ],
+    "size": [
+     100.0,
+     30.0,
+     8.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.025065,
+   "kern_build_ok": true,
+   "kern_step_bytes": 20387,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 1548,
+     "file_bytes": 367386,
+     "bytes_per_triangle": 237.3294573643411,
+     "vertices": 764,
+     "min_area": 0.29188848979465404,
+     "max_area": 650.0901033795319,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 2322,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 23198.835348493067,
+     "exact_volume": 23195.752280681005,
+     "volume_rel_error": 0.00013291518958967824,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0349,
+    "stl_bytes": 367386
+   },
+   "kern_step_read_by_fc": {
+    "volume": 23195.75228068101,
+    "area": 8475.285795233554,
+    "solids": 1,
+    "valid": true,
+    "faces": 18,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     100.0,
+     30.0,
+     8.0000001
+    ],
+    "center": [
+     50.104016594450655,
+     15.000000000000014,
+     3.970745332810758
+    ]
+   },
+   "fc_build_s": 0.069199,
+   "fc": {
+    "volume": 23195.752280681005,
+    "area": 8475.285795233562,
+    "solids": 1,
+    "valid": true,
+    "faces": 18,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     100.0,
+     30.0,
+     8.0
+    ],
+    "center": [
+     50.10401659445066,
+     15.000000000000016,
+     3.9707453328107585
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 1488,
+    "mesh_volume": 23204.478515625
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 0.0,
+   "area_rel": 8.584911223023736e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 1.568381470482278e-16,
+   "kern_step_reimport_area_rel": 0.0,
+   "kern_fc_build_ratio": 0.3622
+  },
+  {
+   "name": "w22_mirror_left_bracket_hand",
+   "category": "mirror",
+   "title": "Left-hand L bracket: mirrored whole shape",
+   "recipe": "evidence/round22/recipes/w22_mirror_left_bracket_hand.json",
+   "kern_measure_ok": true,
+   "kern_volume": 4500.000000000002,
+   "kern_area": 2450.0000000000005,
+   "kern_bbox": {
+    "min": [
+     -20.0,
+     0.0,
+     0.0
+    ],
+    "max": [
+     0.0,
+     20.0,
+     30.0
+    ],
+    "size": [
+     20.0,
+     20.0,
+     30.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.016498,
+   "kern_build_ok": true,
+   "kern_step_bytes": 9283,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 20,
+     "file_bytes": 2466,
+     "bytes_per_triangle": 123.3,
+     "vertices": 12,
+     "min_area": 37.5,
+     "max_area": 300.0,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 30,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 4500.0,
+     "exact_volume": 4500.000000000002,
+     "volume_rel_error": 4.042198674546346e-16,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0157,
+    "stl_bytes": 2466
+   },
+   "kern_step_read_by_fc": {
+    "volume": 4499.999999999999,
+    "area": 2450.0,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     -20.0,
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     30.0
+    ],
+    "center": [
+     -5.833333333333334,
+     10.0,
+     10.833333333333336
+    ]
+   },
+   "fc_build_s": 0.033959,
+   "fc": {
+    "volume": 4500.0,
+    "area": 2450.0,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     -20.0,
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     30.0
+    ],
+    "center": [
+     -5.833333333333333,
+     10.0,
+     10.833333333333334
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 20,
+    "mesh_volume": 4500.0
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 4.042198674546348e-16,
+   "area_rel": 1.8561116362712822e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 6.063298011819519e-16,
+   "kern_step_reimport_area_rel": 1.8561116362712817e-16,
+   "kern_fc_build_ratio": 0.4858
+  },
+  {
+   "name": "w22_mirror_tool_bosses_dual",
+   "category": "mirror",
+   "title": "Dual-post plate: mirrored pair of fused bosses",
+   "recipe": "evidence/round22/recipes/w22_mirror_tool_bosses_dual.json",
+   "kern_measure_ok": true,
+   "kern_volume": 25570.796326794898,
+   "kern_area": 10308.31853071796,
+   "kern_bbox": {
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max": [
+     100.0,
+     40.0,
+     16.0
+    ],
+    "size": [
+     100.0,
+     40.0,
+     16.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.018929,
+   "kern_build_ok": true,
+   "kern_step_bytes": 10222,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 476,
+     "file_bytes": 106444,
+     "bytes_per_triangle": 223.6218487394958,
+     "vertices": 240,
+     "min_area": 0.01584495796074134,
+     "max_area": 2000.0,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 714,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 25567.725767147072,
+     "exact_volume": 25570.796326794898,
+     "volume_rel_error": 0.00012008072054478901,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0209,
+    "stl_bytes": 106444
+   },
+   "kern_step_read_by_fc": {
+    "volume": 25570.796326794898,
+    "area": 10308.318530717956,
+    "solids": 1,
+    "valid": true,
+    "faces": 10,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     100.0,
+     40.0,
+     16.0
+    ],
+    "center": [
+     50.0,
+     20.0,
+     3.491434465073394
+    ]
+   },
+   "fc_build_s": 0.006174,
+   "fc": {
+    "volume": 25570.796326794894,
+    "area": 10308.318530717957,
+    "solids": 1,
+    "valid": true,
+    "faces": 10,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     100.0,
+     40.0,
+     16.0
+    ],
+    "center": [
+     50.0,
+     19.999999999999996,
+     3.4914344650733953
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 268,
+    "mesh_volume": 25560.703125
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 1.4227084524855335e-16,
+   "area_rel": 1.7645840086580704e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 0.0,
+   "kern_step_reimport_area_rel": 3.5291680173161404e-16,
+   "kern_fc_build_ratio": 3.0659
+  },
+  {
+   "name": "w22_mirror_angled_gusset",
+   "category": "mirror",
+   "title": "Angle gusset: whole-shape mirror across the XZ plane",
+   "recipe": "evidence/round22/recipes/w22_mirror_angled_gusset.json",
+   "kern_measure_ok": true,
+   "kern_volume": 2016.000000000001,
+   "kern_area": 1272.0000000000002,
+   "kern_bbox": {
+    "min": [
+     0.0,
+     -8.0,
+     0.0
+    ],
+    "max": [
+     24.0,
+     0.0,
+     24.0
+    ],
+    "size": [
+     24.0,
+     8.0,
+     24.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.015224,
+   "kern_build_ok": true,
+   "kern_step_bytes": 9255,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 20,
+     "file_bytes": 2428,
+     "bytes_per_triangle": 121.4,
+     "vertices": 12,
+     "min_area": 24.0,
+     "max_area": 96.0,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 30,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 2016.0,
+     "exact_volume": 2016.000000000001,
+     "volume_rel_error": 4.511382449270475e-16,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0183,
+    "stl_bytes": 2428
+   },
+   "kern_step_read_by_fc": {
+    "volume": 2016.0,
+    "area": 1272.0,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     0.0,
+     -8.0,
+     0.0,
+     24.0,
+     0.0,
+     24.0
+    ],
+    "center": [
+     8.142857142857144,
+     -4.0,
+     8.142857142857142
+    ]
+   },
+   "fc_build_s": 0.007538,
+   "fc": {
+    "volume": 2015.9999999999998,
+    "area": 1272.0,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     0.0,
+     -8.0,
+     0.0,
+     24.0,
+     0.0,
+     24.0
+    ],
+    "center": [
+     8.142857142857144,
+     -4.0,
+     8.142857142857144
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 20,
+    "mesh_volume": 2016.0
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 5.639228061588097e-16,
+   "area_rel": 1.7875288949939628e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 4.511382449270475e-16,
+   "kern_step_reimport_area_rel": 1.7875288949939623e-16,
+   "kern_fc_build_ratio": 2.0196
+  },
+  {
+   "name": "w22_mirror_v_notch_bar",
+   "category": "mirror",
+   "title": "Twin V-notch bar: mirrored pair of prism cuts",
+   "recipe": "evidence/round22/recipes/w22_mirror_v_notch_bar.json",
+   "kern_measure_ok": true,
+   "kern_volume": 20250.000000000007,
+   "kern_area": 7629.058301885097,
+   "kern_bbox": {
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max": [
+     90.0,
+     30.0,
+     8.000000000000007
+    ],
+    "size": [
+     90.0,
+     30.0,
+     8.000000000000007
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.015764,
+   "kern_build_ok": true,
+   "kern_step_bytes": 15062,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 36,
+     "file_bytes": 5962,
+     "bytes_per_triangle": 165.61111111111111,
+     "vertices": 20,
+     "min_area": 39.999999999999865,
+     "max_area": 1350.0,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 54,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 20250.0,
+     "exact_volume": 20250.000000000007,
+     "volume_rel_error": 3.593065488485641e-16,
+     "bbox_max_abs_delta": 7.105427357601002e-15,
+     "bbox_max_rel_delta": 8.881784197001244e-16
+    },
+    "seconds": 0.0403,
+    "stl_bytes": 5962
+   },
+   "kern_step_read_by_fc": {
+    "volume": 20250.00000000001,
+    "area": 7629.0583018850975,
+    "solids": 1,
+    "valid": true,
+    "faces": 12,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     90.0,
+     30.0,
+     8.000000000000004
+    ],
+    "center": [
+     45.0,
+     14.999999999999995,
+     3.8666666666666667
+    ]
+   },
+   "fc_build_s": 0.013246,
+   "fc": {
+    "volume": 20250.0,
+    "area": 7629.058301885096,
+    "solids": 1,
+    "valid": true,
+    "faces": 12,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     90.0,
+     30.0,
+     8.0
+    ],
+    "center": [
+     45.0,
+     15.0,
+     3.8666666666666667
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 36,
+    "mesh_volume": 20250.0
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 3.593065488485642e-16,
+   "area_rel": 1.1921454336614486e-16,
+   "bbox_max_abs": 7.105427357601002e-15,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 1.7965327442428206e-16,
+   "kern_step_reimport_area_rel": 1.1921454336614486e-16,
+   "kern_fc_build_ratio": 1.1901
+  },
+  {
+   "name": "w22_mirror_hinge_leaf_holes",
+   "category": "mirror",
+   "title": "Hinge leaf: mirrored pair of mounting holes",
+   "recipe": "evidence/round22/recipes/w22_mirror_hinge_leaf_holes.json",
+   "kern_measure_ok": true,
+   "kern_volume": 11717.256661176918,
+   "kern_area": 5875.398223686157,
+   "kern_bbox": {
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max": [
+     40.0,
+     60.0,
+     5.0
+    ],
+    "size": [
+     40.0,
+     60.0,
+     5.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.017738,
+   "kern_build_ok": true,
+   "kern_step_bytes": 9755,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 380,
+     "file_bytes": 85392,
+     "bytes_per_triangle": 224.7157894736842,
+     "vertices": 188,
+     "min_area": 0.5410720911743223,
+     "max_area": 840.0365503788541,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 570,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 11718.174470555852,
+     "exact_volume": 11717.256661176918,
+     "volume_rel_error": 7.832971534840413e-05,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0244,
+    "stl_bytes": 85392
+   },
+   "kern_step_read_by_fc": {
+    "volume": 11717.256661176916,
+    "area": 5875.398223686156,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     40.0,
+     60.0,
+     5.0
+    ],
+    "center": [
+     20.000000000000007,
+     30.482610131362755,
+     2.5000000000000004
+    ]
+   },
+   "fc_build_s": 0.006954,
+   "fc": {
+    "volume": 11717.256661176916,
+    "area": 5875.398223686155,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     40.0,
+     60.0,
+     5.0
+    ],
+    "center": [
+     20.0,
+     30.482610131362755,
+     2.5000000000000004
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 228,
+    "mesh_volume": 11719.9970703125
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 1.552402116079577e-16,
+   "area_rel": 3.095942324747895e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 1.5524021160795769e-16,
+   "kern_step_reimport_area_rel": 1.547971162373947e-16,
+   "kern_fc_build_ratio": 2.5508
+  },
+  {
+   "name": "w22_mirror_tool_box_pockets",
+   "category": "mirror",
+   "title": "Paired pocket block: mirrored pair of rectangular cuts",
+   "recipe": "evidence/round22/recipes/w22_mirror_tool_box_pockets.json",
+   "kern_measure_ok": true,
+   "kern_volume": 30000.00000000001,
+   "kern_area": 9200.000000000002,
+   "kern_bbox": {
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max": [
+     80.0,
+     40.0,
+     10.0
+    ],
+    "size": [
+     80.0,
+     40.0,
+     10.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.016435,
+   "kern_build_ok": true,
+   "kern_step_bytes": 16859,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 52,
+     "file_bytes": 6450,
+     "bytes_per_triangle": 124.03846153846153,
+     "vertices": 24,
+     "min_area": 50.0,
+     "max_area": 600.0,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 78,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 30000.0,
+     "exact_volume": 30000.00000000001,
+     "volume_rel_error": 3.6379788070917116e-16,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0194,
+    "stl_bytes": 6450
+   },
+   "kern_step_read_by_fc": {
+    "volume": 29999.99999999999,
+    "area": 9199.999999999998,
+    "solids": 1,
+    "valid": true,
+    "faces": 14,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     80.0,
+     40.0,
+     10.0
+    ],
+    "center": [
+     40.00000000000001,
+     19.999999999999996,
+     5.0
+    ]
+   },
+   "fc_build_s": 0.012109,
+   "fc": {
+    "volume": 29999.999999999993,
+    "area": 9199.999999999998,
+    "solids": 1,
+    "valid": true,
+    "faces": 14,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     80.0,
+     40.0,
+     10.0
+    ],
+    "center": [
+     39.99999999999999,
+     19.999999999999996,
+     5.0
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 52,
+    "mesh_volume": 30000.0
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 6.063298011819523e-16,
+   "area_rel": 3.95432479031708e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 7.275957614183423e-16,
+   "kern_step_reimport_area_rel": 3.9543247903170785e-16,
+   "kern_fc_build_ratio": 1.3573
+  },
+  {
+   "name": "w22_thread_m10_bolt_shaft",
+   "category": "thread",
+   "title": "M10 bolt shaft: 25 mm plain cylinder with an ISO V thread",
+   "recipe": "evidence/round22/recipes/w22_thread_m10_bolt_shaft.json",
+   "kern_measure_ok": true,
+   "kern_volume": 1723.321930963246,
+   "kern_area": 1378.1995270801585,
+   "kern_bbox": {
+    "min": [
+     -5.0,
+     -5.000000001249766,
+     -1.957009586278063e-16
+    ],
+    "max": [
+     5.000000000000058,
+     5.000000001249763,
+     25.00000000000002
+    ],
+    "size": [
+     10.000000000000057,
+     10.00000000249953,
+     25.00000000000002
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 3.996011,
+   "kern_build_ok": true,
+   "kern_step_bytes": 233955,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 29580,
+     "file_bytes": 9399151,
+     "bytes_per_triangle": 317.75358350236644,
+     "vertices": 14792,
+     "min_area": 5.291714767004572e-05,
+     "max_area": 14.595029967789321,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 44370,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 1722.7152314763518,
+     "exact_volume": 1723.321930963246,
+     "volume_rel_error": 0.00035205232173593086,
+     "bbox_max_abs_delta": 5.773159728050814e-14,
+     "bbox_max_rel_delta": 5.773159728050781e-15
+    },
+    "seconds": 127.6939,
+    "stl_bytes": 9399151
+   },
+   "kern_step_read_by_fc": {
+    "volume": 1723.3219306372885,
+    "area": 1378.1995268797446,
+    "solids": 1,
+    "valid": true,
+    "faces": 56,
+    "bbox": [
+     -5.000000100000002,
+     -5.0000001012497775,
+     -1.0000000019512547e-07,
+     5.000000100000059,
+     5.0000001012497615,
+     25.000000102262334
+    ],
+    "center": [
+     0.0034344112734310314,
+     -0.005944071061602813,
+     12.499999990475722
+    ]
+   },
+   "fc_build_s": 56.081736,
+   "fc": {
+    "volume": 1723.0922247927829,
+    "area": 1383.8902773169218,
+    "solids": 1,
+    "valid": true,
+    "faces": 2405,
+    "bbox": [
+     -5.000000100000001,
+     -5.000000100000001,
+     -1.0000009562749389e-07,
+     5.000000100000001,
+     5.000000100000001,
+     25.000000100000072
+    ],
+    "center": [
+     -0.5024611745766318,
+     -0.2110773560644948,
+     12.497781615981374
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 7286,
+    "mesh_volume": 1723.1405029296875
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 0.0001333104329286011,
+   "area_rel": 0.004112139762840499,
+   "bbox_max_abs": 1.0000009543179293e-07,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 1.8914483608121547e-10,
+   "kern_step_reimport_area_rel": 1.4541724533204806e-10,
+   "kern_fc_build_ratio": 0.0713
+  },
+  {
+   "name": "w22_thread_square_lead_screw",
+   "category": "thread",
+   "title": "Square-thread lead screw: 12 mm shaft with a square helical groove",
+   "recipe": "evidence/round22/recipes/w22_thread_square_lead_screw.json",
+   "kern_measure_ok": true,
+   "kern_volume": 3709.592605430855,
+   "kern_area": 2362.6107634024406,
+   "kern_bbox": {
+    "min": [
+     -6.0,
+     -6.000000001499719,
+     -2.7181861103631227e-16
+    ],
+    "max": [
+     6.00000000000007,
+     6.000000001499716,
+     40.00000000000005
+    ],
+    "size": [
+     12.000000000000071,
+     12.000000002999435,
+     40.00000000000005
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 1.735908,
+   "kern_build_ok": true,
+   "kern_step_bytes": 174435,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 12092,
+     "file_bytes": 3774889,
+     "bytes_per_triangle": 312.18069798213696,
+     "vertices": 6048,
+     "min_area": 8.491409771049285e-06,
+     "max_area": 28.79484257254543,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 18138,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 3708.41722236574,
+     "exact_volume": 3709.592605430855,
+     "volume_rel_error": 0.00031684963556221566,
+     "bbox_max_abs_delta": 7.016609515630989e-14,
+     "bbox_max_rel_delta": 5.847174596359123e-15
+    },
+    "seconds": 24.6201,
+    "stl_bytes": 3774889
+   },
+   "kern_step_read_by_fc": {
+    "volume": 3709.592605673347,
+    "area": 2362.6107633947818,
+    "solids": 1,
+    "valid": true,
+    "faces": 47,
+    "bbox": [
+     -6.000000100000002,
+     -6.00000010149974,
+     -1.0000000050653925e-07,
+     6.000000100000094,
+     6.000000101499715,
+     40.00000010006327
+    ],
+    "center": [
+     1.416901625403494e-09,
+     -4.833504866149352e-10,
+     19.99999999958236
+    ]
+   },
+   "fc_build_s": 28.482078,
+   "fc": {
+    "volume": 3718.0761949426437,
+    "area": 2368.3257368718796,
+    "solids": 1,
+    "valid": true,
+    "faces": 2129,
+    "bbox": [
+     -6.0000001,
+     -6.0000001,
+     -1e-07,
+     6.0000001,
+     6.0000001,
+     40.0000001
+    ],
+    "center": [
+     0.0315496915884385,
+     0.008748398172482566,
+     20.000469444733703
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 5796,
+    "mesh_volume": 3715.284912109375
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 0.0022817148081386734,
+   "area_rel": 0.002413085911479135,
+   "bbox_max_abs": 1.0000000028043132e-07,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 6.536883612729976e-11,
+   "kern_step_reimport_area_rel": 3.2416913535940073e-12,
+   "kern_fc_build_ratio": 0.0609
+  },
+  {
+   "name": "w22_thread_left_hand_spindle",
+   "category": "thread",
+   "title": "Left-hand spindle: 8 mm shaft with a left-hand ISO thread",
+   "recipe": "evidence/round22/recipes/w22_thread_left_hand_spindle.json",
+   "kern_measure_ok": true,
+   "kern_volume": 924.4931342734428,
+   "kern_area": 866.6160036489471,
+   "kern_bbox": {
+    "min": [
+     -4.0,
+     -4.000000000999813,
+     -6.219310039801345e-17
+    ],
+    "max": [
+     4.000000000000047,
+     4.000000000999809,
+     20.000000000000032
+    ],
+    "size": [
+     8.000000000000046,
+     8.000000001999622,
+     20.000000000000032
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 2.865624,
+   "kern_build_ok": true,
+   "kern_step_bytes": 266371,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 28438,
+     "file_bytes": 9005528,
+     "bytes_per_triangle": 316.6723398269921,
+     "vertices": 14221,
+     "min_area": 2.5306496165920976e-05,
+     "max_area": 8.540525019132906,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 42657,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 924.046318475958,
+     "exact_volume": 924.4931342734428,
+     "volume_rel_error": 0.0004833089407808585,
+     "bbox_max_abs_delta": 4.707345624410664e-14,
+     "bbox_max_rel_delta": 5.884182030513296e-15
+    },
+    "seconds": 111.4973,
+    "stl_bytes": 9005528
+   },
+   "kern_step_read_by_fc": {
+    "volume": 924.4931344840597,
+    "area": 866.6160036369798,
+    "solids": 1,
+    "valid": true,
+    "faces": 65,
+    "bbox": [
+     -4.0000001,
+     -4.0000001009998085,
+     -1.0000322744608816e-07,
+     4.000000100000047,
+     4.00000010099981,
+     20.00000010000003
+    ],
+    "center": [
+     1.935416856711523e-06,
+     -3.6446016549766396e-09,
+     9.999999999828368
+    ]
+   },
+   "fc_build_s": 78.555933,
+   "fc": {
+    "volume": 924.2263871247112,
+    "area": 869.416984163231,
+    "solids": 1,
+    "valid": true,
+    "faces": 2885,
+    "bbox": [
+     -4.000000100000001,
+     -4.000000100000001,
+     -1.0000003517377769e-07,
+     4.000000100000001,
+     4.000000100000001,
+     20.000000100000065
+    ],
+    "center": [
+     0.11030499268414423,
+     -0.1294567721379859,
+     10.000018719486853
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 8722,
+    "mesh_volume": 923.7329711914062
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 0.00028861667709084455,
+   "area_rel": 0.003221676784908542,
+   "bbox_max_abs": 1.0000003511158459e-07,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 2.2781880132578332e-10,
+   "kern_step_reimport_area_rel": 1.3809166830957416e-11,
+   "kern_fc_build_ratio": 0.0365
+  },
+  {
+   "name": "w22_thread_internal_nut_sleeve",
+   "category": "thread",
+   "title": "Threaded nut sleeve: internal ISO thread in a 20 mm tube bore",
+   "recipe": "evidence/round22/recipes/w22_thread_internal_nut_sleeve.json",
+   "kern_measure_ok": true,
+   "kern_volume": 2306.3761591643306,
+   "kern_area": 1917.653716681536,
+   "kern_bbox": {
+    "min": [
+     -10.0,
+     -10.0,
+     -1.426742535748044e-16
+    ],
+    "max": [
+     10.0,
+     10.0,
+     12.000000000000009
+    ],
+    "size": [
+     20.0,
+     20.0,
+     12.000000000000009
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 1.994439,
+   "kern_build_ok": true,
+   "kern_step_bytes": 141133,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 8248,
+     "file_bytes": 2584596,
+     "bytes_per_triangle": 313.3603297769156,
+     "vertices": 4124,
+     "min_area": 0.0001550292676721067,
+     "max_area": 3.846189308598709,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 12372,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 2306.624178816971,
+     "exact_volume": 2306.3761591643306,
+     "volume_rel_error": 0.00010753651422159527,
+     "bbox_max_abs_delta": 1.7763568394002505e-15,
+     "bbox_max_rel_delta": 1.4802973661668743e-16
+    },
+    "seconds": 47.9867,
+    "stl_bytes": 2584596
+   },
+   "kern_step_read_by_fc": {
+    "volume": 2306.37615944926,
+    "area": 1917.65371701093,
+    "solids": 1,
+    "valid": true,
+    "faces": 35,
+    "bbox": [
+     -10.0000001,
+     -10.0000001,
+     -1.0000541870021075e-07,
+     10.0000001,
+     10.0000001,
+     12.000000101242735
+    ],
+    "center": [
+     0.0019841807445591204,
+     -0.0061131773991225935,
+     6.00000000223714
+    ]
+   },
+   "fc_build_s": 21.224585,
+   "fc": {
+    "volume": 2308.742894559747,
+    "area": 1919.4300751819364,
+    "solids": 1,
+    "valid": true,
+    "faces": 1390,
+    "bbox": [
+     -10.0000001,
+     -10.0000001,
+     -1.0000000016653345e-07,
+     10.0000001,
+     10.0000001,
+     12.000000100000014
+    ],
+    "center": [
+     0.0003058858240195823,
+     -0.008142629954904263,
+     5.999928182985271
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 4470,
+    "mesh_volume": 2297.1611328125
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 0.0010251186483317095,
+   "area_rel": 0.0009254614290817782,
+   "bbox_max_abs": 1.0000000472132342e-07,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 1.2353979099348943e-10,
+   "kern_step_reimport_area_rel": 1.717692652288996e-10,
+   "kern_fc_build_ratio": 0.094
+  },
+  {
+   "name": "w22_thread_partial_length_shoulder",
+   "category": "thread",
+   "title": "Shouldered stud: 18 mm of ISO thread on a 30 mm plain shaft",
+   "recipe": "evidence/round22/recipes/w22_thread_partial_length_shoulder.json",
+   "kern_measure_ok": true,
+   "kern_volume": 2227.294264329955,
+   "kern_area": 1421.9891324018765,
+   "kern_bbox": {
+    "min": [
+     -5.0,
+     -5.0,
+     -3.008837591624514e-16
+    ],
+    "max": [
+     5.0,
+     5.0,
+     30.0
+    ],
+    "size": [
+     10.0,
+     10.0,
+     30.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 3.491797,
+   "kern_build_ok": true,
+   "kern_step_bytes": 209661,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 18236,
+     "file_bytes": 5736487,
+     "bytes_per_triangle": 314.5693682825181,
+     "vertices": 9120,
+     "min_area": 8.177566778352074e-05,
+     "max_area": 29.06597555206124,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 27354,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 2226.1513363649874,
+     "exact_volume": 2227.294264329955,
+     "volume_rel_error": 0.0005131463692388288,
+     "bbox_max_abs_delta": 8.446233492912134e-17,
+     "bbox_max_rel_delta": 2.8154111643040446e-18
+    },
+    "seconds": 78.9325,
+    "stl_bytes": 5736487
+   },
+   "kern_step_read_by_fc": {
+    "volume": 2227.294263806766,
+    "area": 1421.9891325747844,
+    "solids": 1,
+    "valid": true,
+    "faces": 51,
+    "bbox": [
+     -5.0000001,
+     -5.0000001,
+     -1.0000448150891396e-07,
+     5.0000001,
+     5.0000001,
+     30.0
+    ],
+    "center": [
+     -0.0026257027593134005,
+     -0.002889602296140543,
+     15.347238065380992
+    ]
+   },
+   "fc_build_s": 31.533659,
+   "fc": {
+    "volume": 2227.2794221284157,
+    "area": 1419.2649239421678,
+    "solids": 1,
+    "valid": true,
+    "faces": 2094,
+    "bbox": [
+     -5.0000001003868695,
+     -5.000000100386343,
+     -1.0000000019428902e-07,
+     5.0000001,
+     5.000000100386543,
+     30.0000001
+    ],
+    "center": [
+     -0.0013411008603095502,
+     -0.004127484041545613,
+     15.34728036410179
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 6408,
+    "mesh_volume": 2222.623779296875
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 6.663825558485387e-06,
+   "area_rel": 0.0019194502828562402,
+   "bbox_max_abs": 1.0038686948377062e-07,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 2.348987534171527e-10,
+   "kern_step_reimport_area_rel": 1.2159579786272756e-10,
+   "kern_fc_build_ratio": 0.1107
+  },
+  {
+   "name": "w22_thread_internal_coupling_long",
+   "category": "thread",
+   "title": "Long threaded coupling: internal thread through a 28 mm tube",
+   "recipe": "evidence/round22/recipes/w22_thread_internal_coupling_long.json",
+   "kern_measure_ok": true,
+   "kern_volume": 9978.284324015418,
+   "kern_area": 5135.938560884919,
+   "kern_bbox": {
+    "min": [
+     -14.0,
+     -14.0,
+     -3.5645902827111815e-16
+    ],
+    "max": [
+     14.0,
+     14.0,
+     25.000000000000032
+    ],
+    "size": [
+     28.0,
+     28.0,
+     25.000000000000032
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 2.69334,
+   "kern_build_ok": true,
+   "kern_step_bytes": 203484,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 10266,
+     "file_bytes": 3208937,
+     "bytes_per_triangle": 312.57909604519773,
+     "vertices": 5133,
+     "min_area": 0.0002519873617128307,
+     "max_area": 11.451678987621857,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 15399,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 9977.52889112977,
+     "exact_volume": 9978.284324015418,
+     "volume_rel_error": 7.570769293770541e-05,
+     "bbox_max_abs_delta": 1.0658141036401503e-14,
+     "bbox_max_rel_delta": 4.2632564145605955e-16
+    },
+    "seconds": 35.3604,
+    "stl_bytes": 3208937
+   },
+   "kern_step_read_by_fc": {
+    "volume": 9978.28432078065,
+    "area": 5135.938560573408,
+    "solids": 1,
+    "valid": true,
+    "faces": 49,
+    "bbox": [
+     -14.0000001,
+     -14.0000001,
+     -1.0000613685838257e-07,
+     14.0000001,
+     14.0000001,
+     25.000000100000037
+    ],
+    "center": [
+     -0.0025539397818277534,
+     -0.0031993456040759795,
+     12.499999999604919
+    ]
+   },
+   "fc_build_s": 37.264237,
+   "fc": {
+    "volume": 9978.1215895434,
+    "area": 5137.050252807196,
+    "solids": 1,
+    "valid": true,
+    "faces": 2064,
+    "bbox": [
+     -14.0000001,
+     -14.0000001,
+     -1.0000003396746684e-07,
+     14.0000001,
+     14.0000001,
+     25.000000100000026
+    ],
+    "center": [
+     -0.20561016764213774,
+     0.5255672108589483,
+     12.494896563928405
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 6558,
+    "mesh_volume": 9951.7998046875
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 1.6309128983629437e-05,
+   "area_rel": 0.0002164066667771663,
+   "bbox_max_abs": 1.0000003361100781e-07,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 3.2418068667387794e-10,
+   "kern_step_reimport_area_rel": 6.065318473174502e-11,
+   "kern_fc_build_ratio": 0.0723
+  },
+  {
+   "name": "w22_blend_rounded_box_chamfer_rim",
+   "category": "blend",
+   "title": "Rounded box with a chamfered top rim: fillet vertical edges then chamfer",
+   "recipe": "evidence/round22/recipes/w22_blend_rounded_box_chamfer_rim.json",
+   "kern_measure_ok": true,
+   "kern_volume": 23467.421747100885,
+   "kern_area": 4874.005919919213,
+   "kern_bbox": {
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max": [
+     40.0,
+     30.0,
+     20.0
+    ],
+    "size": [
+     40.0,
+     30.0,
+     20.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.033345,
+   "kern_build_ok": true,
+   "kern_step_bytes": 20056,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 308,
+     "file_bytes": 70106,
+     "bytes_per_triangle": 227.61688311688312,
+     "vertices": 156,
+     "min_area": 0.007703871411028053,
+     "max_area": 480.0,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 462,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 23465.078534334232,
+     "exact_volume": 23467.421747100885,
+     "volume_rel_error": 9.98496039277235e-05,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0363,
+    "stl_bytes": 70106
+   },
+   "kern_step_read_by_fc": {
+    "volume": 23467.42174710088,
+    "area": 4874.005919919213,
+    "solids": 1,
+    "valid": true,
+    "faces": 18,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     40.0,
+     30.0,
+     20.0
+    ],
+    "center": [
+     20.0,
+     14.999999999999993,
+     9.897493746225342
+    ]
+   },
+   "fc_build_s": 0.030713,
+   "fc": {
+    "volume": 23467.421747100878,
+    "area": 4874.005919919214,
+    "solids": 1,
+    "valid": true,
+    "faces": 18,
+    "bbox": [
+     -8.881784197001252e-16,
+     -8.881784197001252e-16,
+     0.0,
+     40.0,
+     30.0,
+     20.0
+    ],
+    "center": [
+     19.999999999999993,
+     14.999999999999996,
+     9.897493746225342
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 268,
+    "mesh_volume": 23460.875
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 3.100450357347962e-16,
+   "area_rel": 1.8660106629250934e-16,
+   "bbox_max_abs": 8.881784197001252e-16,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 1.5502251786739806e-16,
+   "kern_step_reimport_area_rel": 0.0,
+   "kern_fc_build_ratio": 1.0857
+  },
+  {
+   "name": "w22_blend_base_fillet_top_chamfer_plate",
+   "category": "blend",
+   "title": "Plate with a filleted base and chamfered top edge",
+   "recipe": "evidence/round22/recipes/w22_blend_base_fillet_top_chamfer_plate.json",
+   "kern_measure_ok": true,
+   "kern_volume": 27554.425986923125,
+   "kern_area": 6577.1732080864895,
+   "kern_bbox": {
+    "min": [
+     -8.881784197001252e-16,
+     -8.881784197001252e-16,
+     -8.881784197001252e-16
+    ],
+    "max": [
+     60.0,
+     40.0,
+     12.0
+    ],
+    "size": [
+     60.0,
+     40.0,
+     12.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.067373,
+   "kern_build_ok": true,
+   "kern_step_bytes": 15075,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 148,
+     "file_bytes": 42422,
+     "bytes_per_triangle": 286.63513513513516,
+     "vertices": 76,
+     "min_area": 7.360151149112709,
+     "max_area": 1054.5,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 222,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 27548.579278324625,
+     "exact_volume": 27554.425986923125,
+     "volume_rel_error": 0.00021218763915728606,
+     "bbox_max_abs_delta": 8.881784197001252e-16,
+     "bbox_max_rel_delta": 7.401486830834377e-17
+    },
+    "seconds": 0.0775,
+    "stl_bytes": 42422
+   },
+   "kern_step_read_by_fc": {
+    "volume": 27554.42595943439,
+    "area": 6577.173202236549,
+    "solids": 1,
+    "valid": true,
+    "faces": 14,
+    "bbox": [
+     -8.881784197001252e-16,
+     -8.881784197001252e-16,
+     0.0,
+     60.0,
+     40.0,
+     12.0
+    ],
+    "center": [
+     29.999999999999996,
+     19.999999999999996,
+     6.136864402975371
+    ]
+   },
+   "fc_build_s": 0.070047,
+   "fc": {
+    "volume": 27554.42598690194,
+    "area": 6577.173208085523,
+    "solids": 1,
+    "valid": true,
+    "faces": 14,
+    "bbox": [
+     -8.881784197001252e-16,
+     -8.881784197001252e-16,
+     -8.881784197001252e-16,
+     60.0,
+     40.00000000000001,
+     12.000000000000009
+    ],
+    "center": [
+     29.999999999998447,
+     19.999999999998632,
+     6.136864395150541
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 92,
+    "mesh_volume": 27535.716796875
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 7.688039157035927e-13,
+   "area_rel": 1.469921556567971e-13,
+   "bbox_max_abs": 8.881784197001252e-15,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 9.976159629112147e-10,
+   "kern_step_reimport_area_rel": 8.894308660136606e-10,
+   "kern_fc_build_ratio": 0.9618
+  },
+  {
+   "name": "w22_blend_stepped_shaft_fillet_chamfer",
+   "category": "blend",
+   "title": "Stepped shaft: filleted neck and chamfered top rim",
+   "recipe": "evidence/round22/recipes/w22_blend_stepped_shaft_fillet_chamfer.json",
+   "kern_measure_ok": true,
+   "kern_volume": 9693.073693688966,
+   "kern_area": 2961.9621399354214,
+   "kern_bbox": {
+    "min": [
+     -10.0,
+     -10.0,
+     0.0
+    ],
+    "max": [
+     10.0,
+     10.0,
+     50.0
+    ],
+    "size": [
+     20.0,
+     20.0,
+     50.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.035266,
+   "kern_build_ok": true,
+   "kern_step_bytes": 6511,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 1574,
+     "file_bytes": 436203,
+     "bytes_per_triangle": 277.13024142312577,
+     "vertices": 789,
+     "min_area": 0.0016467581298713048,
+     "max_area": 69.56825506034868,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 2361,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 9685.265006866064,
+     "exact_volume": 9693.073693688966,
+     "volume_rel_error": 0.0008055944966132005,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0574,
+    "stl_bytes": 436203
+   },
+   "kern_step_read_by_fc": {
+    "volume": 9693.073693688963,
+    "area": 2961.962139935421,
+    "solids": 1,
+    "valid": true,
+    "faces": 7,
+    "bbox": [
+     -10.0,
+     -10.0,
+     0.0,
+     10.0,
+     10.0,
+     50.0000001
+    ],
+    "center": [
+     -9.910723977814436e-16,
+     9.378519085473003e-17,
+     18.715473052516302
+    ]
+   },
+   "fc_build_s": 0.012004,
+   "fc": {
+    "volume": 9693.073693688964,
+    "area": 2961.9621399354205,
+    "solids": 1,
+    "valid": true,
+    "faces": 7,
+    "bbox": [
+     -10.0,
+     -10.0,
+     0.0,
+     10.0,
+     10.0,
+     50.0
+    ],
+    "center": [
+     -1.0321227337842251e-15,
+     -2.053535369194384e-16,
+     18.715473052516295
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 1060,
+    "mesh_volume": 9656.0224609375
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 1.8765867886985912e-16,
+   "area_rel": 3.0705817927597073e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 3.7531735773971815e-16,
+   "kern_step_reimport_area_rel": 1.5352908963798531e-16,
+   "kern_fc_build_ratio": 2.9379
+  },
+  {
+   "name": "w22_blend_hex_prism_fillet_chamfer",
+   "category": "blend",
+   "title": "Hexagonal post: filleted vertical edges and chamfered top rim",
+   "recipe": "evidence/round22/recipes/w22_blend_hex_prism_fillet_chamfer.json",
+   "kern_measure_ok": true,
+   "kern_volume": 5566.49090006444,
+   "kern_area": 1769.3706056064896,
+   "kern_bbox": {
+    "min": [
+     -11.767949192431123,
+     -10.392304845413264,
+     0.0
+    ],
+    "max": [
+     11.767949192431123,
+     10.392304845413264,
+     15.0
+    ],
+    "size": [
+     23.535898384862247,
+     20.784609690826528,
+     15.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.031347,
+   "kern_build_ok": true,
+   "kern_step_bytes": 34511,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 224,
+     "file_bytes": 56415,
+     "bytes_per_triangle": 251.85267857142858,
+     "vertices": 114,
+     "min_area": 0.0022047612756300834,
+     "max_area": 111.53241767137834,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 336,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 5565.971337376978,
+     "exact_volume": 5566.49090006444,
+     "volume_rel_error": 9.333756163258437e-05,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0402,
+    "stl_bytes": 56415
+   },
+   "kern_step_read_by_fc": {
+    "volume": 5566.490900064439,
+    "area": 1769.3706056064893,
+    "solids": 1,
+    "valid": true,
+    "faces": 26,
+    "bbox": [
+     -11.767949192431123,
+     -10.392304845413264,
+     0.0,
+     11.767949192431123,
+     10.392304845413264,
+     15.0
+    ],
+    "center": [
+     5.578149342228679e-16,
+     3.7823746494926187e-16,
+     7.455637968183095
+    ]
+   },
+   "fc_build_s": 0.089089,
+   "fc": {
+    "volume": 5566.49090006444,
+    "area": 1769.3706056064898,
+    "solids": 1,
+    "valid": true,
+    "faces": 26,
+    "bbox": [
+     -11.767949192431123,
+     -10.392304845413268,
+     0.0,
+     11.767949192431125,
+     10.392304845413268,
+     15.000000000000002
+    ],
+    "center": [
+     1.654297836963013e-15,
+     1.138606227292444e-15,
+     7.455637968183095
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 236,
+    "mesh_volume": 5565.71875
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 0.0,
+   "area_rel": 1.285053988818215e-16,
+   "bbox_max_abs": 3.552713678800501e-15,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 1.6338744068770497e-16,
+   "kern_step_reimport_area_rel": 1.2850539888182152e-16,
+   "kern_fc_build_ratio": 0.3519
+  },
+  {
+   "name": "w22_blend_l_bracket_fillet_chamfer",
+   "category": "blend",
+   "title": "L bracket: filleted inside corner and chamfered upright top",
+   "recipe": "evidence/round22/recipes/w22_blend_l_bracket_fillet_chamfer.json",
+   "kern_measure_ok": true,
+   "kern_volume": 13523.275829216023,
+   "kern_area": 5681.401024711758,
+   "kern_bbox": {
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max": [
+     40.0,
+     30.0,
+     41.0
+    ],
+    "size": [
+     40.0,
+     30.0,
+     41.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.032425,
+   "kern_build_ok": true,
+   "kern_step_bytes": 14581,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 76,
+     "file_bytes": 13646,
+     "bytes_per_triangle": 179.55263157894737,
+     "vertices": 40,
+     "min_area": 1.2902301014340205,
+     "max_area": 600.0,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 114,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 13523.880901936851,
+     "exact_volume": 13523.275829216023,
+     "volume_rel_error": 4.474305844744945e-05,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0319,
+    "stl_bytes": 13646
+   },
+   "kern_step_read_by_fc": {
+    "volume": 13523.27582921602,
+    "area": 5681.401024711757,
+    "solids": 1,
+    "valid": true,
+    "faces": 13,
+    "bbox": [
+     -2.220446049250313e-16,
+     0.0,
+     0.0,
+     40.0,
+     30.0,
+     41.0
+    ],
+    "center": [
+     12.066786518574203,
+     15.000000000000002,
+     12.469376349772585
+    ]
+   },
+   "fc_build_s": 0.048492,
+   "fc": {
+    "volume": 13523.275829216022,
+    "area": 5681.401024711757,
+    "solids": 1,
+    "valid": true,
+    "faces": 13,
+    "bbox": [
+     -2.220446049250313e-16,
+     -2.220446049250313e-16,
+     0.0,
+     40.0,
+     30.0,
+     41.0
+    ],
+    "center": [
+     12.066786518574204,
+     15.000000000000004,
+     12.469376349772597
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 56,
+    "mesh_volume": 13525.05078125
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 1.345080457218854e-16,
+   "area_rel": 1.6008282073682186e-16,
+   "bbox_max_abs": 2.220446049250313e-16,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 2.690160914437708e-16,
+   "kern_step_reimport_area_rel": 1.6008282073682184e-16,
+   "kern_fc_build_ratio": 0.6687
+  },
+  {
+   "name": "w22_shell_open_tray",
+   "category": "shell",
+   "title": "Open-top tray: shelled box with the top face open",
+   "recipe": "evidence/round22/recipes/w22_shell_open_tray.json",
+   "kern_measure_ok": true,
+   "kern_volume": 11711.999999999982,
+   "kern_area": 12112.000000000002,
+   "kern_bbox": {
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max": [
+     60.0,
+     40.0,
+     20.0
+    ],
+    "size": [
+     60.0,
+     40.0,
+     20.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.026455,
+   "kern_build_ok": true,
+   "kern_step_bytes": 12076,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 28,
+     "file_bytes": 3430,
+     "bytes_per_triangle": 122.5,
+     "vertices": 16,
+     "min_area": 36.0,
+     "max_area": 1200.0,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 42,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 11712.0,
+     "exact_volume": 11711.999999999982,
+     "volume_rel_error": 1.5530988759783634e-15,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0267,
+    "stl_bytes": 3430
+   },
+   "kern_step_read_by_fc": {
+    "volume": 11712.0,
+    "area": 12112.0,
+    "solids": 1,
+    "valid": true,
+    "faces": 11,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     60.0,
+     40.0,
+     20.0
+    ],
+    "center": [
+     30.0,
+     20.0,
+     6.901639344262295
+    ]
+   },
+   "fc_build_s": 0.010687,
+   "fc": {
+    "volume": 11712.0,
+    "area": 12112.0,
+    "solids": 1,
+    "valid": true,
+    "faces": 11,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     60.0,
+     40.0,
+     20.0
+    ],
+    "center": [
+     30.00000000000001,
+     19.999999999999996,
+     6.901639344262295
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 28,
+    "mesh_volume": 11712.0
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 1.553098875978361e-15,
+   "area_rel": 1.501807631725443e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 1.5530988759783634e-15,
+   "kern_step_reimport_area_rel": 1.5018076317254427e-16,
+   "kern_fc_build_ratio": 2.4754
+  },
+  {
+   "name": "w22_shell_cylindrical_cup",
+   "category": "shell",
+   "title": "Cylindrical cup: shelled cylinder with the top open",
+   "recipe": "evidence/round22/recipes/w22_shell_cylindrical_cup.json",
+   "kern_measure_ok": true,
+   "kern_volume": 22629.284582888962,
+   "kern_area": 18496.1267480099,
+   "kern_bbox": {
+    "min": [
+     -25.0,
+     -25.0,
+     0.0
+    ],
+    "max": [
+     25.0,
+     25.0,
+     50.0
+    ],
+    "size": [
+     50.0,
+     50.0,
+     50.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.025392,
+   "kern_build_ok": true,
+   "kern_step_bytes": 4997,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 1012,
+     "file_bytes": 241084,
+     "bytes_per_triangle": 238.22529644268775,
+     "vertices": 508,
+     "min_area": 0.003384714259792288,
+     "max_area": 639.394827660274,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 1518,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 22624.427477516747,
+     "exact_volume": 22629.284582888962,
+     "volume_rel_error": 0.00021463804365640357,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0335,
+    "stl_bytes": 241084
+   },
+   "kern_step_read_by_fc": {
+    "volume": 22629.28458288899,
+    "area": 18496.1267480099,
+    "solids": 1,
+    "valid": true,
+    "faces": 5,
+    "bbox": [
+     -25.0,
+     -25.0,
+     0.0,
+     25.0,
+     25.0,
+     50.0
+    ],
+    "center": [
+     1.8005590274045415e-14,
+     2.053946311657069e-15,
+     20.82700650759219
+    ]
+   },
+   "fc_build_s": 0.003397,
+   "fc": {
+    "volume": 22629.284582888977,
+    "area": 18496.126748009905,
+    "solids": 1,
+    "valid": true,
+    "faces": 5,
+    "bbox": [
+     -25.0,
+     -25.0,
+     0.0,
+     25.0,
+     25.0,
+     50.0
+    ],
+    "center": [
+     -1.2861135910032446e-14,
+     -2.887471953393554e-15,
+     20.82700650759219
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 548,
+    "mesh_volume": 22611.869140625
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 6.430567955016224e-16,
+   "area_rel": 1.9668868280669313e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 1.2861135910032455e-15,
+   "kern_step_reimport_area_rel": 0.0,
+   "kern_fc_build_ratio": 7.4748
+  },
+  {
+   "name": "w22_shell_cone_funnel_cup",
+   "category": "shell",
+   "title": "Conical funnel cup: shelled cone with the top open",
+   "recipe": "evidence/round22/recipes/w22_shell_cone_funnel_cup.json",
+   "kern_measure_ok": true,
+   "kern_volume": 15673.577943574173,
+   "kern_area": 15845.988433347575,
+   "kern_bbox": {
+    "min": [
+     -30.0,
+     -30.0,
+     0.0
+    ],
+    "max": [
+     30.0,
+     30.0,
+     40.0
+    ],
+    "size": [
+     60.0,
+     60.0,
+     40.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.027595,
+   "kern_build_ok": true,
+   "kern_step_bytes": 5169,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 892,
+     "file_bytes": 218875,
+     "bytes_per_triangle": 245.3755605381166,
+     "vertices": 448,
+     "min_area": 0.014927953690956317,
+     "max_area": 839.0247583951577,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 1338,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 15669.9085830505,
+     "exact_volume": 15673.577943574173,
+     "volume_rel_error": 0.00023411122443669884,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0359,
+    "stl_bytes": 218875
+   },
+   "kern_step_read_by_fc": {
+    "volume": 15673.577943574173,
+    "area": 15845.988433347562,
+    "solids": 1,
+    "valid": true,
+    "faces": 5,
+    "bbox": [
+     -30.0,
+     -30.0,
+     0.0,
+     30.0,
+     30.0,
+     40.0
+    ],
+    "center": [
+     7.427488621043452e-15,
+     1.8207332392025245e-15,
+     12.18584411242352
+    ]
+   },
+   "fc_build_s": 0.007093,
+   "fc": {
+    "volume": 15673.57794357418,
+    "area": 15845.98843334756,
+    "solids": 1,
+    "valid": true,
+    "faces": 5,
+    "bbox": [
+     -30.0,
+     -30.0,
+     0.0,
+     30.0,
+     30.0,
+     40.0
+    ],
+    "center": [
+     -1.8568721552608622e-15,
+     -2.9013865053022957e-15,
+     12.185844112423522
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 1552,
+    "mesh_volume": 15652.9296875
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 4.642180388152156e-16,
+   "area_rel": 9.183343336123257e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 0.0,
+   "kern_step_reimport_area_rel": 8.035425419107842e-16,
+   "kern_fc_build_ratio": 3.8905
+  },
+  {
+   "name": "w22_shell_rounded_tray",
+   "category": "shell",
+   "title": "Rounded-corner tray: shelled arc-outline prism",
+   "recipe": "evidence/round22/recipes/w22_shell_rounded_tray.json",
+   "kern_measure_ok": true,
+   "kern_volume": 7197.875899185689,
+   "kern_area": 7483.5396053292725,
+   "kern_bbox": {
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max": [
+     50.0,
+     30.0,
+     18.0
+    ],
+    "size": [
+     50.0,
+     30.0,
+     18.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.026733,
+   "kern_build_ok": true,
+   "kern_step_bytes": 27956,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 668,
+     "file_bytes": 148821,
+     "bytes_per_triangle": 222.78592814371257,
+     "vertices": 336,
+     "min_area": 0.018051221245782845,
+     "max_area": 450.0,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 1002,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 7196.267584114293,
+     "exact_volume": 7197.875899185689,
+     "volume_rel_error": 0.00022344301206674014,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0341,
+    "stl_bytes": 148821
+   },
+   "kern_step_read_by_fc": {
+    "volume": 7197.875899185678,
+    "area": 7483.539605329273,
+    "solids": 1,
+    "valid": true,
+    "faces": 26,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     50.0,
+     30.0,
+     18.0
+    ],
+    "center": [
+     25.0,
+     14.999999999999996,
+     6.463558536853711
+    ]
+   },
+   "fc_build_s": 0.028704,
+   "fc": {
+    "volume": 7197.875899185679,
+    "area": 7483.5396053292725,
+    "solids": 1,
+    "valid": true,
+    "faces": 19,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     50.0,
+     30.0,
+     18.0
+    ],
+    "center": [
+     25.0,
+     14.999999999999995,
+     6.463558536853707
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 380,
+    "mesh_volume": 7194.95751953125
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 1.389915839009401e-15,
+   "area_rel": 0.0,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 1.6426278097383808e-15,
+   "kern_step_reimport_area_rel": 1.2153269037625557e-16,
+   "kern_fc_build_ratio": 0.9313
+  },
+  {
+   "name": "w22_shell_prism_boss_hole",
+   "category": "shell",
+   "title": "Bossed mounting tray: shelled prism with a through-hole boss",
+   "recipe": "evidence/round22/recipes/w22_shell_prism_boss_hole.json",
+   "kern_measure_ok": true,
+   "kern_volume": 15209.07951210208,
+   "kern_area": 15671.911365173879,
+   "kern_bbox": {
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max": [
+     60.0,
+     40.0,
+     25.0
+    ],
+    "size": [
+     60.0,
+     40.0,
+     25.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.048389,
+   "kern_build_ok": true,
+   "kern_step_bytes": 17252,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 536,
+     "file_bytes": 118282,
+     "bytes_per_triangle": 220.67537313432837,
+     "vertices": 268,
+     "min_area": 0.5414892170448865,
+     "max_area": 750.0,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 804,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 15207.881788980856,
+     "exact_volume": 15209.07951210208,
+     "volume_rel_error": 7.875053321083625e-05,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0334,
+    "stl_bytes": 118282
+   },
+   "kern_step_read_by_fc": {
+    "volume": 15209.079512102076,
+    "area": 15671.911365173873,
+    "solids": 1,
+    "valid": true,
+    "faces": 17,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     60.0,
+     40.0,
+     25.0
+    ],
+    "center": [
+     29.999999999999975,
+     20.000000000000018,
+     9.684088291120716
+    ]
+   },
+   "fc_build_s": 0.03125,
+   "fc": {
+    "volume": 15209.07951210208,
+    "area": 15671.911365173873,
+    "solids": 1,
+    "valid": true,
+    "faces": 14,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     60.0,
+     40.0,
+     25.0
+    ],
+    "center": [
+     29.99999999999998,
+     19.99999999999998,
+     9.684088291120712
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 312,
+    "mesh_volume": 15205.5703125
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 0.0,
+   "area_rel": 3.482005534286039e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 2.3919782944108625e-16,
+   "kern_step_reimport_area_rel": 3.4820055342860374e-16,
+   "kern_fc_build_ratio": 1.5484
+  }
+ ]
+}

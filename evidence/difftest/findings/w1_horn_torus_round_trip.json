@@ -1,0 +1,17 @@
+{
+ "name": "w1_horn_torus_round_trip",
+ "family": "roundtrip",
+ "recipe": {
+  "ops": [
+   {
+    "id": "a",
+    "op": "torus",
+    "radius1": 5.0,
+    "radius2": 5.0
+   }
+  ],
+  "result": "a"
+ },
+ "expected_volume": null,
+ "note": "A horn torus (radius1 = radius2 = 5) builds and measures exactly as OpenCASCADE does, but the STEP it wrote could not be read back: 'the folded far sheet of a torus whose tube reaches its axis'. Fixed by refusing the primitive: make_torus now returns UnsupportedFeature for radius2 >= radius1 (a horn or spindle torus) instead of writing a file the kernel cannot reopen. Regression test `a_torus_whose_tube_reaches_its_axis_is_refused` in crates/kern-topo/tests/golden_shapes.rs."
+}

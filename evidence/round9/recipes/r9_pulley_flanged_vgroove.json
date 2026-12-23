@@ -1,0 +1,119 @@
+{
+ "ops": [
+  {
+   "id": "wheel",
+   "op": "revolve",
+   "angle_deg": 360,
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "polygon": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     26,
+     0,
+     0
+    ],
+    [
+     26,
+     0,
+     3
+    ],
+    [
+     22,
+     0,
+     3
+    ],
+    [
+     20,
+     0,
+     10
+    ],
+    [
+     22,
+     0,
+     17
+    ],
+    [
+     26,
+     0,
+     17
+    ],
+    [
+     26,
+     0,
+     20
+    ],
+    [
+     0,
+     0,
+     20
+    ]
+   ],
+   "line": 1
+  },
+  {
+   "id": "hub",
+   "op": "cylinder",
+   "radius": 13,
+   "height": 28,
+   "at": [
+    0,
+    0,
+    -4
+   ],
+   "line": 2
+  },
+  {
+   "id": "body",
+   "op": "fuse",
+   "base": "wheel",
+   "tools": [
+    "hub"
+   ],
+   "line": 3
+  },
+  {
+   "id": "set_screw",
+   "op": "hole",
+   "base": "body",
+   "diameter": 4,
+   "at": [
+    0,
+    13,
+    22
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "depth": 6.5,
+   "line": 4
+  },
+  {
+   "id": "bore",
+   "op": "hole",
+   "base": "set_screw",
+   "diameter": 16,
+   "at": [
+    0,
+    0,
+    24
+   ],
+   "line": 5
+  }
+ ],
+ "result": "bore"
+}

@@ -1,0 +1,1 @@
+{"ops":[{"id":"p","op":"import","path":"evidence/round4/parts/x_idler_bracket.step","line":1},{"id":"c","op":"box","size":[20,70,70],"at":[8,-35,-2],"line":2},{"id":"u","op":"cut","base":"p","tools":["c"],"line":3}],"result":"u"}

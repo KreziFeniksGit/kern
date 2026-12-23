@@ -1,0 +1,203 @@
+{
+ "ops": [
+  {
+   "id": "shell_body",
+   "op": "prism",
+   "vector": [
+    0,
+    0,
+    32
+   ],
+   "polygon": [
+    [
+     6,
+     0,
+     0
+    ],
+    [
+     90,
+     0,
+     0
+    ],
+    {
+     "arc_through": [
+      94.24264068711929,
+      1.7573593128807143,
+      0
+     ]
+    },
+    [
+     96,
+     6,
+     0
+    ],
+    [
+     96,
+     58,
+     0
+    ],
+    {
+     "arc_through": [
+      94.24264068711929,
+      62.242640687119284,
+      0
+     ]
+    },
+    [
+     90,
+     64,
+     0
+    ],
+    [
+     6,
+     64,
+     0
+    ],
+    {
+     "arc_through": [
+      1.7573593128807143,
+      62.242640687119284,
+      0
+     ]
+    },
+    [
+     0,
+     58,
+     0
+    ],
+    [
+     0,
+     6,
+     0
+    ],
+    {
+     "arc_through": [
+      1.7573593128807143,
+      1.7573593128807143,
+      0
+     ]
+    }
+   ],
+   "line": 1
+  },
+  {
+   "id": "hollow",
+   "op": "shell",
+   "base": "shell_body",
+   "thickness": 2.5,
+   "open_faces": [
+    {
+     "near": [
+      48,
+      32,
+      32
+     ]
+    }
+   ],
+   "line": 2
+  },
+  {
+   "id": "post_a",
+   "op": "cylinder",
+   "radius": 4,
+   "height": 23,
+   "at": [
+    10,
+    10,
+    2.5
+   ],
+   "line": 3
+  },
+  {
+   "id": "post_b",
+   "op": "cylinder",
+   "radius": 4,
+   "height": 23,
+   "at": [
+    86,
+    10,
+    2.5
+   ],
+   "line": 4
+  },
+  {
+   "id": "post_c",
+   "op": "cylinder",
+   "radius": 4,
+   "height": 23,
+   "at": [
+    10,
+    54,
+    2.5
+   ],
+   "line": 5
+  },
+  {
+   "id": "post_d",
+   "op": "cylinder",
+   "radius": 4,
+   "height": 23,
+   "at": [
+    86,
+    54,
+    2.5
+   ],
+   "line": 6
+  },
+  {
+   "id": "posted",
+   "op": "fuse",
+   "base": "hollow",
+   "tools": [
+    "post_a",
+    "post_b",
+    "post_c",
+    "post_d"
+   ],
+   "line": 7
+  },
+  {
+   "id": "screw_holes",
+   "op": "hole",
+   "base": "posted",
+   "diameter": 2.8,
+   "depth": 12,
+   "positions": [
+    [
+     10,
+     10,
+     25.5
+    ],
+    [
+     86,
+     10,
+     25.5
+    ],
+    [
+     10,
+     54,
+     25.5
+    ],
+    [
+     86,
+     54,
+     25.5
+    ]
+   ],
+   "line": 8
+  },
+  {
+   "id": "port",
+   "op": "hole",
+   "base": "screw_holes",
+   "diameter": 9,
+   "at": [
+    0,
+    32,
+    18
+   ],
+   "line": 9
+  }
+ ],
+ "result": "port"
+}

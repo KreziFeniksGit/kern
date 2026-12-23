@@ -1,0 +1,120 @@
+{
+ "name": "p74_00226",
+ "case": 226,
+ "family": "h6_import_feature",
+ "recipe": {
+  "ops": [
+   {
+    "id": "raw",
+    "op": "import",
+    "path": "@SOURCE@",
+    "line": 1
+   },
+   {
+    "id": "blend0",
+    "op": "chamfer",
+    "base": "raw",
+    "edges": [
+     {
+      "near": [
+       54.267766953,
+       39.267766953,
+       0.0
+      ]
+     }
+    ],
+    "distance": 0.5,
+    "line": 2
+   },
+   {
+    "id": "tool1",
+    "op": "cylinder",
+    "radius": 3.5,
+    "height": 9.0,
+    "at": [
+     37.0,
+     27.0,
+     14.0
+    ],
+    "line": 3
+   },
+   {
+    "id": "fused",
+    "op": "fuse",
+    "base": "blend0",
+    "tools": [
+     "tool1"
+    ],
+    "line": 4
+   }
+  ],
+  "result": "fused",
+  "import_source": {
+   "ops": [
+    {
+     "id": "body",
+     "op": "box",
+     "size": [
+      55,
+      40,
+      15.0
+     ],
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "line": 1
+    },
+    {
+     "id": "blended",
+     "op": "fillet",
+     "base": "body",
+     "edges": [
+      {
+       "near": [
+        55,
+        40,
+        7.5
+       ]
+      },
+      {
+       "near": [
+        0.0,
+        0.0,
+        7.5
+       ]
+      },
+      {
+       "near": [
+        0.0,
+        40,
+        7.5
+       ]
+      },
+      {
+       "near": [
+        55,
+        0.0,
+        7.5
+       ]
+      }
+     ],
+     "radius": 2.5,
+     "line": 2
+    }
+   ],
+   "result": "blended"
+  }
+ },
+ "expected_volume": null,
+ "occt": "ok",
+ "kern": "error",
+ "kern_seconds": 0.578,
+ "class": "REFUSED",
+ "problems": [
+  "NOT_IMPLEMENTED: 'fused' (fuse) cannot be built by this kernel yet: the plane and cone pair has a tangency or an open intersection this build cannot follow."
+ ],
+ "seed": 74,
+ "note": "A fuse/cut between a plane and a cone faces (chamfer cone from the import source) has a tangent or open intersection that the boolean tracer does not follow. Direct build without import refuses identically. 6 REFUSED cases in h6_import."
+}

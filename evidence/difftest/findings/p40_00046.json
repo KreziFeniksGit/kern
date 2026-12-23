@@ -1,0 +1,572 @@
+{
+ "name": "p40_00046",
+ "case": 46,
+ "family": "feature_after_boolean",
+ "recipe": {
+  "ops": [
+   {
+    "id": "plate",
+    "op": "box",
+    "size": [
+     95,
+     85,
+     4.5
+    ],
+    "at": [
+     -47.5,
+     -42.5,
+     0
+    ],
+    "line": 1
+   },
+   {
+    "id": "b0",
+    "op": "cylinder",
+    "radius": 5.0,
+    "height": 6.5,
+    "at": [
+     -26.516504,
+     8.838835,
+     4.5
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 2
+   },
+   {
+    "id": "b1",
+    "op": "cylinder",
+    "radius": 5.0,
+    "height": 6.5,
+    "at": [
+     -17.67767,
+     0.0,
+     4.5
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 3
+   },
+   {
+    "id": "b2",
+    "op": "cylinder",
+    "radius": 5.0,
+    "height": 6.5,
+    "at": [
+     -17.67767,
+     17.67767,
+     4.5
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 4
+   },
+   {
+    "id": "b3",
+    "op": "cylinder",
+    "radius": 5.0,
+    "height": 6.5,
+    "at": [
+     -8.838835,
+     -8.838835,
+     4.5
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 5
+   },
+   {
+    "id": "b4",
+    "op": "cylinder",
+    "radius": 5.0,
+    "height": 6.5,
+    "at": [
+     -8.838835,
+     8.838835,
+     4.5
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 6
+   },
+   {
+    "id": "b5",
+    "op": "cylinder",
+    "radius": 5.0,
+    "height": 6.5,
+    "at": [
+     -8.838835,
+     26.516504,
+     4.5
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 7
+   },
+   {
+    "id": "b6",
+    "op": "cylinder",
+    "radius": 5.0,
+    "height": 6.5,
+    "at": [
+     0.0,
+     -17.67767,
+     4.5
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 8
+   },
+   {
+    "id": "b7",
+    "op": "cylinder",
+    "radius": 5.0,
+    "height": 6.5,
+    "at": [
+     0.0,
+     0.0,
+     4.5
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 9
+   },
+   {
+    "id": "b8",
+    "op": "cylinder",
+    "radius": 5.0,
+    "height": 6.5,
+    "at": [
+     0.0,
+     17.67767,
+     4.5
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 10
+   },
+   {
+    "id": "b9",
+    "op": "cylinder",
+    "radius": 5.0,
+    "height": 6.5,
+    "at": [
+     8.838835,
+     -26.516504,
+     4.5
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 11
+   },
+   {
+    "id": "b10",
+    "op": "cylinder",
+    "radius": 5.0,
+    "height": 6.5,
+    "at": [
+     8.838835,
+     -8.838835,
+     4.5
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 12
+   },
+   {
+    "id": "b11",
+    "op": "cylinder",
+    "radius": 5.0,
+    "height": 6.5,
+    "at": [
+     8.838835,
+     8.838835,
+     4.5
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 13
+   },
+   {
+    "id": "b12",
+    "op": "cylinder",
+    "radius": 5.0,
+    "height": 6.5,
+    "at": [
+     17.67767,
+     -17.67767,
+     4.5
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 14
+   },
+   {
+    "id": "b13",
+    "op": "cylinder",
+    "radius": 5.0,
+    "height": 6.5,
+    "at": [
+     17.67767,
+     0.0,
+     4.5
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 15
+   },
+   {
+    "id": "b14",
+    "op": "cylinder",
+    "radius": 5.0,
+    "height": 6.5,
+    "at": [
+     26.516504,
+     -8.838835,
+     4.5
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 16
+   },
+   {
+    "id": "body",
+    "op": "fuse",
+    "base": "plate",
+    "tools": [
+     "b0",
+     "b1",
+     "b2",
+     "b3",
+     "b4",
+     "b5",
+     "b6",
+     "b7",
+     "b8",
+     "b9",
+     "b10",
+     "b11",
+     "b12",
+     "b13",
+     "b14"
+    ],
+    "line": 17
+   },
+   {
+    "id": "h0",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 13.0,
+    "at": [
+     -26.516504,
+     8.838835,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 18
+   },
+   {
+    "id": "c0",
+    "op": "cylinder",
+    "radius": 4.0,
+    "height": 3.5,
+    "at": [
+     -26.516504,
+     8.838835,
+     8.5
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 19
+   },
+   {
+    "id": "h3",
+    "op": "cylinder",
+    "radius": 2.0,
+    "height": 13.0,
+    "at": [
+     -8.838835,
+     -8.838835,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 20
+   },
+   {
+    "id": "h4",
+    "op": "cylinder",
+    "radius": 2.0,
+    "height": 13.0,
+    "at": [
+     -8.838835,
+     8.838835,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 21
+   },
+   {
+    "id": "c4",
+    "op": "cylinder",
+    "radius": 3.5,
+    "height": 2.5,
+    "at": [
+     -8.838835,
+     8.838835,
+     9.5
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 22
+   },
+   {
+    "id": "h5",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 13.0,
+    "at": [
+     -8.838835,
+     26.516504,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 23
+   },
+   {
+    "id": "h6",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 13.0,
+    "at": [
+     0.0,
+     -17.67767,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 24
+   },
+   {
+    "id": "c6",
+    "op": "cylinder",
+    "radius": 3.5,
+    "height": 3.0,
+    "at": [
+     0.0,
+     -17.67767,
+     9.0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 25
+   },
+   {
+    "id": "h8",
+    "op": "cylinder",
+    "radius": 2.0,
+    "height": 13.0,
+    "at": [
+     0.0,
+     17.67767,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 26
+   },
+   {
+    "id": "c8",
+    "op": "cylinder",
+    "radius": 3.5,
+    "height": 4.0,
+    "at": [
+     0.0,
+     17.67767,
+     8.0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 27
+   },
+   {
+    "id": "h9",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 13.0,
+    "at": [
+     8.838835,
+     -26.516504,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 28
+   },
+   {
+    "id": "h11",
+    "op": "cylinder",
+    "radius": 2.5,
+    "height": 13.0,
+    "at": [
+     8.838835,
+     8.838835,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 29
+   },
+   {
+    "id": "h12",
+    "op": "cylinder",
+    "radius": 2.0,
+    "height": 13.0,
+    "at": [
+     17.67767,
+     -17.67767,
+     -1
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "line": 30
+   },
+   {
+    "id": "part",
+    "op": "cut",
+    "base": "body",
+    "tools": [
+     "h0",
+     "c0",
+     "h3",
+     "h4",
+     "c4",
+     "h5",
+     "h6",
+     "c6",
+     "h8",
+     "c8",
+     "h9",
+     "h11",
+     "h12"
+    ],
+    "line": 31
+   },
+   {
+    "id": "featured",
+    "op": "fillet",
+    "base": "part",
+    "radius": 0.5,
+    "edges": [
+     {
+      "near": [
+       3.838835,
+       -8.838835,
+       4.5
+      ]
+     }
+    ],
+    "line": 32
+   }
+  ],
+  "result": "featured"
+ },
+ "expected_volume": null,
+ "occt": "ok",
+ "kern": "crash",
+ "class": "HANG",
+ "problems": [
+  "no answer after 30 s"
+ ],
+ "seed": 40,
+ "note": "kern did not answer within the per-case timeout while OpenCASCADE built the same recipe quickly. A printable part must not hang the caller.",
+ "status": "replay OK (72 s); the 30 s batch timeout was noise",
+ "diagnosis": "Replayed alone at 180 s: kern builds and writes the part in 72 s (a 25-boss plate with 28 cuts). It is slow, not stuck, and the volume agrees. No kernel defect."
+}

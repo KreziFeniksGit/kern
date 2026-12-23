@@ -1,0 +1,91 @@
+{
+ "ops": [
+  {
+   "id": "plate",
+   "op": "box",
+   "size": [
+    80,
+    60,
+    4
+   ],
+   "line": 1
+  },
+  {
+   "id": "window",
+   "op": "box",
+   "size": [
+    40,
+    24,
+    6
+   ],
+   "at": [
+    20,
+    18,
+    -1
+   ],
+   "line": 2
+  },
+  {
+   "id": "hole_a",
+   "op": "cylinder",
+   "radius": 2,
+   "height": 8,
+   "at": [
+    8,
+    8,
+    -2
+   ],
+   "line": 3
+  },
+  {
+   "id": "hole_b",
+   "op": "cylinder",
+   "radius": 2,
+   "height": 8,
+   "at": [
+    72,
+    8,
+    -2
+   ],
+   "line": 4
+  },
+  {
+   "id": "hole_c",
+   "op": "cylinder",
+   "radius": 2,
+   "height": 8,
+   "at": [
+    72,
+    52,
+    -2
+   ],
+   "line": 5
+  },
+  {
+   "id": "hole_d",
+   "op": "cylinder",
+   "radius": 2,
+   "height": 8,
+   "at": [
+    8,
+    52,
+    -2
+   ],
+   "line": 6
+  },
+  {
+   "id": "panel",
+   "op": "cut",
+   "base": "plate",
+   "tools": [
+    "window",
+    "hole_a",
+    "hole_b",
+    "hole_c",
+    "hole_d"
+   ],
+   "line": 7
+  }
+ ],
+ "result": "panel"
+}

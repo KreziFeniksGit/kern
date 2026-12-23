@@ -1,0 +1,58 @@
+{
+ "ops": [
+  {
+   "id": "plate",
+   "op": "box",
+   "size": [
+    100,
+    30,
+    5
+   ],
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "tool",
+   "op": "cylinder",
+   "radius": 5,
+   "height": 10,
+   "at": [
+    10,
+    15,
+    3
+   ]
+  },
+  {
+   "id": "tool_f",
+   "op": "fillet",
+   "base": "tool",
+   "radius": 2,
+   "edges": [
+    {
+     "near": [
+      15,
+      15,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "part",
+   "op": "linear",
+   "base": "plate",
+   "tool": "tool_f",
+   "count": 5,
+   "step": [
+    18,
+    0,
+    0
+   ],
+   "mode": "fuse"
+  }
+ ],
+ "result": "part"
+}

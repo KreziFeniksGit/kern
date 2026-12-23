@@ -1,0 +1,1827 @@
+cargo :    Compiling kern-mcp v0.1.0 (C:\Users\user\Desktop\opencode-test\kern-workers\w6\code\crates\kern-mcp)
+At C:\Users\user\AppData\Local\Temp\r14_tests_run.ps1:2 char:1
++ cargo test --workspace --release -j 2 --no-fail-fast *> 'C:\Users\user ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (   Compiling ke...rates\kern-mcp):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+   Compiling kern-cli v0.1.0 (C:\Users\user\Desktop\opencode-test\kern-workers\w6\code\crates\kern-cli)
+   Compiling kern-render v0.1.0 (C:\Users\user\Desktop\opencode-test\kern-workers\w6\code\crates\kern-render)
+   Compiling kern-script v0.1.0 (C:\Users\user\Desktop\opencode-test\kern-workers\w6\code\crates\kern-script)
+   Compiling kern-mesh v0.1.0 (C:\Users\user\Desktop\opencode-test\kern-workers\w6\code\crates\kern-mesh)
+   Compiling kern-topo v0.1.0 (C:\Users\user\Desktop\opencode-test\kern-workers\w6\code\crates\kern-topo)
+   Compiling kern-step v0.1.0 (C:\Users\user\Desktop\opencode-test\kern-workers\w6\code\crates\kern-step)
+   Compiling kern-math v0.1.0 (C:\Users\user\Desktop\opencode-test\kern-workers\w6\code\crates\kern-math)
+    Finished `release` profile [optimized] target(s) in 2m 58s
+     Running unittests src\main.rs (target\release\build\kern-cli/06f5ba302b867376\out\kern-06f5ba302b867376.exe)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests\ai_cli.rs (target\release\build\kern-cli/575f57b6ad1554df\out\ai_cli-575f57b6ad1554df.exe)
+
+running 7 tests
+test batch_measures_in_order_and_continues_after_a_failure ... ok
+test batch_reads_a_file_list_and_reports_unreadable_recipes_per_line ... ok
+test new_commands_have_help_and_general_usage ... ok
+test validate_accepts_valid_recipes_expressions_and_reports_problems_with_exit_codes ... ok
+test validate_reports_every_problem_at_once_in_json_and_text ... ok
+test validate_reports_missing_and_wrong_typed_fields_and_nested_keys_together ... ok
+test ops_lists_every_parser_operation_with_parameters_and_valid_examples ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.83s
+
+     Running tests\cli.rs (target\release\build\kern-cli/6499a4a0cc78d669\out\cli-6499a4a0cc78d669.exe)
+
+running 27 tests
+test a_recipe_error_names_its_line_and_a_suggestion ... ok
+test a_missing_recipe_file_is_bad_input ... ok
+test a_reference_to_a_missing_shape_is_blamed_on_the_right_line ... ok
+test a_recipe_refusal_exits_one_and_a_usage_error_exits_two ... ok
+test a_shape_that_cannot_be_meshed_leaves_the_output_alone ... ok
+test a_valid_recipe_builds_a_box_and_writes_a_step_file ... ok
+test a_step_file_is_read_and_written_again ... ok
+test an_unknown_command_is_a_usage_error_with_a_suggestion ... ok
+test broken_json_is_bad_input_and_names_the_reason ... ok
+test build_does_not_write_step_text_into_an_stl_path ... ok
+test build_writes_step_and_stl_from_one_recipe ... ok
+test build_needs_an_output_and_refuses_one_that_is_not_asked_for ... ok
+test check_passes_and_fails_with_exit_codes ... ok
+test inspect_lists_every_operation ... ok
+test measure_prints_mass_properties ... ok
+test mesh_defaults_to_the_fdm_chord_tolerance ... ok
+test mesh_gives_a_sphere_a_printable_triangle_count ... ok
+test mesh_writes_an_ascii_stl_with_one_facet_per_triangle ... ok
+test no_arguments_is_a_usage_error_not_a_crash ... ok
+test out_without_a_path_is_a_usage_error ... ok
+test reading_a_file_that_is_not_step_is_a_clean_refusal ... ok
+test render_of_a_recipe_that_does_not_build_is_a_refusal_and_writes_nothing ... ok
+test every_command_has_its_own_help ... ok
+test run_and_mesh_agree_when_a_hole_is_tangent_to_a_side ... ok
+test render_writes_a_png_and_prints_the_size ... ok
+test version_is_human_text_and_exits_zero ... ok
+test run_refuses_an_stl_output_and_names_the_mesh_command ... ok
+
+test result: ok. 27 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.15s
+
+     Running tests\cookbook.rs (target\release\build\kern-cli/76aef1c2927abd47\out\cookbook-76aef1c2927abd47.exe)
+
+running 1 test
+test every_cookbook_recipe_builds_and_passes_its_rule_file ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 9.34s
+
+     Running tests\json.rs (target\release\build\kern-cli/fb4e003261afbeb2\out\json-fb4e003261afbeb2.exe)
+
+running 12 tests
+test build_json_reports_both_outputs_with_sizes_and_triangles ... ok
+test check_json_has_a_generic_rule_list_for_pass_and_fail ... ok
+test command_line_misuse_exits_two_and_still_prints_json_error ... ok
+test inspect_json_lists_names_history_and_bbox ... ok
+test a_refused_recipe_is_ok_false_and_exits_one_with_json ... ok
+test measure_bbox_reports_the_offsets_of_a_placed_shape ... ok
+test mesh_json_reports_path_size_faces_triangles_and_deflection ... ok
+test measure_json_is_one_json_object_with_the_reply_fields ... ok
+test read_json_reports_the_output_path_size_and_face_count ... ok
+test run_json_reports_the_step_path_size_and_face_count ... ok
+test run_refuses_an_stl_output_path_in_text_and_json ... ok
+test render_json_reports_png_path_size_bbox_and_views ... ok
+
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.45s
+
+     Running tests\tutorial.rs (target\release\build\kern-cli/f5371cf496741c37\out\tutorial-f5371cf496741c37.exe)
+
+running 1 test
+test every_command_in_the_tutorial_runs_and_reports_what_the_page_says ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.00s
+
+     Running unittests src\lib.rs (target\release\build\kern-math/2c1292f0ef277a48\out\kern_math-2c1292f0ef277a48.exe)
+
+running 90 tests
+test bspline::tests::a_bilinear_patch_matches_its_corners ... ok
+test bspline::tests::a_degree_one_curve_is_a_line ... ok
+test bspline::tests::a_quadratic_bezier_matches_de_casteljau ... ok
+test bspline::tests::a_rational_patch_pulls_towards_the_heavy_corner ... ok
+test bspline::tests::a_surface_derivative_agrees_with_finite_differences ... ok
+test bspline::tests::bad_input_is_refused_not_panicked_on ... ok
+test bspline::tests::derivatives_agree_with_finite_differences ... ok
+test bspline::tests::the_classic_quarter_circle_keeps_radius_one ... ok
+test bspline::tests::the_short_derivative_path_matches_on_a_dense_interpolant ... ok
+test bspline::tests::the_short_derivative_path_matches_the_general_one_exactly ... ok
+test elementary::tests::a_circle_keeps_its_radius_and_turns_by_90_degrees ... ok
+test elementary::tests::a_circle_projects_radially ... ok
+test elementary::tests::a_cone_projection_beats_a_dense_scan_of_both_nappes ... ok
+test elementary::tests::a_cone_projects_along_its_normal ... ok
+test elementary::tests::a_cone_projects_onto_the_lower_nappe_too ... ok
+test elementary::tests::a_cone_radius_grows_with_height ... ok
+test elementary::tests::a_cylinder_has_constant_radius_and_straight_generators ... ok
+test elementary::tests::a_cylinder_keeps_height_and_angle ... ok
+test elementary::tests::a_frame_is_right_handed_and_orthonormal ... ok
+test elementary::tests::a_frame_refuses_what_has_no_direction ... ok
+test elementary::tests::a_hyperbola_starts_at_its_vertex ... ok
+test elementary::tests::a_line_projects_onto_its_perpendicular_foot ... ok
+test elementary::tests::a_parabola_follows_its_focal_length ... ok
+test elementary::tests::a_plane_is_flat ... ok
+test elementary::tests::a_plane_projects_onto_its_perpendicular_foot ... ok
+test elementary::tests::a_sphere_keeps_its_radius ... ok
+test elementary::tests::a_sphere_projects_along_the_radius ... ok
+test elementary::tests::a_surface_normal_survives_a_degenerate_parameterization ... ok
+test elementary::tests::a_torus_keeps_its_tube ... ok
+test elementary::tests::a_torus_projects_through_the_tube ... ok
+test elementary::tests::an_ellipse_has_two_different_semi_axes ... ok
+test elementary::tests::an_ellipse_projects_inside_to_its_minor_vertex ... ok
+test elementary::tests::elementary_curves_refuse_bad_sizes ... ok
+test elementary::tests::elementary_surface_projections_beat_a_dense_sample ... ok
+test elementary::tests::every_derivative_agrees_with_finite_differences ... ok
+test elementary::tests::the_frame_is_used_by_every_elementary_curve ... ok
+test elementary::tests::the_line_parameter_is_a_distance ... ok
+test elementary::tests::unbounded_conics_find_the_global_minimum ... ok
+test bspline::tests::an_interpolating_curve_passes_through_its_points ... ok
+test intersect::seed_tests::a_circle_seed_matches_the_generic_projection_off_the_axis ... ok
+test intersect::seed_tests::a_seed_near_the_axis_keeps_the_distance_and_a_finite_point ... ok
+test intersect::seed_tests::a_circle_and_a_hyperbola_meet_where_the_quadratic_says ... ok
+test intersect::seed_tests::a_seed_on_the_circle_axis_is_the_stable_zero_angle ... ok
+test intersect::seed_tests::a_zero_radius_seed_is_the_centre ... ok
+test knots::tests::expands_a_clamped_knot_vector ... ok
+test knots::tests::refuses_a_multiplicity_above_degree_plus_one ... ok
+test knots::tests::refuses_knots_that_do_not_increase ... ok
+test knots::tests::refuses_mismatched_lengths ... ok
+test project::tests::a_bad_query_is_refused ... ok
+test project::tests::a_bad_surface_query_is_refused ... ok
+test project::tests::a_line_projects_perpendicularly ... ok
+test project::tests::a_point_on_the_curve_has_distance_zero ... ok
+test intersect::seed_tests::coplanar_shifted_hyperbolas_do_not_overflow_the_search ... ok
+test project::tests::an_edge_projection_stays_in_a_shifted_domain ... ok
+test project::tests::a_point_on_the_patch_projects_to_itself ... ok
+test project::tests::no_sampled_point_is_closer_than_the_projection ... ok
+test project::tests::the_quarter_circle_projects_the_origin_to_the_arc ... ok
+test project::tests::the_surface_second_derivatives_agree_with_finite_differences ... ok
+test project::tests::no_sampled_patch_point_is_closer_than_the_projection ... ok
+test trace::tests::a_coaxial_cone_and_cylinder_trace_both_circles ... ok
+test trace::tests::a_cone_and_a_plane_trace_one_circle_of_the_right_length ... ok
+test trace::tests::a_blind_spot_refuses_the_whole_pair ... ok
+test trace::tests::a_cone_through_a_torus_traces_closed_loops ... ok
+test trace::tests::a_cylinder_cuts_a_cone_in_two_circles ... ok
+test trace::tests::a_cylinder_touching_a_cone_is_a_tangent_point_of_a_crossing_curve ... ok
+test trace::tests::a_plane_cuts_a_cone_in_one_circle ... ok
+test trace::tests::a_plane_cuts_a_torus_in_two_circles ... ok
+test trace::tests::a_plane_cuts_a_torus_into_two_traced_circles ... ok
+test trace::tests::a_plane_just_below_the_grazing_one_traces_two_near_tangent_circles ... ok
+test trace::tests::a_plane_one_thousandth_below_the_grazing_one_is_crossed ... ok
+test trace::tests::a_curve_that_does_not_close_is_refused ... ok
+test trace::tests::a_plane_that_grazes_a_torus_is_reported_tangent ... ok
+test trace::tests::skew_cylinders_cross ... ok
+test trace::tests::skew_cylinders_trace_closed_curves ... ok
+test trace::tests::the_same_torus_twice_is_called_coincident ... ok
+test trace::tests::two_coaxial_tori_trace_their_two_circles ... ok
+test trace::tests::two_equal_tori_cross_and_touch_at_four_points ... ok
+test trace::tests::two_spheres_trace_their_circle ... ok
+test transform::tests::a_quarter_turn_about_a_point ... ok
+test transform::tests::a_reflection_mirrors_across_its_plane ... ok
+test transform::tests::a_zero_axis_has_no_rotation ... ok
+test transform::tests::a_zero_scale_cannot_be_undone ... ok
+test transform::tests::inverse_undoes_scale_rotation_and_shift ... ok
+test transform::tests::then_applies_left_to_right ... ok
+test vec::tests::a_quarter_turn_maps_x_to_y ... ok
+test vec::tests::a_singular_matrix_has_no_inverse ... ok
+test vec::tests::dot_and_cross_follow_the_textbook ... ok
+test vec::tests::rotation_inverse_is_the_transpose ... ok
+test vec::tests::the_zero_vector_has_no_direction ... ok
+test trace::tests::a_torus_far_from_a_plane_has_no_seed ... ok
+
+test result: ok. 90 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.15s
+
+     Running tests\golden_math.rs 
+(target\release\build\kern-math/5f0fa2254f541825\out\golden_math-5f0fa2254f541825.exe)
+
+running 3 tests
+test every_curve_point_and_derivative_matches_occt ... ok
+test every_surface_point_and_derivative_matches_occt ... ok
+test every_curve_distance_matches_occt ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running tests\intersection.rs 
+(target\release\build\kern-math/617a79304ae32eab\out\intersection-617a79304ae32eab.exe)
+
+running 24 tests
+test a_bspline_curve_meets_a_plane ... ok
+test a_curve_that_lies_on_a_surface_is_called_coincident ... ok
+test a_line_crosses_a_cylinder_and_a_cone ... ok
+test a_line_crosses_a_sphere_at_two_points ... ok
+test a_line_crosses_circles_ellipses_and_a_bspline ... ok
+test a_line_crosses_hyperbolas_and_parabolas ... ok
+test a_line_grazing_an_ellipse_plane_reports_only_the_piercing_point ... ok
+test a_line_meets_a_plane_at_one_point ... ok
+test a_line_tangent_to_a_circle_gives_one_point ... ok
+test a_line_tangent_to_a_sphere_reports_one_point ... ok
+test a_line_through_the_tube_of_a_torus_crosses_twice ... ok
+test a_plane_cuts_a_cylinder_in_two_lines ... ok
+test a_plane_cuts_a_sphere_in_a_circle ... ok
+test a_plane_cuts_a_torus_in_two_circles ... ok
+test a_sphere_and_a_cylinder_cross_in_two_circles ... ok
+test a_spline_tangent_to_a_line_gives_one_point ... ok
+test lines_meet_lines_at_one_point_or_not_at_all ... ok
+test nearly_parallel_ellipses_are_decided_without_a_zero_line ... ok
+test planes_meet_in_a_line ... ok
+test tangent_and_concentric_circles_are_decided ... ok
+test the_same_plane_twice_is_called_coincident ... ok
+test two_circles_in_crossing_planes_meet_on_their_plane_line ... ok
+test two_circles_meet_in_two_points ... ok
+test a_bspline_patch_meets_a_plane ... ok
+
+test result: ok. 24 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.10s
+
+     Running unittests src\main.rs (target\release\build\kern-mcp/d00d9287661dd293\out\kern_mcp-d00d9287661dd293.exe)
+
+running 25 tests
+test tests::a_bad_recipe_comes_back_as_the_kernel_refusal ... ok
+test tests::a_check_that_passes_is_not_an_error_and_carries_the_mass_properties ... ok
+test tests::a_misspelt_argument_is_refused_with_the_tools_own_list ... ok
+test tests::a_failing_check_is_a_tool_error_that_still_reports_the_measurement ... ok
+test tests::a_non_json_inline_recipe_says_what_it_accepts ... ok
+test tests::a_notification_gets_no_reply ... ok
+test tests::an_unknown_method_is_a_json_rpc_error ... ok
+test tests::a_recipe_may_be_a_json_object_instead_of_text ... ok
+test tests::an_unknown_tool_lists_the_tools ... ok
+test tests::base64_matches_the_rfc_4648_vectors ... ok
+test tests::export_refuses_an_extension_it_cannot_write ... ok
+test tests::export_writes_an_stl_when_the_extension_says_so ... ok
+test tests::help_documents_the_recipe_and_every_tool ... ok
+test tests::export_writes_a_readable_step_file ... ok
+test tests::initialize_names_the_server_and_a_protocol_version ... ok
+test tests::inspect_names_edges_and_gives_a_usable_near_point ... ok
+test tests::inspect_refuses_an_unknown_detail_with_the_choices ... ok
+test tests::measure_returns_the_exact_volume_of_a_box ... ok
+test tests::render_of_a_recipe_that_does_not_build_is_the_kernel_refusal ... ok
+test tests::import_step_reports_a_file_written_by_export ... ok
+test tests::render_writes_the_same_picture_to_out ... ok
+test tests::rules_may_be_a_json_object_instead_of_text ... ok
+test tests::run_model_builds_a_box_and_reports_its_counts ... ok
+test tests::the_tool_list_has_every_tool ... ok
+test tests::render_returns_the_picture_as_image_content_and_the_size_as_text ... ok
+
+test result: ok. 25 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.54s
+
+     Running tests\for_ai_docs.rs (target\release\build\kern-mcp/c90a576cd03c9b40\out\for_ai_docs-c90a576cd03c9b40.exe)
+
+running 3 tests
+test every_mcp_example_in_the_reference_runs_and_uses_every_tool ... ok
+test the_check_example_in_the_reference_passes_and_uses_every_rule ... ok
+test every_recipe_example_in_the_reference_builds_and_uses_every_operation ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.22s
+
+     Running tests\robustness.rs (target\release\build\kern-mcp/35be959ffeba7d0f\out\robustness-35be959ffeba7d0f.exe)
+
+running 3 tests
+test a_hung_up_client_leaves_no_server_behind ... ok
+test every_adversarial_message_gets_one_reply_and_the_server_keeps_serving ... ok
+test a_ten_thousand_operation_recipe_answers_quickly ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.52s
+
+     Running tests\stdio.rs (target\release\build\kern-mcp/1f2119268c6825e5\out\stdio-1f2119268c6825e5.exe)
+
+running 4 tests
+test an_adversarial_session_keeps_answering ... ok
+test an_unknown_tool_is_refused_with_the_tool_list ... ok
+test the_saved_panel_builds_measures_and_exports_over_stdio ... ok
+test a_bracket_a_flanged_pipe_and_a_gear_build_over_stdio ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.60s
+
+     Running unittests src\lib.rs (target\release\build\kern-mesh/c63cd8b988e68e63\out\kern_mesh-c63cd8b988e68e63.exe)
+
+running 5 tests
+test cdt::tests::a_square_with_a_square_hole_has_eight_triangles ... ok
+test cdt::tests::a_concave_comb_keeps_only_its_inside ... ok
+test cdt::tests::collinear_boundary_points_make_no_flat_triangle ... ok
+test tests::an_empty_shape_is_refused ... ok
+test tests::circle_segments_respects_the_deflection ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests\examples.rs (target\release\build\kern-mesh/72ff020cf04b828d\out\examples-72ff020cf04b828d.exe)
+
+running 1 test
+test every_example_part_is_a_printable_solid ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 8.86s
+
+     Running tests\mesh.rs (target\release\build\kern-mesh/ef71c8ef6eb5e19c\out\mesh-ef71c8ef6eb5e19c.exe)
+
+running 5 tests
+test a_tilted_sphere_lens_meshes_closed ... ok
+test primitives_mesh_closed ... ok
+test stl_writers_describe_every_triangle ... ok
+test a_cone_grazing_the_top_face_meshes_closed ... ok
+test sweeps_mesh_closed ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.14s
+
+     Running tests\patch_bounds.rs 
+(target\release\build\kern-mesh/028fce96f3ec45d2\out\patch_bounds-028fce96f3ec45d2.exe)
+
+running 4 tests
+test a_whole_torus_and_sphere_keep_the_full_envelope ... ok
+test an_o_ring_groove_measures_the_rod_not_the_whole_torus ... ok
+test a_half_and_a_quarter_torus_claim_only_their_arc ... ok
+test partial_cylinder_cone_and_sphere_patches_measure_their_region ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.93s
+
+     Running tests\printable.rs (target\release\build\kern-mesh/c7e1b0eb8178307c\out\printable-c7e1b0eb8178307c.exe)
+
+running 15 tests
+test a_closed_cavity ... ok
+test a_dome_cap_with_a_hole ... ok
+test a_filleted_rim ... ok
+test a_finer_deflection_gets_closer_to_the_exact_volume ... ok
+test a_hole_tangent_to_a_side_meshes_with_the_tangent_seam_closed ... ok
+test a_plate_with_holes ... ok
+test a_stepped_shaft ... ok
+test a_wall_thinner_than_the_deflection ... ok
+test an_open_shell_with_a_port ... ok
+test cones_to_a_point_either_way_up ... ok
+test a_hole_drilled_across_a_round_bar ... ok
+test half_a_torus ... ok
+test shells_round_and_filleted ... ok
+test two_bodies_in_one_file ... ok
+test spheres_with_holes ... ok
+
+test result: ok. 15 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.80s
+
+     Running tests\trimmed_bbox.rs 
+(target\release\build\kern-mesh/c41f3607afa4148c\out\trimmed_bbox-c41f3607afa4148c.exe)
+
+running 2 tests
+test the_thirteen_round_two_cut_parts_keep_the_base_box ... ok
+test cut_tools_crossing_curved_faces_stay_inside_the_base_box ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.47s
+
+     Running unittests src\lib.rs 
+(target\release\build\kern-render/4fd539969b5a60f6\out\kern_render-4fd539969b5a60f6.exe)
+
+running 3 tests
+test png::tests::crc_matches_the_value_every_png_ends_with ... ok
+test png::tests::the_pixels_come_back_out ... ok
+test tests::a_tessellation_that_encloses_nothing_is_refused ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests\render.rs (target\release\build\kern-render/df3f7168c0069dcb\out\render-df3f7168c0069dcb.exe)
+
+running 12 tests
+test a_block_has_its_own_size ... ok
+test a_blind_hole_does_not_show_the_background ... ok
+test a_cone_with_an_apex_draws ... ok
+test a_cut_sphere_is_measured_as_cut_not_as_whole ... ok
+test a_shape_with_no_solid_is_refused ... ok
+test a_cylinder_is_measured_over_its_curve ... ok
+test a_whole_sphere_draws ... ok
+test a_through_hole_shows_the_background ... ok
+test a_whole_torus_draws_with_its_hole ... ok
+test dimensions_are_drawn_in_their_colour ... ok
+test the_file_is_a_png_of_the_stated_size ... ok
+test the_same_part_gives_the_same_bytes ... ok
+
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.96s
+
+     Running unittests src\lib.rs 
+(target\release\build\kern-script/284d9b3f1112fed3\out\kern_script-284d9b3f1112fed3.exe)
+
+running 98 tests
+test checks::tests::a_hole_is_found_by_diameter_and_position ... ok
+test checks::tests::a_distance_rule_reports_the_clearance_between_named_faces ... ok
+test checks::tests::a_min_wall_rule_passes_a_wall_it_measured ... ok
+test checks::tests::a_rules_file_with_windows_line_endings_parses ... ok
+test checks::tests::a_shelled_box_has_the_shell_wall ... ok
+test checks::tests::a_thick_block_passes_a_small_minimum ... ok
+test checks::tests::a_thin_rib_fails_a_thicker_minimum ... ok
+test checks::tests::a_min_wall_rule_reports_the_thickness_and_both_faces ... ok
+test checks::tests::a_volume_rule_fails_with_the_number_and_the_rule ... ok
+test checks::tests::an_empty_rule_list_is_refused ... ok
+test checks::tests::a_wrong_hole_diameter_names_what_was_found ... ok
+test checks::tests::an_unknown_rule_type_is_refused ... ok
+test checks::tests::an_unknown_face_name_lists_the_known_names ... ok
+test error::tests::a_missing_line_is_omitted_from_the_reply_not_reported_as_zero ... ok
+test error::tests::every_code_has_its_contract_spelling ... ok
+test error::tests::reply_has_the_contract_shape ... ok
+test error::tests::reply_is_a_single_line ... ok
+test expr::tests::a_parameter_cycle_is_reported ... ok
+test expr::tests::arithmetic_follows_the_usual_precedence ... ok
+test expr::tests::division_by_zero_and_non_finite_results_are_refused ... ok
+test checks::tests::volume_and_size_pass_inside_their_bounds ... ok
+test expr::tests::dollar_and_braces_mark_a_parameter ... ok
+test expr::tests::malformed_parameter_marks_say_where ... ok
+test expr::tests::names_are_not_expressions_even_when_they_match_a_param ... ok
+test expr::tests::params_resolve_in_any_order_and_feed_numeric_slots ... ok
+test expr::tests::params_that_are_not_numbers_are_refused ... ok
+test expr::tests::unknown_names_and_bad_syntax_name_the_operation ... ok
+test gear::tests::a_bore_profile_is_an_exact_clockwise_circle ... ok
+test gear::tests::a_higher_resolution_outline_approaches_the_closed_form ... ok
+test gear::tests::a_high_tooth_count_starts_the_flank_above_the_base_circle ... ok
+test gear::tests::every_flank_chord_stays_within_the_tolerance ... ok
+test gear::tests::no_profile_has_two_corners_at_the_same_point ... ok
+test gear::tests::the_involute_area_matches_the_independent_closed_form_and_narrows_to_the_tip ... ok
+test gear::tests::the_outline_area_matches_the_closed_form_within_the_chord_error ... ok
+test history::tests::a_fillet_wall_is_named_after_the_fillet ... ok
+test history::tests::a_cut_keeps_the_name_of_every_face_it_came_from ... ok
+test history::tests::the_report_is_short_and_lists_the_names ... ok
+test inspect::tests::a_box_reports_its_six_named_faces_and_twelve_edges ... ok
+test history::tests::a_named_face_remembers_the_line_that_made_it ... ok
+test inspect::tests::the_near_point_of_an_edge_selects_that_edge ... ok
+test recipe::tests::a_box_cut_is_a_valid_solid_with_the_expected_volume ... ok
+test recipe::tests::a_chamfer_distance_that_does_not_fit_is_fillet_too_large ... ok
+test recipe::tests::a_cut_that_empties_the_base_is_an_error_on_its_own_line ... ok
+test recipe::tests::a_cut_that_removes_everything_is_empty_result ... ok
+test recipe::tests::a_cut_with_no_tools_returns_the_base_unchanged ... ok
+test recipe::tests::a_duplicate_id_is_refused ... ok
+test recipe::tests::a_fillet_radius_that_changes_along_the_edge_is_refused_by_name ... ok
+test recipe::tests::a_fillet_radius_that_does_not_fit_is_fillet_too_large ... ok
+test recipe::tests::a_fillet_selector_on_a_corner_is_ambiguous ... ok
+test recipe::tests::a_fillet_selector_that_matches_nothing_points_at_inspect ... ok
+test recipe::tests::a_fillet_without_edges_is_refused ... ok
+test recipe::tests::a_forward_reference_is_named_and_blamed ... ok
+test inspect::tests::a_hole_reports_a_circular_rim_that_can_be_filleted ... ok
+test recipe::tests::a_gear_bore_that_reaches_the_root_is_refused ... ok
+test recipe::tests::a_gear_builds_and_meets_its_analytic_involute_area ... ok
+test recipe::tests::a_gear_matches_the_freecad_reference_and_the_exact_involute_area ... ok
+test recipe::tests::a_gear_with_a_bore_loses_its_cylindrical_volume ... ok
+test recipe::tests::a_gear_with_too_few_teeth_is_refused ... ok
+test recipe::tests::a_knurl_is_refused_with_a_practical_alternative ... ok
+test recipe::tests::a_linear_pattern_cuts_every_copy ... ok
+test recipe::tests::a_linear_pattern_needs_at_least_two_copies ... ok
+test recipe::tests::a_long_recipe_lists_only_a_few_operation_names ... ok
+test recipe::tests::a_mirror_pattern_cuts_the_original_and_its_reflection ... ok
+test recipe::tests::a_misspelled_arc_entry_is_refused_not_ignored ... ok
+test recipe::tests::a_misspelled_operation_is_still_bad_input ... ok
+test recipe::tests::a_misspelled_selector_field_is_refused_not_ignored ... ok
+test recipe::tests::a_pattern_cannot_rotate_a_box ... ok
+test recipe::tests::a_pattern_records_the_tool_is_read_before_it_is_used ... ok
+test recipe::tests::a_gear_boolean_builds_and_matches_freecad ... ok
+test recipe::tests::a_polygon_with_two_points_is_refused ... ok
+test recipe::tests::a_recipe_with_windows_line_endings_parses_and_builds ... ok
+test recipe::tests::a_result_error_is_blamed_on_the_result_operation ... ok
+test recipe::tests::a_selector_must_name_exactly_one_thing ... ok
+test recipe::tests::a_shell_opens_faces_so_all_edges_is_refused ... ok
+test recipe::tests::a_sweep_with_one_path_point_is_bad_input_with_its_line ... ok
+test recipe::tests::a_thread_is_refused_with_a_practical_alternative ... ok
+test recipe::tests::a_tilted_boss_is_a_rotated_cylinder_fused_to_a_plate ... ok
+test recipe::tests::an_asymmetric_chamfer_needs_a_reference_and_one_second_size ... ok
+test recipe::tests::an_empty_loft_is_bad_input_with_its_line ... ok
+test recipe::tests::an_empty_recipe_is_refused ... ok
+test recipe::tests::an_import_of_a_missing_file_names_its_line ... ok
+test recipe::tests::an_import_without_a_path_is_refused ... ok
+test recipe::tests::an_imported_step_can_be_cut_by_a_primitive ... ok
+test recipe::tests::an_old_pipe_name_points_to_sweep ... ok
+test recipe::tests::an_operation_that_is_not_built_yet_names_its_line ... ok
+test recipe::tests::an_unknown_operation_field_is_refused_not_ignored ... ok
+test recipe::tests::an_unknown_operation_is_bad_input ... ok
+test recipe::tests::an_unknown_result_is_refused ... ok
+test recipe::tests::an_unknown_top_level_field_is_refused ... ok
+test recipe::tests::broken_json_says_it_is_broken ... ok
+test recipe::tests::execute_builds_a_box_and_writes_a_step_file ... ok
+test recipe::tests::measure_reads_the_mass_the_build_already_validated ... ok
+test recipe::tests::mirror_without_a_tool_mirrors_the_whole_shape ... ok
+test recipe::tests::optional_fields_take_their_contract_defaults ... ok
+test recipe::tests::reads_a_box_like_the_judge_writes_it ... ok
+test recipe::tests::reads_booleans_that_name_earlier_shapes ... ok
+test recipe::tests::translate_rotate_and_scale_move_the_whole_shape ... ok
+test recipe::tests::a_polar_pattern_places_copies_around_the_axis ... ok
+
+test result: ok. 98 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.00s
+
+     Running tests\arc_profiles.rs 
+(target\release\build\kern-script/0307d0e83515b6b9\out\arc_profiles-0307d0e83515b6b9.exe)
+
+running 9 tests
+test a_concave_arc_cuts_into_the_outline ... ok
+test a_d_shape_and_a_full_circle_extrude_exactly ... ok
+test a_groove_revolves_to_a_torus_band ... ok
+test a_slot_extrudes_to_two_exact_half_cylinders ... ok
+test a_slot_takes_a_later_cut_by_a_cylinder ... ok
+test arcs_centred_on_the_axis_revolve_to_spheres_and_off_it_to_tori ... ok
+test bad_arc_profiles_are_refused_naming_the_segment ... ok
+test a_hole_in_a_rounded_profile_plate_matches_freecad ... ok
+test partial_revolves_of_arc_profiles_match_freecad ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.08s
+
+     Running tests\arm_cut.rs (target\release\build\kern-script/9320c4b2503749d5\out\arm_cut-9320c4b2503749d5.exe)
+
+running 2 tests
+test a_pin_inside_the_slot_void_removes_nothing ... ok
+test a_notch_and_pin_cut_through_the_imported_arm_builds ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.12s
+
+     Running tests\boolean_coincident.rs 
+(target\release\build\kern-script/a30cf7df25ff0f89\out\boolean_coincident-a30cf7df25ff0f89.exe)
+
+running 5 tests
+test audited_pipe_elbow_flanges_attempt_two_is_exact ... ok
+test hollow_ring_pair_fuse_common_cut_match_closed_form_in_both_orders ... ok
+test outlet_flange_with_shared_bore_and_other_radii_is_exact ... ok
+test inlet_flange_and_both_ends_match_closed_form_in_every_order ... ok
+test random_swept_rings_sharing_bore_fuse_exactly_or_refuse ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 21.09s
+
+     Running tests\chain_fuzz.rs 
+(target\release\build\kern-script/22bfd95fc8dc65b0\out\chain_fuzz-22bfd95fc8dc65b0.exe)
+
+running 1 test
+test four_to_six_chained_operations_build_or_refuse_cleanly ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.58s
+
+     Running tests\chains.rs (target\release\build\kern-script/641f0c292b0deb24\out\chains-641f0c292b0deb24.exe)
+
+running 7 tests
+test a_face_that_does_not_bound_the_solid_is_refused ... ok
+test a_fillet_reaches_a_corner_of_a_cut_box ... ok
+test a_fillet_reaches_a_corner_of_a_fused_box ... ok
+test a_dome_with_a_blind_hole_is_one_sphere_band ... ok
+test a_shell_takes_a_hole_through_its_wall ... ok
+test shelling_a_drilled_plate_matches_its_closed_form ... ok
+test a_filleted_plate_takes_two_holes ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.15s
+
+     Running tests\coplanar_hole_ownership.rs 
+(target\release\build\kern-script/2f6eb7b674608668\out\coplanar_hole_ownership-2f6eb7b674608668.exe)
+
+running 2 tests
+test bore_is_a_hole_of_the_island_only ... ok
+test hub_web_hole_is_a_hole_of_one_annulus_only ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.17s
+
+     Running tests\crossing_cylinder_cuts.rs 
+(target\release\build\kern-script/21159e791391c0fa\out\crossing_cylinder_cuts-21159e791391c0fa.exe)
+
+running 2 tests
+test exact_crossing_holes_keep_baseline_numbers ... ok
+test crossing_cylinder_cuts_match_freecad ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.06s
+
+     Running tests\examples.rs (target\release\build\kern-script/68c3de9eda7701b5\out\examples-68c3de9eda7701b5.exe)
+
+running 2 tests
+test every_example_builds_and_passes_its_rules ... ok
+test every_dogfooded_part_builds_and_passes_its_rules ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.99s
+
+     Running tests\fillet_concave_and_cut.rs 
+(target\release\build\kern-script/f76a80a1be40411b\out\fillet_concave_and_cut-f76a80a1be40411b.exe)
+
+running 3 tests
+test a_concave_corner_is_filled_by_its_fillet ... ok
+test a_concave_and_a_convex_rounding_meet_on_one_part ... ok
+test a_slot_through_two_fillets_closes ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running tests\gear_booleans.rs 
+(target\release\build\kern-script/b296102a363defc1\out\gear_booleans-b296102a363defc1.exe)
+
+running 2 tests
+test a_gear_with_a_cylindrical_bore_cut_builds ... ok
+test a_gear_with_a_fused_hub_and_set_screw_hole_builds ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 9.41s
+
+     Running tests\hole_plate.rs 
+(target\release\build\kern-script/5ea4deff86945a70\out\hole_plate-5ea4deff86945a70.exe)
+
+running 6 tests
+test a_hole_tangent_to_a_side_builds_a_valid_solid ... ok
+test a_hole_tangent_to_an_outside_face_builds ... ok
+test four_holes_whose_bridges_compete_for_one_point_build ... ok
+test run_writes_a_tangent_hole_closed_solid ... ok
+test two_cuts_touching_along_a_line_build_a_valid_solid ... ok
+test a_second_fillet_blends_the_top_rim_and_the_hole_rims ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.45s
+
+     Running tests\hole_slot_ops.rs 
+(target\release\build\kern-script/2ee3f7a6f8c898fe\out\hole_slot_ops-2ee3f7a6f8c898fe.exe)
+
+running 25 tests
+test a_blind_hole_stops_exactly_at_its_depth ... ok
+test a_blind_hole_from_the_bottom_face_grows_upward ... ok
+test a_blind_slot_on_a_long_plate_closes_when_its_cap_extreme_falls_between_loop_samples ... ok
+test a_blind_slot_stops_at_its_depth ... ok
+test a_counterbore_on_a_slanted_face_removes_the_same_ring ... ok
+test a_counterbore_and_countersink_on_a_rotated_face_are_exact ... ok
+test a_counterbore_wider_than_its_hole_is_refused ... ok
+test a_countersink_is_a_frustum_over_the_bore ... ok
+test a_countersink_on_a_curved_face_is_refused_by_name ... ok
+test a_counterbore_removes_the_wider_ring_only_to_its_own_depth ... ok
+test a_countersink_on_a_slanted_face_matches_the_closed_form ... ok
+test a_countersink_too_shallow_for_a_slanted_face_is_refused_by_name ... ok
+test a_hole_along_a_slanted_axis_removes_the_whole_cylinder ... ok
+test a_hole_given_both_at_and_positions_is_refused ... ok
+test a_countersink_that_breaks_out_of_the_side_is_cut_exactly ... ok
+test a_hole_point_off_every_face_is_refused ... ok
+test a_hole_is_params_aware ... ok
+test a_slot_is_params_aware ... ok
+test a_slot_may_enter_a_side_face ... ok
+test a_slot_on_a_curved_face_is_refused_by_name ... ok
+test a_slot_with_one_end_point_is_refused ... ok
+test a_slot_may_run_diagonally_across_the_face ... ok
+test a_through_hole_is_a_cylinder_out_of_the_plate ... ok
+test a_through_slot_is_a_stadium_prism ... ok
+test several_positions_cut_several_holes ... ok
+
+test result: ok. 25 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.43s
+
+     Running tests\inspect_convexity.rs 
+(target\release\build\kern-script/24e5f0d2a09a5880\out\inspect_convexity-24e5f0d2a09a5880.exe)
+
+running 2 tests
+test an_inside_corner_is_concave_and_the_outside_edges_are_convex ... ok
+test a_pocket_floor_rim_is_concave_and_a_hole_rim_is_convex ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+     Running tests\inspect_corners_and_names.rs 
+(target\release\build\kern-script/e004ceba164d1b35\out\inspect_corners_and_names-e004ceba164d1b35.exe)
+
+running 5 tests
+test a_box_has_only_convex_edges ... ok
+test a_cut_keeps_the_name_of_the_box_each_face_came_from ... ok
+test a_pocket_floor_is_concave_and_its_rim_is_convex ... ok
+test an_inside_corner_is_not_convex ... ok
+test a_face_never_carries_the_name_of_a_disjoint_face_on_the_same_plane ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.11s
+
+     Running tests\loft_sweep.rs 
+(target\release\build\kern-script/d04af19a9ff05944\out\loft_sweep-d04af19a9ff05944.exe)
+
+running 10 tests
+test a_bent_pipe_path_accepts_expressions_and_unknown_fields_are_refused ... ok
+test a_circle_loft_recipe_is_an_exact_frustum_and_round_trips ... ok
+test a_loft_can_be_cut_by_a_cylinder ... ok
+test a_square_loft_matches_the_tester_measurement ... ok
+test a_straight_sweep_matches_the_tester_measurement ... ok
+test an_elbow_sweep_builds_and_round_trips_through_step ... ok
+test curved_shapes_refuse_bad_input_with_named_codes ... ok
+test loft_and_sweep_refuse_bad_input_with_named_codes ... ok
+test unknown_fields_in_a_sweep_profile_or_loft_section_are_refused ... ok
+test a_bent_tube_recipe_builds_hollow_and_solid_and_round_trips ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.10s
+
+     Running tests\multiaxis_regressions.rs 
+(target\release\build\kern-script/7f5fc1d85f829079\out\multiaxis_regressions-7f5fc1d85f829079.exe)
+
+running 7 tests
+test a_countersink_or_off_centre_counterbore_on_a_sphere_is_still_refused ... ok
+test a_ball_between_a_pocket_and_a_hole_keeps_only_its_surviving_sphere_strips ... ok
+test quarter_turned_and_mirrored_boxes_still_fuse_along_shared_faces ... ok
+test radial_counterbores_on_a_ball_cut_exact_circular_seats ... ok
+test a_mirrored_and_rotated_ball_socket_with_cross_holes_measures_right ... ok
+test three_spatial_ports_through_a_cube_keep_the_centred_volume ... ok
+test three_oblique_holes_through_a_block_cut_their_exact_ovals ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.82s
+
+     Running tests\pulley_cut.rs 
+(target\release\build\kern-script/d03f3534c20f8f9d\out\pulley_cut-d03f3534c20f8f9d.exe)
+
+running 2 tests
+test a_cylinder_cut_across_the_v_pulley_builds ... ok
+test a_v_pulley_with_a_radial_setscrew_hole_builds ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.17s
+
+     Running tests\pulley_holes.rs 
+(target\release\build\kern-script/9af53dd07991e3ee\out\pulley_holes-9af53dd07991e3ee.exe)
+
+running 1 test
+test pulley_rim_radial_holes_match_freecad ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.22s
+
+     Running tests\round7_tangent_random.rs 
+(target\release\build\kern-script/d820ff23bb2d6586\out\round7_tangent_random-d820ff23bb2d6586.exe)
+
+running 6 tests
+test common_oblique_cylinders_split_into_simple_faces ... ok
+test random_twenty_recipes_match_references ... ok
+test round7_formerly_refused_recipes_match_freecad ... ok
+test tangent_family_matches_freecad_references ... ok
+test tangent_hex_prism_fuse_matches_freecad ... ok
+test round7_cylinder_intersections_match_analytic_references ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.72s
+
+     Running tests\round8_regressions.rs 
+(target\release\build\kern-script/71109bea73d69532\out\round8_regressions-71109bea73d69532.exe)
+
+running 4 tests
+test a_selector_on_the_cylinder_seam_alone_is_still_refused ... ok
+test cylinder_rim_selects_at_all_four_seam_positions ... ok
+test fillet_beside_a_through_hole_trims_the_strip ... ok
+test fillet_beside_a_through_hole_is_the_same_on_every_edge ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 5.63s
+
+     Running tests\selectors.rs (target\release\build\kern-script/57d0648363a2bc84\out\selectors-57d0648363a2bc84.exe)
+
+running 11 tests
+test a_distance_and_angle_chamfer_solves_the_other_side ... ok
+test a_face_fillet_rounds_every_edge_of_the_face ... ok
+test a_chamfer_follows_the_same_tangent_chain ... ok
+test a_face_reference_chamfers_a_cylinders_rim ... ok
+test a_face_selector_ignores_another_faces_unbounded_plane ... ok
+test a_face_shell_opens_that_face ... ok
+test a_two_distance_chamfer_measures_from_the_named_face ... ok
+test all_edges_chamfers_the_whole_cube ... ok
+test an_asymmetric_chamfer_without_a_reference_is_named ... ok
+test one_named_rim_edge_fillets_the_whole_tangent_chain ... ok
+test a_face_selector_on_that_chain_builds_the_same_rim ... ok
+
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.25s
+
+     Running tests\slot_opening_chamfer.rs 
+(target\release\build\kern-script/a39515f83c2dc436\out\slot_opening_chamfer-a39515f83c2dc436.exe)
+
+running 1 test
+test chamfering_a_slot_opening_on_the_top_face_matches_freecad ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.06s
+
+     Running tests\sphere_lens.rs 
+(target\release\build\kern-script/01c7181471e44d89\out\sphere_lens-01c7181471e44d89.exe)
+
+running 5 tests
+test the_box_cannot_reach_the_second_ball ... ok
+test the_boundary_is_the_lens_circle_on_both_spheres ... ok
+test the_common_is_the_two_spheres_and_nothing_else ... ok
+test the_cut_keeps_one_spherical_face_and_three_planar_ones ... ok
+test the_lens_measures_the_two_cap_closed_form ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.09s
+
+     Running tests\tangent_near_cases.rs 
+(target\release\build\kern-script/4eb982e794990bda\out\tangent_near_cases-4eb982e794990bda.exe)
+
+running 1 test
+test near_tangent_cuts_match_freecad_or_analytic ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.94s
+
+     Running tests\tangent_seam.rs 
+(target\release\build\kern-script/5d1a7d4f8cf4ea41\out\tangent_seam-5d1a7d4f8cf4ea41.exe)
+
+running 1 test
+test fuse_tangent_to_both_caps_builds_the_union ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.19s
+
+     Running tests\tiny_far_regressions.rs 
+(target\release\build\kern-script/55e2767fd5f22142\out\tiny_far_regressions-55e2767fd5f22142.exe)
+
+running 5 tests
+test a_far_origin_mini_flange_with_micro_bolts_and_a_rim_chamfer_measures_right ... ok
+test a_far_origin_tee_of_cylinders_keeps_its_volume_and_central_inertia ... ok
+test tiny_orifice_plate_cuts_half_tenth_holes_and_chamfers ... ok
+test tiny_orifice_plate_far_from_the_origin_keeps_its_mass_properties ... ok
+test tiny_nozzle_ring_cuts_radial_micro_holes_and_chamfers_its_rims ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.62s
+
+     Running tests\torus_band_holes.rs 
+(target\release\build\kern-script/73c7b6b79c456555\out\torus_band_holes-73c7b6b79c456555.exe)
+
+running 1 test
+test torus_bands_with_holes_match_freecad ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.31s
+
+     Running tests\torus_cut_faces.rs 
+(target\release\build\kern-script/029e969667da0a74\out\torus_cut_faces-029e969667da0a74.exe)
+
+running 1 test
+test torus_cut_faces_match_freecad ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.56s
+
+     Running tests\torus_dimple_refusals.rs 
+(target\release\build\kern-script/2c733c34a087e5f1\out\torus_dimple_refusals-2c733c34a087e5f1.exe)
+
+running 4 tests
+test a_plain_torus_still_builds ... ok
+test a_small_dimple_in_a_plate_still_builds ... ok
+test the_finding_is_refused_naming_the_torus_band ... ok
+test nearby_torus_placements_are_refused_too ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.40s
+
+     Running tests\torus_hole_message.rs 
+(target\release\build\kern-script/14ec76df4717354f\out\torus_hole_message-14ec76df4717354f.exe)
+
+running 1 test
+test a_vertical_hole_through_a_torus_tube_explains_the_limit ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.09s
+
+     Running tests\touching_cylinder_cuts.rs 
+(target\release\build\kern-script/99e96cbd612416e7\out\touching_cylinder_cuts-99e96cbd612416e7.exe)
+
+running 1 test
+test tangent_cylinder_cuts_match_freecad ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.67s
+
+     Running unittests src\lib.rs (target\release\build\kern-step/8ad7efa715eba0b5\out\kern_step-8ad7efa715eba0b5.exe)
+
+running 13 tests
+test conic::tests::a_circle_arc_spline_is_recovered_running_from_first_to_last ... ok
+test conic::tests::a_closed_circle_spline_is_recovered_as_a_whole_circle ... ok
+test conic::tests::a_parabola_spline_is_recovered_with_its_opening_axis ... ok
+test conic::tests::a_plane_across_a_cone_cuts_a_circle ... ok
+test conic::tests::a_plane_parallel_to_a_generator_cuts_a_parabola ... ok
+test conic::tests::a_spline_that_does_not_follow_the_intersection_stays_a_spline ... ok
+test conic::tests::an_axial_plane_cuts_a_hyperbola_with_the_closed_form_axes ... ok
+test conic::tests::an_ellipse_spline_is_recovered_with_its_major_axis_first ... ok
+test conic::tests::an_oblique_plane_cuts_an_ellipse_whose_axes_are_the_closed_forms ... ok
+test conic::tests::a_hyperbola_spline_is_recovered_with_its_orientation ... ok
+test conic::tests::only_an_open_conic_that_crosses_its_vertex_is_split ... ok
+test tests::a_plain_bspline_stays_a_single_record_with_its_knots ... ok
+test tests::a_rational_bspline_is_written_as_the_standard_complex_record ... ok
+
+test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests\bspline_surface.rs 
+(target\release\build\kern-step/b6ec01e5e89dbacf\out\bspline_surface-b6ec01e5e89dbacf.exe)
+
+running 5 tests
+test a_loft_of_simple_b_spline_surfaces_round_trips ... ok
+test a_revolved_spline_profile_is_written_as_a_surface_of_revolution ... ok
+test a_wrist_carriage_with_a_rational_patch_round_trips ... ok
+test an_idler_bracket_with_rational_patches_round_trips ... ok
+test a_lift_sector_with_rational_patches_round_trips ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 22.13s
+
+     Running tests\linear_extrusion.rs 
+(target\release\build\kern-step/8f4e4b4142d88083\out\linear_extrusion-8f4e4b4142d88083.exe)
+
+running 3 tests
+test an_extruded_ellipse_is_imported_exactly ... ok
+test an_in_plane_spline_extrusion_is_still_refused ... ok
+test an_extruded_ellipse_round_trips_as_a_native_extrusion ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 8.73s
+
+     Running tests\nurbs_surfaces.rs 
+(target\release\build\kern-step/769c335fd0e8a6c0\out\nurbs_surfaces-769c335fd0e8a6c0.exe)
+
+running 3 tests
+test nurbs_and_revolution_faces_match_freecad_evaluation_and_projection ... ok
+test nurbs_faces_measure_and_keep_their_chart_domains ... ok
+test nurbs_faces_round_trip_through_the_step_writer ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 51.89s
+
+     Running tests\revolution.rs (target\release\build\kern-step/c39f09e6f71a5726\out\revolution-c39f09e6f71a5726.exe)
+
+running 2 tests
+test a_profile_whose_frame_winds_the_other_way_keeps_its_face_sense ... ok
+test a_revolved_arc_reads_as_the_torus_it_is ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests\round_trip.rs (target\release\build\kern-step/422dfc5a25dc3127\out\round_trip-422dfc5a25dc3127.exe)
+
+running 27 tests
+test a_box_round_trips ... ok
+test a_cone_breakout_writes_the_exact_hyperbola_and_round_trips ... ok
+test a_chamfered_hole_round_trips ... ok
+test a_cone_grazing_the_top_face_round_trips ... ok
+test a_cone_with_an_apex_round_trips ... ok
+test a_cone_with_two_radii_round_trips ... ok
+test a_cylinder_keeps_disk_caps ... ok
+test a_dome_bored_from_the_top_round_trips ... ok
+test a_filleted_rim_round_trips ... ok
+test a_cone_that_grazes_the_top_face_round_trips ... ok
+test a_groove_cut_by_a_coaxial_torus_round_trips ... ok
+test a_hyperbola_edge_across_its_vertex_is_split_in_the_file ... ok
+test a_lone_sphere_and_a_lone_torus_keep_their_whole_faces ... ok
+test a_mug_handle_torus_band_round_trips ... ok
+test a_plate_with_a_hole_round_trips ... ok
+test a_slanted_cylinder_round_trips ... ok
+test a_sphere_round_trips ... ok
+test a_tilted_boss_round_trips_after_a_scale_and_a_shift ... ok
+test a_tilted_sphere_lens_round_trips ... ok
+test a_torus_round_trips ... ok
+test an_extruded_circle_is_read_as_the_same_cylinder ... ok
+test an_l_shaped_prism_round_trips ... ok
+test an_unknown_surface_is_named ... ok
+test a_grip_knob_torus_band_round_trips ... ok
+test junk_is_refused_without_a_shape ... ok
+test cone_cuts_through_faces_keep_exact_conics_and_round_trip ... ok
+test the_oval_of_two_unequal_perpendicular_holes_round_trips ... ok
+
+test result: ok. 27 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 6.45s
+
+     Running tests\sphere_cone_bands.rs 
+(target\release\build\kern-step/69c66602cffbdd1b\out\sphere_cone_bands-69c66602cffbdd1b.exe)
+
+running 6 tests
+test a_cone_band_with_a_handle_opening_round_trips ... ok
+test a_cone_band_with_a_scalloped_rim_round_trips ... ok
+test a_cone_band_with_crossing_vents_round_trips ... ok
+test a_slotted_sphere_with_a_stem_round_trips ... ok
+test a_hemisphere_band_with_oblique_holes_round_trips ... ok
+test a_sphere_band_with_a_boss_and_two_pipe_holes_round_trips ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 10.06s
+
+     Running tests\sphere_holes.rs 
+(target\release\build\kern-step/a50e5e043566d865\out\sphere_holes-a50e5e043566d865.exe)
+
+running 3 tests
+test a_latitude_hole_stays_a_circle ... ok
+test an_open_arc_on_a_sphere_stays_a_circle ... ok
+test a_side_hole_is_written_as_a_spline_on_the_exact_sphere ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.45s
+
+     Running tests\sphere_seam.rs 
+(target\release\build\kern-step/9ae63c70c8b2f125\out\sphere_seam-9ae63c70c8b2f125.exe)
+
+running 2 tests
+test writing_a_read_back_cut_sphere_does_not_add_a_second_seam ... ok
+test a_cut_sphere_reads_back_as_the_kept_side ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests\voids.rs (target\release\build\kern-step/4fe8520e762a3e13\out\voids-4fe8520e762a3e13.exe)
+
+running 9 tests
+test a_point_in_the_hollow_is_outside_the_material ... ok
+test a_rectangular_hollow_meshes_with_the_void_taken_out ... ok
+test a_rectangular_hollow_with_planar_faces_measures_and_writes ... ok
+test a_plane_through_the_centre_can_open_a_spherical_void ... ok
+test a_void_inside_a_cylinder_uses_the_general_classifier ... ok
+test a_void_shell_flag_is_composed_with_the_faces_own_sense ... ok
+test every_void_shell_subtracts ... ok
+test the_hollow_is_read_as_material_removed ... ok
+test the_writer_keeps_the_void ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running unittests src\lib.rs (target\release\build\kern-topo/d779b99e2d315d46\out\kern_topo-d779b99e2d315d46.exe)
+
+running 62 tests
+test classify::tests::a_prism_boundary_is_not_its_interior ... ok
+test classify::tests::a_prism_holds_the_points_between_its_caps ... ok
+test csg::tests::a_boss_tangent_to_an_end_face_closes_its_strip ... ok
+test csg::tests::a_box_shows_its_six_planes_and_twelve_edges ... ok
+test csg::tests::a_coaxial_cylinder_grazes_a_torus_along_one_circle ... ok
+test csg::tests::a_coaxial_sphere_cuts_the_torus_in_two_latitude_circles ... ok
+test csg::tests::a_coaxial_sphere_grazes_the_torus_along_one_circle ... ok
+test csg::tests::a_cone_operand_is_a_tapered_hole_through_a_plate ... ok
+test csg::tests::a_cylinder_minus_a_sphere_leaves_two_pole_caps ... ok
+test csg::tests::a_cylinder_shows_its_lateral_surface_and_two_caps ... ok
+test csg::tests::a_fuse_of_a_cylinder_and_a_sphere_has_the_union_volume ... ok
+test csg::tests::a_fuse_of_two_spheres_keeps_the_complement_of_the_circle ... ok
+test csg::tests::a_line_gets_one_chord_and_a_circle_gets_three_degrees_each ... ok
+test csg::tests::a_numeric_curve_walks_its_points_and_writes_an_interpolating_spline ... ok
+test csg::tests::a_plane_across_a_torus_cuts_two_latitude_circles ... ok
+test csg::tests::a_plane_clear_of_the_torus_tube_gives_no_curve ... ok
+test csg::tests::a_plane_cuts_a_torus_into_a_band ... ok
+test csg::tests::a_plane_meets_a_cylinder_in_a_circle_or_an_ellipse ... ok
+test csg::tests::a_plane_meets_a_sphere_in_a_circle ... ok
+test csg::tests::a_plane_through_the_torus_axis_cuts_two_tube_circles ... ok
+test csg::tests::a_prism_direction_reads_as_the_cosine_of_the_turn ... ok
+test csg::tests::a_prism_shows_its_two_caps_and_its_side_planes ... ok
+test csg::tests::a_sphere_clear_of_the_torus_gives_no_curve ... ok
+test csg::tests::a_sphere_on_the_cylinder_axis_meets_it_in_exact_circles ... ok
+test csg::tests::a_sphere_pole_is_inside_any_window_that_holds_its_latitude ... ok
+test csg::tests::a_strip_piece_inside_the_strip_keeps_its_parameters ... ok
+test csg::tests::a_strip_piece_outside_the_strip_moves_by_a_whole_turn ... ok
+test csg::tests::a_tilted_cylinder_cuts_ellipses ... ok
+test csg::tests::a_tilted_plane_cuts_the_torus_by_tracing ... ok
+test csg::tests::a_torus_loop_through_a_chart_seam_is_named ... ok
+test csg::tests::a_whole_turn_is_kept_whole ... ok
+test csg::tests::an_offset_cylinder_cuts_the_torus_in_traced_curves ... ok
+test classify::tests::domain_index_gives_the_plain_scan_answers ... ok
+test csg::tests::coincident_cylinders_do_not_make_a_curve ... ok
+test csg::tests::finite_cylinder_windows_that_cannot_meet_skip_the_tracer ... ok
+test csg::tests::an_x_cylinder_apart_from_a_torus_has_no_curve ... ok
+test csg::tests::the_common_of_two_spheres_is_the_exact_lens ... ok
+test csg::tests::the_turn_rule_measures_around_the_reversed_incoming_side ... ok
+test csg::tests::two_coaxial_tori_meet_in_two_latitude_circles ... ok
+test csg::tests::two_skew_cylinders_give_traced_numeric_curves ... ok
+test csg::tests::two_spheres_meet_in_an_exact_circle ... ok
+test csg::tests::unequal_cross_holes_meet_at_an_oval ... ok
+test features::tests::a_point_on_a_bspline_edge_is_measured_to_the_curve ... ok
+test features::tests::a_point_on_a_circle_is_measured_to_the_curve ... ok
+test features::tests::a_rim_beside_a_non_coaxial_sphere_or_torus_is_refused_by_name ... ok
+test min_wall::tests::a_hole_breaking_through_an_edge_reports_the_remaining_wall ... ok
+test min_wall::tests::a_shelled_box_reports_its_wall ... ok
+test min_wall::tests::a_sphere_has_no_hidden_wall ... ok
+test min_wall::tests::a_thick_block_reports_its_smallest_face_distance ... ok
+test min_wall::tests::a_thin_rib_reports_its_thickness ... ok
+test min_wall::tests::a_transform_keeps_the_wall ... ok
+test min_wall::tests::a_tube_wall_is_found_between_the_inner_and_outer_surfaces ... ok
+test shape::tests::a_conic_piece_is_inside_its_closed_form_box ... ok
+test csg::tests::skew_cross_holes_build_a_closed_solid ... ok
+test transform::tests::a_mirrored_box_is_the_same_box_on_the_other_side ... ok
+test transform::tests::a_mirrored_cylinder_keeps_its_closed_walls ... ok
+test transform::tests::a_reflected_sphere_and_torus_keep_their_volumes ... ok
+test transform::tests::a_scaled_cylinder_scales_its_volume_by_the_cube ... ok
+test transform::tests::a_shifted_box_keeps_its_volume_and_moves_its_corners ... ok
+test transform::tests::a_turned_box_has_the_same_volume_and_stays_closed ... ok
+test transform::tests::every_primitive_keeps_its_volume_under_a_turn_and_a_scale ... ok
+test transform::tests::a_fused_part_survives_the_three_moves ... ok
+
+test result: ok. 62 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.21s
+
+     Running tests\axis_in_face.rs 
+(target\release\build\kern-topo/1d6341e9e1177ad9\out\axis_in_face-1d6341e9e1177ad9.exe)
+
+running 2 tests
+test a_half_round_groove_is_the_box_less_half_a_cylinder ... ok
+test a_slot_through_a_face_keeps_the_half_of_the_cylinder_that_sticks_out ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests\blend_corner.rs 
+(target\release\build\kern-topo/d9b62b20afcf902e\out\blend_corner-d9b62b20afcf902e.exe)
+
+running 16 tests
+test a_concave_vertical_blend_meeting_a_convex_rim_refuses ... ok
+test a_second_radius_on_an_inside_cylinder_refuses_by_name ... ok
+test a_separate_fillet_call_refuses_the_corner ... ok
+test a_third_chamfer_in_a_later_call_refuses ... ok
+test all_twelve_chamfers_come_out_like_occt ... ok
+test a_corner_of_another_radius ... ok
+test an_acute_oblique_corner_is_refused ... ok
+test an_obtuse_corner_is_the_same_with_the_edges_named_either_way ... ok
+test four_edges_of_the_top_face_in_one_call ... ok
+test the_corner_is_the_same_with_the_edges_named_either_way ... ok
+test three_chamfers_meet_in_a_triangle ... ok
+test three_fillets_at_one_vertex_meet_in_a_sphere ... ok
+test three_fillets_meet_in_a_piece_of_a_sphere ... ok
+test two_fillets_at_an_obtuse_corner ... ok
+test two_fillets_meeting_at_a_corner ... ok
+test all_twelve_fillets_come_out_like_occt ... ok
+
+test result: ok. 16 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.32s
+
+     Running tests\blend_inner_wire.rs 
+(target\release\build\kern-topo/87b4ffacd851fb7f\out\blend_inner_wire-87b4ffacd851fb7f.exe)
+
+running 2 tests
+test one_rim_fillet_trims_the_face_with_the_hole ... ok
+test four_rim_fillets_in_one_call_close_the_loop ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+     Running tests\blend_many_edges.rs 
+(target\release\build\kern-topo/e25afe4260f97406\out\blend_many_edges-e25afe4260f97406.exe)
+
+running 2 tests
+test four_disjoint_vertical_edges_chamfered ... ok
+test four_disjoint_vertical_edges_rounded ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests\blend_slanted_end.rs 
+(target\release\build\kern-topo/4858eabade2ee43a\out\blend_slanted_end-4858eabade2ee43a.exe)
+
+running 6 tests
+test a_chamfer_runs_out_on_a_slanted_wall ... ok
+test a_concave_fillet_runs_out_on_a_slanted_wall ... ok
+test a_fillet_runs_out_on_a_slanted_wall ... ok
+test a_square_end_is_unchanged ... ok
+test the_edge_really_ends_on_a_slanted_wall ... ok
+test a_gusset_fillet_runs_out_on_the_rib_slant ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+
+     Running tests\blend_split_edge.rs 
+(target\release\build\kern-topo/747954284f425a7a\out\blend_split_edge-747954284f425a7a.exe)
+
+running 3 tests
+test a_rim_piece_is_chamfered ... ok
+test the_slot_stops_the_rim_edge_at_the_wall ... ok
+test a_rim_piece_is_rounded ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests\blend_through_wall.rs 
+(target\release\build\kern-topo/9c58edbca956920a\out\blend_through_wall-9c58edbca956920a.exe)
+
+running 3 tests
+test a_chamfer_through_the_wall_is_refused ... ok
+test a_fillet_through_the_wall_is_refused ... ok
+test a_chamfer_inside_the_wall_is_built ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests\blend_validation.rs 
+(target\release\build\kern-topo/3290f1e2026f389f\out\blend_validation-3290f1e2026f389f.exe)
+
+running 2 tests
+test a_valid_fillet_still_comes_back ... ok
+test three_chamfers_never_return_an_invalid_solid ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests\boolean.rs (target\release\build\kern-topo/40c8e5eb00022b1d\out\boolean-40c8e5eb00022b1d.exe)
+
+running 12 tests
+test a_cut_that_removes_everything_is_an_empty_result ... ok
+test a_tilted_cylinder_leaves_a_clean_hole ... ok
+test boxes_that_do_not_touch_stay_two_solids ... ok
+test cutting_a_corner_off_a_box_keeps_the_area ... ok
+test a_curved_tool_cuts_an_exact_hole ... ok
+test one_plane_used_from_both_sides_carries_two_faces ... ok
+test the_common_of_two_boxes_is_the_shared_corner ... ok
+test the_fused_solid_passes_the_validity_check ... ok
+test touching_boxes_become_one_solid_without_the_shared_face ... ok
+test two_overlapping_boxes_fuse_like_the_stored_occt_shape ... ok
+test four_close_holes_leave_a_valid_plate ... ok
+test two_perpendicular_equal_cylinders_meet_in_the_steinmetz_volume ... ok
+
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.17s
+
+     Running tests\boolean_blends.rs 
+(target\release\build\kern-topo/ebdbbef6479495ee\out\boolean_blends-ebdbbef6479495ee.exe)
+
+running 33 tests
+test a_blend_names_edges_on_more_than_one_solid_of_a_split_shape ... ok
+test a_chamfer_that_reaches_the_boss_wall_refuses ... ok
+test a_chamfer_that_would_erase_the_counterbore_floor_refuses ... ok
+test a_boss_base_loop_fillet_adds_a_ring ... ok
+test a_counterbore_floor_chamfer_fills_the_notch ... ok
+test a_counterbore_floor_fillet_adds_a_ring ... ok
+test a_counterbore_rim_chamfer_removes_a_cone_ring ... ok
+test a_counterbore_rim_fillet_wider_than_the_boss_wall_refuses ... ok
+test a_cut_tangent_to_an_inside_rounding_builds_the_exact_l ... ok
+test a_fillet_between_two_holes_that_touch_refuses ... ok
+test a_fillet_that_fills_the_counterbore_shoulder_refuses ... ok
+test a_fillet_that_passes_the_boss_wall_refuses ... ok
+test a_fillet_that_would_erase_the_boss_top_refuses ... ok
+test a_fillet_wider_than_the_boss_top_ring_refuses ... ok
+test a_counterbore_rim_chamfer_that_would_erase_the_step_is_refused ... ok
+test a_groove_tangent_to_the_bottom_splits_and_both_pieces_fillet ... ok
+test a_pocket_floor_chamfer_adds_a_prism ... ok
+test a_hole_rim_chamfer_removes_a_cone_ring ... ok
+test a_pocket_floor_loop_fillet_adds_a_ring ... ok
+test a_rim_fillet_as_wide_as_the_wall_refuses ... ok
+test a_round_boss_base_fillet_adds_a_ring ... ok
+test a_straight_edge_beside_a_groove_wall_is_rounded ... ok
+test a_straight_edge_beside_a_ridge_is_rounded_past_the_end_arc ... ok
+test a_second_fillet_call_rounds_the_hole_rims_of_the_tray ... ok
+test a_tray_chamfers_its_top_rim_and_its_vertical_edges_in_one_call ... ok
+test a_tray_fillet_that_would_cut_the_cavity_corner_refuses ... ok
+test a_tray_takes_vertical_corner_rounds_bigger_than_its_walls ... ok
+test a_tray_blends_its_top_rim_and_its_vertical_edges_in_one_call ... ok
+test four_top_chamfers_on_a_box_with_a_hole ... ok
+test four_vertical_fillets_on_a_box_with_a_hole ... ok
+test roundings_that_meet_across_a_narrow_face_are_a_size_refusal ... ok
+test four_top_fillets_on_a_box_with_a_hole ... ok
+test the_same_tray_radius_fits_when_the_walls_are_thicker ... ok
+
+test result: ok. 33 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.78s
+
+     Running tests\bounds.rs (target\release\build\kern-topo/1b0fdfd150c6a040\out\bounds-1b0fdfd150c6a040.exe)
+
+running 4 tests
+test a_cylinder_along_y_spans_its_diameter_sideways ... ok
+test a_cylinder_spans_its_diameter ... ok
+test a_sphere_spans_its_diameter_around_its_centre ... ok
+test a_hole_inside_a_plate_does_not_shrink_its_box ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests\chains.rs (target\release\build\kern-topo/28b5eaeb854ef7ee\out\chains-28b5eaeb854ef7ee.exe)
+
+running 11 tests
+test a_blend_that_ends_on_a_groove_wall_names_the_edge_and_the_wall ... ok
+test a_blend_after_a_fuse_reaches_the_untouched_corner ... ok
+test a_blend_that_runs_into_a_groove_names_the_edge_and_the_groove ... ok
+test a_concave_chamfer_fills_the_corner_between_a_boss_and_a_plate ... ok
+test a_fillet_after_a_fillet_is_built ... ok
+test a_fillet_after_a_shell_is_built ... ok
+test a_refused_blend_names_the_edge_and_why ... ok
+test a_hole_cut_through_a_shell_wall_has_the_exact_volume ... ok
+test a_shell_after_cut_with_a_slot_is_refused_and_says_why ... ok
+test a_shell_after_a_cut_builds_the_drilled_plate ... ok
+test two_holes_cut_into_a_filleted_plate_have_the_exact_volume ... ok
+
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.07s
+
+     Running tests\chamfer_asymmetric.rs 
+(target\release\build\kern-topo/a6c7f981c1a1279d\out\chamfer_asymmetric-a6c7f981c1a1279d.exe)
+
+running 8 tests
+test a_distance_and_an_angle_solve_the_other_distance ... ok
+test a_circular_rim_can_measure_from_the_wall_instead ... ok
+test a_reference_point_away_from_the_edge_is_refused ... ok
+test a_distance_and_angle_on_a_circular_rim ... ok
+test swapping_the_reference_face_swaps_the_distances ... ok
+test two_distances_need_a_reference_face ... ok
+test two_distances_put_each_one_on_its_face ... ok
+test two_distances_on_a_circular_rim_make_a_cone ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+
+     Running tests\chart_sampling.rs 
+(target\release\build\kern-topo/dc6669e0d7891679\out\chart_sampling-dc6669e0d7891679.exe)
+
+running 1 test
+test the_chart_of_a_traced_boundary_stays_on_the_curve ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests\circle_blends.rs 
+(target\release\build\kern-topo/8fc8d94f82388fbc\out\circle_blends-8fc8d94f82388fbc.exe)
+
+running 16 tests
+test a_seam_named_with_a_real_edge_is_skipped ... ok
+test a_torus_trim_past_the_tube_top_is_still_exact ... ok
+test blending_a_cylinder_seam_is_refused ... ok
+test blending_the_seam_of_a_drilled_hole_is_refused ... ok
+test a_downward_built_cylinder_blends_the_same_way ... ok
+test blends_beside_a_sphere_match_occt ... ok
+test blends_beside_a_torus_match_occt ... ok
+test chamfer_a_cone_cone_ridge_leaves_a_cylinder_band ... ok
+test chamfer_a_cylinder_rim_is_an_exact_cone ... ok
+test chamfer_a_cylinder_cone_shoulder_is_an_exact_cone ... ok
+test fillet_a_concave_step_adds_a_quarter_torus ... ok
+test fillet_a_concave_cylinder_cone_neck_adds_an_exact_torus ... ok
+test fillet_a_cone_cone_ridge_is_an_exact_torus ... ok
+test fillet_a_cylinder_cone_shoulder_is_an_exact_torus ... ok
+test fillet_a_cylinder_rim_is_an_exact_torus ... ok
+test fillet_a_hole_rim_removes_a_quarter_torus ... ok
+
+test result: ok. 16 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.48s
+
+     Running tests\closed_patch_untouched.rs 
+(target\release\build\kern-topo/39e2d262864b63df\out\closed_patch_untouched-39e2d262864b63df.exe)
+
+running 3 tests
+test a_sphere_inside_an_l_prism_cuts_a_cavity ... ok
+test a_torus_inside_a_box_cuts_a_cavity ... ok
+test a_torus_inside_a_box_is_the_common_part ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests\concave_blend.rs 
+(target\release\build\kern-topo/82b8288dd269f7dc\out\concave_blend-82b8288dd269f7dc.exe)
+
+running 3 tests
+test chamfer_an_inside_corner_of_an_l_block ... ok
+test chamfer_a_window_corner_adds_a_triangular_prism ... ok
+test fillet_a_peg_base_adds_a_quarter_torus ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+     Running tests\cone_cut_windows.rs 
+(target\release\build\kern-topo/aa38e08aef61ce51\out\cone_cut_windows-aa38e08aef61ce51.exe)
+
+running 6 tests
+test a_cone_pocket_that_breaks_out_of_one_side_measures_its_cone_band ... ok
+test a_cone_pocket_that_breaks_out_of_two_sides_measures_its_cone_band ... ok
+test a_cone_cut_through_a_side_face_measures_its_scalloped_band ... ok
+test a_flat_cut_that_leaves_an_open_hyperbola_is_a_valid_solid ... ok
+test a_knob_scalloped_by_six_spheres_is_a_valid_solid ... ok
+test a_scalloped_knob_measures_the_volume_of_its_lens_cut ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.74s
+
+     Running tests\cone_cylinder.rs 
+(target\release\build\kern-topo/fa4d9f26f163419b\out\cone_cylinder-fa4d9f26f163419b.exe)
+
+running 1 test
+test a_cone_on_a_wider_cylinder_keeps_the_cone_above_the_cylinder ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running tests\cone_shell.rs (target\release\build\kern-topo/762f9843ef754dea\out\cone_shell-762f9843ef754dea.exe)
+
+running 4 tests
+test a_cone_open_at_the_top_is_one_thickness_thick ... ok
+test a_cone_shell_too_thick_is_a_clean_refusal ... ok
+test a_cone_open_at_both_ends_has_a_rim_at_each ... ok
+test a_cylinder_through_the_wall_takes_exactly_its_volume ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.54s
+
+     Running tests\cone_tangent_cuts.rs 
+(target\release\build\kern-topo/7fd6225a76f2547c\out\cone_tangent_cuts-7fd6225a76f2547c.exe)
+
+running 3 tests
+test a_cone_crossing_a_side_face_keeps_the_hyperbola_on_its_own_nappe ... ok
+test a_countersink_that_breaks_out_of_the_plate_edge_is_a_valid_solid ... ok
+test a_cone_that_grazes_the_top_face_cuts_a_tapered_groove ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.12s
+
+     Running tests\cone_tilted_cut.rs 
+(target\release\build\kern-topo/8198ee05bc07ac96\out\cone_tilted_cut-8198ee05bc07ac96.exe)
+
+running 3 tests
+test a_shallow_tilted_cone_cut_through_a_thin_plate_builds ... ok
+test a_steeply_tilted_cone_cut_builds ... ok
+test the_hunts_tilted_cone_cut_builds_a_closed_cone_band ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+     Running tests\curved_pair_blends.rs 
+(target\release\build\kern-topo/44dd1e01072ed300\out\curved_pair_blends-44dd1e01072ed300.exe)
+
+running 2 tests
+test chamfer_an_overlapping_hole_seam_across_the_cylinder_parameter_seam ... ok
+test fillet_an_overlapping_hole_seam_between_two_cylinders ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running tests\cut_after_fillet.rs 
+(target\release\build\kern-topo/303e2e9431f1d27b\out\cut_after_fillet-303e2e9431f1d27b.exe)
+
+running 2 tests
+test a_notch_cut_beside_a_fillet_has_the_exact_volume ... ok
+test a_corner_notch_cut_clear_of_a_fillet_has_the_exact_volume ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests\cylinder_seam_merge.rs 
+(target\release\build\kern-topo/ce6d6bda88cfd8bc\out\cylinder_seam_merge-ce6d6bda88cfd8bc.exe)
+
+running 2 tests
+test a_half_cylinder_that_straddles_the_chart_seam_is_one_face ... ok
+test a_slot_bulge_with_its_seam_in_the_middle_matches_the_plate_it_cuts ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running tests\cylinder_tee_volume.rs 
+(target\release\build\kern-topo/d92fbeceae0a8c61\out\cylinder_tee_volume-d92fbeceae0a8c61.exe)
+
+running 1 test
+test a_tee_of_unequal_cylinders_has_its_closed_form_volume ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.14s
+
+     Running tests\cylinder_turn_window.rs 
+(target\release\build\kern-topo/e322b258c4842d04\out\cylinder_turn_window-e322b258c4842d04.exe)
+
+running 3 tests
+test a_seam_on_the_inside_corner_of_an_l_is_a_trim_edge ... ok
+test a_seam_that_lies_in_the_base_face_is_a_trim_edge ... ok
+test a_coaxial_bore_keeps_the_whole_wall_of_the_outer_cylinder ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.06s
+
+     Running tests\edge_use_count.rs 
+(target\release\build\kern-topo/ea9179c6874debc5\out\edge_use_count-ea9179c6874debc5.exe)
+
+running 1 test
+test an_edge_used_three_times_is_reported ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests\features.rs (target\release\build\kern-topo/9985b98d738a8bec\out\features-9985b98d738a8bec.exe)
+
+running 5 tests
+test a_fillet_that_reaches_the_far_edge_is_refused ... ok
+test a_fillet_larger_than_the_face_is_refused ... ok
+test chamfer_one_straight_edge_of_a_box ... ok
+test shell_leaves_a_cup_with_one_closed_shell ... ok
+test fillet_one_straight_edge_of_a_box ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests\fluted_knob_bore.rs 
+(target\release\build\kern-topo/3bad18789ebfaa64\out\fluted_knob_bore-3bad18789ebfaa64.exe)
+
+running 2 tests
+test the_hunts_fluted_knob_builds_end_to_end ... ok
+test a_bore_through_a_star_prism_closes_the_plane_face ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+     Running tests\fused_plate_rim.rs 
+(target\release\build\kern-topo/30832bb181460588\out\fused_plate_rim-30832bb181460588.exe)
+
+running 1 test
+test a_rim_fused_under_a_rounded_plate_closes_its_bottom_face ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.18s
+
+     Running tests\golden_shapes.rs 
+(target\release\build\kern-topo/0db764041f92be70\out\golden_shapes-0db764041f92be70.exe)
+
+running 4 tests
+test an_open_wire_is_caught ... ok
+test a_torus_whose_tube_reaches_its_axis_is_refused ... ok
+test primitives_match_closed_forms ... ok
+test phase_three_primitives_match_occt ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests\hole_beside_fillet.rs 
+(target\release\build\kern-topo/0947ae3f33346ffa\out\hole_beside_fillet-0947ae3f33346ffa.exe)
+
+running 1 test
+test a_hole_beside_a_fillet_band_keeps_the_cut_closed ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.11s
+
+     Running tests\hollow.rs (target\release\build\kern-topo/acbd59c5c511bb89\out\hollow-acbd59c5c511bb89.exe)
+
+running 2 tests
+test a_concentric_cavity_leaves_a_hollow_ball ... ok
+test an_offset_cavity_moves_the_centre_of_mass_away_from_it ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests\loft_sweep.rs (target\release\build\kern-topo/3208b31837e92501\out\loft_sweep-3208b31837e92501.exe)
+
+running 22 tests
+test a_circle_loft_refuses_what_would_need_a_b_spline ... ok
+test a_coaxial_circle_loft_is_an_exact_cone_frustum ... ok
+test a_circular_arc_sweep_is_an_exact_torus_patch ... ok
+test a_loft_between_a_flat_and_a_tilted_section_is_exact ... ok
+test a_loft_refuses_bad_counts_winding_and_crossing_sections ... ok
+test a_loft_refuses_nonplanar_sections_and_twisted_faces ... ok
+test a_mitred_round_elbow_matches_freecad ... ok
+test a_nonplanar_polyline_sweep_bends_out_of_plane ... ok
+test a_right_angle_elbow_has_the_mitre_volume_of_both_legs ... ok
+test a_round_straight_sweep_matches_freecad ... ok
+test a_round_sweep_refuses_unsupported_profiles_paths_and_holes ... ok
+test a_sheared_square_loft_is_a_prism_with_the_same_area_and_volume ... ok
+test a_square_frustum_matches_the_prismoid_formula_and_the_tester_case ... ok
+test a_straight_sweep_matches_the_tester_case ... ok
+test a_straight_sweep_may_run_against_the_profile_normal ... ok
+test a_sweep_refuses_paths_that_leave_no_miter ... ok
+test a_three_section_circle_loft_sums_two_bands ... ok
+test a_hollow_round_sweep_matches_freecad ... ok
+test a_three_section_loft_sums_its_two_frustum_pieces ... ok
+test an_oblique_sweep_is_the_extrusion_of_its_oriented_profile ... ok
+test a_u_shaped_sweep_sums_three_mitred_legs ... ok
+test tangent_lines_and_an_arc_form_one_straight_smooth_sweep ... ok
+
+test result: ok. 22 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.12s
+
+     Running tests\pocket_blends.rs 
+(target\release\build\kern-topo/0fc9485fa3fc9f6c\out\pocket_blends-0fc9485fa3fc9f6c.exe)
+
+running 7 tests
+test a_guide_block_rounds_a_blind_slot ... ok
+test a_battery_box_rounds_its_compartment_around_wire_holes ... ok
+test a_parts_tray_rounds_its_inside_corners ... ok
+test a_second_call_cannot_add_the_third_rounding_at_the_corner ... ok
+test a_motor_mount_rounds_its_pocket_beside_four_holes ... ok
+test an_enclosure_rounds_its_pocket_floor_and_corners ... ok
+test the_same_pocket_blends_the_same_way_in_any_edge_order ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.18s
+
+     Running tests\prism_profile_hole.rs 
+(target\release\build\kern-topo/a87e40532b212a13\out\prism_profile_hole-a87e40532b212a13.exe)
+
+running 1 test
+test a_square_with_a_round_hole_is_one_exact_solid ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests\reducer_stack.rs 
+(target\release\build\kern-topo/630a3f81f25c77e5\out\reducer_stack-630a3f81f25c77e5.exe)
+
+running 2 tests
+test a_coaxial_cylinder_cone_cylinder_fuse_is_one_closed_solid ... ok
+test cutting_a_narrower_stack_out_of_it_leaves_the_reducer_open ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.13s
+
+     Running tests\revolve_conical_walls.rs 
+(target\release\build\kern-topo/0c173a747c6ca91a\out\revolve_conical_walls-0c173a747c6ca91a.exe)
+
+running 1 test
+test a_funnel_with_conical_walls_is_a_closed_solid ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests\revolve_flange_window.rs 
+(target\release\build\kern-topo/07022b9fcb1c6fca\out\revolve_flange_window-07022b9fcb1c6fca.exe)
+
+running 1 test
+test a_keyway_cut_through_both_flange_bands_reaches_the_upper_cone ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.14s
+
+     Running tests\revolve_partial.rs 
+(target\release\build\kern-topo/69d3aacf70aab07d\out\revolve_partial-69d3aacf70aab07d.exe)
+
+running 5 tests
+test a_band_revolved_through_a_quarter_turn_matches_the_closed_form ... ok
+test a_profile_that_crosses_the_axis_is_refused ... ok
+test a_full_turn_still_builds_and_has_no_caps ... ok
+test a_profile_touching_the_axis_makes_a_cone_sector ... ok
+test a_sector_about_a_tilted_axis_uses_the_same_closed_form ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests\revolve_shell.rs 
+(target\release\build\kern-topo/27e4e0396df6d0c5\out\revolve_shell-27e4e0396df6d0c5.exe)
+
+running 3 tests
+test a_pot_thicker_than_its_rounding_is_a_clean_refusal ... ok
+test a_rounded_pot_open_at_the_top_is_one_thickness_thick ... ok
+test a_hole_through_the_flat_floor_takes_its_exact_cylinder ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.25s
+
+     Running tests\rim_blends.rs (target\release\build\kern-topo/d115545ba39cf695\out\rim_blends-d115545ba39cf695.exe)
+
+running 11 tests
+test a_chamfer_almost_to_the_corner_arc_is_exact ... ok
+test a_chamfer_follows_the_tangent_rim ... ok
+test a_chamfer_past_the_corner_arc_is_refused_by_name ... ok
+test a_radius_past_the_corner_arc_is_refused_by_name ... ok
+test a_radius_past_the_wall_is_refused_by_name ... ok
+test a_two_distance_chamfer_on_a_tangent_chain_is_refused_by_name ... ok
+test a_chamfer_on_the_whole_face_cuts_the_same_rim ... ok
+test one_edge_fillets_the_whole_tangent_rim ... ok
+test naming_one_arc_of_the_rim_builds_the_same_shape ... ok
+test the_bottom_rim_blends_the_same_way ... ok
+test the_whole_face_names_the_same_rim ... ok
+
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.50s
+
+     Running tests\rounded_prism_booleans.rs 
+(target\release\build\kern-topo/34188124271c3291\out\rounded_prism_booleans-34188124271c3291.exe)
+
+running 2 tests
+test a_rounded_plate_and_its_round_hole_match_the_reference ... ok
+test c_shaped_and_half_disc_prisms_fused_and_cut_match_the_reference ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.12s
+
+     Running tests\scale_invariance.rs 
+(target\release\build\kern-topo/04fc82cac12b7fd8\out\scale_invariance-04fc82cac12b7fd8.exe)
+
+running 2 tests
+test a_three_metre_plate_with_a_hole_builds ... ok
+test a_part_is_the_same_part_at_every_size ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.75s
+
+     Running tests\shallow_crease.rs 
+(target\release\build\kern-topo/1af7d96404d8d1dd\out\shallow_crease-1af7d96404d8d1dd.exe)
+
+running 1 test
+test a_gear_prism_with_shallow_tooth_corners_cuts_its_bore ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+
+     Running tests\shell_openings.rs 
+(target\release\build\kern-topo/4090ccdc2a6e3284\out\shell_openings-4090ccdc2a6e3284.exe)
+
+running 6 tests
+test a_box_open_at_both_ends_and_two_opposite_sides_keeps_four_walls ... ok
+test a_box_open_at_both_ends_and_one_side_has_two_disjoint_rims ... ok
+test a_box_open_at_the_top_and_one_side_has_an_l_shaped_rim ... ok
+test a_box_open_at_both_ends_is_a_tube ... ok
+test a_box_open_on_five_sides_leaves_only_the_last_wall ... ok
+test one_opening_leaves_a_cup_with_exactly_one_wall ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests\shell_prism.rs 
+(target\release\build\kern-topo/421db9f6badea48a\out\shell_prism-421db9f6badea48a.exe)
+
+running 2 tests
+test a_rounded_rim_is_refused_by_name ... ok
+test a_case_open_at_the_top_is_shelled_from_its_profile ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests\shell_prism_concave.rs 
+(target\release\build\kern-topo/8b8601139e9efce7\out\shell_prism_concave-8b8601139e9efce7.exe)
+
+running 9 tests
+test a_u_channel_open_at_both_ends_is_a_sleeve ... ok
+test a_plus_profile_with_four_reflex_corners_shells ... ok
+test a_wall_thicker_than_half_the_arm_refuses ... ok
+test an_l_bracket_open_at_both_ends_is_a_sleeve ... ok
+test a_u_channel_shells_from_its_open_top ... ok
+test an_l_bracket_shells_from_its_open_bottom ... ok
+test an_l_bracket_shells_from_its_open_top ... ok
+test an_l_profile_extruded_along_z_shells_the_same ... ok
+test an_l_bracket_with_a_thicker_wall_keeps_the_arc_exact ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+     Running tests\shell_prism_hole.rs 
+(target\release\build\kern-topo/0be14f3d3042066f\out\shell_prism_hole-0be14f3d3042066f.exe)
+
+running 15 tests
+test a_blind_hole_plate_is_refused_by_name ... ok
+test a_counterbore_narrower_than_the_wall_is_refused ... ok
+test a_counterbore_that_opens_at_the_closed_end_is_refused ... ok
+test a_counterbored_plate_shells_from_its_open_bottom ... ok
+test a_counterbored_plate_shells_from_its_open_top ... ok
+test a_drilled_plate_away_from_the_origin_shells_the_same ... ok
+test a_drilled_plate_shells_from_its_open_bottom ... ok
+test a_drilled_plate_shells_from_its_open_top ... ok
+test a_hole_too_close_to_the_side_refuses ... ok
+test a_drilled_plate_with_a_thicker_wall_keeps_the_boss_exact ... ok
+test a_slot_is_refused_by_name ... ok
+test a_through_hole_with_both_ends_open_refuses ... ok
+test a_plate_with_two_holes_shells ... ok
+test two_holes_too_close_refuse ... ok
+test two_counterbores_with_different_steps_shell ... ok
+
+test result: ok. 15 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.17s
+
+     Running tests\shell_sharp_corner.rs 
+(target\release\build\kern-topo/27b37a36fed11cf4\out\shell_sharp_corner-27b37a36fed11cf4.exe)
+
+running 2 tests
+test a_wall_thicker_than_one_fillet_leaves_a_sharp_inner_corner ... ok
+test walls_thicker_than_four_fillets_leave_a_square_cavity ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests\shoulder_plane_extension.rs 
+(target\release\build\kern-topo/3b3b98438159d63c\out\shoulder_plane_extension-3b3b98438159d63c.exe)
+
+running 1 test
+test a_hole_clear_of_the_shaft_does_not_put_a_line_across_its_shoulder ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.10s
+
+     Running tests\sphere_bowl_holes.rs 
+(target\release\build\kern-topo/70ccc8f548112878\out\sphere_bowl_holes-70ccc8f548112878.exe)
+
+running 1 test
+test a_drilled_hemisphere_shell_is_one_band_with_five_holes_each_side ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.27s
+
+     Running tests\sphere_pole_slot.rs 
+(target\release\build\kern-topo/f2b959cc227733d9\out\sphere_pole_slot-f2b959cc227733d9.exe)
+
+running 1 test
+test a_ball_slotted_through_a_pole_and_truncated_is_one_band ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.06s
+
+     Running tests\sphere_winding_measure.rs 
+(target\release\build\kern-topo/8ade63ae3a451824\out\sphere_winding_measure-8ade63ae3a451824.exe)
+
+running 11 tests
+test a_sphere_face_with_two_winding_loops_is_refused ... ok
+test every_consumer_sees_the_seam_closed_cap ... ok
+test swapping_the_operands_keeps_the_same_lens ... ok
+test the_coaxial_lens_matches_the_two_cap_integral ... ok
+test a_circle_that_does_not_encline_a_chart_pole_still_uses_the_raw_integral ... ok
+test the_cut_and_fuse_of_the_same_pair_match_their_cap_differences ... ok
+test the_mass_integral_itself_refuses_a_winding_cylinder ... ok
+test the_mirrored_axis_uses_the_other_chart_pole ... ok
+test the_same_integral_is_the_closed_form_for_the_finding ... ok
+test the_tilted_lens_rotates_that_integral ... ok
+test the_lens_is_the_same_in_every_orientation ... ok
+
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.60s
+
+     Running tests\stacked_booleans.rs 
+(target\release\build\kern-topo/68400e94c32191cb\out\stacked_booleans-68400e94c32191cb.exe)
+
+running 1 test
+test a_stacked_chain_of_booleans_keeps_the_cylinder_faces ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.15s
+
+     Running tests\tangent_blend_fuse.rs 
+(target\release\build\kern-topo/3ee5604bd9ba4486\out\tangent_blend_fuse-3ee5604bd9ba4486.exe)
+
+running 2 tests
+test fusing_a_box_onto_a_three_edge_fillet_keeps_the_corner ... ok
+test fusing_onto_a_fully_filleted_hexagon_keeps_its_round_faces ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.84s
+
+     Running tests\torus_bands.rs 
+(target\release\build\kern-topo/f881dad87fa5af36\out\torus_bands-f881dad87fa5af36.exe)
+
+running 2 tests
+test a_mug_handle_band_that_winds_the_tube_matches_occt ... ok
+test a_grip_band_that_winds_the_axis_matches_occt ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.95s
+
+     Running tests\torus_cut.rs (target\release\build\kern-topo/0671fd0757f42722\out\torus_cut-0671fd0757f42722.exe)
+
+running 2 tests
+test points_through_the_groove_are_classified_by_the_torus_faces ... ok
+test a_coaxial_torus_cuts_a_round_groove_into_a_shaft ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests\torus_strip.rs 
+(target\release\build\kern-topo/2028442c3b1ba1b2\out\torus_strip-2028442c3b1ba1b2.exe)
+
+running 5 tests
+test a_band_that_winds_the_axis_is_joined_at_the_seam ... ok
+test a_band_that_winds_the_tube_is_joined_at_the_seam ... ok
+test bars_that_walk_in_the_same_direction_bound_the_complement ... ok
+test loops_that_cross_are_not_a_strip ... ok
+test loops_that_wind_different_angles_are_not_a_strip ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests\torus_wrapping_loops.rs 
+(target\release\build\kern-topo/1eb3eaae75d9afe3\out\torus_wrapping_loops-1eb3eaae75d9afe3.exe)
+
+running 3 tests
+test a_fat_tilted_torus_fused_to_a_slab_is_refused ... ok
+test a_torus_minus_two_crescents_is_refused ... ok
+test a_loop_spanning_more_than_a_turn_is_refused ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.47s
+
+     Running tests\trimmed_rim.rs 
+(target\release\build\kern-topo/32ee7f1395ffd07a\out\trimmed_rim-32ee7f1395ffd07a.exe)
+
+running 1 test
+test a_rim_rebuilt_by_one_boolean_still_bounds_the_next ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+     Running tests\validate_mass_agreement.rs 
+(target\release\build\kern-topo/975044be18a1e023\out\validate_mass_agreement-975044be18a1e023.exe)
+
+running 3 tests
+test a_fused_boss_passes_and_the_two_volume_sums_agree ... ok
+test a_torus_shell_is_accepted ... ok
+test a_drilled_plate_passes_and_the_two_volume_sums_agree ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+     Running tests\wire_clearance.rs 
+(target\release\build\kern-topo/0212792f011b1ca5\out\wire_clearance-0212792f011b1ca5.exe)
+
+running 4 tests
+test a_chamfer_that_fills_the_boss_top_is_refused ... ok
+test a_chamfer_that_leaves_a_shoulder_is_kept ... ok
+test a_fillet_that_makes_two_hole_wires_touch_is_refused ... ok
+test a_fillet_that_leaves_a_wall_between_the_holes_is_kept ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+
+   Doc-tests kern_math
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests kern_mesh
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests kern_render
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests kern_script
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests kern_step
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests kern_topo
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

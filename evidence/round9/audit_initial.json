@@ -1,0 +1,6191 @@
+{
+ "meta": {
+  "updated": "2026-12-19T23:48:54",
+  "recipes_dir": "evidence/round9/recipes",
+  "source": "round 9 new recipes (tools/round9_make_recipes.py)",
+  "kernel": "target/release/kern.exe",
+  "kernel_sha256": "3bc0b6a5cae3acb6a139750b1535322e91658b117c600e0a67719f7ad104bc62",
+  "tol_rel": 0.0001,
+  "limit_s": 120.0,
+  "heat_limit_c": 85.0,
+  "heat_wait_s": 120,
+  "classifier": "OK / DIFFERS / INVALID / REFUSED / HANG"
+ },
+ "results": {
+  "r9_bearing_pillow_block": {
+   "name": "r9_bearing_pillow_block",
+   "recipe": "evidence/round9/recipes/r9_bearing_pillow_block.json",
+   "folder": null,
+   "ops": [
+    "box",
+    "box",
+    "fuse",
+    "cylinder",
+    "cut",
+    "slot",
+    "slot",
+    "hole"
+   ],
+   "sha256": "2dd767fb212cb0800e0aebfb34ff08660e90d42e5933f185c73e7e0ab7d65269",
+   "tried": 1,
+   "heat_build": 77.0,
+   "times": {
+    "kern_build_s": 0.2098,
+    "kern_measure_s": 0.1967,
+    "kern_check_s": 0.2376,
+    "fc_build_s": 0.1641,
+    "fc_wall_s": 1.0861,
+    "fc_step_read_s": 0.0413,
+    "fc_step_total_s": 0.0719
+   },
+   "kern": {
+    "build": {
+     "rc": 0,
+     "exit": 0,
+     "ok": true,
+     "result": "grease",
+     "solids": 1,
+     "faces": 21,
+     "edges": 65,
+     "vertices": 42,
+     "step_bytes": 57970
+    },
+    "measure": {
+     "rc": 0,
+     "volume": 57910.82101213139,
+     "area": 16296.688417749763,
+     "center": [
+      45.00000000002869,
+      18.00000000000545,
+      16.28291181610971
+     ],
+     "inertia": [
+      17669848.13831439,
+      37819519.93055415,
+      31390610.795618378,
+      8.77678394317627e-06,
+      -1.3120472431182861e-05,
+      -3.0621886253356934e-06
+     ],
+     "ok": true
+    },
+    "check": {
+     "exit": 0,
+     "ok": true,
+     "passed": 2,
+     "total": 2,
+     "summary": "OK 2 checks",
+     "failed": [],
+     "rules": "rules_generic.json"
+    }
+   },
+   "heat_measure": 77.0,
+   "heat_check": 77.0,
+   "fc": {
+    "ref": {
+     "volume": 57910.771821789065,
+     "area": 16296.698533289891,
+     "solids": 1,
+     "valid": true,
+     "faces": 21,
+     "bbox": [
+      0.0,
+      0.0,
+      0.0,
+      90.0,
+      36.0,
+      46.0000001
+     ],
+     "center": [
+      45.000000085784535,
+      18.000000135730595,
+      16.282900756998345
+     ],
+     "inertia": [
+      17669837.083507203,
+      37819505.38772948,
+      31390607.199934512,
+      0.0010503679513931274,
+      -0.03749782592058182,
+      -0.11246466636657715
+     ],
+     "build_s": 0.16412039997521788
+    },
+    "step": {
+     "volume": 57910.821027695136,
+     "area": 16296.688414818147,
+     "solids": 1,
+     "valid": true,
+     "faces": 21,
+     "bbox": [
+      0.0,
+      0.0,
+      0.0,
+      90.0,
+      36.0,
+      46.0000001
+     ],
+     "center": [
+      44.99999999998959,
+      18.0,
+      16.28291181961843
+     ],
+     "inertia": [
+      17669848.141877547,
+      37819519.93519601,
+      31390610.79680246,
+      -1.4901161193847656e-08,
+      1.5564262866973877e-05,
+      0.0
+     ],
+     "read_s": 0.041288700012955815,
+     "total_s": 0.07192010001745075
+    },
+    "wall_s": 1.0861,
+    "rc": 0
+   },
+   "diffs": {
+    "vol": {
+     "ref_rel": 8.49416e-07,
+     "step_rel": 2.69e-10
+    },
+    "area": {
+     "ref_rel": 6.20711e-07,
+     "step_rel": 1.8e-10
+    },
+    "solids": {
+     "ref": {
+      "kern": 1,
+      "fc": 1
+     },
+     "step": {
+      "kern": 1,
+      "fc": 1
+     }
+    },
+    "center": {
+     "ref_rel": 6.79186e-07,
+     "step_rel": 2.15e-10
+    }
+   },
+   "status": "OK",
+   "detail": ""
+  },
+  "r9_bracket_ribs_linear": {
+   "name": "r9_bracket_ribs_linear",
+   "recipe": "evidence/round9/recipes/r9_bracket_ribs_linear.json",
+   "folder": null,
+   "ops": [
+    "box",
+    "box",
+    "fuse",
+    "prism",
+    "linear",
+    "hole",
+    "hole"
+   ],
+   "sha256": "2d977938032fa59e956992ba540f40714a3f12d4d8f66171035cd9b24fb9c53d",
+   "tried": 1,
+   "heat_build": 77.0,
+   "times": {
+    "kern_build_s": 0.1861,
+    "kern_measure_s": 0.1664,
+    "kern_check_s": 0.1527,
+    "fc_build_s": 0.2142,
+    "fc_wall_s": 1.1421,
+    "fc_step_read_s": 0.0435,
+    "fc_step_total_s": 0.0795
+   },
+   "kern": {
+    "build": {
+     "rc": 0,
+     "exit": 0,
+     "ok": true,
+     "result": "wall_holes",
+     "solids": 1,
+     "faces": 29,
+     "edges": 98,
+     "vertices": 70,
+     "step_bytes": 45202
+    },
+    "measure": {
+     "rc": 0,
+     "volume": 80072.50788129821,
+     "area": 28541.318174335123,
+     "center": [
+      44.872992067218824,
+      40.70238993020319,
+      16.173970570665244
+     ],
+     "inertia": [
+      47956652.545536935,
+      76369791.05886559,
+      80070782.73166277,
+      -2729.1067347228527,
+      22735.424605436623,
+      -13818452.891959667
+     ],
+     "ok": true
+    },
+    "check": {
+     "exit": 0,
+     "ok": true,
+     "passed": 2,
+     "total": 2,
+     "summary": "OK 2 checks",
+     "failed": [],
+     "rules": "rules_generic.json"
+    }
+   },
+   "heat_measure": 77.0,
+   "heat_check": 77.0,
+   "fc": {
+    "ref": {
+     "volume": 80013.83810487267,
+     "area": 28545.193615701664,
+     "solids": 1,
+     "valid": true,
+     "faces": 29,
+     "bbox": [
+      0.0,
+      0.0,
+      0.0,
+      90.0,
+      60.0,
+      60.0
+     ],
+     "center": [
+      44.84840390340727,
+      40.70434034457592,
+      16.17299884916016
+     ],
+     "inertia": [
+      47954300.567996174,
+      76301890.12293753,
+      80004280.30823088,
+      -7966.4290807545185,
+      25344.489578939974,
+      -13818636.333037734
+     ],
+     "build_s": 0.21415929999784566
+    },
+    "step": {
+     "volume": 80072.50788129824,
+     "area": 28541.318174335127,
+     "solids": 1,
+     "valid": true,
+     "faces": 29,
+     "bbox": [
+      0.0,
+      0.0,
+      0.0,
+      90.0,
+      60.0,
+      60.0
+     ],
+     "center": [
+      44.87299206721882,
+      40.7023899302032,
+      16.17397057066523
+     ],
+     "inertia": [
+      47956652.54553676,
+      76369791.05886573,
+      80070782.73166263,
+      -2729.1067349016666,
+      22735.424605302513,
+      -13818452.891959734
+     ],
+     "read_s": 0.043496099999174476,
+     "total_s": 0.07952559998375364
+    },
+    "wall_s": 1.1421,
+    "rc": 0
+   },
+   "diffs": {
+    "vol": {
+     "ref_rel": 0.000733245371,
+     "step_rel": 0.0
+    },
+    "area": {
+     "ref_rel": 0.000135765111,
+     "step_rel": 0.0
+    },
+    "solids": {
+     "ref": {
+      "kern": 1,
+      "fc": 1
+     },
+     "step": {
+      "kern": 1,
+      "fc": 1
+     }
+    },
+    "center": {
+     "ref_rel": 0.000548250588,
+     "step_rel": 0.0
+    }
+   },
+   "status": "DIFFERS",
+   "fc_matches_kern_step": false,
+   "detail": "volume kern 80072.5079 vs FC 80013.8381 (rel 7.33e-04); area kern 28541.3182 vs FC 28545.1936 (rel 1.36e-04)",
+   "problem_step": "evidence/round9/problem_steps/r9_bracket_ribs_linear.step"
+  },
+  "r9_bracket_wall_gussets": {
+   "name": "r9_bracket_wall_gussets",
+   "recipe": "evidence/round9/recipes/r9_bracket_wall_gussets.json",
+   "folder": null,
+   "ops": [
+    "box",
+    "box",
+    "prism",
+    "prism",
+    "fuse",
+    "hole",
+    "hole"
+   ],
+   "sha256": "d2c0e0f5b7b0b1dd9c45a194fc9944dd5e92514d7d1520bbd7418dba466c697b",
+   "tried": 1,
+   "heat_build": 77.0,
+   "times": {
+    "kern_build_s": 0.1462,
+    "kern_measure_s": 0.1367,
+    "kern_check_s": 0.1168,
+    "fc_build_s": 0.1684,
+    "fc_wall_s": 1.0233,
+    "fc_step_read_s": 0.0319,
+    "fc_step_total_s": 0.0617
+   },
+   "kern": {
+    "build": {
+     "rc": 0,
+     "exit": 0,
+     "ok": true,
+     "result": "shelf_holes",
+     "solids": 1,
+     "faces": 24,
+     "edges": 76,
+     "vertices": 54,
+     "step_bytes": 35582
+    },
+    "measure": {
+     "rc": 0,
+     "volume": 50640.99457135987,
+     "area": 19819.54452544833,
+     "center": [
+      40.00000000000002,
+      35.64471952505076,
+      16.07083681655663
+     ],
+     "inertia": [
+      23828649.813384786,
+      40896238.512155525,
+      38747086.113576144,
+      1.4901161193847656e-08,
+      1.862645149230957e-08,
+      -6919849.600582067
+     ],
+     "ok": true
+    },
+    "check": {
+     "exit": 0,
+     "ok": true,
+     "passed": 2,
+     "total": 2,
+     "summary": "OK 2 checks",
+     "failed": [],
+     "rules": "rules_generic.json"
+    }
+   },
+   "heat_measure": 77.0,
+   "heat_check": 77.0,
+   "fc": {
+    "ref": {
+     "volume": 50640.994570982024,
+     "area": 19819.544525454916,
+     "solids": 1,
+     "valid": true,
+     "faces": 24,
+     "bbox": [
+      0.0,
+      0.0,
+      0.0,
+      80.0,
+      50.0,
+      54.0
+     ],
+     "center": [
+      39.9999999999852,
+      35.64471952506718,
+      16.07083681651923
+     ],
+     "inertia": [
+      23828649.81337382,
+      40896238.511947125,
+      38747086.1133762,
+      4.827976226806641e-06,
+      5.885958671569824e-06,
+      -6919849.600586992
+     ],
+     "build_s": 0.168353399989428
+    },
+    "step": {
+     "volume": 50640.995522601595,
+     "area": 19819.54452970213,
+     "solids": 1,
+     "valid": true,
+     "faces": 24,
+     "bbox": [
+      0.0,
+      0.0,
+      0.0,
+      80.0,
+      50.0,
+      54.0
+     ],
+     "center": [
+      40.000000063733715,
+      35.64471948200075,
+      16.070836915045714
+     ],
+     "inertia": [
+      23828649.847167104,
+      40896239.02461982,
+      38747086.60344699,
+      0.007861927151679993,
+      -0.02003737911581993,
+      -6919849.588868421
+     ],
+     "read_s": 0.03188369999406859,
+     "total_s": 0.06168189999880269
+    },
+    "wall_s": 1.0233,
+    "rc": 0
+   },
+   "diffs": {
+    "vol": {
+     "ref_rel": 7e-12,
+     "step_rel": 1.8784e-08
+    },
+    "area": {
+     "ref_rel": 0.0,
+     "step_rel": 2.15e-10
+    },
+    "solids": {
+     "ref": {
+      "kern": 1,
+      "fc": 1
+     },
+     "step": {
+      "kern": 1,
+      "fc": 1
+     }
+    },
+    "center": {
+     "ref_rel": 2e-12,
+     "step_rel": 6.128e-09
+    }
+   },
+   "status": "OK",
+   "detail": ""
+  },
+  "r9_cable_clip_dual": {
+   "name": "r9_cable_clip_dual",
+   "recipe": "evidence/round9/recipes/r9_cable_clip_dual.json",
+   "folder": null,
+   "ops": [
+    "box",
+    "cylinder",
+    "cylinder",
+    "fuse",
+    "cylinder",
+    "cylinder",
+    "cut",
+    "hole"
+   ],
+   "sha256": "b7750b3ebf0eeb8506290725362270088f19fdaef0a85461ec6a74cc8bf2e840",
+   "tried": 1,
+   "heat_build": 77.0,
+   "times": {
+    "kern_build_s": 0.1,
+    "kern_measure_s": 0.0999,
+    "kern_check_s": 0.0933,
+    "fc_build_s": 0.0967,
+    "fc_wall_s": 0.9689,
+    "fc_step_read_s": 0.0321,
+    "fc_step_total_s": 0.0495
+   },
+   "kern": {
+    "build": {
+     "rc": 0,
+     "exit": 0,
+     "ok": true,
+     "result": "mount",
+     "solids": 1,
+     "faces": 18,
+     "edges": 68,
+     "vertices": 48,
+     "step_bytes": 30325
+    },
+    "measure": {
+     "rc": 0,
+     "volume": 6271.22934633556,
+     "area": 4700.4823221120605,
+     "center": [
+      29.765400168757143,
+      10.0,
+      4.091877936498981
+     ],
+     "inertia": [
+      281224.5918178251,
+      1932222.6784812259,
+      2010984.8114219361,
+      -2.3283064365386963e-10,
+      10041.014095194754,
+      1.4551915228366852e-10
+     ],
+     "ok": true
+    },
+    "check": {
+     "exit": 0,
+     "ok": true,
+     "passed": 2,
+     "total": 2,
+     "summary": "OK 2 checks",
+     "failed": [],
+     "rules": "rules_generic.json"
+    }
+   },
+   "heat_measure": 77.0,
+   "heat_check": 77.0,
+   "fc": {
+    "ref": {
+     "volume": 6271.229346335553,
+     "area": 4700.482322112058,
+     "solids": 1,
+     "valid": true,
+     "faces": 18,
+     "bbox": [
+      0.0,
+      0.0,
+      0.0,
+      60.0,
+      20.0,
+      15.0
+     ],
+     "center": [
+      29.76540016875714,
+      10.0,
+      4.091877936498981
+     ],
+     "inertia": [
+      281224.5918178257,
+      1932222.6784812296,
+      2010984.811421942,
+      -6.984919309616089e-10,
+      10041.01409519487,
+      -2.9103830456733704e-11
+     ],
+     "build_s": 0.09674119998817332
+    },
+    "step": {
+     "volume": 6271.229346335556,
+     "area": 4700.4823221120605,
+     "solids": 1,
+     "valid": true,
+     "faces": 18,
+     "bbox": [
+      0.0,
+      0.0,
+      0.0,
+      60.0,
+      20.0,
+      15.0
+     ],
+     "center": [
+      29.76540016875716,
+      10.000000000000002,
+      4.091877936498982
+     ],
+     "inertia": [
+      281224.5918178258,
+      1932222.6784812268,
+      2010984.8114219345,
+      9.313225746154785e-10,
+      10041.014095195686,
+      2.9103830456733704e-11
+     ],
+     "read_s": 0.03207780001685023,
+     "total_s": 0.04951780001283623
+    },
+    "wall_s": 0.9689,
+    "rc": 0
+   },
+   "diffs": {
+    "vol": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    },
+    "area": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    },
+    "solids": {
+     "ref": {
+      "kern": 1,
+      "fc": 1
+     },
+     "step": {
+      "kern": 1,
+      "fc": 1
+     }
+    },
+    "center": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    }
+   },
+   "status": "OK",
+   "detail": ""
+  },
+  "r9_cable_comb_6finger": {
+   "name": "r9_cable_comb_6finger",
+   "recipe": "evidence/round9/recipes/r9_cable_comb_6finger.json",
+   "folder": null,
+   "ops": [
+    "box",
+    "box",
+    "linear",
+    "chamfer",
+    "hole"
+   ],
+   "sha256": "178710c0a92fdd07c7c197dbd79863aed1ffb47c52f7f4e4938098e986c9a3a6",
+   "tried": 1,
+   "heat_build": 77.0,
+   "times": {
+    "kern_build_s": 0.0815,
+    "kern_measure_s": 0.073,
+    "kern_check_s": 0.0741,
+    "fc_build_s": 0.3553,
+    "fc_wall_s": 1.27,
+    "fc_step_read_s": 0.0507,
+    "fc_step_total_s": 0.0781
+   },
+   "kern": {
+    "build": {
+     "rc": 0,
+     "exit": 0,
+     "ok": true,
+     "result": "mount",
+     "solids": 1,
+     "faces": 39,
+     "edges": 111,
+     "vertices": 74,
+     "step_bytes": 49825
+    },
+    "measure": {
+     "rc": 0,
+     "volume": 19163.008881569218,
+     "area": 10322.445708487012,
+     "center": [
+      45.981056791038775,
+      16.590037940942217,
+      4.986432193315425
+     ],
+     "inertia": [
+      3494077.1285816394,
+      13548666.016534906,
+      16724646.719016537,
+      217892.7132897135,
+      -255.07476566825062,
+      6946.590135356644
+     ],
+     "ok": true
+    },
+    "check": {
+     "exit": 0,
+     "ok": true,
+     "passed": 2,
+     "total": 2,
+     "summary": "OK 2 checks",
+     "failed": [],
+     "rules": "rules_generic.json"
+    }
+   },
+   "heat_measure": 77.0,
+   "heat_check": 77.0,
+   "fc": {
+    "ref": {
+     "volume": 19163.00888156922,
+     "area": 10322.445708487008,
+     "solids": 1,
+     "valid": true,
+     "faces": 39,
+     "bbox": [
+      0.0,
+      0.0,
+      0.0,
+      94.0,
+      44.0,
+      10.0
+     ],
+     "center": [
+      45.9810567910388,
+      16.590037940942217,
+      4.9864321933154265
+     ],
+     "inertia": [
+      3494077.128581646,
+      13548666.01653491,
+      16724646.719016507,
+      217892.7132897172,
+      -255.07476566080004,
+      6946.590135355946
+     ],
+     "build_s": 0.3552510000008624
+    },
+    "step": {
+     "volume": 19163.00888156922,
+     "area": 10322.44570848701,
+     "solids": 1,
+     "valid": true,
+     "faces": 39,
+     "bbox": [
+      0.0,
+      0.0,
+      0.0,
+      94.0,
+      44.0,
+      10.0
+     ],
+     "center": [
+      45.98105679103879,
+      16.590037940942207,
+      4.98643219331542
+     ],
+     "inertia": [
+      3494077.128581644,
+      13548666.016534932,
+      16724646.719016552,
+      217892.7132897023,
+      -255.07476566918194,
+      6946.59013535385
+     ],
+     "read_s": 0.05072709999512881,
+     "total_s": 0.0780819000210613
+    },
+    "wall_s": 1.27,
+    "rc": 0
+   },
+   "diffs": {
+    "vol": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    },
+    "area": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    },
+    "solids": {
+     "ref": {
+      "kern": 1,
+      "fc": 1
+     },
+     "step": {
+      "kern": 1,
+      "fc": 1
+     }
+    },
+    "center": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    }
+   },
+   "status": "OK",
+   "detail": ""
+  },
+  "r9_drawer_handle_bar": {
+   "name": "r9_drawer_handle_bar",
+   "recipe": "evidence/round9/recipes/r9_drawer_handle_bar.json",
+   "folder": null,
+   "ops": [
+    "cylinder",
+    "cylinder",
+    "cylinder",
+    "cylinder",
+    "cylinder",
+    "fuse",
+    "fillet"
+   ],
+   "sha256": "6c8375ce02d34c3322fd81b3704687b991557550f9488a4bbbdd606d6cd706af",
+   "tried": 1,
+   "heat_build": 77.0,
+   "times": {
+    "kern_build_s": 0.182,
+    "kern_measure_s": 0.2038,
+    "kern_check_s": 0.1727,
+    "fc_build_s": 0.2021,
+    "fc_wall_s": 1.1485,
+    "fc_step_read_s": 0.0361,
+    "fc_step_total_s": 0.1412
+   },
+   "kern": {
+    "build": {
+     "rc": 0,
+     "exit": 0,
+     "ok": true,
+     "result": "soft",
+     "solids": 1,
+     "faces": 15,
+     "edges": 19,
+     "vertices": 14,
+     "step_bytes": 70414
+    },
+    "measure": {
+     "rc": 0,
+     "volume": 19781.57829590119,
+     "area": 7266.181771722353,
+     "center": [
+      79.99999999698869,
+      -2.4251171647860504e-17,
+      20.160687292921164
+     ],
+     "inertia": [
+      1158201.428483501,
+      41647089.29416644,
+      40850376.22284197,
+      6.425059456462859e-12,
+      -0.00047763437032699585,
+      1.5319586347194309e-10
+     ],
+     "ok": true
+    },
+    "check": {
+     "exit": 0,
+     "ok": true,
+     "passed": 2,
+     "total": 2,
+     "summary": "OK 2 checks",
+     "failed": [],
+     "rules": "rules_generic.json"
+    }
+   },
+   "heat_measure": 77.0,
+   "heat_check": 77.0,
+   "fc": {
+    "ref": {
+     "volume": 19781.57946688945,
+     "area": 7266.201267764818,
+     "solids": 1,
+     "valid": true,
+     "faces": 15,
+     "bbox": [
+      8.0,
+      -8.0,
+      0.0,
+      152.0,
+      8.0,
+      29.0000001
+     ],
+     "center": [
+      79.9998024309519,
+      5.836044662233097e-06,
+      20.160678029833846
+     ],
+     "inertia": [
+      1158201.2052773088,
+      41647165.99943733,
+      40850453.009418964,
+      -0.9147740725412774,
+      -11.779113970696926,
+      -0.054922861774787
+     ],
+     "build_s": 0.2020749000075739
+    },
+    "step": {
+     "volume": 19781.578243415515,
+     "area": 7266.181726403634,
+     "solids": 1,
+     "valid": true,
+     "faces": 15,
+     "bbox": [
+      7.9999999,
+      -8.0,
+      0.0,
+      152.0000001,
+      8.0,
+      29.0000001
+     ],
+     "center": [
+      80.00000058448914,
+      -3.67452728246159e-14,
+      20.160687297414654
+     ],
+     "inertia": [
+      1158201.4276976585,
+      41647089.129885495,
+      40850376.05820061,
+      3.523779250685775e-08,
+      0.019904907792806625,
+      1.061034531959711e-09
+     ],
+     "read_s": 0.036110499990172684,
+     "total_s": 0.14120559999719262
+    },
+    "wall_s": 1.1485,
+    "rc": 0
+   },
+   "diffs": {
+    "vol": {
+     "ref_rel": 5.9196e-08,
+     "step_rel": 2.653e-09
+    },
+    "area": {
+     "ref_rel": 2.683113e-06,
+     "step_rel": 6.237e-09
+    },
+    "solids": {
+     "ref": {
+      "kern": 1,
+      "fc": 1
+     },
+     "step": {
+      "kern": 1,
+      "fc": 1
+     }
+    },
+    "center": {
+     "ref_rel": 1.000000000004,
+     "step_rel": 0.036721021653
+    }
+   },
+   "status": "OK",
+   "detail": ""
+  },
+  "r9_enclosure_base_posts": {
+   "name": "r9_enclosure_base_posts",
+   "recipe": "evidence/round9/recipes/r9_enclosure_base_posts.json",
+   "folder": null,
+   "ops": [
+    "prism",
+    "shell",
+    "cylinder",
+    "cylinder",
+    "cylinder",
+    "cylinder",
+    "fuse",
+    "hole",
+    "hole"
+   ],
+   "sha256": "f3ab104785b8f7934e7a6b1485ec2f992c6594ce925539a4e3242073e5afa18b",
+   "tried": 1,
+   "heat_build": 77.0,
+   "times": {
+    "kern_build_s": 0.2876,
+    "kern_measure_s": 0.2729,
+    "kern_check_s": 0.2505,
+    "fc_build_s": 0.2194,
+    "fc_wall_s": 1.0389,
+    "fc_step_read_s": 0.0287,
+    "fc_step_total_s": 0.0512
+   },
+   "kern": {
+    "build": {
+     "rc": 0,
+     "exit": 0,
+     "ok": true,
+     "result": "port",
+     "solids": 1,
+     "faces": 37,
+     "edges": 78,
+     "vertices": 52,
+     "step_bytes": 42571
+    },
+    "measure": {
+     "rc": 0,
+     "volume": 41554.59878480287,
+     "area": 33430.65004315857,
+     "center": [
+      48.00000000000001,
+      31.99999999999997,
+      10.98217748895128
+     ],
+     "inertia": [
+      26749038.566411227,
+      49883999.29744404,
+      68336817.89762238,
+      -8.195638656616211e-08,
+      2.2351741790771484e-08,
+      -3.725290298461914e-08
+     ],
+     "ok": true
+    },
+    "check": {
+     "exit": 0,
+     "ok": true,
+     "passed": 2,
+     "total": 2,
+     "summary": "OK 2 checks",
+     "failed": [],
+     "rules": "rules_generic.json"
+    }
+   },
+   "heat_measure": 77.0,
+   "heat_check": 77.0,
+   "fc": {
+    "ref": {
+     "volume": 41554.59878480292,
+     "area": 33430.65004315858,
+     "solids": 1,
+     "valid": true,
+     "faces": 37,
+     "bbox": [
+      0.0,
+      0.0,
+      0.0,
+      96.0,
+      64.0,
+      32.0
+     ],
+     "center": [
+      47.99999999999996,
+      31.999999999999982,
+      10.982177488951255
+     ],
+     "inertia": [
+      26749038.56641113,
+      49883999.297444165,
+      68336817.89762214,
+      -7.450580596923828e-08,
+      -2.60770320892334e-08,
+      2.421438694000244e-08
+     ],
+     "build_s": 0.2194491999980528
+    },
+    "step": {
+     "volume": 41554.59878480293,
+     "area": 33430.65004315856,
+     "solids": 1,
+     "valid": true,
+     "faces": 37,
+     "bbox": [
+      -8.881784197001252e-16,
+      -8.881784197001252e-16,
+      0.0,
+      96.0,
+      64.0,
+      32.0
+     ],
+     "center": [
+      47.99999999999998,
+      31.999999999999968,
+      10.982177488951235
+     ],
+     "inertia": [
+      26749038.566411205,
+      49883999.297443956,
+      68336817.89762208,
+      -8.195638656616211e-08,
+      -2.60770320892334e-08,
+      -2.2351741790771484e-08
+     ],
+     "read_s": 0.02873849999741651,
+     "total_s": 0.05121070001041517
+    },
+    "wall_s": 1.0389,
+    "rc": 0
+   },
+   "diffs": {
+    "vol": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    },
+    "area": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    },
+    "solids": {
+     "ref": {
+      "kern": 1,
+      "fc": 1
+     },
+     "step": {
+      "kern": 1,
+      "fc": 1
+     }
+    },
+    "center": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    }
+   },
+   "status": "OK",
+   "detail": ""
+  },
+  "r9_enclosure_lid_vented": {
+   "name": "r9_enclosure_lid_vented",
+   "recipe": "evidence/round9/recipes/r9_enclosure_lid_vented.json",
+   "folder": null,
+   "ops": [
+    "prism",
+    "prism",
+    "fuse",
+    "fillet",
+    "hole",
+    "hole"
+   ],
+   "sha256": "020ab2d3fa555a6cfd92a662e02e696a58d7777eb99a306800f850011887f0c2",
+   "tried": 1,
+   "heat_build": 77.0,
+   "times": {
+    "kern_build_s": 0.5463,
+    "kern_measure_s": 0.557,
+    "kern_check_s": 0.489,
+    "fc_build_s": 0.4893,
+    "fc_wall_s": 1.4712,
+    "fc_step_read_s": 0.0463,
+    "fc_step_total_s": 0.1996
+   },
+   "kern": {
+    "build": {
+     "rc": 0,
+     "exit": 0,
+     "ok": true,
+     "result": "bolts",
+     "solids": 1,
+     "faces": 44,
+     "edges": 106,
+     "vertices": 68,
+     "step_bytes": 57060
+    },
+    "measure": {
+     "rc": 0,
+     "volume": 39204.86551724358,
+     "area": 14761.603325777067,
+     "center": [
+      46.8034528785348,
+      30.80345287780349,
+      0.6140980194455581
+     ],
+     "inertia": [
+      12544496.375698581,
+      28487996.85240674,
+      40719652.14655994,
+      -84600.8206122294,
+      -99173.32966885273,
+      -99173.32959633216
+     ],
+     "ok": true
+    },
+    "check": {
+     "exit": 0,
+     "ok": true,
+     "passed": 2,
+     "total": 2,
+     "summary": "OK 2 checks",
+     "failed": [],
+     "rules": "rules_generic.json"
+    }
+   },
+   "heat_measure": 77.0,
+   "heat_check": 77.0,
+   "fc": {
+    "ref": {
+     "volume": 39204.86551774935,
+     "area": 14761.603326156392,
+     "solids": 1,
+     "valid": true,
+     "faces": 44,
+     "bbox": [
+      -2.220446049250313e-16,
+      -2.220446049250313e-16,
+      -3.0,
+      96.0,
+      64.0000001,
+      4.0
+     ],
+     "center": [
+      46.803452877967295,
+      30.80345287796732,
+      0.6140980194763384
+     ],
+     "inertia": [
+      12544496.375846975,
+      28487996.853389516,
+      40719652.147684604,
+      -84600.82033376396,
+      -99173.32961605117,
+      -99173.32961605117
+     ],
+     "build_s": 0.48927720001665875
+    },
+    "step": {
+     "volume": 39204.86551774935,
+     "area": 14761.603326156393,
+     "solids": 1,
+     "valid": true,
+     "faces": 44,
+     "bbox": [
+      -8.881784197001252e-16,
+      0.0,
+      -3.0,
+      96.0,
+      64.0,
+      4.0
+     ],
+     "center": [
+      46.80345287796731,
+      30.80345287796731,
+      0.6140980194763377
+     ],
+     "inertia": [
+      12544496.37584702,
+      28487996.853389412,
+      40719652.14768466,
+      -84600.82033380121,
+      -99173.32961605233,
+      -99173.32961605256
+     ],
+     "read_s": 0.046253499982412905,
+     "total_s": 0.19958489999407902
+    },
+    "wall_s": 1.4712,
+    "rc": 0
+   },
+   "diffs": {
+    "vol": {
+     "ref_rel": 1.3e-11,
+     "step_rel": 1.3e-11
+    },
+    "area": {
+     "ref_rel": 2.6e-11,
+     "step_rel": 2.6e-11
+    },
+    "solids": {
+     "ref": {
+      "kern": 1,
+      "fc": 1
+     },
+     "step": {
+      "kern": 1,
+      "fc": 1
+     }
+    },
+    "center": {
+     "ref_rel": 5e-11,
+     "step_rel": 5e-11
+    }
+   },
+   "status": "OK",
+   "detail": ""
+  },
+  "r9_fan_duct_elbow_sweep": {
+   "name": "r9_fan_duct_elbow_sweep",
+   "recipe": "evidence/round9/recipes/r9_fan_duct_elbow_sweep.json",
+   "folder": null,
+   "ops": [
+    "sweep",
+    "cylinder",
+    "fuse",
+    "hole"
+   ],
+   "sha256": "89feb6c28c395e5dd1c436b9e1cf40fb66e4295c704f713367b02f95729db92c",
+   "tried": 1,
+   "heat_build": 77.0,
+   "times": {
+    "kern_build_s": 0.9424,
+    "kern_measure_s": 0.9058,
+    "kern_check_s": 0.904,
+    "fc_build_s": 0.6559,
+    "fc_wall_s": 1.5092,
+    "fc_step_read_s": 0.0203,
+    "fc_step_total_s": 0.1062
+   },
+   "kern": {
+    "build": {
+     "rc": 0,
+     "exit": 0,
+     "ok": true,
+     "result": "mount",
+     "solids": 1,
+     "faces": 15,
+     "edges": 27,
+     "vertices": 18,
+     "step_bytes": 16419
+    },
+    "measure": {
+     "rc": 0,
+     "volume": 37530.13208509112,
+     "area": 25623.273846216667,
+     "center": [
+      14.117390409283459,
+      -2.293115727920689e-15,
+      34.911828924863855
+     ],
+     "inertia": [
+      26085635.83773685,
+      38316329.516126975,
+      22579235.639762,
+      8.814294528943291e-10,
+      -10321295.182811242,
+      -2.5197840041212134e-09
+     ],
+     "ok": true
+    },
+    "check": {
+     "exit": 0,
+     "ok": true,
+     "passed": 2,
+     "total": 2,
+     "summary": "OK 2 checks",
+     "failed": [],
+     "rules": "rules_generic.json"
+    }
+   },
+   "heat_measure": 77.0,
+   "heat_check": 66.0,
+   "fc": {
+    "ref": {
+     "volume": 37117.34242480637,
+     "area": 25771.53660685164,
+     "solids": 1,
+     "valid": true,
+     "faces": 19,
+     "bbox": [
+      -24.0,
+      -24.0,
+      -3.0,
+      60.0,
+      24.0,
+      72.0000001
+     ],
+     "center": [
+      14.106755051029813,
+      0.0007813705823064713,
+      34.725674198603734
+     ],
+     "inertia": [
+      25852921.985152356,
+      38178138.76700077,
+      22484082.958017487,
+      168.0585286046604,
+      -10314867.147283614,
+      -82.73686881121932
+     ],
+     "build_s": 0.6559339999803342
+    },
+    "step": {
+     "volume": 37530.132085109726,
+     "area": 25623.273846232853,
+     "solids": 1,
+     "valid": true,
+     "faces": 15,
+     "bbox": [
+      -24.0,
+      -24.0,
+      -3.0,
+      60.0,
+      24.0,
+      72.0000001
+     ],
+     "center": [
+      14.117390409272492,
+      1.8266166234286525e-15,
+      34.91182892486022
+     ],
+     "inertia": [
+      26085635.83774077,
+      38316329.51613871,
+      22579235.639775686,
+      -1.8999498743240654e-10,
+      -10321295.182814132,
+      1.5488504734197143e-09
+     ],
+     "read_s": 0.020304300007410347,
+     "total_s": 0.10621549998177215
+    },
+    "wall_s": 1.5092,
+    "rc": 0
+   },
+   "diffs": {
+    "vol": {
+     "ref_rel": 0.01112120732,
+     "step_rel": 0.0
+    },
+    "area": {
+     "ref_rel": 0.005752965487,
+     "step_rel": 1e-12
+    },
+    "solids": {
+     "ref": {
+      "kern": 1,
+      "fc": 1
+     },
+     "step": {
+      "kern": 1,
+      "fc": 1
+     }
+    },
+    "center": {
+     "ref_rel": 1.000000000003,
+     "step_rel": 0.004119732351
+    }
+   },
+   "status": "DIFFERS",
+   "fc_matches_kern_step": false,
+   "detail": "volume kern 37530.1321 vs FC 37117.3424 (rel 1.11e-02); area kern 25623.2738 vs FC 25771.5366 (rel 5.75e-03)",
+   "problem_step": "evidence/round9/problem_steps/r9_fan_duct_elbow_sweep.step"
+  },
+  "r9_fan_duct_square_loft": {
+   "name": "r9_fan_duct_square_loft",
+   "recipe": "evidence/round9/recipes/r9_fan_duct_square_loft.json",
+   "folder": null,
+   "ops": [
+    "box",
+    "loft",
+    "fuse",
+    "loft",
+    "cut",
+    "hole"
+   ],
+   "sha256": "8659a7f567c4fdb8d51de2ccd1f20bb026f6285b0daff9932d60cfc0d05aa870",
+   "tried": 1,
+   "heat_build": 66.0,
+   "times": {
+    "kern_build_s": 0.0962,
+    "kern_measure_s": 0.0841,
+    "kern_check_s": 0.0822,
+    "fc_build_s": 0.1926,
+    "fc_wall_s": 0.9961,
+    "fc_step_read_s": 0.0193,
+    "fc_step_total_s": 0.0314
+   },
+   "kern": {
+    "build": {
+     "rc": 0,
+     "exit": 0,
+     "ok": true,
+     "result": "bolts",
+     "solids": 1,
+     "faces": 19,
+     "edges": 48,
+     "vertices": 32,
+     "step_bytes": 24549
+    },
+    "measure": {
+     "rc": 0,
+     "volume": 50533.39896862814,
+     "area": 28075.527890260866,
+     "center": [
+      45.000000000000036,
+      45.00000000000003,
+      9.063292177454437
+     ],
+     "inertia": [
+      40883785.73790261,
+      40883785.7379026,
+      71318793.91667049,
+      1.341104507446289e-07,
+      5.21540641784668e-08,
+      4.842877388000488e-08
+     ],
+     "ok": true
+    },
+    "check": {
+     "exit": 0,
+     "ok": true,
+     "passed": 2,
+     "total": 2,
+     "summary": "OK 2 checks",
+     "failed": [],
+     "rules": "rules_generic.json"
+    }
+   },
+   "heat_measure": 66.0,
+   "heat_check": 66.0,
+   "fc": {
+    "ref": {
+     "volume": 50533.398968628186,
+     "area": 28075.527890260873,
+     "solids": 1,
+     "valid": true,
+     "faces": 19,
+     "bbox": [
+      0.0,
+      0.0,
+      -1e-07,
+      90.0,
+      90.0,
+      44.0000001
+     ],
+     "center": [
+      45.000000000000014,
+      45.00000000000003,
+      9.063292177454422
+     ],
+     "inertia": [
+      40883785.73790242,
+      40883785.73790264,
+      71318793.91667038,
+      8.940696716308594e-08,
+      2.2351741790771484e-08,
+      1.4901161193847656e-08
+     ],
+     "build_s": 0.1925520999939181
+    },
+    "step": {
+     "volume": 50533.39896862817,
+     "area": 28075.527890260862,
+     "solids": 1,
+     "valid": true,
+     "faces": 19,
+     "bbox": [
+      0.0,
+      0.0,
+      0.0,
+      90.0,
+      90.0,
+      44.000000000000014
+     ],
+     "center": [
+      45.0,
+      44.99999999999999,
+      9.063292177454425
+     ],
+     "inertia": [
+      40883785.7379027,
+      40883785.737902716,
+      71318793.91667062,
+      -1.4901161193847656e-08,
+      1.4901161193847656e-08,
+      7.450580596923828e-09
+     ],
+     "read_s": 0.01926390000153333,
+     "total_s": 0.031363199988845736
+    },
+    "wall_s": 0.9961,
+    "rc": 0
+   },
+   "diffs": {
+    "vol": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    },
+    "area": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    },
+    "solids": {
+     "ref": {
+      "kern": 1,
+      "fc": 1
+     },
+     "step": {
+      "kern": 1,
+      "fc": 1
+     }
+    },
+    "center": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    }
+   },
+   "status": "OK",
+   "detail": ""
+  },
+  "r9_fan_grille_ring": {
+   "name": "r9_fan_grille_ring",
+   "recipe": "evidence/round9/recipes/r9_fan_grille_ring.json",
+   "folder": null,
+   "ops": [
+    "cylinder",
+    "hole",
+    "hole",
+    "cylinder",
+    "polar"
+   ],
+   "sha256": "0ebdbebf27ae269df3e54f274914052464475293a84398a191ecbba7b5b5837a",
+   "tried": 1,
+   "heat_build": 66.0,
+   "times": {
+    "kern_build_s": 0.422,
+    "kern_measure_s": 0.4188,
+    "kern_check_s": 0.4222,
+    "fc_build_s": 0.2137,
+    "fc_wall_s": 1.0342,
+    "fc_step_read_s": 0.0287,
+    "fc_step_total_s": 0.058
+   },
+   "kern": {
+    "build": {
+     "rc": 0,
+     "exit": 0,
+     "ok": true,
+     "result": "vents",
+     "solids": 1,
+     "faces": 24,
+     "edges": 66,
+     "vertices": 44,
+     "step_bytes": 37233
+    },
+    "measure": {
+     "rc": 0,
+     "volume": 16179.20216598743,
+     "area": 11080.397289211207,
+     "center": [
+      -5.059243485543521e-15,
+      -1.4053454126509782e-16,
+      1.9999999999999996
+     ],
+     "inertia": [
+      8714073.944329524,
+      8714073.944329523,
+      17385003.349549748,
+      -7.09405867382884e-10,
+      -3.456079866737122e-11,
+      -8.117240213323385e-11
+     ],
+     "ok": true
+    },
+    "check": {
+     "exit": 0,
+     "ok": true,
+     "passed": 2,
+     "total": 2,
+     "summary": "OK 2 checks",
+     "failed": [],
+     "rules": "rules_generic.json"
+    }
+   },
+   "heat_measure": 66.0,
+   "heat_check": 66.0,
+   "fc": {
+    "ref": {
+     "volume": 16179.202165987426,
+     "area": 11080.3972892112,
+     "solids": 1,
+     "valid": true,
+     "faces": 24,
+     "bbox": [
+      -42.0,
+      -42.0,
+      0.0,
+      42.0,
+      42.0,
+      4.0
+     ],
+     "center": [
+      -2.4031406556331734e-15,
+      -1.9253232153318408e-15,
+      2.0
+     ],
+     "inertia": [
+      8714073.94432968,
+      8714073.944329478,
+      17385003.349549852,
+      1.1204974725842476e-09,
+      0.0,
+      0.0
+     ],
+     "build_s": 0.21372879997943528
+    },
+    "step": {
+     "volume": 16179.202165987426,
+     "area": 11080.397289211198,
+     "solids": 1,
+     "valid": true,
+     "faces": 24,
+     "bbox": [
+      -42.0,
+      -42.0,
+      0.0,
+      42.0,
+      42.0,
+      4.0
+     ],
+     "center": [
+      -2.1361250272294873e-15,
+      -8.713141558436068e-16,
+      2.0
+     ],
+     "inertia": [
+      8714073.94432968,
+      8714073.944329476,
+      17385003.349549845,
+      9.74978320300579e-10,
+      -5.4569682106375694e-12,
+      3.637978807091713e-11
+     ],
+     "read_s": 0.028696399996988475,
+     "total_s": 0.05795930000022054
+    },
+    "wall_s": 1.0342,
+    "rc": 0
+   },
+   "diffs": {
+    "vol": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    },
+    "area": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    },
+    "solids": {
+     "ref": {
+      "kern": 1,
+      "fc": 1
+     },
+     "step": {
+      "kern": 1,
+      "fc": 1
+     }
+    },
+    "center": {
+     "ref_rel": 0.00265610283,
+     "step_rel": 0.002923118458
+    }
+   },
+   "status": "OK",
+   "detail": ""
+  },
+  "r9_flange_bolt_circle_revolve": {
+   "name": "r9_flange_bolt_circle_revolve",
+   "recipe": "evidence/round9/recipes/r9_flange_bolt_circle_revolve.json",
+   "folder": null,
+   "ops": [
+    "revolve",
+    "fillet",
+    "hole",
+    "chamfer"
+   ],
+   "sha256": "770646c1906aefce1a181e7a8430fa07fc4ec4bf9b5a3f30ba5bd742a3a60936",
+   "tried": 1,
+   "heat_build": 66.0,
+   "times": {
+    "kern_build_s": 0.1932,
+    "kern_measure_s": 0.1996,
+    "kern_check_s": 0.1988,
+    "fc_build_s": 0.1037,
+    "fc_wall_s": 0.9161,
+    "fc_step_read_s": 0.0139,
+    "fc_step_total_s": 0.041
+   },
+   "kern": {
+    "build": {
+     "rc": 0,
+     "exit": 0,
+     "ok": true,
+     "result": "rim_chamfer",
+     "solids": 1,
+     "faces": 14,
+     "edges": 29,
+     "vertices": 20,
+     "step_bytes": 17189
+    },
+    "measure": {
+     "rc": 0,
+     "volume": 130525.07413671585,
+     "area": 33707.27981323587,
+     "center": [
+      -3.055645042617831e-15,
+      3.659357654973583e-16,
+      13.364443871148554
+     ],
+     "inertia": [
+      109210726.83057927,
+      109210726.8305433,
+      166415921.6475702,
+      -8.585722355292091e-09,
+      -2.4497686095044106e-09,
+      -3.5167332231214175e-10
+     ],
+     "ok": true
+    },
+    "check": {
+     "exit": 0,
+     "ok": true,
+     "passed": 2,
+     "total": 2,
+     "summary": "OK 2 checks",
+     "failed": [],
+     "rules": "rules_generic.json"
+    }
+   },
+   "heat_measure": 66.0,
+   "heat_check": 66.0,
+   "fc": {
+    "ref": {
+     "volume": 130525.07413671585,
+     "area": 33707.27981323588,
+     "solids": 1,
+     "valid": true,
+     "faces": 14,
+     "bbox": [
+      -56.0,
+      -56.0,
+      0.0,
+      56.0,
+      56.0,
+      52.0
+     ],
+     "center": [
+      5.574375392855453e-16,
+      4.856693468283454e-16,
+      13.364443871148554
+     ],
+     "inertia": [
+      109210726.83058059,
+      109210726.83054288,
+      166415921.6475711,
+      6.6591323464926585e-09,
+      -8.282626813805215e-09,
+      -6.894156446596572e-10
+     ],
+     "build_s": 0.10374059999594465
+    },
+    "step": {
+     "volume": 130525.07413671583,
+     "area": 33707.27981323587,
+     "solids": 1,
+     "valid": true,
+     "faces": 14,
+     "bbox": [
+      -56.0,
+      -56.0,
+      0.0,
+      56.0,
+      56.0,
+      52.0000001
+     ],
+     "center": [
+      -8.640281858925954e-16,
+      -1.1641292447048769e-15,
+      13.364443871148557
+     ],
+     "inertia": [
+      109210726.83058056,
+      109210726.83054286,
+      166415921.6475711,
+      5.69592418322575e-09,
+      -6.251130835173554e-09,
+      -1.3908615672501483e-09
+     ],
+     "read_s": 0.01394790000631474,
+     "total_s": 0.04097220001858659
+    },
+    "wall_s": 0.9161,
+    "rc": 0
+   },
+   "diffs": {
+    "vol": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    },
+    "area": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    },
+    "solids": {
+     "ref": {
+      "kern": 1,
+      "fc": 1
+     },
+     "step": {
+      "kern": 1,
+      "fc": 1
+     }
+    },
+    "center": {
+     "ref_rel": 0.003613082582,
+     "step_rel": 0.002191616857
+    }
+   },
+   "status": "OK",
+   "detail": ""
+  },
+  "r9_flange_octagon_bolts": {
+   "name": "r9_flange_octagon_bolts",
+   "recipe": "evidence/round9/recipes/r9_flange_octagon_bolts.json",
+   "folder": null,
+   "ops": [
+    "prism",
+    "cylinder",
+    "fuse",
+    "hole",
+    "hole"
+   ],
+   "sha256": "8d7a0d94cbb33ed077e01e7a2ef8813cbfaa4c3b7a98a6d8adab1a779469fddf",
+   "tried": 1,
+   "heat_build": 66.0,
+   "times": {
+    "kern_build_s": 0.1919,
+    "kern_measure_s": 0.1837,
+    "kern_check_s": 0.1738,
+    "fc_build_s": 0.1223,
+    "fc_wall_s": 0.9304,
+    "fc_step_read_s": 0.023,
+    "fc_step_total_s": 0.0403
+   },
+   "kern": {
+    "build": {
+     "rc": 0,
+     "exit": 0,
+     "ok": true,
+     "result": "bolt_circle",
+     "solids": 1,
+     "faces": 25,
+     "edges": 61,
+     "vertices": 43,
+     "step_bytes": 33974
+    },
+    "measure": {
+     "rc": 0,
+     "volume": 53583.27549177665,
+     "area": 17629.543131025883,
+     "center": [
+      -7.80780120244335e-16,
+      5.431513879960591e-16,
+      5.1841215867087245
+     ],
+     "inertia": [
+      32892278.450872246,
+      32892278.450872246,
+      64483618.9493471,
+      -3.7834979593753815e-10,
+      2.997061592499437e-10,
+      -9.650476315557245e-11
+     ],
+     "ok": true
+    },
+    "check": {
+     "exit": 0,
+     "ok": true,
+     "passed": 2,
+     "total": 2,
+     "summary": "OK 2 checks",
+     "failed": [],
+     "rules": "rules_generic.json"
+    }
+   },
+   "heat_measure": 66.0,
+   "heat_check": 66.0,
+   "fc": {
+    "ref": {
+     "volume": 53583.27549177662,
+     "area": 17629.54313102588,
+     "solids": 1,
+     "valid": true,
+     "faces": 25,
+     "bbox": [
+      -46.19397662556434,
+      -46.19397662556434,
+      0.0,
+      46.19397662556434,
+      46.19397662556434,
+      14.0
+     ],
+     "center": [
+      -4.243370218719214e-18,
+      2.476006522622661e-15,
+      5.184121586708724
+     ],
+     "inertia": [
+      32892278.45087226,
+      32892278.450872216,
+      64483618.94934711,
+      -6.948539521545172e-10,
+      -7.090448340638596e-12,
+      2.375906992357477e-10
+     ],
+     "build_s": 0.1223005999927409
+    },
+    "step": {
+     "volume": 53583.27549177665,
+     "area": 17629.54313102588,
+     "solids": 1,
+     "valid": true,
+     "faces": 25,
+     "bbox": [
+      -46.193976625564346,
+      -46.19397662556435,
+      0.0,
+      46.19397662556434,
+      46.193976625564346,
+      14.0
+     ],
+     "center": [
+      -5.092044262463054e-16,
+      3.4625900984748768e-15,
+      5.18412158670872
+     ],
+     "inertia": [
+      32892278.450872306,
+      32892278.4508722,
+      64483618.94934713,
+      -1.635635271668434e-08,
+      -5.413644212354631e-11,
+      4.670808299930093e-10
+     ],
+     "read_s": 0.02303879999089986,
+     "total_s": 0.0402567999844905
+    },
+    "wall_s": 0.9304,
+    "rc": 0
+   },
+   "diffs": {
+    "vol": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    },
+    "area": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    },
+    "solids": {
+     "ref": {
+      "kern": 1,
+      "fc": 1
+     },
+     "step": {
+      "kern": 1,
+      "fc": 1
+     }
+    },
+    "center": {
+     "ref_rel": 0.001932855135,
+     "step_rel": 0.00291943871
+    }
+   },
+   "status": "OK",
+   "detail": ""
+  },
+  "r9_gear_on_shaft": {
+   "name": "r9_gear_on_shaft",
+   "recipe": "evidence/round9/recipes/r9_gear_on_shaft.json",
+   "folder": null,
+   "ops": [
+    "gear",
+    "cylinder",
+    "cylinder",
+    "fuse"
+   ],
+   "sha256": "7b45e0df5e8c0c8c543926afca6e06f199a0c84ce972fe458d21985cc186e3a5",
+   "tried": 1,
+   "heat_build": 66.0,
+   "times": {
+    "kern_build_s": 0.3349,
+    "kern_measure_s": 0.3222,
+    "kern_check_s": 0.331,
+    "fc_build_s": 40.0089,
+    "fc_wall_s": 43.1662,
+    "fc_step_read_s": 1.6011,
+    "fc_step_total_s": 2.3801
+   },
+   "kern": {
+    "build": {
+     "rc": 0,
+     "exit": 0,
+     "ok": true,
+     "result": "geared_shaft",
+     "solids": 1,
+     "faces": 824,
+     "edges": 2457,
+     "vertices": 1638,
+     "step_bytes": 1344499
+    },
+    "measure": {
+     "rc": 0,
+     "volume": 5105.551462510574,
+     "area": 2933.7125555159064,
+     "center": [
+      -4.395024103770183e-13,
+      1.3531114963812514e-12,
+      6.878245659706085
+     ],
+     "inertia": [
+      400952.9384763121,
+      400952.93847635284,
+      305537.42420145875,
+      -1.737278861239727e-08,
+      7.775172211942139e-10,
+      -2.207566145663101e-09
+     ],
+     "ok": true
+    },
+    "check": {
+     "exit": 0,
+     "ok": true,
+     "passed": 2,
+     "total": 2,
+     "summary": "OK 2 checks",
+     "failed": [],
+     "rules": "rules_generic.json"
+    }
+   },
+   "heat_measure": 66.0,
+   "heat_check": 66.0,
+   "fc": {
+    "ref": {
+     "volume": 5105.709233710709,
+     "area": 2933.761492460311,
+     "solids": 1,
+     "valid": true,
+     "faces": 4856,
+     "bbox": [
+      -14.0,
+      -14.0,
+      -5.0,
+      14.0,
+      14.0,
+      33.0
+     ],
+     "center": [
+      -1.247354198170809e-15,
+      -1.4566840176776346e-15,
+      6.87817216968694
+     ],
+     "inertia": [
+      400968.2061748508,
+      400968.2061748499,
+      305564.04501810623,
+      -6.111356260772002e-11,
+      -1.9380056365907094e-11,
+      -2.4078254029744144e-11
+     ],
+     "build_s": 40.00894800000242
+    },
+    "step": {
+     "volume": 5105.551462511779,
+     "area": 2933.7125555158937,
+     "solids": 1,
+     "valid": true,
+     "faces": 824,
+     "bbox": [
+      -13.999999999999922,
+      -13.999999999999961,
+      -5.0,
+      13.999999999999998,
+      13.999999999999961,
+      33.0
+     ],
+     "center": [
+      1.6808983360688626e-15,
+      -2.458657528327702e-15,
+      6.878245659706055
+     ],
+     "inertia": [
+      400952.93847637845,
+      400952.9384763782,
+      305537.42420154245,
+      -1.3626393849146227e-10,
+      1.7626956699780913e-11,
+      -4.9097997059113956e-11
+     ],
+     "read_s": 1.6010555000102613,
+     "total_s": 2.3800972999888472
+    },
+    "wall_s": 43.1662,
+    "rc": 0
+   },
+   "diffs": {
+    "vol": {
+     "ref_rel": 3.0900937e-05,
+     "step_rel": 0.0
+    },
+    "area": {
+     "ref_rel": 1.6680614e-05,
+     "step_rel": 0.0
+    },
+    "solids": {
+     "ref": {
+      "kern": 1,
+      "fc": 1
+     },
+     "step": {
+      "kern": 1,
+      "fc": 1
+     }
+    },
+    "center": {
+     "ref_rel": 1.354568180399,
+     "step_rel": 1.35557015391
+    }
+   },
+   "status": "OK",
+   "detail": ""
+  },
+  "r9_hinge_leaf_left": {
+   "name": "r9_hinge_leaf_left",
+   "recipe": "evidence/round9/recipes/r9_hinge_leaf_left.json",
+   "folder": null,
+   "ops": [
+    "box",
+    "cylinder",
+    "cylinder",
+    "fuse",
+    "hole",
+    "hole"
+   ],
+   "sha256": "8a260bbfc441261b9c2ae56ff82b61fb40f8ab4ab2c0425223fd939ec1ce080d",
+   "tried": 1,
+   "heat_build": 67.0,
+   "times": {
+    "kern_build_s": 0.1124,
+    "kern_measure_s": 0.1069,
+    "kern_check_s": 0.1378,
+    "fc_build_s": 0.0983,
+    "fc_wall_s": 0.8879,
+    "fc_step_read_s": 0.0266,
+    "fc_step_total_s": 0.0409
+   },
+   "kern": {
+    "build": {
+     "rc": 0,
+     "exit": 0,
+     "ok": true,
+     "result": "screws",
+     "solids": 1,
+     "faces": 15,
+     "edges": 49,
+     "vertices": 36,
+     "step_bytes": 23586
+    },
+    "measure": {
+     "rc": 0,
+     "volume": 3748.2410930011943,
+     "area": 3198.0516816855525,
+     "center": [
+      14.386443396450476,
+      15.000000000000002,
+      1.867616294403922
+     ],
+     "inertia": [
+      339060.20096957823,
+      542278.9927531905,
+      858984.5860978756,
+      3.4924596548080444e-10,
+      21344.3782921198,
+      1.4551915228366852e-11
+     ],
+     "ok": true
+    },
+    "check": {
+     "exit": 0,
+     "ok": true,
+     "passed": 2,
+     "total": 2,
+     "summary": "OK 2 checks",
+     "failed": [],
+     "rules": "rules_generic.json"
+    }
+   },
+   "heat_measure": 67.0,
+   "heat_check": 67.0,
+   "fc": {
+    "ref": {
+     "volume": 3748.2410930011933,
+     "area": 3198.0516816855506,
+     "solids": 1,
+     "valid": true,
+     "faces": 15,
+     "bbox": [
+      -5.0,
+      0.0,
+      -2.0,
+      36.0,
+      30.0,
+      8.0
+     ],
+     "center": [
+      14.386443396450474,
+      14.999999999999998,
+      1.867616294403923
+     ],
+     "inertia": [
+      339060.20096957835,
+      542278.9927531898,
+      858984.5860978756,
+      0.0,
+      21344.378292119858,
+      -2.9103830456733704e-11
+     ],
+     "build_s": 0.09831319999648258
+    },
+    "step": {
+     "volume": 3748.2410930011933,
+     "area": 3198.051681685551,
+     "solids": 1,
+     "valid": true,
+     "faces": 15,
+     "bbox": [
+      -5.0,
+      0.0,
+      -2.0,
+      36.0,
+      30.0,
+      8.0
+     ],
+     "center": [
+      14.386443396450478,
+      14.999999999999998,
+      1.867616294403922
+     ],
+     "inertia": [
+      339060.2009695786,
+      542278.99275319,
+      858984.5860978751,
+      -2.3283064365386963e-10,
+      21344.378292119844,
+      -1.4551915228366852e-11
+     ],
+     "read_s": 0.02664969998295419,
+     "total_s": 0.04089969999040477
+    },
+    "wall_s": 0.8879,
+    "rc": 0
+   },
+   "diffs": {
+    "vol": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    },
+    "area": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    },
+    "solids": {
+     "ref": {
+      "kern": 1,
+      "fc": 1
+     },
+     "step": {
+      "kern": 1,
+      "fc": 1
+     }
+    },
+    "center": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    }
+   },
+   "status": "OK",
+   "detail": ""
+  },
+  "r9_hinge_leaf_right": {
+   "name": "r9_hinge_leaf_right",
+   "recipe": "evidence/round9/recipes/r9_hinge_leaf_right.json",
+   "folder": null,
+   "ops": [
+    "box",
+    "cylinder",
+    "fuse",
+    "hole",
+    "hole"
+   ],
+   "sha256": "6ca8a3f54d20ba14ae6ef9083d62ca7af45db2f874b216f689c8da4818fc6f9f",
+   "tried": 1,
+   "heat_build": 67.0,
+   "times": {
+    "kern_build_s": 0.086,
+    "kern_measure_s": 0.0715,
+    "kern_check_s": 0.0831,
+    "fc_build_s": 0.0759,
+    "fc_wall_s": 1.0392,
+    "fc_step_read_s": 0.0225,
+    "fc_step_total_s": 0.0359
+   },
+   "kern": {
+    "build": {
+     "rc": 0,
+     "exit": 0,
+     "ok": true,
+     "result": "screws",
+     "solids": 1,
+     "faces": 16,
+     "edges": 46,
+     "vertices": 32,
+     "step_bytes": 22337
+    },
+    "measure": {
+     "rc": 0,
+     "volume": 3540.437935399824,
+     "area": 2953.741822128142,
+     "center": [
+      -15.262446845043266,
+      14.99039085891912,
+      1.7880916774322375
+     ],
+     "inertia": [
+      238224.67889219068,
+      489700.9809873579,
+      709901.2519962582,
+      445.71182336308993,
+      -17070.940744705906,
+      24.09944494217052
+     ],
+     "ok": true
+    },
+    "check": {
+     "exit": 0,
+     "ok": true,
+     "passed": 2,
+     "total": 2,
+     "summary": "OK 2 checks",
+     "failed": [],
+     "rules": "rules_generic.json"
+    }
+   },
+   "heat_measure": 67.0,
+   "heat_check": 67.0,
+   "fc": {
+    "ref": {
+     "volume": 3537.198680024529,
+     "area": 2950.134193833189,
+     "solids": 1,
+     "valid": true,
+     "faces": 15,
+     "bbox": [
+      -36.0,
+      0.0,
+      -2.0,
+      5.0,
+      30.0,
+      8.0
+     ],
+     "center": [
+      -15.274444554299137,
+      15.000000000000002,
+      1.7874429664973073
+     ],
+     "inertia": [
+      237843.89209434413,
+      489142.4719458218,
+      708965.8958516459,
+      1.1641532182693481e-10,
+      -17040.893096150292,
+      0.0
+     ],
+     "build_s": 0.07591849999153055
+    },
+    "step": {
+     "volume": 3540.4379353998243,
+     "area": 2953.7418221281414,
+     "solids": 1,
+     "valid": true,
+     "faces": 16,
+     "bbox": [
+      -36.0,
+      0.0,
+      -2.0,
+      5.0,
+      30.0,
+      8.0
+     ],
+     "center": [
+      -15.262446845043259,
+      14.990390858919115,
+      1.7880916774322377
+     ],
+     "inertia": [
+      238224.67889219115,
+      489700.98098735826,
+      709901.251996258,
+      445.71182336320635,
+      -17070.94074470592,
+      24.09944494215597
+     ],
+     "read_s": 0.02247269998770207,
+     "total_s": 0.035861299984389916
+    },
+    "wall_s": 1.0392,
+    "rc": 0
+   },
+   "diffs": {
+    "vol": {
+     "ref_rel": 0.00091576857,
+     "step_rel": 0.0
+    },
+    "area": {
+     "ref_rel": 0.001222869218,
+     "step_rel": 0.0
+    },
+    "solids": {
+     "ref": {
+      "kern": 1,
+      "fc": 1
+     },
+     "step": {
+      "kern": 1,
+      "fc": 1
+     }
+    },
+    "center": {
+     "ref_rel": 0.000785475977,
+     "step_rel": 0.0
+    }
+   },
+   "status": "DIFFERS",
+   "fc_matches_kern_step": false,
+   "detail": "volume kern 3540.43794 vs FC 3537.19868 (rel 9.16e-04); area kern 2953.74182 vs FC 2950.13419 (rel 1.22e-03)",
+   "problem_step": "evidence/round9/problem_steps/r9_hinge_leaf_right.step"
+  },
+  "r9_hinge_pin_headed": {
+   "name": "r9_hinge_pin_headed",
+   "recipe": "evidence/round9/recipes/r9_hinge_pin_headed.json",
+   "folder": null,
+   "ops": [
+    "cylinder",
+    "cylinder",
+    "fuse",
+    "cylinder",
+    "polar",
+    "chamfer"
+   ],
+   "sha256": "a400663960de076d92c59aad86b28052f52dc93b6c4fc6c9f6ced8aaedc53d73",
+   "tried": 1,
+   "heat_build": 67.0,
+   "times": {
+    "kern_build_s": 0.1983,
+    "kern_measure_s": 0.211,
+    "kern_check_s": 0.1965,
+    "fc_build_s": 0.297,
+    "fc_wall_s": 1.2753,
+    "fc_step_read_s": 0.0536,
+    "fc_step_total_s": 0.0965
+   },
+   "kern": {
+    "build": {
+     "rc": 0,
+     "exit": 0,
+     "ok": true,
+     "result": "crown",
+     "solids": 1,
+     "faces": 60,
+     "edges": 136,
+     "vertices": 97,
+     "step_bytes": 75375
+    },
+    "measure": {
+     "rc": 0,
+     "volume": 804.4220608419944,
+     "area": 777.5627029320589,
+     "center": [
+      1.9467014300859323e-16,
+      -3.1580536037009353e-15,
+      22.086523645773063
+     ],
+     "inertia": [
+      106084.3684042363,
+      106084.3684042363,
+      4415.447315068974,
+      5.90430482283466e-12,
+      9.665273204269343e-12,
+      3.643763387597983e-11
+     ],
+     "ok": true
+    },
+    "check": {
+     "exit": 0,
+     "ok": true,
+     "passed": 2,
+     "total": 2,
+     "summary": "OK 2 checks",
+     "failed": [],
+     "rules": "rules_generic.json"
+    }
+   },
+   "heat_measure": 67.0,
+   "heat_check": 67.0,
+   "fc": {
+    "ref": {
+     "volume": 804.4220608419945,
+     "area": 777.5627029320591,
+     "solids": 1,
+     "valid": true,
+     "faces": 60,
+     "bbox": [
+      -5.0,
+      -5.0,
+      0.0,
+      5.0,
+      5.0,
+      36.0
+     ],
+     "center": [
+      -1.9874158520551166e-16,
+      -8.424156358855031e-17,
+      22.08652364577308
+     ],
+     "inertia": [
+      106084.3684042358,
+      106084.36840423598,
+      4415.447315069,
+      4.3303101579959247e-13,
+      3.911766410887599e-13,
+      2.8279762395729583e-13
+     ],
+     "build_s": 0.29697440000018105
+    },
+    "step": {
+     "volume": 804.4220608419959,
+     "area": 777.562702932059,
+     "solids": 1,
+     "valid": true,
+     "faces": 60,
+     "bbox": [
+      -5.0000001,
+      -5.0000001,
+      0.0,
+      5.0000001,
+      5.0000001,
+      36.0000001
+     ],
+     "center": [
+      -2.2537012184630784e-17,
+      -1.0331245031479387e-16,
+      22.086523645773056
+     ],
+     "inertia": [
+      106084.36840423639,
+      106084.36840423656,
+      4415.447315069005,
+      3.226855818283781e-13,
+      -1.1899511192354888e-12,
+      9.239732676688275e-13
+     ],
+     "read_s": 0.05358969999360852,
+     "total_s": 0.09645240000099875
+    },
+    "wall_s": 1.2753,
+    "rc": 0
+   },
+   "diffs": {
+    "vol": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    },
+    "area": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    },
+    "solids": {
+     "ref": {
+      "kern": 1,
+      "fc": 1
+     },
+     "step": {
+      "kern": 1,
+      "fc": 1
+     }
+    },
+    "center": {
+     "ref_rel": 0.00307381204,
+     "step_rel": 0.003054741153
+    }
+   },
+   "status": "OK",
+   "detail": ""
+  },
+  "r9_knob_fluted_skirt": {
+   "name": "r9_knob_fluted_skirt",
+   "recipe": "evidence/round9/recipes/r9_knob_fluted_skirt.json",
+   "folder": null,
+   "ops": [
+    "revolve",
+    "cylinder",
+    "polar",
+    "hole"
+   ],
+   "sha256": "3152d6846832a288e7db43c1ae0d05a109eb9115ee16730b091cfa4f9806fc0c",
+   "tried": 1,
+   "heat_build": 67.0,
+   "times": {
+    "kern_build_s": 0.2877,
+    "kern_measure_s": 0.2781,
+    "kern_check_s": 0.279,
+    "fc_build_s": 0.2442,
+    "fc_wall_s": 1.2183,
+    "fc_step_read_s": 0.0433,
+    "fc_step_total_s": 0.0843
+   },
+   "kern": {
+    "build": {
+     "rc": 0,
+     "exit": 0,
+     "ok": true,
+     "result": "bore",
+     "solids": 1,
+     "faces": 53,
+     "edges": 120,
+     "vertices": 85,
+     "step_bytes": 66364
+    },
+    "measure": {
+     "rc": 0,
+     "volume": 11819.16942122339,
+     "area": 3685.1049538337174,
+     "center": [
+      -6.032848586810909e-16,
+      7.777710097941897e-17,
+      6.93465739458457
+     ],
+     "inertia": [
+      1043903.9914352588,
+      1043903.9914352589,
+      1700002.307079059,
+      -4.828134744832059e-11,
+      4.0145763211324434e-11,
+      6.101287641974869e-11
+     ],
+     "ok": true
+    },
+    "check": {
+     "exit": 0,
+     "ok": true,
+     "passed": 2,
+     "total": 2,
+     "summary": "OK 2 checks",
+     "failed": [],
+     "rules": "rules_generic.json"
+    }
+   },
+   "heat_measure": 67.0,
+   "heat_check": 67.0,
+   "fc": {
+    "ref": {
+     "volume": 11819.169421223414,
+     "area": 3685.1049538337093,
+     "solids": 1,
+     "valid": true,
+     "faces": 53,
+     "bbox": [
+      -17.0,
+      -17.0,
+      0.0,
+      17.0,
+      17.0,
+      14.0
+     ],
+     "center": [
+      9.618851686605926e-17,
+      -2.0123109128038428e-15,
+      6.934657394584577
+     ],
+     "inertia": [
+      1043903.991435271,
+      1043903.9914352528,
+      1700002.3070790693,
+      6.053835230635086e-11,
+      1.515975031291484e-11,
+      -2.823249652559375e-11
+     ],
+     "build_s": 0.24420220000320114
+    },
+    "step": {
+     "volume": 11819.169421223385,
+     "area": 3685.104953833715,
+     "solids": 1,
+     "valid": true,
+     "faces": 53,
+     "bbox": [
+      -17.0000001,
+      -17.0000001,
+      0.0,
+      17.0000001,
+      17.0000001,
+      14.0000001
+     ],
+     "center": [
+      1.0655884134068154e-16,
+      -2.574472949597214e-16,
+      6.93465739458459
+     ],
+     "inertia": [
+      1043903.9914352706,
+      1043903.9914352513,
+      1700002.307079068,
+      -8.737630720142839e-13,
+      1.3778617522960123e-11,
+      1.9154559318687637e-12
+     ],
+     "read_s": 0.043302000005496666,
+     "total_s": 0.08434739999938756
+    },
+    "wall_s": 1.2183,
+    "rc": 0
+   },
+   "diffs": {
+    "vol": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    },
+    "area": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    },
+    "solids": {
+     "ref": {
+      "kern": 1,
+      "fc": 1
+     },
+     "step": {
+      "kern": 1,
+      "fc": 1
+     }
+    },
+    "center": {
+     "ref_rel": 0.002090088014,
+     "step_rel": 0.0007098437
+    }
+   },
+   "status": "OK",
+   "detail": ""
+  },
+  "r9_knob_wing_finger": {
+   "name": "r9_knob_wing_finger",
+   "recipe": "evidence/round9/recipes/r9_knob_wing_finger.json",
+   "folder": null,
+   "ops": [
+    "cylinder",
+    "prism",
+    "fuse",
+    "hole",
+    "chamfer"
+   ],
+   "sha256": "49c4fad957b850b5c85ec1b3c6f6d4fb96cce1c4032cc3231f4059b1b178a097",
+   "tried": 1,
+   "heat_build": 71.0,
+   "times": {
+    "kern_build_s": 0.0626,
+    "kern_measure_s": 0.0539,
+    "kern_check_s": 0.0547,
+    "fc_build_s": 0.058,
+    "fc_wall_s": 0.8796,
+    "fc_step_read_s": 0.0172,
+    "fc_step_total_s": 0.0265
+   },
+   "kern": {
+    "build": {
+     "rc": 0,
+     "exit": 0,
+     "ok": true,
+     "result": "top_chamfer",
+     "solids": 1,
+     "faces": 15,
+     "edges": 36,
+     "vertices": 25,
+     "step_bytes": 18196
+    },
+    "measure": {
+     "rc": 0,
+     "volume": 6787.910226486748,
+     "area": 2827.996529835772,
+     "center": [
+      -6.808077806206239e-16,
+      -3.050909286780628e-16,
+      9.419557652053117
+     ],
+     "inertia": [
+      298230.6061786137,
+      744200.7059734517,
+      734487.6194912733,
+      6.073888205256468e-12,
+      -1.8826759933827837e-11,
+      -3.227548028937215e-11
+     ],
+     "ok": true
+    },
+    "check": {
+     "exit": 0,
+     "ok": true,
+     "passed": 2,
+     "total": 2,
+     "summary": "OK 2 checks",
+     "failed": [],
+     "rules": "rules_generic.json"
+    }
+   },
+   "heat_measure": 71.0,
+   "heat_check": 71.0,
+   "fc": {
+    "ref": {
+     "volume": 6787.910226486746,
+     "area": 2827.996529835771,
+     "solids": 1,
+     "valid": true,
+     "faces": 15,
+     "bbox": [
+      -22.0,
+      -10.0,
+      0.0,
+      22.0,
+      10.0,
+      18.0
+     ],
+     "center": [
+      -2.67974876339418e-16,
+      -6.928596961748897e-16,
+      9.419557652053118
+     ],
+     "inertia": [
+      298230.60617861536,
+      744200.7059734506,
+      734487.6194912742,
+      -1.023058305459484e-11,
+      1.1969754901559794e-11,
+      -1.96296857046593e-12
+     ],
+     "build_s": 0.05803640000522137
+    },
+    "step": {
+     "volume": 6787.910226486745,
+     "area": 2827.996529835771,
+     "solids": 1,
+     "valid": true,
+     "faces": 15,
+     "bbox": [
+      -22.0,
+      -10.0000001,
+      0.0,
+      22.0,
+      10.0000001,
+      18.0000001
+     ],
+     "center": [
+      -1.133135951708672e-15,
+      -1.3490443105156825e-16,
+      9.41955765205312
+     ],
+     "inertia": [
+      298230.6061786151,
+      744200.7059734507,
+      734487.6194912744,
+      -7.632767160394424e-12,
+      -1.6006191276201096e-11,
+      9.615099264416239e-12
+     ],
+     "read_s": 0.017188400001032278,
+     "total_s": 0.026488400006201118
+    },
+    "wall_s": 0.8796,
+    "rc": 0
+   },
+   "diffs": {
+    "vol": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    },
+    "area": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    },
+    "solids": {
+     "ref": {
+      "kern": 1,
+      "fc": 1
+     },
+     "step": {
+      "kern": 1,
+      "fc": 1
+     }
+    },
+    "center": {
+     "ref_rel": 0.000412832904,
+     "step_rel": 0.000452328171
+    }
+   },
+   "status": "OK",
+   "detail": ""
+  },
+  "r9_motor_mount_30_slots": {
+   "name": "r9_motor_mount_30_slots",
+   "recipe": "evidence/round9/recipes/r9_motor_mount_30_slots.json",
+   "folder": null,
+   "ops": [
+    "box",
+    "fillet",
+    "hole",
+    "slot",
+    "slot",
+    "slot",
+    "slot"
+   ],
+   "sha256": "ed4bcb75110edde06a7699617b4193be7d529f17cf28f3d08b00c5507d636a25",
+   "tried": 1,
+   "heat_build": 71.0,
+   "times": {
+    "kern_build_s": 0.1627,
+    "kern_measure_s": 0.1904,
+    "kern_check_s": 0.1503,
+    "fc_build_s": 0.2385,
+    "fc_wall_s": 1.097,
+    "fc_step_read_s": 0.0409,
+    "fc_step_total_s": 0.0628
+   },
+   "kern": {
+    "build": {
+     "rc": 0,
+     "exit": 0,
+     "ok": true,
+     "result": "slot_bl",
+     "solids": 1,
+     "faces": 27,
+     "edges": 75,
+     "vertices": 50,
+     "step_bytes": 39028
+    },
+    "measure": {
+     "rc": 0,
+     "volume": 25512.56416894302,
+     "area": 11261.542463987873,
+     "center": [
+      34.99793792798827,
+      34.99999999999998,
+      3.000000000000001
+     ],
+     "inertia": [
+      11471442.296332177,
+      11471442.18784909,
+      22789809.09916761,
+      -1.4901161193847656e-08,
+      1.3969838619232178e-09,
+      -1.3969838619232178e-09
+     ],
+     "ok": true
+    },
+    "check": {
+     "exit": 0,
+     "ok": true,
+     "passed": 2,
+     "total": 2,
+     "summary": "OK 2 checks",
+     "failed": [],
+     "rules": "rules_generic.json"
+    }
+   },
+   "heat_measure": 71.0,
+   "heat_check": 71.0,
+   "fc": {
+    "ref": {
+     "volume": 25512.56416894302,
+     "area": 11261.542463987864,
+     "solids": 1,
+     "valid": true,
+     "faces": 27,
+     "bbox": [
+      -8.881784197001252e-16,
+      -8.881784197001252e-16,
+      -1.1368683772161603e-13,
+      70.0,
+      70.0,
+      6.0
+     ],
+     "center": [
+      34.99793792798826,
+      34.99999999999999,
+      2.9999999999999996
+     ],
+     "inertia": [
+      11471442.296332143,
+      11471442.18784912,
+      22789809.099167563,
+      -1.862645149230957e-08,
+      0.0,
+      -1.862645149230957e-09
+     ],
+     "build_s": 0.2384889000095427
+    },
+    "step": {
+     "volume": 25512.56416894302,
+     "area": 11261.54246398787,
+     "solids": 1,
+     "valid": true,
+     "faces": 27,
+     "bbox": [
+      0.0,
+      0.0,
+      0.0,
+      70.0,
+      70.0,
+      6.0
+     ],
+     "center": [
+      34.99793792798829,
+      34.99999999999999,
+      2.9999999999999996
+     ],
+     "inertia": [
+      11471442.29633212,
+      11471442.187849093,
+      22789809.099167533,
+      3.725290298461914e-09,
+      1.3969838619232178e-09,
+      -9.313225746154785e-10
+     ],
+     "read_s": 0.04091290000360459,
+     "total_s": 0.06283429998438805
+    },
+    "wall_s": 1.097,
+    "rc": 0
+   },
+   "diffs": {
+    "vol": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    },
+    "area": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    },
+    "solids": {
+     "ref": {
+      "kern": 1,
+      "fc": 1
+     },
+     "step": {
+      "kern": 1,
+      "fc": 1
+     }
+    },
+    "center": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    }
+   },
+   "status": "OK",
+   "detail": ""
+  },
+  "r9_motor_mount_u_bracket": {
+   "name": "r9_motor_mount_u_bracket",
+   "recipe": "evidence/round9/recipes/r9_motor_mount_u_bracket.json",
+   "folder": null,
+   "ops": [
+    "box",
+    "box",
+    "box",
+    "fuse",
+    "hole",
+    "slot",
+    "slot"
+   ],
+   "sha256": "b8367118364fdcc54bb0481fe22bbc51fd0dfbf3a7792b71d41d1fb36ed9105f",
+   "tried": 1,
+   "heat_build": 71.0,
+   "times": {
+    "kern_build_s": 0.0878,
+    "kern_measure_s": 0.0764,
+    "kern_check_s": 0.0935,
+    "fc_build_s": 0.1202,
+    "fc_wall_s": 0.9595,
+    "fc_step_read_s": 0.0211,
+    "fc_step_total_s": 0.0407
+   },
+   "kern": {
+    "build": {
+     "rc": 0,
+     "exit": 0,
+     "ok": true,
+     "result": "slot_r",
+     "solids": 1,
+     "faces": 20,
+     "edges": 54,
+     "vertices": 36,
+     "step_bytes": 25772
+    },
+    "measure": {
+     "rc": 0,
+     "volume": 47846.2301973354,
+     "area": 19815.92918860103,
+     "center": [
+      44.99999999999994,
+      24.999999999999986,
+      14.08390375799689
+     ],
+     "inertia": [
+      20032173.430134833,
+      68051577.29832359,
+      68908039.3834816,
+      -8.195638656616211e-08,
+      -4.470348358154297e-08,
+      7.450580596923828e-09
+     ],
+     "ok": true
+    },
+    "check": {
+     "exit": 0,
+     "ok": true,
+     "passed": 2,
+     "total": 2,
+     "summary": "OK 2 checks",
+     "failed": [],
+     "rules": "rules_generic.json"
+    }
+   },
+   "heat_measure": 71.0,
+   "heat_check": 71.0,
+   "fc": {
+    "ref": {
+     "volume": 47846.23019733536,
+     "area": 19815.929188601025,
+     "solids": 1,
+     "valid": true,
+     "faces": 20,
+     "bbox": [
+      0.0,
+      0.0,
+      0.0,
+      90.0,
+      50.0,
+      46.0
+     ],
+     "center": [
+      44.99999999999999,
+      25.000000000000014,
+      14.083903757996906
+     ],
+     "inertia": [
+      20032173.430134706,
+      68051577.2983234,
+      68908039.38348144,
+      1.4901161193847656e-08,
+      -3.725290298461914e-09,
+      1.4901161193847656e-08
+     ],
+     "build_s": 0.12024449999444187
+    },
+    "step": {
+     "volume": 47846.23019733534,
+     "area": 19815.929188601032,
+     "solids": 1,
+     "valid": true,
+     "faces": 20,
+     "bbox": [
+      0.0,
+      0.0,
+      0.0,
+      90.0,
+      50.0,
+      46.0
+     ],
+     "center": [
+      45.000000000000014,
+      25.000000000000025,
+      14.08390375799691
+     ],
+     "inertia": [
+      20032173.430134684,
+      68051577.29832333,
+      68908039.38348134,
+      5.960464477539063e-08,
+      -3.725290298461914e-09,
+      3.725290298461914e-08
+     ],
+     "read_s": 0.021050400013336912,
+     "total_s": 0.04071160001331009
+    },
+    "wall_s": 0.9595,
+    "rc": 0
+   },
+   "diffs": {
+    "vol": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    },
+    "area": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    },
+    "solids": {
+     "ref": {
+      "kern": 1,
+      "fc": 1
+     },
+     "step": {
+      "kern": 1,
+      "fc": 1
+     }
+    },
+    "center": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    }
+   },
+   "status": "OK",
+   "detail": ""
+  },
+  "r9_name_tag_text_cut": {
+   "name": "r9_name_tag_text_cut",
+   "recipe": "evidence/round9/recipes/r9_name_tag_text_cut.json",
+   "folder": null,
+   "ops": [
+    "prism",
+    "fillet",
+    "slot",
+    "slot",
+    "slot",
+    "slot",
+    "hole",
+    "hole"
+   ],
+   "sha256": "7293dcefd3c910b2fd37152c538c5dc463fa8dab9abc642171cda8953e126f74",
+   "tried": 1,
+   "heat_build": 71.0,
+   "times": {
+    "kern_build_s": 0.4465,
+    "kern_measure_s": 0.4471,
+    "kern_check_s": 0.4408,
+    "fc_build_s": 0.4003,
+    "fc_wall_s": 1.3773,
+    "fc_step_read_s": 0.0501,
+    "fc_step_total_s": 0.1999
+   },
+   "kern": {
+    "build": {
+     "rc": 0,
+     "exit": 0,
+     "ok": true,
+     "result": "mounts",
+     "solids": 1,
+     "faces": 37,
+     "edges": 97,
+     "vertices": 62,
+     "step_bytes": 48453
+    },
+    "measure": {
+     "rc": 0,
+     "volume": 9242.799337435468,
+     "area": 6123.933802750613,
+     "center": [
+      43.562899952262946,
+      15.034414493332946,
+      1.9908449304280695
+     ],
+     "inertia": [
+      738890.0453551263,
+      5904347.253128352,
+      6618768.260827823,
+      -7136.933153630234,
+      -47.63173327164259,
+      -2.9121018052101135
+     ],
+     "ok": true
+    },
+    "check": {
+     "exit": 0,
+     "ok": true,
+     "passed": 2,
+     "total": 2,
+     "summary": "OK 2 checks",
+     "failed": [],
+     "rules": "rules_generic.json"
+    }
+   },
+   "heat_measure": 71.0,
+   "heat_check": 71.0,
+   "fc": {
+    "ref": {
+     "volume": 9242.799337435463,
+     "area": 6123.93380275061,
+     "solids": 1,
+     "valid": true,
+     "faces": 37,
+     "bbox": [
+      -8.881784197001252e-16,
+      -1.7763568394002505e-15,
+      0.0,
+      86.0000001,
+      30.0,
+      4.0
+     ],
+     "center": [
+      43.562899952262974,
+      15.034414493332948,
+      1.9908449304280698
+     ],
+     "inertia": [
+      738890.0453551267,
+      5904347.253128339,
+      6618768.260827828,
+      -7136.933153629303,
+      -47.631733271759,
+      -2.912101805326529
+     ],
+     "build_s": 0.40028390000225045
+    },
+    "step": {
+     "volume": 9242.799337435465,
+     "area": 6123.933802750608,
+     "solids": 1,
+     "valid": true,
+     "faces": 37,
+     "bbox": [
+      -8.881784197001252e-16,
+      -8.881784197001252e-16,
+      0.0,
+      86.0000001,
+      30.0000001,
+      4.0
+     ],
+     "center": [
+      43.56289995226296,
+      15.034414493332948,
+      1.9908449304280695
+     ],
+     "inertia": [
+      738890.0453551263,
+      5904347.253128342,
+      6618768.2608278245,
+      -7136.933153629303,
+      -47.631733271759,
+      -2.912101805268321
+     ],
+     "read_s": 0.05006039998261258,
+     "total_s": 0.19985629999428056
+    },
+    "wall_s": 1.3773,
+    "rc": 0
+   },
+   "diffs": {
+    "vol": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    },
+    "area": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    },
+    "solids": {
+     "ref": {
+      "kern": 1,
+      "fc": 1
+     },
+     "step": {
+      "kern": 1,
+      "fc": 1
+     }
+    },
+    "center": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    }
+   },
+   "status": "OK",
+   "detail": ""
+  },
+  "r9_param_box_chamfer": {
+   "name": "r9_param_box_chamfer",
+   "recipe": "evidence/round9/recipes/r9_param_box_chamfer.json",
+   "folder": null,
+   "ops": [
+    "box",
+    "shell",
+    "chamfer",
+    "chamfer",
+    "slot"
+   ],
+   "sha256": "100bc4738499c0065a1a790b7346e7cd86ca62a285ea3d940054cacff8bccf58",
+   "tried": 1,
+   "heat_build": 71.0,
+   "times": {
+    "kern_build_s": 0.0566,
+    "kern_measure_s": 0.0458,
+    "kern_check_s": 0.043,
+    "fc_build_s": 0.1114,
+    "fc_wall_s": 0.9644,
+    "fc_step_read_s": 0.0182,
+    "fc_step_total_s": 0.0293
+   },
+   "kern": {
+    "build": {
+     "rc": 0,
+     "exit": 0,
+     "ok": true,
+     "result": "cable_notch",
+     "solids": 1,
+     "faces": 23,
+     "edges": 52,
+     "vertices": 32,
+     "step_bytes": 26294
+    },
+    "measure": {
+     "rc": 0,
+     "volume": 26853.817125817288,
+     "area": 22433.235145853338,
+     "center": [
+      42.00000000000001,
+      27.57183679344073,
+      9.290290132407003
+     ],
+     "inertia": [
+      12313203.03652431,
+      24495292.598615427,
+      32723638.319086283,
+      7.450580596923828e-09,
+      2.7939677238464355e-08,
+      -72322.30791462585
+     ],
+     "ok": true
+    },
+    "check": {
+     "exit": 0,
+     "ok": true,
+     "passed": 2,
+     "total": 2,
+     "summary": "OK 2 checks",
+     "failed": [],
+     "rules": "rules_generic.json"
+    }
+   },
+   "heat_measure": 71.0,
+   "heat_check": 71.0,
+   "fc": {
+    "ref": {
+     "volume": 26853.817125817346,
+     "area": 22433.235145853338,
+     "solids": 1,
+     "valid": true,
+     "faces": 23,
+     "bbox": [
+      -1.7763568394002505e-15,
+      -7.105427357601002e-15,
+      -1.7763568394002505e-14,
+      84.00000000000001,
+      54.000000000000014,
+      28.0
+     ],
+     "center": [
+      42.000000000000014,
+      27.571836793440678,
+      9.290290132406977
+     ],
+     "inertia": [
+      12313203.036524337,
+      24495292.59861532,
+      32723638.319086373,
+      -5.587935447692871e-08,
+      -1.1175870895385742e-08,
+      -72322.30791463982
+     ],
+     "build_s": 0.11143200000515208
+    },
+    "step": {
+     "volume": 26853.81712581731,
+     "area": 22433.235145853338,
+     "solids": 1,
+     "valid": true,
+     "faces": 23,
+     "bbox": [
+      -3.552713678800501e-15,
+      -1.7763568394002505e-15,
+      -7.105427357601002e-15,
+      84.0,
+      54.0,
+      28.000000000000014
+     ],
+     "center": [
+      42.00000000000003,
+      27.571836793440717,
+      9.290290132407007
+     ],
+     "inertia": [
+      12313203.03652427,
+      24495292.598615363,
+      32723638.31908627,
+      2.60770320892334e-08,
+      1.862645149230957e-08,
+      -72322.30791461468
+     ],
+     "read_s": 0.018215499992948025,
+     "total_s": 0.029298999987076968
+    },
+    "wall_s": 0.9644,
+    "rc": 0
+   },
+   "diffs": {
+    "vol": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    },
+    "area": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    },
+    "solids": {
+     "ref": {
+      "kern": 1,
+      "fc": 1
+     },
+     "step": {
+      "kern": 1,
+      "fc": 1
+     }
+    },
+    "center": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    }
+   },
+   "status": "OK",
+   "detail": ""
+  },
+  "r9_pcb_stand_posts": {
+   "name": "r9_pcb_stand_posts",
+   "recipe": "evidence/round9/recipes/r9_pcb_stand_posts.json",
+   "folder": null,
+   "ops": [
+    "box",
+    "cylinder",
+    "cylinder",
+    "cylinder",
+    "cylinder",
+    "fuse",
+    "hole"
+   ],
+   "sha256": "dba297a32848e579e27a47a1909c1788154a1512f6f2736058e7efb0f45c88a1",
+   "tried": 1,
+   "heat_build": 71.0,
+   "times": {
+    "kern_build_s": 0.1406,
+    "kern_measure_s": 0.1282,
+    "kern_check_s": 0.123,
+    "fc_build_s": 0.0975,
+    "fc_wall_s": 0.9543,
+    "fc_step_read_s": 0.0255,
+    "fc_step_total_s": 0.0422
+   },
+   "kern": {
+    "build": {
+     "rc": 0,
+     "exit": 0,
+     "ok": true,
+     "result": "board_holes",
+     "solids": 1,
+     "faces": 22,
+     "edges": 38,
+     "vertices": 26,
+     "step_bytes": 21370
+    },
+    "measure": {
+     "rc": 0,
+     "volume": 31376.587368056134,
+     "area": 14586.654728112442,
+     "center": [
+      45.99999999999999,
+      30.999999999999993,
+      3.2612972999839234
+     ],
+     "inertia": [
+      11072388.602508694,
+      24752063.66532171,
+      35273001.92836997,
+      -3.725290298461914e-08,
+      2.7939677238464355e-09,
+      4.656612873077393e-10
+     ],
+     "ok": true
+    },
+    "check": {
+     "exit": 0,
+     "ok": true,
+     "passed": 2,
+     "total": 2,
+     "summary": "OK 2 checks",
+     "failed": [],
+     "rules": "rules_generic.json"
+    }
+   },
+   "heat_measure": 71.0,
+   "heat_check": 71.0,
+   "fc": {
+    "ref": {
+     "volume": 31376.587368056116,
+     "area": 14586.654728112437,
+     "solids": 1,
+     "valid": true,
+     "faces": 22,
+     "bbox": [
+      0.0,
+      0.0,
+      0.0,
+      92.0,
+      62.0,
+      17.0
+     ],
+     "center": [
+      46.000000000000014,
+      31.00000000000001,
+      3.261297299983924
+     ],
+     "inertia": [
+      11072388.602508664,
+      24752063.665321678,
+      35273001.928369895,
+      2.2351741790771484e-08,
+      3.725290298461914e-09,
+      -4.656612873077393e-10
+     ],
+     "build_s": 0.09752300000400282
+    },
+    "step": {
+     "volume": 31376.58736805612,
+     "area": 14586.65472811244,
+     "solids": 1,
+     "valid": true,
+     "faces": 22,
+     "bbox": [
+      0.0,
+      0.0,
+      0.0,
+      92.0,
+      62.0,
+      17.0
+     ],
+     "center": [
+      45.99999999999999,
+      31.00000000000001,
+      3.2612972999839247
+     ],
+     "inertia": [
+      11072388.602508638,
+      24752063.66532176,
+      35273001.928369954,
+      7.450580596923828e-09,
+      1.862645149230957e-09,
+      3.725290298461914e-09
+     ],
+     "read_s": 0.02547189997858368,
+     "total_s": 0.042152499983785674
+    },
+    "wall_s": 0.9543,
+    "rc": 0
+   },
+   "diffs": {
+    "vol": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    },
+    "area": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    },
+    "solids": {
+     "ref": {
+      "kern": 1,
+      "fc": 1
+     },
+     "step": {
+      "kern": 1,
+      "fc": 1
+     }
+    },
+    "center": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    }
+   },
+   "status": "OK",
+   "detail": ""
+  },
+  "r9_pen_cup_hex": {
+   "name": "r9_pen_cup_hex",
+   "recipe": "evidence/round9/recipes/r9_pen_cup_hex.json",
+   "folder": null,
+   "ops": [
+    "prism",
+    "shell",
+    "hole"
+   ],
+   "sha256": "dfcb38adcb13277caa6391018edce330db3fb69a1be35562f4adcdda0fd8a673",
+   "tried": 1,
+   "heat_build": 71.0,
+   "times": {
+    "kern_build_s": 0.0396,
+    "kern_measure_s": 0.0372,
+    "kern_check_s": 0.0407,
+    "fc_build_s": 0.0364,
+    "fc_wall_s": 0.8279,
+    "fc_step_read_s": 0.0144,
+    "fc_step_total_s": 0.0223
+   },
+   "kern": {
+    "build": {
+     "rc": 0,
+     "exit": 0,
+     "ok": true,
+     "result": "drain",
+     "solids": 1,
+     "faces": 16,
+     "edges": 39,
+     "vertices": 26,
+     "step_bytes": 22123
+    },
+    "measure": {
+     "rc": 0,
+     "volume": 45284.83019627292,
+     "area": 36784.988046822225,
+     "center": [
+      -2.4524195310831765e-14,
+      -1.0262546229620773e-14,
+      34.680246390353034
+     ],
+     "inertia": [
+      47448686.92140076,
+      47448686.921400756,
+      37111449.3468057,
+      -3.5865271958072717e-09,
+      1.925624102777442e-09,
+      -4.583045213590668e-09
+     ],
+     "ok": true
+    },
+    "check": {
+     "exit": 0,
+     "ok": true,
+     "passed": 2,
+     "total": 2,
+     "summary": "OK 2 checks",
+     "failed": [],
+     "rules": "rules_generic.json"
+    }
+   },
+   "heat_measure": 71.0,
+   "heat_check": 71.0,
+   "fc": {
+    "ref": {
+     "volume": 45284.83019627292,
+     "area": 36784.98804682222,
+     "solids": 1,
+     "valid": true,
+     "faces": 16,
+     "bbox": [
+      -34.0,
+      -29.444863728670914,
+      0.0,
+      34.0,
+      29.444863728670917,
+      80.0
+     ],
+     "center": [
+      -7.556556578856912e-15,
+      -2.0396314683092373e-15,
+      34.680246390353055
+     ],
+     "inertia": [
+      47448686.92140077,
+      47448686.921400756,
+      37111449.34680569,
+      3.2069187865309163e-09,
+      -8.003956012881041e-09,
+      -3.820153427912844e-10
+     ],
+     "build_s": 0.03637170000001788
+    },
+    "step": {
+     "volume": 45284.83019627291,
+     "area": 36784.988046822225,
+     "solids": 1,
+     "valid": true,
+     "faces": 16,
+     "bbox": [
+      -34.00000000000001,
+      -29.444863728670917,
+      0.0,
+      34.0,
+      29.444863728670924,
+      80.0
+     ],
+     "center": [
+      -8.067842124890789e-15,
+      -1.4366425907735573e-14,
+      34.68024639035304
+     ],
+     "inertia": [
+      47448686.921400785,
+      47448686.92140083,
+      37111449.34680569,
+      -6.845629036875572e-10,
+      9.718178855154013e-09,
+      -6.590189715175701e-09
+     ],
+     "read_s": 0.014440200000535697,
+     "total_s": 0.022282500023720786
+    },
+    "wall_s": 0.8279,
+    "rc": 0
+   },
+   "diffs": {
+    "vol": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    },
+    "area": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    },
+    "solids": {
+     "ref": {
+      "kern": 1,
+      "fc": 1
+     },
+     "step": {
+      "kern": 1,
+      "fc": 1
+     }
+    },
+    "center": {
+     "ref_rel": 0.016967638732,
+     "step_rel": 0.016456353186
+    }
+   },
+   "status": "OK",
+   "detail": ""
+  },
+  "r9_phone_stand_wedge": {
+   "name": "r9_phone_stand_wedge",
+   "recipe": "evidence/round9/recipes/r9_phone_stand_wedge.json",
+   "folder": null,
+   "ops": [
+    "prism",
+    "fillet",
+    "chamfer",
+    "slot"
+   ],
+   "sha256": "e783d86ca0111f099d634b598ad99a7e2189b79dd85f4fbc59fb4a8d3685850f",
+   "tried": 1,
+   "heat_build": 71.0,
+   "times": {
+    "kern_build_s": 0.0525,
+    "kern_measure_s": 0.0512,
+    "kern_check_s": 0.053,
+    "fc_build_s": 0.1489,
+    "fc_wall_s": 0.9064,
+    "fc_step_read_s": 0.0212,
+    "fc_step_total_s": 0.0344
+   },
+   "kern": {
+    "build": {
+     "rc": 0,
+     "exit": 0,
+     "ok": true,
+     "result": "cable",
+     "solids": 1,
+     "faces": 21,
+     "edges": 57,
+     "vertices": 38,
+     "step_bytes": 27370
+    },
+    "measure": {
+     "rc": 0,
+     "volume": 113147.4486262888,
+     "area": 27499.447990502813,
+     "center": [
+      45.67319874855219,
+      35.99999999999998,
+      18.899747209526662
+     ],
+     "inertia": [
+      85974176.52065137,
+      94450654.99519533,
+      107235452.11152615,
+      -1.4901161193847656e-07,
+      -3718157.4352531284,
+      4.470348358154297e-08
+     ],
+     "ok": true
+    },
+    "check": {
+     "exit": 0,
+     "ok": true,
+     "passed": 2,
+     "total": 2,
+     "summary": "OK 2 checks",
+     "failed": [],
+     "rules": "rules_generic.json"
+    }
+   },
+   "heat_measure": 71.0,
+   "heat_check": 71.0,
+   "fc": {
+    "ref": {
+     "volume": 112896.56400550788,
+     "area": 27494.3498824882,
+     "solids": 1,
+     "valid": true,
+     "faces": 25,
+     "bbox": [
+      0.0,
+      -1e-07,
+      0.0,
+      88.0,
+      72.0000001,
+      68.0000001
+     ],
+     "center": [
+      45.69112954112636,
+      36.00000000155874,
+      18.79990419795186
+     ],
+     "inertia": [
+      85463365.85038045,
+      93923983.133492,
+      107217640.01810873,
+      0.0011628568172454834,
+      -3809854.481226295,
+      -0.007079064846038818
+     ],
+     "build_s": 0.14887870001257397
+    },
+    "step": {
+     "volume": 113147.44862628871,
+     "area": 27499.447990502806,
+     "solids": 1,
+     "valid": true,
+     "faces": 21,
+     "bbox": [
+      -2.220446049250313e-16,
+      0.0,
+      -2.220446049250313e-16,
+      88.0,
+      72.0,
+      68.0
+     ],
+     "center": [
+      45.67319874855221,
+      36.0,
+      18.89974720952663
+     ],
+     "inertia": [
+      85974176.52065146,
+      94450654.99519515,
+      107235452.1115259,
+      0.0,
+      -3718157.4352532327,
+      -4.470348358154297e-08
+     ],
+     "read_s": 0.021194000000832602,
+     "total_s": 0.03438090000418015
+    },
+    "wall_s": 0.9064,
+    "rc": 0
+   },
+   "diffs": {
+    "vol": {
+     "ref_rel": 0.00222225205,
+     "step_rel": 0.0
+    },
+    "area": {
+     "ref_rel": 0.000185423843,
+     "step_rel": 0.0
+    },
+    "solids": {
+     "ref": {
+      "kern": 1,
+      "fc": 1
+     },
+     "step": {
+      "kern": 1,
+      "fc": 1
+     }
+    },
+    "center": {
+     "ref_rel": 0.005310825551,
+     "step_rel": 0.0
+    }
+   },
+   "status": "DIFFERS",
+   "fc_matches_kern_step": false,
+   "detail": "volume kern 113147.449 vs FC 112896.564 (rel 2.22e-03); area kern 27499.448 vs FC 27494.3499 (rel 1.85e-04)",
+   "problem_step": "evidence/round9/problem_steps/r9_phone_stand_wedge.step"
+  },
+  "r9_pipe_clamp_arch": {
+   "name": "r9_pipe_clamp_arch",
+   "recipe": "evidence/round9/recipes/r9_pipe_clamp_arch.json",
+   "folder": null,
+   "ops": [
+    "box",
+    "cylinder",
+    "fuse",
+    "cylinder",
+    "cut",
+    "hole"
+   ],
+   "sha256": "523849684f1e77983254de7cf9c2be1245ac00191bb3c792b117a5ddc52b1a1e",
+   "tried": 1,
+   "heat_build": 71.0,
+   "times": {
+    "kern_build_s": 0.1195,
+    "kern_measure_s": 0.1098,
+    "kern_check_s": 0.1307,
+    "fc_build_s": 0.2552,
+    "fc_wall_s": 1.0266,
+    "fc_step_read_s": 0.0198,
+    "fc_step_total_s": 0.0357
+   },
+   "kern": {
+    "build": {
+     "rc": 0,
+     "exit": 0,
+     "ok": true,
+     "result": "bolts",
+     "solids": 1,
+     "faces": 14,
+     "edges": 43,
+     "vertices": 32,
+     "step_bytes": 21417
+    },
+    "measure": {
+     "rc": 0,
+     "volume": 35118.14118705569,
+     "area": 15916.300497387407,
+     "center": [
+      35.000000000000014,
+      22.000000000000007,
+      11.789001484696712
+     ],
+     "inertia": [
+      9137826.345406849,
+      15518980.32044172,
+      15751166.467453979,
+      3.725290298461914e-09,
+      5.587935447692871e-09,
+      1.862645149230957e-09
+     ],
+     "ok": true
+    },
+    "check": {
+     "exit": 0,
+     "ok": true,
+     "passed": 2,
+     "total": 2,
+     "summary": "OK 2 checks",
+     "failed": [],
+     "rules": "rules_generic.json"
+    }
+   },
+   "heat_measure": 71.0,
+   "heat_check": 71.0,
+   "fc": {
+    "ref": {
+     "volume": 34194.72328249087,
+     "area": 15679.027703536169,
+     "solids": 1,
+     "valid": true,
+     "faces": 20,
+     "bbox": [
+      0.0,
+      0.0,
+      0.0,
+      70.0,
+      44.0,
+      36.0000001
+     ],
+     "center": [
+      34.99994084939815,
+      21.99997982189764,
+      11.567264171028732
+     ],
+     "inertia": [
+      8882232.6746649,
+      14884312.016364694,
+      15037382.259989358,
+      -20.30663327127695,
+      19.047043034806848,
+      5.097331454977393
+     ],
+     "build_s": 0.2551670999964699
+    },
+    "step": {
+     "volume": 35118.14118705571,
+     "area": 15916.300497387407,
+     "solids": 1,
+     "valid": true,
+     "faces": 14,
+     "bbox": [
+      0.0,
+      0.0,
+      0.0,
+      70.0,
+      44.0,
+      36.0
+     ],
+     "center": [
+      34.99999999999999,
+      21.999999999999993,
+      11.7890014846967
+     ],
+     "inertia": [
+      9137826.345406849,
+      15518980.320441805,
+      15751166.467454009,
+      -3.725290298461914e-09,
+      -7.450580596923828e-09,
+      -7.450580596923828e-09
+     ],
+     "read_s": 0.019778999994741753,
+     "total_s": 0.03570969999418594
+    },
+    "wall_s": 1.0266,
+    "rc": 0
+   },
+   "diffs": {
+    "vol": {
+     "ref_rel": 0.027004690079,
+     "step_rel": 0.0
+    },
+    "area": {
+     "ref_rel": 0.015133131871,
+     "step_rel": 0.0
+    },
+    "solids": {
+     "ref": {
+      "kern": 1,
+      "fc": 1
+     },
+     "step": {
+      "kern": 1,
+      "fc": 1
+     }
+    },
+    "center": {
+     "ref_rel": 0.019169382698,
+     "step_rel": 0.0
+    }
+   },
+   "status": "DIFFERS",
+   "fc_matches_kern_step": false,
+   "detail": "volume kern 35118.1412 vs FC 34194.7233 (rel 2.70e-02); area kern 15916.3005 vs FC 15679.0277 (rel 1.51e-02)",
+   "problem_step": "evidence/round9/problem_steps/r9_pipe_clamp_arch.step"
+  },
+  "r9_pipe_clamp_split": {
+   "name": "r9_pipe_clamp_split",
+   "recipe": "evidence/round9/recipes/r9_pipe_clamp_split.json",
+   "folder": null,
+   "ops": [
+    "cylinder",
+    "box",
+    "box",
+    "fuse",
+    "cylinder",
+    "cut",
+    "hole"
+   ],
+   "sha256": "72320e9ecc9965552b1c183581e7da8e766a47c4ab14631d81695399e0bfe245",
+   "tried": 1,
+   "heat_build": 71.0,
+   "times": {
+    "kern_build_s": 0.0962,
+    "kern_measure_s": 0.0793,
+    "kern_check_s": 0.0761,
+    "fc_build_s": 0.0728,
+    "fc_wall_s": 0.9067,
+    "fc_step_read_s": 0.0164,
+    "fc_step_total_s": 0.0273
+   },
+   "kern": {
+    "build": {
+     "rc": 0,
+     "exit": 0,
+     "ok": true,
+     "result": "ear_bolts",
+     "solids": 1,
+     "faces": 13,
+     "edges": 41,
+     "vertices": 30,
+     "step_bytes": 20050
+    },
+    "measure": {
+     "rc": 0,
+     "volume": 10327.997702216331,
+     "area": 5765.175707948824,
+     "center": [
+      -2.113466082381693e-15,
+      3.849521914802176e-16,
+      6.999999999999999
+     ],
+     "inertia": [
+      965756.1709637847,
+      4106177.995743233,
+      4734552.908434617,
+      -4.195899658855154e-11,
+      -1.7462298274040217e-10,
+      -2.4721034980311295e-11
+     ],
+     "ok": true
+    },
+    "check": {
+     "exit": 0,
+     "ok": true,
+     "passed": 2,
+     "total": 2,
+     "summary": "OK 2 checks",
+     "failed": [],
+     "rules": "rules_generic.json"
+    }
+   },
+   "heat_measure": 71.0,
+   "heat_check": 71.0,
+   "fc": {
+    "ref": {
+     "volume": 10327.997702216368,
+     "area": 5765.175707948843,
+     "solids": 1,
+     "valid": true,
+     "faces": 13,
+     "bbox": [
+      -34.0,
+      -18.0,
+      0.0,
+      34.0,
+      18.0,
+      14.0
+     ],
+     "center": [
+      4.19170773005701e-14,
+      4.668945174841219e-16,
+      6.999999999999982
+     ],
+     "inertia": [
+      965756.1709637798,
+      4106177.9957432374,
+      4734552.908434613,
+      -1.1178569945210098e-10,
+      -1.491571310907681e-10,
+      1.5142235555828953e-10
+     ],
+     "build_s": 0.07284269999945536
+    },
+    "step": {
+     "volume": 10327.997702216324,
+     "area": 5765.175707948825,
+     "solids": 1,
+     "valid": true,
+     "faces": 13,
+     "bbox": [
+      -34.0,
+      -18.0,
+      0.0,
+      34.0,
+      18.0,
+      14.0
+     ],
+     "center": [
+      -1.408977388254463e-15,
+      1.6412404820848629e-16,
+      7.000000000000006
+     ],
+     "inertia": [
+      965756.1709637834,
+      4106177.9957432305,
+      4734552.9084346155,
+      -5.139559562766647e-11,
+      8.731149137020103e-11,
+      8.925387393126916e-12
+     ],
+     "read_s": 0.016357599990442395,
+     "total_s": 0.027339099993696436
+    },
+    "wall_s": 0.9067,
+    "rc": 0
+   },
+   "diffs": {
+    "vol": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    },
+    "area": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    },
+    "solids": {
+     "ref": {
+      "kern": 1,
+      "fc": 1
+     },
+     "step": {
+      "kern": 1,
+      "fc": 1
+     }
+    },
+    "center": {
+     "ref_rel": 0.044030543383,
+     "step_rel": 0.000704488694
+    }
+   },
+   "status": "OK",
+   "detail": ""
+  },
+  "r9_pulley_flanged_vgroove": {
+   "name": "r9_pulley_flanged_vgroove",
+   "recipe": "evidence/round9/recipes/r9_pulley_flanged_vgroove.json",
+   "folder": null,
+   "ops": [
+    "revolve",
+    "cylinder",
+    "fuse",
+    "hole",
+    "hole"
+   ],
+   "sha256": "91dcf76049a071cbbd102da6b57243f55fbc0bf75b63d925e018cbed921bd01b",
+   "tried": 1,
+   "heat_build": 71.0,
+   "times": {
+    "kern_build_s": 0.9241,
+    "kern_measure_s": 0.9481,
+    "kern_check_s": 0.9654,
+    "fc_build_s": 0.1258,
+    "fc_wall_s": 1.0524,
+    "fc_step_read_s": 0.1004,
+    "fc_step_total_s": 0.1548
+   },
+   "kern": {
+    "build": {
+     "rc": 0,
+     "exit": 0,
+     "ok": true,
+     "result": "bore",
+     "solids": 1,
+     "faces": 14,
+     "edges": 25,
+     "vertices": 17,
+     "step_bytes": 191991
+    },
+    "measure": {
+     "rc": 0,
+     "volume": 30707.714096525182,
+     "area": 10052.098183682616,
+     "center": [
+      -1.1929429595831366e-15,
+      -0.021484323283988287,
+      9.975326558939125
+     ],
+     "inertia": [
+      5886593.12586736,
+      5893570.394256326,
+      8774810.948136069,
+      -1.9089811845130162e-10,
+      -1.241274231965686e-10,
+      7933.091404029846
+     ],
+     "ok": true
+    },
+    "check": {
+     "exit": 0,
+     "ok": true,
+     "passed": 2,
+     "total": 2,
+     "summary": "OK 2 checks",
+     "failed": [],
+     "rules": "rules_generic.json"
+    }
+   },
+   "heat_measure": 71.0,
+   "heat_check": 71.0,
+   "fc": {
+    "ref": {
+     "volume": 30707.715458411436,
+     "area": 10052.09944768329,
+     "solids": 1,
+     "valid": true,
+     "faces": 14,
+     "bbox": [
+      -26.0,
+      -26.0,
+      -4.0000001,
+      26.0,
+      26.0,
+      24.000000110884596
+     ],
+     "center": [
+      3.5175328992382197e-07,
+      -0.021483953144374707,
+      9.975326939886628
+     ],
+     "inertia": [
+      5886593.333759997,
+      5893570.5922005195,
+      8774811.15739002,
+      -0.07542904874632725,
+      -0.09280867457630826,
+      7932.992153488987
+     ],
+     "build_s": 0.12576970001100563
+    },
+    "step": {
+     "volume": 30707.7140841221,
+     "area": 10052.098181199191,
+     "solids": 1,
+     "valid": true,
+     "faces": 14,
+     "bbox": [
+      -26.0,
+      -26.0,
+      -4.0000001,
+      26.0,
+      26.0,
+      24.000000100010965
+     ],
+     "center": [
+      7.053259280481862e-10,
+      -0.021484323168494152,
+      9.975326555131915
+     ],
+     "inertia": [
+      5886593.124038406,
+      5893570.392542575,
+      8774810.94693836,
+      -2.421600251527328e-05,
+      -0.0002504686744304108,
+      7933.0913087064455
+     ],
+     "read_s": 0.10041280000586994,
+     "total_s": 0.15477370002190582
+    },
+    "wall_s": 1.0524,
+    "rc": 0
+   },
+   "diffs": {
+    "vol": {
+     "ref_rel": 4.435e-08,
+     "step_rel": 4.04e-10
+    },
+    "area": {
+     "ref_rel": 1.25745e-07,
+     "step_rel": 2.47e-10
+    },
+    "solids": {
+     "ref": {
+      "kern": 1,
+      "fc": 1
+     },
+     "step": {
+      "kern": 1,
+      "fc": 1
+     }
+    },
+    "center": {
+     "ref_rel": 1.000000003391,
+     "step_rel": 1.000001691336
+    }
+   },
+   "status": "OK",
+   "detail": ""
+  },
+  "r9_pulley_timing_belt": {
+   "name": "r9_pulley_timing_belt",
+   "recipe": "evidence/round9/recipes/r9_pulley_timing_belt.json",
+   "folder": null,
+   "ops": [
+    "cylinder",
+    "cylinder",
+    "cylinder",
+    "cylinder",
+    "fuse",
+    "hole",
+    "hole",
+    "cylinder",
+    "polar"
+   ],
+   "sha256": "7fa230956d3ccfb2537fd4849f472705d782e1eb3d7971f913d4130c64038a36",
+   "tried": 1,
+   "heat_build": 71.0,
+   "times": {
+    "kern_build_s": 0.2614,
+    "kern_measure_s": 0.2416,
+    "kern_check_s": 0.2741,
+    "fc_build_s": 1.9835,
+    "fc_wall_s": 3.0212,
+    "fc_step_read_s": 0.1276,
+    "fc_step_total_s": 0.2341
+   },
+   "kern": {
+    "build": {
+     "rc": 0,
+     "exit": 0,
+     "ok": true,
+     "result": "teeth",
+     "solids": 1,
+     "faces": 72,
+     "edges": 232,
+     "vertices": 166,
+     "step_bytes": 177284
+    },
+    "measure": {
+     "rc": 0,
+     "volume": 34404.68243034064,
+     "area": 11582.006377653532,
+     "center": [
+      -1.6178343125590684e-14,
+      -0.017532084197052853,
+      9.091083515401632
+     ],
+     "inertia": [
+      6634652.735300836,
+      6639600.10983921,
+      10179653.399405241,
+      5.863781875892494e-10,
+      -6.509645676722346e-10,
+      7786.474978036477
+     ],
+     "ok": true
+    },
+    "check": {
+     "exit": 0,
+     "ok": true,
+     "passed": 2,
+     "total": 2,
+     "summary": "OK 2 checks",
+     "failed": [],
+     "rules": "rules_generic.json"
+    }
+   },
+   "heat_measure": 71.0,
+   "heat_check": 71.0,
+   "fc": {
+    "ref": {
+     "volume": 34404.6431431514,
+     "area": 11581.995056682505,
+     "solids": 1,
+     "valid": true,
+     "faces": 72,
+     "bbox": [
+      -28.0,
+      -28.0,
+      -4.0000001,
+      28.0,
+      28.0,
+      28.0000001
+     ],
+     "center": [
+      -6.674705074952175e-06,
+      -0.01753798729293694,
+      9.091071616154787
+     ],
+     "inertia": [
+      6634646.747516545,
+      6639593.893360892,
+      10179650.424489347,
+      1.0177600839805665,
+      2.5386664485387107,
+      7788.740110444263
+     ],
+     "build_s": 1.983470999985002
+    },
+    "step": {
+     "volume": 34404.682431496025,
+     "area": 11582.00637754185,
+     "solids": 1,
+     "valid": true,
+     "faces": 72,
+     "bbox": [
+      -28.0,
+      -28.0,
+      -4.000000100000004,
+      28.0,
+      28.0,
+      28.0000001
+     ],
+     "center": [
+      -4.905078015025599e-12,
+      -0.01753208429577745,
+      9.091083515801008
+     ],
+     "inertia": [
+      6634652.735393589,
+      6639600.110010613,
+      10179653.399328569,
+      -3.0277342759912625e-07,
+      1.4226210283228347e-06,
+      7786.475010784592
+     ],
+     "read_s": 0.1275984999956563,
+     "total_s": 0.23411920000216924
+    },
+    "wall_s": 3.0212,
+    "rc": 0
+   },
+   "diffs": {
+    "vol": {
+     "ref_rel": 1.141915e-06,
+     "step_rel": 3.4e-11
+    },
+    "area": {
+     "ref_rel": 9.77463e-07,
+     "step_rel": 1e-11
+    },
+    "solids": {
+     "ref": {
+      "kern": 1,
+      "fc": 1
+     },
+     "step": {
+      "kern": 1,
+      "fc": 1
+     }
+    },
+    "center": {
+     "ref_rel": 0.999999997576,
+     "step_rel": 0.996701715431
+    }
+   },
+   "status": "OK",
+   "detail": ""
+  },
+  "r9_servo_horn_arm": {
+   "name": "r9_servo_horn_arm",
+   "recipe": "evidence/round9/recipes/r9_servo_horn_arm.json",
+   "folder": null,
+   "ops": [
+    "revolve",
+    "box",
+    "fuse",
+    "slot"
+   ],
+   "sha256": "aa16da027a5c95ee0c0175dadd191e21a2429970c2b4f54d2346608baa6ffd3f",
+   "tried": 1,
+   "heat_build": 71.0,
+   "times": {
+    "kern_build_s": 0.0762,
+    "kern_measure_s": 0.0756,
+    "kern_check_s": 0.0817,
+    "fc_build_s": 0.0631,
+    "fc_wall_s": 0.8763,
+    "fc_step_read_s": 0.0165,
+    "fc_step_total_s": 0.0286
+   },
+   "kern": {
+    "build": {
+     "rc": 0,
+     "exit": 0,
+     "ok": true,
+     "result": "link_slot",
+     "solids": 1,
+     "faces": 14,
+     "edges": 34,
+     "vertices": 23,
+     "step_bytes": 17670
+    },
+    "measure": {
+     "rc": 0,
+     "volume": 1100.6560448118776,
+     "area": 1119.9141976024946,
+     "center": [
+      8.141467065905582,
+      1.339543069473812e-16,
+      2.4245750136450748
+     ],
+     "inertia": [
+      12104.956973821449,
+      143745.67259528727,
+      152183.4306230666,
+      -4.0635625269984497e-13,
+      -694.1924040559134,
+      4.638051740580472e-13
+     ],
+     "ok": true
+    },
+    "check": {
+     "exit": 0,
+     "ok": true,
+     "passed": 2,
+     "total": 2,
+     "summary": "OK 2 checks",
+     "failed": [],
+     "rules": "rules_generic.json"
+    }
+   },
+   "heat_measure": 71.0,
+   "heat_check": 71.0,
+   "fc": {
+    "ref": {
+     "volume": 1100.6560430209804,
+     "area": 1119.9141966431084,
+     "solids": 1,
+     "valid": true,
+     "faces": 14,
+     "bbox": [
+      -7.0,
+      -7.0,
+      0.0,
+      34.0,
+      7.0,
+      5.0
+     ],
+     "center": [
+      8.141467077568885,
+      9.113141918387162e-17,
+      2.4245750110270268
+     ],
+     "inertia": [
+      12104.956950999514,
+      143745.67246817797,
+      152183.43048288228,
+      -1.1557080956640637e-12,
+      -694.1924272329343,
+      1.003232748775525e-13
+     ],
+     "build_s": 0.06311660000937991
+    },
+    "step": {
+     "volume": 1100.656044812248,
+     "area": 1119.9141976027022,
+     "solids": 1,
+     "valid": true,
+     "faces": 14,
+     "bbox": [
+      -7.0000001,
+      -7.0000001,
+      0.0,
+      34.0,
+      7.0000001,
+      5.0000001
+     ],
+     "center": [
+      8.141467065902523,
+      -2.512479067208953e-16,
+      2.4245750136451574
+     ],
+     "inertia": [
+      12104.956973829561,
+      143745.6725953247,
+      152183.4306231131,
+      -1.4146643045070176e-12,
+      -694.1924040542726,
+      5.697009184129502e-13
+     ],
+     "read_s": 0.016538799973204732,
+     "total_s": 0.028550199989695102
+    },
+    "wall_s": 0.8763,
+    "rc": 0
+   },
+   "diffs": {
+    "vol": {
+     "ref_rel": 1.627e-09,
+     "step_rel": 0.0
+    },
+    "area": {
+     "ref_rel": 8.57e-10,
+     "step_rel": 0.0
+    },
+    "solids": {
+     "ref": {
+      "kern": 1,
+      "fc": 1
+     },
+     "step": {
+      "kern": 1,
+      "fc": 1
+     }
+    },
+    "center": {
+     "ref_rel": 4.2822888e-05,
+     "step_rel": 0.000385202214
+    }
+   },
+   "status": "OK",
+   "detail": ""
+  },
+  "r9_snap_clip_cable_c": {
+   "name": "r9_snap_clip_cable_c",
+   "recipe": "evidence/round9/recipes/r9_snap_clip_cable_c.json",
+   "folder": null,
+   "ops": [
+    "cylinder",
+    "cylinder",
+    "box",
+    "cut",
+    "box",
+    "fuse",
+    "hole"
+   ],
+   "sha256": "2271470259104ec4b28f4366d848269f03ee7a878e68623f64d90492d186ae77",
+   "tried": 1,
+   "heat_build": 71.0,
+   "times": {
+    "kern_build_s": 0.0659,
+    "kern_measure_s": 0.0727,
+    "kern_check_s": 0.0626,
+    "fc_build_s": 0.0536,
+    "fc_wall_s": 0.8302,
+    "fc_step_read_s": 0.0166,
+    "fc_step_total_s": 0.0262
+   },
+   "kern": {
+    "build": {
+     "rc": 0,
+     "exit": 0,
+     "ok": true,
+     "result": "bolt",
+     "solids": 1,
+     "faces": 11,
+     "edges": 31,
+     "vertices": 22,
+     "step_bytes": 15490
+    },
+    "measure": {
+     "rc": 0,
+     "volume": 2802.6651692557925,
+     "area": 2185.648616499414,
+     "center": [
+      4.54963322851177,
+      -0.9703263985409021,
+      5.053058795835507
+     ],
+     "inertia": [
+      121227.6555246248,
+      346067.41074774205,
+      397980.16437210276,
+      -12372.727564937766,
+      38929.8536836802,
+      2575.206604725352
+     ],
+     "ok": true
+    },
+    "check": {
+     "exit": 0,
+     "ok": true,
+     "passed": 2,
+     "total": 2,
+     "summary": "OK 2 checks",
+     "failed": [],
+     "rules": "rules_generic.json"
+    }
+   },
+   "heat_measure": 71.0,
+   "heat_check": 71.0,
+   "fc": {
+    "ref": {
+     "volume": 2802.665169255796,
+     "area": 2185.648616499416,
+     "solids": 1,
+     "valid": true,
+     "faces": 11,
+     "bbox": [
+      -11.0,
+      -11.0,
+      0.0,
+      28.0,
+      10.428326807307105,
+      12.0
+     ],
+     "center": [
+      4.549633228511787,
+      -0.9703263985409097,
+      5.053058795835503
+     ],
+     "inertia": [
+      121227.65552462483,
+      346067.41074774286,
+      397980.16437210335,
+      -12372.727564937572,
+      38929.85368368041,
+      2575.20660472527
+     ],
+     "build_s": 0.053600800019921735
+    },
+    "step": {
+     "volume": 2802.665169255794,
+     "area": 2185.648616499414,
+     "solids": 1,
+     "valid": true,
+     "faces": 11,
+     "bbox": [
+      -11.0,
+      -11.0,
+      0.0,
+      28.0,
+      10.428326807307105,
+      12.0
+     ],
+     "center": [
+      4.5496332285117695,
+      -0.970326398540902,
+      5.0530587958355095
+     ],
+     "inertia": [
+      121227.65552462479,
+      346067.4107477418,
+      397980.16437210276,
+      -12372.727564937735,
+      38929.85368368024,
+      2575.2066047253356
+     ],
+     "read_s": 0.016615700005786493,
+     "total_s": 0.026249100017594174
+    },
+    "wall_s": 0.8302,
+    "rc": 0
+   },
+   "diffs": {
+    "vol": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    },
+    "area": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    },
+    "solids": {
+     "ref": {
+      "kern": 1,
+      "fc": 1
+     },
+     "step": {
+      "kern": 1,
+      "fc": 1
+     }
+    },
+    "center": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    }
+   },
+   "status": "OK",
+   "detail": ""
+  },
+  "r9_snap_clip_cantilever": {
+   "name": "r9_snap_clip_cantilever",
+   "recipe": "evidence/round9/recipes/r9_snap_clip_cantilever.json",
+   "folder": null,
+   "ops": [
+    "box",
+    "box",
+    "prism",
+    "fuse",
+    "hole"
+   ],
+   "sha256": "63e29d6fe9ea948180a4af25f4f9bcbf4f1311aecec4973dabff852027d14b6c",
+   "tried": 1,
+   "heat_build": 71.0,
+   "times": {
+    "kern_build_s": 0.058,
+    "kern_measure_s": 0.0495,
+    "kern_check_s": 0.0574,
+    "fc_build_s": 0.0713,
+    "fc_wall_s": 0.8864,
+    "fc_step_read_s": 0.0163,
+    "fc_step_total_s": 0.0276
+   },
+   "kern": {
+    "build": {
+     "rc": 0,
+     "exit": 0,
+     "ok": true,
+     "result": "mount",
+     "solids": 1,
+     "faces": 18,
+     "edges": 46,
+     "vertices": 32,
+     "step_bytes": 21468
+    },
+    "measure": {
+     "rc": 0,
+     "volume": 2667.9358542996006,
+     "area": 1950.9300785666123,
+     "center": [
+      20.21913624949483,
+      5.0,
+      5.1036560105122195
+     ],
+     "inertia": [
+      35041.54678148299,
+      844919.0160752563,
+      847592.8366923499,
+      5.820766091346741e-11,
+      -16325.922529394855,
+      -0.0
+     ],
+     "ok": true
+    },
+    "check": {
+     "exit": 0,
+     "ok": true,
+     "passed": 2,
+     "total": 2,
+     "summary": "OK 2 checks",
+     "failed": [],
+     "rules": "rules_generic.json"
+    }
+   },
+   "heat_measure": 71.0,
+   "heat_check": 71.0,
+   "fc": {
+    "ref": {
+     "volume": 2667.9358542995997,
+     "area": 1950.9300785666123,
+     "solids": 1,
+     "valid": true,
+     "faces": 18,
+     "bbox": [
+      0.0,
+      0.0,
+      0.0,
+      64.0,
+      10.0,
+      10.0
+     ],
+     "center": [
+      20.21913624949483,
+      5.000000000000002,
+      5.103656010512219
+     ],
+     "inertia": [
+      35041.54678148293,
+      844919.0160752558,
+      847592.83669235,
+      2.3283064365386963e-10,
+      -16325.922529394971,
+      0.0
+     ],
+     "build_s": 0.07133190002059564
+    },
+    "step": {
+     "volume": 2667.9358542996,
+     "area": 1950.9300785666119,
+     "solids": 1,
+     "valid": true,
+     "faces": 18,
+     "bbox": [
+      0.0,
+      0.0,
+      0.0,
+      64.0,
+      10.0,
+      10.0
+     ],
+     "center": [
+      20.21913624949483,
+      4.999999999999999,
+      5.103656010512219
+     ],
+     "inertia": [
+      35041.54678148299,
+      844919.0160752553,
+      847592.8366923488,
+      0.0,
+      -16325.922529394855,
+      -2.9103830456733704e-11
+     ],
+     "read_s": 0.016338000015821308,
+     "total_s": 0.027615200000582263
+    },
+    "wall_s": 0.8864,
+    "rc": 0
+   },
+   "diffs": {
+    "vol": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    },
+    "area": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    },
+    "solids": {
+     "ref": {
+      "kern": 1,
+      "fc": 1
+     },
+     "step": {
+      "kern": 1,
+      "fc": 1
+     }
+    },
+    "center": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    }
+   },
+   "status": "OK",
+   "detail": ""
+  },
+  "r9_standoff_hex_male_female": {
+   "name": "r9_standoff_hex_male_female",
+   "recipe": "evidence/round9/recipes/r9_standoff_hex_male_female.json",
+   "folder": null,
+   "ops": [
+    "prism",
+    "cylinder",
+    "fuse",
+    "hole"
+   ],
+   "sha256": "76301c4e33a931fe772b3a33cabf8908d6087fbbc7db319c9ddee39f69436b16",
+   "tried": 1,
+   "heat_build": 71.0,
+   "times": {
+    "kern_build_s": 0.0511,
+    "kern_measure_s": 0.0585,
+    "kern_check_s": 0.0638,
+    "fc_build_s": 0.0362,
+    "fc_wall_s": 0.8455,
+    "fc_step_read_s": 0.0162,
+    "fc_step_total_s": 0.0256
+   },
+   "kern": {
+    "build": {
+     "rc": 0,
+     "exit": 0,
+     "ok": true,
+     "result": "thread_bore",
+     "solids": 1,
+     "faces": 12,
+     "edges": 26,
+     "vertices": 18,
+     "step_bytes": 15109
+    },
+    "measure": {
+     "rc": 0,
+     "volume": 1908.603930720876,
+     "area": 1099.8914003922823,
+     "center": [
+      -2.1844980119311087e-16,
+      1.5315230876749362e-16,
+      9.03501487594188
+     ],
+     "inertia": [
+      76857.64173710137,
+      76857.64173710138,
+      31863.653012594106,
+      -9.70762239174766e-13,
+      -1.5068886906497247e-12,
+      7.385406742948768e-13
+     ],
+     "ok": true
+    },
+    "check": {
+     "exit": 0,
+     "ok": true,
+     "passed": 2,
+     "total": 2,
+     "summary": "OK 2 checks",
+     "failed": [],
+     "rules": "rules_generic.json"
+    }
+   },
+   "heat_measure": 71.0,
+   "heat_check": 71.0,
+   "fc": {
+    "ref": {
+     "volume": 1908.6039307208746,
+     "area": 1099.891400392282,
+     "solids": 1,
+     "valid": true,
+     "faces": 12,
+     "bbox": [
+      -6.5,
+      -5.629165124598851,
+      0.0,
+      6.5,
+      5.629165124598852,
+      24.0
+     ],
+     "center": [
+      -1.876544116771258e-16,
+      3.616139195648445e-16,
+      9.035014875941886
+     ],
+     "inertia": [
+      76857.64173710122,
+      76857.64173710119,
+      31863.653012594103,
+      -1.3387656008714976e-12,
+      -2.4925570485155343e-12,
+      1.0816159976704923e-12
+     ],
+     "build_s": 0.03624750001472421
+    },
+    "step": {
+     "volume": 1908.6039307208748,
+     "area": 1099.8914003922823,
+     "solids": 1,
+     "valid": true,
+     "faces": 12,
+     "bbox": [
+      -6.500000000000002,
+      -5.629165124598852,
+      0.0,
+      6.500000000000001,
+      5.6291651245988525,
+      24.0
+     ],
+     "center": [
+      -4.1046130526889293e-16,
+      -5.627890453310169e-17,
+      9.03501487594189
+     ],
+     "inertia": [
+      76857.64173710113,
+      76857.6417371011,
+      31863.653012594117,
+      -3.3811150789115958e-12,
+      -2.164255893160827e-13,
+      -1.3224135486094676e-12
+     ],
+     "read_s": 0.01620260000345297,
+     "total_s": 0.02558290000888519
+    },
+    "wall_s": 0.8455,
+    "rc": 0
+   },
+   "diffs": {
+    "vol": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    },
+    "area": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    },
+    "solids": {
+     "ref": {
+      "kern": 1,
+      "fc": 1
+     },
+     "step": {
+      "kern": 1,
+      "fc": 1
+     }
+    },
+    "center": {
+     "ref_rel": 0.000208461611,
+     "step_rel": 0.000209431213
+    }
+   },
+   "status": "OK",
+   "detail": ""
+  },
+  "r9_standoff_round_knurl": {
+   "name": "r9_standoff_round_knurl",
+   "recipe": "evidence/round9/recipes/r9_standoff_round_knurl.json",
+   "folder": null,
+   "ops": [
+    "cylinder",
+    "cylinder",
+    "polar",
+    "hole",
+    "chamfer"
+   ],
+   "sha256": "67bb7efd0e5481181c03a1b24079492f653b5baf0abf5c3d04b1d73a0fbd3acd",
+   "tried": 1,
+   "heat_build": 71.0,
+   "times": {
+    "kern_build_s": 0.1475,
+    "kern_measure_s": 0.1274,
+    "kern_check_s": 0.1221,
+    "fc_build_s": 0.5198,
+    "fc_wall_s": 1.5105,
+    "fc_step_read_s": 0.0866,
+    "fc_step_total_s": 0.152
+   },
+   "kern": {
+    "build": {
+     "rc": 0,
+     "exit": 0,
+     "ok": true,
+     "result": "chamfers",
+     "solids": 1,
+     "faces": 78,
+     "edges": 179,
+     "vertices": 128,
+     "step_bytes": 99071
+    },
+    "measure": {
+     "rc": 0,
+     "volume": 1946.2014950723633,
+     "area": 1373.5230186750869,
+     "center": [
+      2.000729713268045e-15,
+      -3.762063017630679e-15,
+      7.999999999999986
+     ],
+     "inertia": [
+      65792.20978081893,
+      65792.20978081897,
+      46774.67737579082,
+      -1.4136903136913188e-12,
+      1.460796631691347e-11,
+      -6.850373405790416e-12
+     ],
+     "ok": true
+    },
+    "check": {
+     "exit": 0,
+     "ok": true,
+     "passed": 2,
+     "total": 2,
+     "summary": "OK 2 checks",
+     "failed": [],
+     "rules": "rules_generic.json"
+    }
+   },
+   "heat_measure": 71.0,
+   "heat_check": 71.0,
+   "fc": {
+    "ref": {
+     "volume": 1946.2014950723585,
+     "area": 1373.5230186750866,
+     "solids": 1,
+     "valid": true,
+     "faces": 78,
+     "bbox": [
+      -7.0,
+      -7.0,
+      0.0,
+      7.0,
+      7.0,
+      16.0
+     ],
+     "center": [
+      2.738190537667129e-17,
+      5.020793779277433e-16,
+      8.000000000000023
+     ],
+     "inertia": [
+      65792.20978081846,
+      65792.2097808182,
+      46774.67737579103,
+      -3.1864800440817965e-13,
+      -2.9913849175500206e-12,
+      2.591704628684989e-12
+     ],
+     "build_s": 0.519830599980196
+    },
+    "step": {
+     "volume": 1946.2014950723612,
+     "area": 1373.5230186750875,
+     "solids": 1,
+     "valid": true,
+     "faces": 78,
+     "bbox": [
+      -7.0000001,
+      -7.0000001,
+      -1e-07,
+      7.0000001,
+      7.0000001,
+      16.0000001
+     ],
+     "center": [
+      2.779035213187326e-15,
+      -2.1316922424560223e-15,
+      8.000000000000002
+     ],
+     "inertia": [
+      65792.20978081877,
+      65792.20978081862,
+      46774.67737579097,
+      -7.197689674445126e-12,
+      -1.637801005927018e-12,
+      8.670250938341353e-13
+     ],
+     "read_s": 0.08656739999423735,
+     "total_s": 0.15195390000008047
+    },
+    "wall_s": 1.5105,
+    "rc": 0
+   },
+   "diffs": {
+    "vol": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    },
+    "area": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    },
+    "solids": {
+     "ref": {
+      "kern": 1,
+      "fc": 1
+     },
+     "step": {
+      "kern": 1,
+      "fc": 1
+     }
+    },
+    "center": {
+     "ref_rel": 0.004264142396,
+     "step_rel": 0.001630370775
+    }
+   },
+   "status": "OK",
+   "detail": ""
+  },
+  "r9_thread_insert_boss": {
+   "name": "r9_thread_insert_boss",
+   "recipe": "evidence/round9/recipes/r9_thread_insert_boss.json",
+   "folder": null,
+   "ops": [
+    "box",
+    "cylinder",
+    "fuse",
+    "hole",
+    "thread"
+   ],
+   "sha256": "34d2ae3af8db5b6a417782e3db38218acb83ad937780ead5412d2f06bdd43cf2",
+   "tried": 1,
+   "heat_build": 71.0,
+   "times": {
+    "kern_build_s": 0.0203,
+    "fc_build_s": null,
+    "fc_wall_s": 0.7375
+   },
+   "kern": {
+    "build": {
+     "rc": 1,
+     "exit": 1,
+     "ok": false,
+     "result": null,
+     "solids": null,
+     "faces": null,
+     "edges": null,
+     "vertices": null,
+     "error": {
+      "op": "thread",
+      "line": 5,
+      "code": "NOT_IMPLEMENTED",
+      "message": "the 'thread' operation is not built yet: a true helical thread needs a swept solid, which this kernel does not make. For a printable thread, revolve a V-shaped groove into the shaft or bore (a 1.5 mm pitch and 9 mm depth are a starting point), or leave the surface plain if the thread is only cosmetic."
+     }
+    }
+   },
+   "fc": {
+    "ref": {
+     "error": "RuntimeError: op thread"
+    },
+    "step": null,
+    "wall_s": 0.7375,
+    "rc": 0
+   },
+   "status": "REFUSED",
+   "refused_at": "build",
+   "detail": "NOT_IMPLEMENTED: the 'thread' operation is not built yet: a true helical thread needs a swept solid, which this kernel does not make. For a printable thread, revolve a V-shaped groove into the shaft or bore (a 1.5 mm pitch and 9 mm depth are a starting point), or leave the sur; FC error RuntimeError: op thread",
+   "kern_error": {
+    "op": "thread",
+    "line": 5,
+    "code": "NOT_IMPLEMENTED",
+    "message": "the 'thread' operation is not built yet: a true helical thread needs a swept solid, which this kernel does not make. For a printable thread, revolve a V-shaped groove into the shaft or bore (a 1.5 mm pitch and 9 mm depth are a starting point), or leave the surface plain if the thread is only cosmetic."
+   }
+  },
+  "r9_thread_insert_boss_grooves": {
+   "name": "r9_thread_insert_boss_grooves",
+   "recipe": "evidence/round9/recipes/r9_thread_insert_boss_grooves.json",
+   "folder": null,
+   "ops": [
+    "box",
+    "revolve",
+    "fuse",
+    "hole",
+    "hole"
+   ],
+   "sha256": "420b0e2ca4f007a43c6466b8108c83f9665787d4f8092bc304a1a9ed72f17c8d",
+   "tried": 1,
+   "heat_build": 71.0,
+   "times": {
+    "kern_build_s": 4.5419,
+    "kern_measure_s": 4.8209,
+    "kern_check_s": 4.8374,
+    "fc_build_s": 0.0847,
+    "fc_wall_s": 1.2514,
+    "fc_step_read_s": 0.2319,
+    "fc_step_total_s": 0.3081
+   },
+   "kern": {
+    "build": {
+     "rc": 0,
+     "exit": 0,
+     "ok": true,
+     "result": "mounts",
+     "solids": 1,
+     "faces": 26,
+     "edges": 46,
+     "vertices": 32,
+     "step_bytes": 557703
+    },
+    "measure": {
+     "rc": 0,
+     "volume": 8053.717211060103,
+     "area": 4809.622308535399,
+     "center": [
+      2.2585712359602762e-16,
+      1.905669480341483e-16,
+      6.157326088477868
+     ],
+     "inertia": [
+      909890.5950365257,
+      909890.5950365257,
+      1140469.6888882597,
+      3.4663925914018966e-28,
+      1.0517989882788002e-11,
+      5.812114772476347e-12
+     ],
+     "ok": true
+    },
+    "check": {
+     "exit": 0,
+     "ok": true,
+     "passed": 2,
+     "total": 2,
+     "summary": "OK 2 checks",
+     "failed": [],
+     "rules": "rules_generic.json"
+    }
+   },
+   "heat_measure": 71.0,
+   "heat_check": 71.0,
+   "fc": {
+    "ref": {
+     "volume": 8053.717211060106,
+     "area": 4809.622308535396,
+     "solids": 1,
+     "valid": true,
+     "faces": 26,
+     "bbox": [
+      -17.0,
+      -17.0,
+      0.0,
+      17.0,
+      17.0,
+      25.0
+     ],
+     "center": [
+      6.228715986671697e-16,
+      1.137268648764832e-16,
+      6.157326088477866
+     ],
+     "inertia": [
+      909890.5950365262,
+      909890.5950365257,
+      1140469.6888882602,
+      3.302999298638274e-12,
+      2.1849702267682674e-11,
+      -1.0486312891403658e-11
+     ],
+     "build_s": 0.08473800000501797
+    },
+    "step": {
+     "volume": 8053.7172079537495,
+     "area": 4809.622308161611,
+     "solids": 1,
+     "valid": true,
+     "faces": 26,
+     "bbox": [
+      -17.0,
+      -17.0,
+      0.0,
+      17.0,
+      17.0,
+      25.0
+     ],
+     "center": [
+      -8.219059305819459e-11,
+      6.202165496060272e-10,
+      6.157326084323271
+     ],
+     "inertia": [
+      909890.594575745,
+      909890.5945813765,
+      1140469.6887496978,
+      -4.348925358909946e-06,
+      7.94538111577425e-06,
+      -4.2704879833815744e-05
+     ],
+     "read_s": 0.23185240000020713,
+     "total_s": 0.3080550000013318
+    },
+    "wall_s": 1.2514,
+    "rc": 0
+   },
+   "diffs": {
+    "vol": {
+     "ref_rel": 0.0,
+     "step_rel": 3.86e-10
+    },
+    "area": {
+     "ref_rel": 0.0,
+     "step_rel": 7.8e-11
+    },
+    "solids": {
+     "ref": {
+      "kern": 1,
+      "fc": 1
+     },
+     "step": {
+      "kern": 1,
+      "fc": 1
+     }
+    },
+    "center": {
+     "ref_rel": 0.000397014475,
+     "step_rel": 1.000002747968
+    }
+   },
+   "status": "OK",
+   "detail": ""
+  },
+  "r9_vase_hollow_revolve": {
+   "name": "r9_vase_hollow_revolve",
+   "recipe": "evidence/round9/recipes/r9_vase_hollow_revolve.json",
+   "folder": null,
+   "ops": [
+    "revolve",
+    "fillet"
+   ],
+   "sha256": "9c22d6ed05f00c8e6fe6d95e57be238e90a78104086f489d7f146204a5e354de",
+   "tried": 1,
+   "heat_build": 71.0,
+   "times": {
+    "kern_build_s": 0.0616,
+    "kern_measure_s": 0.0455,
+    "kern_check_s": 0.0435,
+    "fc_build_s": 0.0457,
+    "fc_wall_s": 0.9272,
+    "fc_step_read_s": 0.0112,
+    "fc_step_total_s": 0.0474
+   },
+   "kern": {
+    "build": {
+     "rc": 0,
+     "exit": 0,
+     "ok": true,
+     "result": "rim",
+     "solids": 1,
+     "faces": 14,
+     "edges": 23,
+     "vertices": 13,
+     "step_bytes": 13955
+    },
+    "measure": {
+     "rc": 0,
+     "volume": 115058.89946423197,
+     "area": 54753.7932506542,
+     "center": [
+      3.9079362544947125e-15,
+      -5.767391085294251e-15,
+      44.52348377105396
+     ],
+     "inertia": [
+      189518502.68254066,
+      189518502.68254063,
+      130975200.73937675,
+      5.887459516991408e-09,
+      2.1816634125339954e-08,
+      -2.451819907354848e-08
+     ],
+     "ok": true
+    },
+    "check": {
+     "exit": 0,
+     "ok": true,
+     "passed": 2,
+     "total": 2,
+     "summary": "OK 2 checks",
+     "failed": [],
+     "rules": "rules_generic.json"
+    }
+   },
+   "heat_measure": 71.0,
+   "heat_check": 71.0,
+   "fc": {
+    "ref": {
+     "volume": 115058.89946423215,
+     "area": 54753.79325065422,
+     "solids": 1,
+     "valid": true,
+     "faces": 14,
+     "bbox": [
+      -44.0,
+      -44.0,
+      0.0,
+      44.0,
+      44.0,
+      112.0
+     ],
+     "center": [
+      3.5412612869718537e-15,
+      -9.603513241595143e-16,
+      44.5234837710539
+     ],
+     "inertia": [
+      189518502.68254086,
+      189518502.68254033,
+      130975200.7393772,
+      8.596870547932006e-09,
+      -1.1661067465472893e-08,
+      -4.647426970174594e-09
+     ],
+     "build_s": 0.04574739999952726
+    },
+    "step": {
+     "volume": 115058.8994642321,
+     "area": 54753.79325065422,
+     "solids": 1,
+     "valid": true,
+     "faces": 14,
+     "bbox": [
+      -44.0,
+      -44.0,
+      0.0,
+      44.0,
+      44.0,
+      112.0000001
+     ],
+     "center": [
+      1.4892268447890567e-14,
+      1.9328060135934322e-17,
+      44.52348377105394
+     ],
+     "inertia": [
+      189518502.68254068,
+      189518502.6825405,
+      130975200.73937722,
+      1.1639919273772087e-09,
+      -3.989203521572052e-08,
+      -4.973786770052293e-10
+     ],
+     "read_s": 0.011166200012667105,
+     "total_s": 0.047357100003864616
+    },
+    "wall_s": 0.9272,
+    "rc": 0
+   },
+   "diffs": {
+    "vol": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    },
+    "area": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    },
+    "solids": {
+     "ref": {
+      "kern": 1,
+      "fc": 1
+     },
+     "step": {
+      "kern": 1,
+      "fc": 1
+     }
+    },
+    "center": {
+     "ref_rel": 0.004807039761,
+     "step_rel": 0.010984332193
+    }
+   },
+   "status": "OK",
+   "detail": ""
+  },
+  "r9_vase_stack_loft": {
+   "name": "r9_vase_stack_loft",
+   "recipe": "evidence/round9/recipes/r9_vase_stack_loft.json",
+   "folder": null,
+   "ops": [
+    "loft",
+    "cylinder",
+    "fuse",
+    "loft",
+    "cut"
+   ],
+   "sha256": "61dd16fc14d73cd2175c70005fbf0d452ac0d2e1ab287a4191cc618c5e2c5374",
+   "tried": 1,
+   "heat_build": 71.0,
+   "times": {
+    "kern_build_s": 0.4229,
+    "kern_measure_s": 0.4327,
+    "kern_check_s": 0.4041,
+    "fc_build_s": 0.0374,
+    "fc_wall_s": 0.9982,
+    "fc_step_read_s": 0.0958,
+    "fc_step_total_s": 0.1515
+   },
+   "kern": {
+    "build": {
+     "rc": 0,
+     "exit": 0,
+     "ok": true,
+     "result": "hollow",
+     "solids": 1,
+     "faces": 9,
+     "edges": 9,
+     "vertices": 8,
+     "step_bytes": 275151
+    },
+    "measure": {
+     "rc": 0,
+     "volume": 104630.97126843754,
+     "area": 47370.59373550827,
+     "center": [
+      -3.8321104613395085e-15,
+      2.207974239813165e-15,
+      32.12744079695845
+     ],
+     "inertia": [
+      136538836.86139354,
+      136538836.86139354,
+      108063734.81341755,
+      8.51981838840203e-09,
+      -7.632756914836828e-08,
+      2.2141074690447148e-08
+     ],
+     "ok": true
+    },
+    "check": {
+     "exit": 0,
+     "ok": true,
+     "passed": 2,
+     "total": 2,
+     "summary": "OK 2 checks",
+     "failed": [],
+     "rules": "rules_generic.json"
+    }
+   },
+   "heat_measure": 71.0,
+   "heat_check": 71.0,
+   "fc": {
+    "ref": {
+     "volume": 104630.97126843735,
+     "area": 47370.593735508264,
+     "solids": 1,
+     "valid": true,
+     "faces": 13,
+     "bbox": [
+      -44.0000001,
+      -44.0000001,
+      -4.0,
+      44.0000001,
+      44.0000001,
+      90.0000001
+     ],
+     "center": [
+      -6.953923418637201e-16,
+      -3.3677195955806564e-15,
+      32.127440796958524
+     ],
+     "inertia": [
+      136538836.8613928,
+      136538836.86139256,
+      108063734.81341761,
+      -3.2496264099663296e-09,
+      -4.898716055101143e-09,
+      2.928967318363779e-09
+     ],
+     "build_s": 0.037370000005466864
+    },
+    "step": {
+     "volume": 104630.97126602413,
+     "area": 47370.593733923786,
+     "solids": 1,
+     "valid": true,
+     "faces": 9,
+     "bbox": [
+      -44.000000099921174,
+      -44.000000099958456,
+      -4.0,
+      44.000000099998,
+      44.0000000999974,
+      90.0000001
+     ],
+     "center": [
+      6.545494462287296e-10,
+      2.2541585379257984e-09,
+      32.12744079685935
+     ],
+     "inertia": [
+      136538836.8572304,
+      136538836.86002856,
+      108063734.80798739,
+      -0.0011938523819756109,
+      -0.0003389552773971137,
+      -0.001089675158827864
+     ],
+     "read_s": 0.09581839997554198,
+     "total_s": 0.1514735999808181
+    },
+    "wall_s": 0.9982,
+    "rc": 0
+   },
+   "diffs": {
+    "vol": {
+     "ref_rel": 0.0,
+     "step_rel": 2.3e-11
+    },
+    "area": {
+     "ref_rel": 0.0,
+     "step_rel": 3.3e-11
+    },
+    "solids": {
+     "ref": {
+      "kern": 1,
+      "fc": 1
+     },
+     "step": {
+      "kern": 1,
+      "fc": 1
+     }
+    },
+    "center": {
+     "ref_rel": 0.005575693835,
+     "step_rel": 1.000005854578
+    }
+   },
+   "status": "OK",
+   "detail": ""
+  },
+  "r9_zip_tie_anchor": {
+   "name": "r9_zip_tie_anchor",
+   "recipe": "evidence/round9/recipes/r9_zip_tie_anchor.json",
+   "folder": null,
+   "ops": [
+    "box",
+    "fillet",
+    "slot",
+    "slot",
+    "hole"
+   ],
+   "sha256": "2afd676344d05fa579dc48de81ba96654817b3e2ebb883d5c9f418db67cf9e2d",
+   "tried": 1,
+   "heat_build": 71.0,
+   "times": {
+    "kern_build_s": 0.0849,
+    "kern_measure_s": 0.099,
+    "kern_check_s": 0.0914,
+    "fc_build_s": 0.1115,
+    "fc_wall_s": 0.9125,
+    "fc_step_read_s": 0.0207,
+    "fc_step_total_s": 0.0348
+   },
+   "kern": {
+    "build": {
+     "rc": 0,
+     "exit": 0,
+     "ok": true,
+     "result": "bolt",
+     "solids": 1,
+     "faces": 19,
+     "edges": 51,
+     "vertices": 34,
+     "step_bytes": 25219
+    },
+    "measure": {
+     "rc": 0,
+     "volume": 2181.4253334356504,
+     "area": 1698.034712602596,
+     "center": [
+      15.0,
+      9.0,
+      2.5000000000000004
+     ],
+     "inertia": [
+      69376.56683448868,
+      179054.2459379028,
+      239341.54054974293,
+      -5.820766091346741e-11,
+      -0.0,
+      7.275957614183426e-12
+     ],
+     "ok": true
+    },
+    "check": {
+     "exit": 0,
+     "ok": true,
+     "passed": 2,
+     "total": 2,
+     "summary": "OK 2 checks",
+     "failed": [],
+     "rules": "rules_generic.json"
+    }
+   },
+   "heat_measure": 71.0,
+   "heat_check": 71.0,
+   "fc": {
+    "ref": {
+     "volume": 2181.4253334356504,
+     "area": 1698.0347126025972,
+     "solids": 1,
+     "valid": true,
+     "faces": 19,
+     "bbox": [
+      -4.440892098500626e-16,
+      -4.440892098500626e-16,
+      0.0,
+      30.0,
+      18.0,
+      5.0
+     ],
+     "center": [
+      15.000000000000004,
+      9.000000000000004,
+      2.5000000000000004
+     ],
+     "inertia": [
+      69376.56683448842,
+      179054.24593790265,
+      239341.5405497423,
+      2.3283064365386963e-10,
+      0.0,
+      2.9103830456733704e-11
+     ],
+     "build_s": 0.1115406000171788
+    },
+    "step": {
+     "volume": 2181.425333435651,
+     "area": 1698.034712602597,
+     "solids": 1,
+     "valid": true,
+     "faces": 19,
+     "bbox": [
+      0.0,
+      0.0,
+      0.0,
+      30.0,
+      18.0,
+      5.0
+     ],
+     "center": [
+      14.999999999999998,
+      8.999999999999996,
+      2.5
+     ],
+     "inertia": [
+      69376.56683448862,
+      179054.24593790295,
+      239341.54054974287,
+      -1.1641532182693481e-10,
+      0.0,
+      0.0
+     ],
+     "read_s": 0.020675200008554384,
+     "total_s": 0.03478070002165623
+    },
+    "wall_s": 0.9125,
+    "rc": 0
+   },
+   "diffs": {
+    "vol": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    },
+    "area": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    },
+    "solids": {
+     "ref": {
+      "kern": 1,
+      "fc": 1
+     },
+     "step": {
+      "kern": 1,
+      "fc": 1
+     }
+    },
+    "center": {
+     "ref_rel": 0.0,
+     "step_rel": 0.0
+    }
+   },
+   "status": "OK",
+   "detail": ""
+  }
+ }
+}

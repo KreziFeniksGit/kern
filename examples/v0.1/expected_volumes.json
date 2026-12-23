@@ -1,0 +1,88 @@
+{
+  "version": "0.1.1",
+  "description": "Ten curated kern 0.1.1 example recipes and the exact volume and area kern measures for each, in millimetres. tools/release_smoke.py measures five of these from the extracted release zip and compares them against this file.",
+  "units": "mm",
+  "tolerance_rel": 1e-06,
+  "recipes": [
+    {
+      "name": "mounting_plate",
+      "file": "mounting_plate.json",
+      "about": "120 x 80 x 8 mounting plate with four r10 corner fillets, four M8 clearance holes and a 24 mm centre bore",
+      "ops": ["box", "fillet", "cylinder", "cut"],
+      "volume": 70885.66394729845,
+      "area": 22191.5043202072
+    },
+    {
+      "name": "l_bracket",
+      "file": "l_bracket.json",
+      "about": "60 x 40 x 40 angle with a 6 mm base and a 34 mm wall fused on, two M5 base holes and one M6 wall hole",
+      "ops": ["box", "fuse", "cylinder", "cut"],
+      "volume": 26234.73454768692,
+      "area": 10654.504410640262
+    },
+    {
+      "name": "nema17_mount",
+      "file": "nema17_mount.json",
+      "about": "60 x 60 x 6 NEMA 17 stepper mount plate with r5 corners, a 24 mm boss hole, four M3 holes and two M4 mounting holes",
+      "ops": ["box", "fillet", "cylinder", "cut"],
+      "volume": 18413.08694532801,
+      "area": 8370.651312943006
+    },
+    {
+      "name": "enclosure",
+      "file": "enclosure.json",
+      "about": "100 x 70 x 40 enclosure shelled to 2.5 mm with the top open, a 16 mm cable hole and a 10 mm sensor hole through its ends",
+      "ops": ["box", "shell", "cylinder", "cut"],
+      "volume": 47738.49563457632,
+      "area": 39245.00003014436
+    },
+    {
+      "name": "pipe_flange",
+      "file": "pipe_flange.json",
+      "about": "100 mm disc with a 22 mm raised hub, a 30 mm bore and four 10 mm bolt holes on a 70 mm circle",
+      "ops": ["cylinder", "fuse", "cut"],
+      "volume": 95975.65556716821,
+      "area": 24535.83862453628
+    },
+    {
+      "name": "knob",
+      "file": "knob.json",
+      "about": "24 mm cap with an r3 rounded rim fused to a 10 mm stem",
+      "ops": ["cylinder", "fillet", "fuse"],
+      "volume": 3952.860269454175,
+      "area": 1595.373011297895
+    },
+    {
+      "name": "pulley",
+      "file": "pulley.json",
+      "about": "20 mm disc with a 6 mm bore and a round torus belt groove cut from it",
+      "ops": ["cylinder", "torus", "cut"],
+      "volume": 2967.867503487959,
+      "area": 1695.3058743725317
+    },
+    {
+      "name": "o_ring_boss",
+      "file": "o_ring_boss.json",
+      "about": "40 mm rod, 10 mm tall, with a 4 mm round O-ring groove revolved as one profile of lines and an arc",
+      "ops": ["revolve"],
+      "volume": 8668.719930320523,
+      "area": 4006.559229363097
+    },
+    {
+      "name": "counterbored_bracket",
+      "file": "counterbored_bracket.json",
+      "about": "70 x 40 plate with an 8 x 30 wall, four counterbored mounting holes and a cable slot",
+      "ops": ["box", "fuse", "hole", "slot"],
+      "volume": 28242.168297649983,
+      "area": 11808.340629135784
+    },
+    {
+      "name": "involute_gear",
+      "file": "involute_gear.json",
+      "about": "true involute spur gear: 20 teeth, module 2, 20 degree pressure angle, 10 mm thick, 8 mm bore",
+      "ops": ["gear"],
+      "volume": 11758.396387584447,
+      "area": 5235.796655854517
+    }
+  ]
+}

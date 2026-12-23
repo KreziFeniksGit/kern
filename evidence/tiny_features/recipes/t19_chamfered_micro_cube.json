@@ -1,0 +1,45 @@
+{
+ "ops": [
+  {
+   "id": "cube",
+   "op": "box",
+   "size": [
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "base": "cube",
+   "distance": 0.1,
+   "edges": [
+    {
+     "face": [
+      1,
+      1,
+      2
+     ]
+    }
+   ],
+   "id": "top",
+   "op": "chamfer"
+  },
+  {
+   "at": [
+    1,
+    1,
+    2
+   ],
+   "base": "top",
+   "diameter": 0.05,
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "id": "vent",
+   "op": "hole"
+  }
+ ],
+ "result": "vent"
+}

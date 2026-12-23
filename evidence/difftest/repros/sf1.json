@@ -1,0 +1,1 @@
+{"ops":[{"id":"a","op":"box","size":[24,20.084,31.926],"at":[0,0,0],"line":1},{"id":"f","op":"shell","base":"a","thickness":1.25,"open_faces":[{"near":[12,20.084,15.963]}],"line":2},{"id":"g","op":"fillet","base":"f","radius":3.0,"edges":[{"near":[0,10.042,31.926]}],"line":3}],"result":"g"}

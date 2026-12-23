@@ -1,0 +1,43 @@
+{
+ "ops": [
+  {
+   "id": "blank",
+   "line": 1,
+   "op": "cylinder",
+   "radius": 14,
+   "height": 25
+  },
+  {
+   "id": "bore",
+   "line": 2,
+   "op": "cylinder",
+   "radius": 8,
+   "height": 27,
+   "at": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "tube",
+   "line": 3,
+   "op": "cut",
+   "base": "blank",
+   "tools": [
+    "bore"
+   ]
+  },
+  {
+   "id": "coupling",
+   "line": 4,
+   "op": "thread",
+   "base": "tube",
+   "pitch": 1.75,
+   "depth": 0.95,
+   "internal": true,
+   "profile": "iso"
+  }
+ ],
+ "result": "coupling"
+}

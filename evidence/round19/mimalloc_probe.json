@@ -1,0 +1,363 @@
+{
+  "tool": "tools/mimalloc_probe.py",
+  "recipes": {
+    "shaft_coupler": {
+      "path": "docs/cookbook/shaft_coupler.json",
+      "runs": {
+        "before": {
+          "cli": {
+            "samples_ms": [
+              1186.51,
+              1115.92,
+              1132.16
+            ],
+            "stats": {
+              "n": 3,
+              "mean_ms": 1144.86,
+              "median_ms": 1132.16,
+              "min_ms": 1115.92,
+              "max_ms": 1186.51
+            },
+            "values": {
+              "result": "coupler",
+              "volume": 5232.257866934769,
+              "area": 2686.307496949105
+            },
+            "failures": []
+          },
+          "mcp": {
+            "samples_ms": [
+              2260.69,
+              2161.25,
+              2252.5
+            ],
+            "stats": {
+              "n": 3,
+              "mean_ms": 2224.81,
+              "median_ms": 2252.5,
+              "min_ms": 2161.25,
+              "max_ms": 2260.69
+            },
+            "values": {
+              "result": "coupler",
+              "volume": 5232.257866934769,
+              "area": 2686.307496949105
+            },
+            "failures": []
+          },
+          "mcp_minus_cli_median_ms": 1120.34,
+          "mcp_minus_cli_mean_ms": 1079.95
+        },
+        "after": {
+          "cli": {
+            "samples_ms": [
+              1197.92,
+              1190.73,
+              1183.84
+            ],
+            "stats": {
+              "n": 3,
+              "mean_ms": 1190.83,
+              "median_ms": 1190.73,
+              "min_ms": 1183.84,
+              "max_ms": 1197.92
+            },
+            "values": {
+              "result": "coupler",
+              "volume": 5232.257866934769,
+              "area": 2686.307496949105
+            },
+            "failures": []
+          },
+          "mcp": {
+            "samples_ms": [
+              1145.29,
+              1144.78,
+              1098.23
+            ],
+            "stats": {
+              "n": 3,
+              "mean_ms": 1129.44,
+              "median_ms": 1144.78,
+              "min_ms": 1098.23,
+              "max_ms": 1145.29
+            },
+            "values": {
+              "result": "coupler",
+              "volume": 5232.257866934769,
+              "area": 2686.307496949105
+            },
+            "failures": []
+          },
+          "mcp_minus_cli_median_ms": -45.95,
+          "mcp_minus_cli_mean_ms": -61.39
+        }
+      }
+    },
+    "threaded_rod": {
+      "path": "docs/cookbook/threaded_rod.json",
+      "runs": {
+        "before": {
+          "cli": {
+            "samples_ms": [
+              5951.15,
+              5992.12,
+              5983.17
+            ],
+            "stats": {
+              "n": 3,
+              "mean_ms": 5975.48,
+              "median_ms": 5983.17,
+              "min_ms": 5951.15,
+              "max_ms": 5992.12
+            },
+            "values": {
+              "result": "rod",
+              "volume": 1373.5815220016016,
+              "area": 1074.6978047238133
+            },
+            "failures": []
+          },
+          "mcp": {
+            "samples_ms": [
+              6193.06,
+              5954.14,
+              6072.36
+            ],
+            "stats": {
+              "n": 3,
+              "mean_ms": 6073.19,
+              "median_ms": 6072.36,
+              "min_ms": 5954.14,
+              "max_ms": 6193.06
+            },
+            "values": {
+              "result": "rod",
+              "volume": 1373.5815220016016,
+              "area": 1074.6978047238133
+            },
+            "failures": []
+          },
+          "mcp_minus_cli_median_ms": 89.19,
+          "mcp_minus_cli_mean_ms": 97.71
+        },
+        "after": {
+          "cli": {
+            "samples_ms": [
+              6107.72,
+              5885.33,
+              5870.93
+            ],
+            "stats": {
+              "n": 3,
+              "mean_ms": 5954.66,
+              "median_ms": 5885.33,
+              "min_ms": 5870.93,
+              "max_ms": 6107.72
+            },
+            "values": {
+              "result": "rod",
+              "volume": 1373.5815220016016,
+              "area": 1074.6978047238133
+            },
+            "failures": []
+          },
+          "mcp": {
+            "samples_ms": [
+              6008.35,
+              5782.32,
+              5805.0
+            ],
+            "stats": {
+              "n": 3,
+              "mean_ms": 5865.22,
+              "median_ms": 5805.0,
+              "min_ms": 5782.32,
+              "max_ms": 6008.35
+            },
+            "values": {
+              "result": "rod",
+              "volume": 1373.5815220016016,
+              "area": 1074.6978047238133
+            },
+            "failures": []
+          },
+          "mcp_minus_cli_median_ms": -80.33,
+          "mcp_minus_cli_mean_ms": -89.44
+        }
+      }
+    },
+    "nut": {
+      "path": "docs/cookbook/nut.json",
+      "runs": {
+        "before": {
+          "cli": {
+            "samples_ms": [
+              4499.58,
+              4619.73,
+              4667.01
+            ],
+            "stats": {
+              "n": 3,
+              "mean_ms": 4595.44,
+              "median_ms": 4619.73,
+              "min_ms": 4499.58,
+              "max_ms": 4667.01
+            },
+            "values": {
+              "result": "nut",
+              "volume": 488.6576090732542,
+              "area": 585.7541012566132
+            },
+            "failures": []
+          },
+          "mcp": {
+            "samples_ms": [
+              4768.02,
+              4711.24,
+              4583.52
+            ],
+            "stats": {
+              "n": 3,
+              "mean_ms": 4687.59,
+              "median_ms": 4711.24,
+              "min_ms": 4583.52,
+              "max_ms": 4768.02
+            },
+            "values": {
+              "result": "nut",
+              "volume": 488.6576090732542,
+              "area": 585.7541012566132
+            },
+            "failures": []
+          },
+          "mcp_minus_cli_median_ms": 91.51,
+          "mcp_minus_cli_mean_ms": 92.15
+        },
+        "after": {
+          "cli": {
+            "samples_ms": [
+              4640.7,
+              4672.54,
+              4696.63
+            ],
+            "stats": {
+              "n": 3,
+              "mean_ms": 4669.95,
+              "median_ms": 4672.54,
+              "min_ms": 4640.7,
+              "max_ms": 4696.63
+            },
+            "values": {
+              "result": "nut",
+              "volume": 488.6576090732542,
+              "area": 585.7541012566132
+            },
+            "failures": []
+          },
+          "mcp": {
+            "samples_ms": [
+              4766.75,
+              4690.87,
+              4684.13
+            ],
+            "stats": {
+              "n": 3,
+              "mean_ms": 4713.92,
+              "median_ms": 4690.87,
+              "min_ms": 4684.13,
+              "max_ms": 4766.75
+            },
+            "values": {
+              "result": "nut",
+              "volume": 488.6576090732542,
+              "area": 585.7541012566132
+            },
+            "failures": []
+          },
+          "mcp_minus_cli_median_ms": 18.33,
+          "mcp_minus_cli_mean_ms": 43.97
+        }
+      }
+    }
+  },
+  "generated_at": "2026-12-20T18:49:36+01:00",
+  "kern": "target/release/kern.exe",
+  "mcp": "target/release/kern-mcp.exe",
+  "timeout_s": 60.0,
+  "runs": {
+    "before": {
+      "reps": 3,
+      "label": "before"
+    },
+    "after": {
+      "reps": 3,
+      "label": "after"
+    }
+  },
+  "elapsed_s": 71.0,
+  "checks": [
+    {
+      "name": "before/nut: MCP volume and area identical to cold CLI",
+      "ok": true,
+      "detail": "cli {'result': 'nut', 'volume': 488.6576090732542, 'area': 585.7541012566132}, mcp {'result': 'nut', 'volume': 488.6576090732542, 'area': 585.7541012566132}"
+    },
+    {
+      "name": "before/shaft_coupler: MCP volume and area identical to cold CLI",
+      "ok": true,
+      "detail": "cli {'result': 'coupler', 'volume': 5232.257866934769, 'area': 2686.307496949105}, mcp {'result': 'coupler', 'volume': 5232.257866934769, 'area': 2686.307496949105}"
+    },
+    {
+      "name": "before/threaded_rod: MCP volume and area identical to cold CLI",
+      "ok": true,
+      "detail": "cli {'result': 'rod', 'volume': 1373.5815220016016, 'area': 1074.6978047238133}, mcp {'result': 'rod', 'volume': 1373.5815220016016, 'area': 1074.6978047238133}"
+    },
+    {
+      "name": "after/nut: MCP volume and area identical to cold CLI",
+      "ok": true,
+      "detail": "cli {'result': 'nut', 'volume': 488.6576090732542, 'area': 585.7541012566132}, mcp {'result': 'nut', 'volume': 488.6576090732542, 'area': 585.7541012566132}"
+    },
+    {
+      "name": "after/shaft_coupler: MCP volume and area identical to cold CLI",
+      "ok": true,
+      "detail": "cli {'result': 'coupler', 'volume': 5232.257866934769, 'area': 2686.307496949105}, mcp {'result': 'coupler', 'volume': 5232.257866934769, 'area': 2686.307496949105}"
+    },
+    {
+      "name": "after/threaded_rod: MCP volume and area identical to cold CLI",
+      "ok": true,
+      "detail": "cli {'result': 'rod', 'volume': 1373.5815220016016, 'area': 1074.6978047238133}, mcp {'result': 'rod', 'volume': 1373.5815220016016, 'area': 1074.6978047238133}"
+    },
+    {
+      "name": "nut: cli volume and area identical before/after",
+      "ok": true,
+      "detail": "before {'result': 'nut', 'volume': 488.6576090732542, 'area': 585.7541012566132}, after {'result': 'nut', 'volume': 488.6576090732542, 'area': 585.7541012566132}"
+    },
+    {
+      "name": "nut: mcp volume and area identical before/after",
+      "ok": true,
+      "detail": "before {'result': 'nut', 'volume': 488.6576090732542, 'area': 585.7541012566132}, after {'result': 'nut', 'volume': 488.6576090732542, 'area': 585.7541012566132}"
+    },
+    {
+      "name": "shaft_coupler: cli volume and area identical before/after",
+      "ok": true,
+      "detail": "before {'result': 'coupler', 'volume': 5232.257866934769, 'area': 2686.307496949105}, after {'result': 'coupler', 'volume': 5232.257866934769, 'area': 2686.307496949105}"
+    },
+    {
+      "name": "shaft_coupler: mcp volume and area identical before/after",
+      "ok": true,
+      "detail": "before {'result': 'coupler', 'volume': 5232.257866934769, 'area': 2686.307496949105}, after {'result': 'coupler', 'volume': 5232.257866934769, 'area': 2686.307496949105}"
+    },
+    {
+      "name": "threaded_rod: cli volume and area identical before/after",
+      "ok": true,
+      "detail": "before {'result': 'rod', 'volume': 1373.5815220016016, 'area': 1074.6978047238133}, after {'result': 'rod', 'volume': 1373.5815220016016, 'area': 1074.6978047238133}"
+    },
+    {
+      "name": "threaded_rod: mcp volume and area identical before/after",
+      "ok": true,
+      "detail": "before {'result': 'rod', 'volume': 1373.5815220016016, 'area': 1074.6978047238133}, after {'result': 'rod', 'volume': 1373.5815220016016, 'area': 1074.6978047238133}"
+    }
+  ],
+  "failures": [],
+  "ok": true
+}

@@ -1,0 +1,67 @@
+{
+ "ops": [
+  {
+   "id": "base",
+   "op": "box",
+   "size": [
+    70,
+    80,
+    8
+   ],
+   "line": 1
+  },
+  {
+   "id": "back",
+   "op": "prism",
+   "vector": [
+    0,
+    80,
+    0
+   ],
+   "polygon": [
+    [
+     0,
+     0,
+     8
+    ],
+    [
+     18,
+     0,
+     8
+    ],
+    [
+     0,
+     0,
+     78
+    ]
+   ],
+   "line": 2
+  },
+  {
+   "id": "lip",
+   "op": "box",
+   "size": [
+    10,
+    80,
+    14
+   ],
+   "at": [
+    60,
+    0,
+    8
+   ],
+   "line": 3
+  },
+  {
+   "id": "stand",
+   "op": "fuse",
+   "base": "base",
+   "tools": [
+    "back",
+    "lip"
+   ],
+   "line": 4
+  }
+ ],
+ "result": "stand"
+}

@@ -1,0 +1,14 @@
+{
+ "ops": [
+  {"id": "body", "op": "box", "size": [100, 70, 40], "at": [0, 0, 0], "line": 1},
+  {"id": "cup", "op": "shell", "base": "body", "thickness": 2.5,
+   "open_faces": [{"near": [50, 35, 40]}], "line": 2},
+  {"id": "cable", "op": "cylinder", "radius": 8, "height": 20,
+   "at": [50, -5, 20], "dir": [0, 1, 0], "line": 3},
+  {"id": "sensor", "op": "cylinder", "radius": 5, "height": 20,
+   "at": [105, 35, 25], "dir": [-1, 0, 0], "line": 4},
+  {"id": "finished", "op": "cut", "base": "cup",
+   "tools": ["cable", "sensor"], "line": 5}
+ ],
+ "result": "finished"
+}

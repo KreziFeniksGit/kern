@@ -1,0 +1,30 @@
+{
+  "ops": [
+    {
+      "id": "disc",
+      "op": "cylinder",
+      "radius": 10,
+      "height": 2
+    },
+    {
+      "id": "bore",
+      "op": "cylinder",
+      "radius": 5.25,
+      "height": 6,
+      "at": [
+        0,
+        0,
+        -2
+      ]
+    },
+    {
+      "id": "washer",
+      "op": "cut",
+      "base": "disc",
+      "tools": [
+        "bore"
+      ]
+    }
+  ],
+  "result": "washer"
+}

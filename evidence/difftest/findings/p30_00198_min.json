@@ -1,0 +1,106 @@
+{
+ "ops": [
+  {
+   "id": "plate",
+   "op": "box",
+   "size": [
+    100,
+    100,
+    5
+   ],
+   "at": [
+    -50.0,
+    -50.0,
+    0
+   ],
+   "line": 1
+  },
+  {
+   "id": "b2",
+   "op": "cylinder",
+   "radius": 5,
+   "height": 14,
+   "at": [
+    0.0,
+    0.0,
+    5
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "line": 2
+  },
+  {
+   "id": "body",
+   "op": "fuse",
+   "base": "plate",
+   "tools": [
+    "b2"
+   ],
+   "line": 3
+  },
+  {
+   "id": "h2",
+   "op": "cylinder",
+   "radius": 3.0,
+   "height": 20,
+   "at": [
+    0.0,
+    0.0,
+    -1
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "line": 4
+  },
+  {
+   "id": "c2",
+   "op": "cylinder",
+   "radius": 4.5,
+   "height": 5,
+   "at": [
+    0.0,
+    0.0,
+    15.5
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "line": 5
+  },
+  {
+   "id": "part",
+   "op": "cut",
+   "base": "body",
+   "tools": [
+    "h2",
+    "c2"
+   ],
+   "line": 6
+  },
+  {
+   "id": "featured",
+   "op": "chamfer",
+   "base": "part",
+   "distance": 1.5,
+   "edges": [
+    {
+     "near": [
+      -3.0,
+      0.0,
+      15.5
+     ]
+    }
+   ],
+   "line": 7
+  }
+ ],
+ "result": "featured"
+}

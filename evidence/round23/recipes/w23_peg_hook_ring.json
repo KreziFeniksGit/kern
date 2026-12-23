@@ -1,0 +1,61 @@
+{
+ "ops": [
+  {
+   "id": "plate",
+   "op": "box",
+   "size": [
+    36,
+    4,
+    24
+   ],
+   "line": 1
+  },
+  {
+   "id": "ring",
+   "op": "torus",
+   "radius1": 9,
+   "radius2": 2.5,
+   "at": [
+    18,
+    4,
+    12
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "line": 2
+  },
+  {
+   "id": "body",
+   "op": "fuse",
+   "base": "plate",
+   "tools": [
+    "ring"
+   ],
+   "line": 3
+  },
+  {
+   "id": "hole",
+   "op": "hole",
+   "base": "body",
+   "diameter": 4,
+   "depth": 4,
+   "positions": [
+    [
+     6,
+     0,
+     19
+    ]
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "line": 4
+  }
+ ],
+ "result": "hole"
+}

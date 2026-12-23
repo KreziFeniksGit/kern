@@ -1,0 +1,27 @@
+{
+ "ops": [
+  {
+   "id": "ball",
+   "op": "sphere",
+   "radius": 50
+  },
+  {
+   "id": "octbox",
+   "op": "box",
+   "size": [
+    100,
+    100,
+    100
+   ]
+  },
+  {
+   "id": "octant",
+   "op": "common",
+   "base": "ball",
+   "tools": [
+    "octbox"
+   ]
+  }
+ ],
+ "result": "octant"
+}

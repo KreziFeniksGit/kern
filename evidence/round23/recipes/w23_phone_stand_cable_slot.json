@@ -1,0 +1,90 @@
+{
+ "ops": [
+  {
+   "id": "body",
+   "op": "prism",
+   "polygon": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     70,
+     0,
+     0
+    ],
+    [
+     70,
+     0,
+     50
+    ],
+    [
+     60,
+     0,
+     50
+    ],
+    [
+     0,
+     0,
+     10
+    ]
+   ],
+   "vector": [
+    0,
+    80,
+    0
+   ],
+   "line": 1
+  },
+  {
+   "id": "lip",
+   "op": "box",
+   "size": [
+    10,
+    80,
+    10
+   ],
+   "at": [
+    0,
+    0,
+    10
+   ],
+   "line": 2
+  },
+  {
+   "id": "stand",
+   "op": "fuse",
+   "base": "body",
+   "tools": [
+    "lip"
+   ],
+   "line": 3
+  },
+  {
+   "id": "cable_cut",
+   "op": "box",
+   "size": [
+    16,
+    12,
+    14
+   ],
+   "at": [
+    27,
+    34,
+    0
+   ],
+   "line": 4
+  },
+  {
+   "id": "cabled",
+   "op": "cut",
+   "base": "stand",
+   "tools": [
+    "cable_cut"
+   ],
+   "line": 5
+  }
+ ],
+ "result": "cabled"
+}

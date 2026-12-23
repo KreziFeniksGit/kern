@@ -1,0 +1,1010 @@
+{
+ "meta": {
+  "method": "tools/step_check_suite.py (kern build -> FreeCAD Part.Shape.read)",
+  "suite": "tiny_features",
+  "tolerance": 1e-06,
+  "updated": "2026-12-20T01:23:30"
+ },
+ "results": {
+  "t01_micro_orifice_plate": {
+   "area_rel": 0.0,
+   "center_rel": 1.1102230246251565e-16,
+   "inertia_rel": 1.0954072946020545e-15,
+   "kern_build": {
+    "edges": 38,
+    "faces": 16,
+    "ok": true,
+    "result": "edge",
+    "solids": 1,
+    "step": {
+     "bytes": 19890,
+     "path": "C:\\Users\\user\\AppData\\Local\\Temp\\kern_stepcheck_roz02dl3\\t01_micro_orifice_plate.step"
+    },
+    "vertices": 24
+   },
+   "ok": true,
+   "problems": [],
+   "recipe": "evidence\\tiny_features\\recipes\\t01_micro_orifice_plate.json",
+   "sha256": "266f385ec60a5877119fb27cb29e692c043160769adc56965b2fb71029a8247a",
+   "step": {
+    "area": 271.5016793542494,
+    "bbox": [
+     -2.7755575615628914e-17,
+     -5.551115123125783e-17,
+     0.0,
+     12.0,
+     8.0,
+     2.0
+    ],
+    "center": [
+     6.000000000000003,
+     3.9999999999999996,
+     0.9989986674058058
+    ],
+    "faces": 16,
+    "inertia": [
+     1085.4180396013012,
+     2363.314159968618,
+     3321.119756111668,
+     0.0,
+     4.547473508864641e-13,
+     3.410605131648481e-13
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume": 191.77777138843135
+   },
+   "volume_rel": 1.4820127079711435e-16
+  },
+  "t02_fuel_injector_nozzle": {
+   "area_rel": 1.559916092448682e-16,
+   "center_rel": 6.832141690000964e-17,
+   "inertia_rel": 1.1160592583049347e-15,
+   "kern_build": {
+    "edges": 10,
+    "faces": 7,
+    "ok": true,
+    "result": "rim",
+    "solids": 1,
+    "step": {
+     "bytes": 7484,
+     "path": "C:\\Users\\user\\AppData\\Local\\Temp\\kern_stepcheck_roz02dl3\\t02_fuel_injector_nozzle.step"
+    },
+    "vertices": 8
+   },
+   "ok": true,
+   "problems": [],
+   "recipe": "evidence\\tiny_features\\recipes\\t02_fuel_injector_nozzle.json",
+   "sha256": "a242d6669ba41a1945377a338de458176d7d5391c84a6ddcbc19f1120e5ff916",
+   "step": {
+    "area": 364.4004901031434,
+    "bbox": [
+     -4.0000001,
+     -4.0000001,
+     0.0,
+     4.0000001,
+     4.0000001,
+     13.0000001
+    ],
+    "center": [
+     3.737128605586564e-16,
+     7.309389558220673e-17,
+     5.104568373753612
+    ],
+    "faces": 7,
+    "inertia": [
+     6519.329112715852,
+     6519.329112715812,
+     4025.4967319679663,
+     2.340118538357791e-13,
+     -3.9471705785549383e-13,
+     6.026409462806863e-14
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume": 511.6074473392406
+   },
+   "volume_rel": 0.0
+  },
+  "t03_watch_gear_blank": {
+   "area_rel": 3.4138966840641654e-16,
+   "center_rel": 7.401486830834375e-17,
+   "inertia_rel": 1.6000903005194638e-15,
+   "kern_build": {
+    "edges": 35,
+    "faces": 15,
+    "ok": true,
+    "result": "bevel",
+    "solids": 1,
+    "step": {
+     "bytes": 18324,
+     "path": "C:\\Users\\user\\AppData\\Local\\Temp\\kern_stepcheck_roz02dl3\\t03_watch_gear_blank.step"
+    },
+    "vertices": 22
+   },
+   "ok": true,
+   "problems": [],
+   "recipe": "evidence\\tiny_features\\recipes\\t03_watch_gear_blank.json",
+   "sha256": "a65f9a21cca61947a793a367baf05d70c6cbb4c1b8db1906ae97f7dbd05dba40",
+   "step": {
+    "area": 83.25298642772232,
+    "bbox": [
+     -2.7755575615628914e-17,
+     -4.163336342344337e-17,
+     0.0,
+     6.0,
+     6.0,
+     0.5
+    ],
+    "center": [
+     3.0000000000000004,
+     3.0000000000000004,
+     0.2485509726117659
+    ],
+    "faces": 15,
+    "inertia": [
+     53.65400144484025,
+     53.65400144484019,
+     106.57539548053114,
+     8.526512829121202e-14,
+     1.7763568394002505e-15,
+     1.7763568394002505e-15
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume": 17.736034673104804
+   },
+   "volume_rel": 4.006209667810234e-16
+  },
+  "t04_inkjet_nozzle_block": {
+   "area_rel": 2.3910806313176745e-16,
+   "center_rel": 8.881784197001253e-17,
+   "inertia_rel": 9.002758884930529e-16,
+   "kern_build": {
+    "edges": 45,
+    "faces": 18,
+    "ok": true,
+    "result": "feed",
+    "solids": 1,
+    "step": {
+     "bytes": 23278,
+     "path": "C:\\Users\\user\\AppData\\Local\\Temp\\kern_stepcheck_roz02dl3\\t04_inkjet_nozzle_block.step"
+    },
+    "vertices": 30
+   },
+   "ok": true,
+   "problems": [],
+   "recipe": "evidence\\tiny_features\\recipes\\t04_inkjet_nozzle_block.json",
+   "sha256": "708f139f4a5fe458b964a0fc6b9d1e593238de40c80777bc3664ea127b5d4337",
+   "step": {
+    "area": 237.7310832444944,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     10.0,
+     6.0,
+     3.0
+    ],
+    "center": [
+     5.000000000000001,
+     2.9999999999999982,
+     1.4614369452241527
+    ],
+    "faces": 18,
+    "inertia": [
+     649.606015562611,
+     1626.8087318045564,
+     2020.479973745175,
+     -4.547473508864641e-13,
+     6.821210263296962e-13,
+     -2.2737367544323206e-13
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume": 170.96216829765
+   },
+   "volume_rel": 1.662456069282006e-16
+  },
+  "t05_microfluidic_chip": {
+   "area_rel": 1.7364064078731065e-16,
+   "center_rel": 5.329070518200751e-16,
+   "inertia_rel": 5.893127507667154e-15,
+   "kern_build": {
+    "edges": 78,
+    "faces": 29,
+    "ok": true,
+    "result": "vias",
+    "solids": 1,
+    "step": {
+     "bytes": 38429,
+     "path": "C:\\Users\\user\\AppData\\Local\\Temp\\kern_stepcheck_roz02dl3\\t05_microfluidic_chip.step"
+    },
+    "vertices": 52
+   },
+   "ok": true,
+   "problems": [],
+   "recipe": "evidence\\tiny_features\\recipes\\t05_microfluidic_chip.json",
+   "sha256": "7d9f03776583ad38eadf28e7976fa54867665f8df24eeaa6200304b53baf1040",
+   "step": {
+    "area": 327.36241125966876,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     15.0,
+     8.0,
+     1.5
+    ],
+    "center": [
+     7.499950466336636,
+     4.0,
+     0.7454032210840411
+    ],
+    "faces": 29,
+    "inertia": [
+     991.6102263358557,
+     3396.2454127026595,
+     4321.279595004509,
+     0.0,
+     4.0615895727569296e-05,
+     1.1368683772161603e-13
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume": 178.37827323499025
+   },
+   "volume_rel": 4.780017585375222e-16
+  },
+  "t06_alignment_pin_plate": {
+   "area_rel": 2.7717729524662547e-16,
+   "center_rel": 8.88178419700125e-17,
+   "inertia_rel": 6.214509929284615e-16,
+   "kern_build": {
+    "edges": 35,
+    "faces": 15,
+    "ok": true,
+    "result": "edge",
+    "solids": 1,
+    "step": {
+     "bytes": 18379,
+     "path": "C:\\Users\\user\\AppData\\Local\\Temp\\kern_stepcheck_roz02dl3\\t06_alignment_pin_plate.step"
+    },
+    "vertices": 22
+   },
+   "ok": true,
+   "problems": [],
+   "recipe": "evidence\\tiny_features\\recipes\\t06_alignment_pin_plate.json",
+   "sha256": "f61fbca05afac9c96da9ba9df431bd4baa1ee19c5132f5ecbb711c48ddd8a091",
+   "step": {
+    "area": 820.3185446373617,
+    "bbox": [
+     -2.7755575615628914e-17,
+     -4.163336342344337e-17,
+     0.0,
+     20.0,
+     15.0,
+     3.0
+    ],
+    "center": [
+     10.0,
+     7.500000000000003,
+     1.4994255617309287
+    ],
+    "faces": 15,
+    "inertia": [
+     17524.92299831163,
+     30641.46397294673,
+     46832.06043261403,
+     4.3655745685100555e-11,
+     -3.637978807091713e-12,
+     3.637978807091713e-12
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume": 890.2029934276619
+   },
+   "volume_rel": 2.5541778349648803e-16
+  },
+  "t07_nozzle_cone_micro_bore": {
+   "area_rel": 2.8718556384170064e-16,
+   "center_rel": 1.1102230246251565e-16,
+   "inertia_rel": 5.880712873527219e-16,
+   "kern_build": {
+    "edges": 10,
+    "faces": 7,
+    "ok": true,
+    "result": "rim",
+    "solids": 1,
+    "step": {
+     "bytes": 7442,
+     "path": "C:\\Users\\user\\AppData\\Local\\Temp\\kern_stepcheck_roz02dl3\\t07_nozzle_cone_micro_bore.step"
+    },
+    "vertices": 8
+   },
+   "ok": true,
+   "problems": [],
+   "recipe": "evidence\\tiny_features\\recipes\\t07_nozzle_cone_micro_bore.json",
+   "sha256": "c5090f302c0d60c2a75ffc2a7eaaf9f3d9cb649ffc77f17fe304f6dc99a7b970",
+   "step": {
+    "area": 98.96635837193519,
+    "bbox": [
+     -3.0000001,
+     -3.0000001,
+     -1e-07,
+     3.0000001,
+     3.0000001,
+     5.5000001
+    ],
+    "center": [
+     -2.104306359073281e-16,
+     9.576618017723885e-17,
+     1.0516266043207203
+    ],
+    "faces": 7,
+    "inertia": [
+     136.3975380628287,
+     136.39753806282695,
+     193.32152439101694,
+     1.819143644832632e-15,
+     2.4438371980705302e-14,
+     1.6078613344487837e-15
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume": 49.85779536078647
+   },
+   "volume_rel": 1.4251386982083597e-16
+  },
+  "t08_tiny_vent_block": {
+   "area_rel": 0.0,
+   "center_rel": 5.551115123125783e-17,
+   "inertia_rel": 1.151927258581681e-15,
+   "kern_build": {
+    "edges": 41,
+    "faces": 17,
+    "ok": true,
+    "result": "edge",
+    "solids": 1,
+    "step": {
+     "bytes": 21317,
+     "path": "C:\\Users\\user\\AppData\\Local\\Temp\\kern_stepcheck_roz02dl3\\t08_tiny_vent_block.step"
+    },
+    "vertices": 26
+   },
+   "ok": true,
+   "problems": [],
+   "recipe": "evidence\\tiny_features\\recipes\\t08_tiny_vent_block.json",
+   "sha256": "67ae78229c8f90df9c9b557f2209f85023ef7d72c2dfed19f6b8fc34e515368e",
+   "step": {
+    "area": 188.70430211868484,
+    "bbox": [
+     -2.7755575615628914e-17,
+     -2.7755575615628914e-17,
+     0.0,
+     8.0,
+     5.0,
+     4.0
+    ],
+    "center": [
+     3.999999999999999,
+     2.5,
+     1.9984161795726243
+    ],
+    "faces": 17,
+    "inertia": [
+     545.475661594839,
+     1064.3817719973194,
+     1184.3126746901758,
+     0.0,
+     -9.094947017729282e-13,
+     -2.2737367544323206e-13
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume": 159.7613775904577
+   },
+   "volume_rel": 0.0
+  },
+  "t09_chamfered_micro_shim": {
+   "area_rel": 0.0,
+   "center_rel": 2.2204460492503132e-17,
+   "inertia_rel": 1.679960604608573e-15,
+   "kern_build": {
+    "edges": 26,
+    "faces": 12,
+    "ok": true,
+    "result": "pin_holes",
+    "solids": 1,
+    "step": {
+     "bytes": 14136,
+     "path": "C:\\Users\\user\\AppData\\Local\\Temp\\kern_stepcheck_roz02dl3\\t09_chamfered_micro_shim.step"
+    },
+    "vertices": 16
+   },
+   "ok": true,
+   "problems": [],
+   "recipe": "evidence\\tiny_features\\recipes\\t09_chamfered_micro_shim.json",
+   "sha256": "81ccb17ebdc144048a6c667676590eb22bd9af156468c01c83a817d8820c2750",
+   "step": {
+    "area": 84.7666920034001,
+    "bbox": [
+     -1.1102230246251565e-16,
+     -1.3322676295501878e-15,
+     0.0,
+     10.0,
+     3.0,
+     1.0
+    ],
+    "center": [
+     4.999999999999999,
+     1.4999999999999996,
+     0.49799000513653985
+    ],
+    "faces": 12,
+    "inertia": [
+     24.736655470481324,
+     250.89557921979554,
+     270.68929452212944,
+     -5.684341886080802e-14,
+     0.0,
+     -7.105427357601002e-15
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume": 29.86740634251635
+   },
+   "volume_rel": 3.5684856308495755e-16
+  },
+  "t10_mini_flange_tiny_bolts": {
+   "area_rel": 1.8651903144637676e-16,
+   "center_rel": 1.850371707708594e-17,
+   "inertia_rel": 3.2414949436413906e-16,
+   "kern_build": {
+    "edges": 25,
+    "faces": 11,
+    "ok": true,
+    "result": "edge",
+    "solids": 1,
+    "step": {
+     "bytes": 14318,
+     "path": "C:\\Users\\user\\AppData\\Local\\Temp\\kern_stepcheck_roz02dl3\\t10_mini_flange_tiny_bolts.step"
+    },
+    "vertices": 18
+   },
+   "ok": true,
+   "problems": [],
+   "recipe": "evidence\\tiny_features\\recipes\\t10_mini_flange_tiny_bolts.json",
+   "sha256": "a5c38a0d2911771fa121b743af633c13233a09f3621fa879894a38da3d1c37c9",
+   "step": {
+    "area": 304.7593503998555,
+    "bbox": [
+     -6.0000001,
+     -6.0000001,
+     0.0,
+     6.0000001,
+     6.0000001,
+     4.0
+    ],
+    "center": [
+     -2.721959911159579e-16,
+     9.675644573672799e-17,
+     0.9967190154430056
+    ],
+    "faces": 11,
+    "inertia": [
+     1201.7894701313128,
+     1201.7894701312903,
+     2104.3408618229205,
+     9.80242094724517e-14,
+     -2.806561624024995e-14,
+     8.660479333111632e-15
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume": 150.0984902044375
+   },
+   "volume_rel": 1.8935373295023154e-16
+  },
+  "t11_micro_manifold": {
+   "area_rel": 2.3299697605622472e-09,
+   "center_rel": 3.62074814574953e-11,
+   "inertia_rel": 4.616584832188612e-11,
+   "kern_build": {
+    "edges": 44,
+    "faces": 18,
+    "ok": true,
+    "result": "edge",
+    "solids": 1,
+    "step": {
+     "bytes": 22816,
+     "path": "C:\\Users\\user\\AppData\\Local\\Temp\\kern_stepcheck_roz02dl3\\t11_micro_manifold.step"
+    },
+    "vertices": 26
+   },
+   "ok": true,
+   "problems": [],
+   "recipe": "evidence\\tiny_features\\recipes\\t11_micro_manifold.json",
+   "sha256": "0e47dd73694b42cf74dbf56405fcccd6e1322df0bff7c12b2227737539f1365a",
+   "step": {
+    "area": 499.4299066564893,
+    "bbox": [
+     -2.7755575615628914e-17,
+     -2.7755575615628914e-17,
+     0.0,
+     12.0,
+     10.0,
+     5.0
+    ],
+    "center": [
+     6.000049611132883,
+     5.010895673859333,
+     2.4990914639833672
+    ],
+    "faces": 18,
+    "inertia": [
+     6207.723036494004,
+     8402.363488145522,
+     12113.186925235867,
+     0.04449954726078431,
+     -2.6758860258269124e-05,
+     -0.0058767863283719635
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume": 593.6657098548429
+   },
+   "volume_rel": 1.9698813747601317e-10
+  },
+  "t12_tiny_spout": {
+   "area_rel": 0.0,
+   "center_rel": 4.266412376706386e-17,
+   "inertia_rel": 1.8514419813789375e-16,
+   "kern_build": {
+    "edges": 11,
+    "faces": 7,
+    "ok": true,
+    "result": "foot",
+    "solids": 1,
+    "step": {
+     "bytes": 7925,
+     "path": "C:\\Users\\user\\AppData\\Local\\Temp\\kern_stepcheck_roz02dl3\\t12_tiny_spout.step"
+    },
+    "vertices": 9
+   },
+   "ok": true,
+   "problems": [],
+   "recipe": "evidence\\tiny_features\\recipes\\t12_tiny_spout.json",
+   "sha256": "ecccb363c269d40dabb945b7d2330f7d23a0d029098f3c541615351c5a11fe14",
+   "step": {
+    "area": 90.36763588205048,
+    "bbox": [
+     -2.944530080377477,
+     -2.944530080377477,
+     -1.0000000001387778e-07,
+     2.944530080377477,
+     2.944530080377477,
+     6.0000001
+    ],
+    "center": [
+     -1.446965841635918e-17,
+     2.886835430084933e-17,
+     1.5523477522044216
+    ],
+    "faces": 7,
+    "inertia": [
+     153.51120756825324,
+     153.51120756824994,
+     116.95919107250913,
+     -2.0398780431144645e-15,
+     5.10994862593089e-15,
+     5.6809744312524245e-15
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume": 48.49064917777337
+   },
+   "volume_rel": 4.3959572483046375e-16
+  },
+  "t13_micro_hinge_leaf": {
+   "area_rel": 1.2056531009022443e-15,
+   "center_rel": 1.1102230246251565e-16,
+   "inertia_rel": 1.0077001315987907e-15,
+   "kern_build": {
+    "edges": 38,
+    "faces": 16,
+    "ok": true,
+    "result": "pin_holes",
+    "solids": 1,
+    "step": {
+     "bytes": 20222,
+     "path": "C:\\Users\\user\\AppData\\Local\\Temp\\kern_stepcheck_roz02dl3\\t13_micro_hinge_leaf.step"
+    },
+    "vertices": 24
+   },
+   "ok": true,
+   "problems": [],
+   "recipe": "evidence\\tiny_features\\recipes\\t13_micro_hinge_leaf.json",
+   "sha256": "7d1791f010098c6bff298c0d09a5b0154f8c492ef0f9c2e72d0980791d86889a",
+   "step": {
+    "area": 82.5079642991602,
+    "bbox": [
+     0.0,
+     -8.881784197001252e-16,
+     0.0,
+     8.0,
+     4.000000000000002,
+     0.8000000000000003
+    ],
+    "center": [
+     4.000000000000004,
+     2.0000000000000004,
+     0.39829223633143046
+    ],
+    "faces": 16,
+    "inertia": [
+     35.1169980928385,
+     136.80767567666396,
+     169.22718498792398,
+     1.4210854715202004e-13,
+     5.684341886080802e-14,
+     1.0658141036401503e-14
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume": 25.471908555372554
+   },
+   "volume_rel": 2.789515101373241e-16
+  },
+  "t14_spray_plate": {
+   "area_rel": 1.644253375778616e-16,
+   "center_rel": 3.3306690738754695e-17,
+   "inertia_rel": 1.9557796480848882e-16,
+   "kern_build": {
+    "edges": 26,
+    "faces": 12,
+    "ok": true,
+    "result": "rims",
+    "solids": 1,
+    "step": {
+     "bytes": 15586,
+     "path": "C:\\Users\\user\\AppData\\Local\\Temp\\kern_stepcheck_roz02dl3\\t14_spray_plate.step"
+    },
+    "vertices": 18
+   },
+   "ok": true,
+   "problems": [],
+   "recipe": "evidence\\tiny_features\\recipes\\t14_spray_plate.json",
+   "sha256": "2b755902aaef6645aa66d7905861edab85e9f26e164cd7d971bb167fa48387ed",
+   "step": {
+    "area": 172.85480357882952,
+    "bbox": [
+     -5.0000001,
+     -5.0000001,
+     -1e-07,
+     5.0000001,
+     5.0000001,
+     0.6000000999999999
+    ],
+    "center": [
+     -1.4469749329043017e-16,
+     -5.1088721187214743e-17,
+     0.29999999999999966
+    ],
+    "faces": 12,
+    "inertia": [
+     292.0343818230474,
+     292.03438182303296,
+     581.2865362053385,
+     1.9582489237225655e-14,
+     -7.965850201685475e-16,
+     2.5997977069448847e-16
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume": 46.803578252874665
+   },
+   "volume_rel": 1.5181376345225462e-16
+  },
+  "t15_micro_filter_screen": {
+   "area_rel": 0.0,
+   "center_rel": 2.6645352591003756e-16,
+   "inertia_rel": 3.1003284925912652e-15,
+   "kern_build": {
+    "edges": 47,
+    "faces": 19,
+    "ok": true,
+    "result": "pores",
+    "solids": 1,
+    "step": {
+     "bytes": 24697,
+     "path": "C:\\Users\\user\\AppData\\Local\\Temp\\kern_stepcheck_roz02dl3\\t15_micro_filter_screen.step"
+    },
+    "vertices": 30
+   },
+   "ok": true,
+   "problems": [],
+   "recipe": "evidence\\tiny_features\\recipes\\t15_micro_filter_screen.json",
+   "sha256": "b7378d2ed660c60d3df7dc139968547cb6d04aa76a4b5170f104048342ce53af",
+   "step": {
+    "area": 214.1704294672908,
+    "bbox": [
+     -4.440892098500626e-16,
+     -4.440892098500626e-16,
+     0.0,
+     10.000000000000002,
+     10.000000000000002,
+     0.4
+    ],
+    "center": [
+     4.999999999999997,
+     5.000000000000003,
+     0.1991682218478454
+    ],
+    "faces": 19,
+    "inertia": [
+     330.55117628173934,
+     330.55117628174105,
+     660.0471801227545,
+     -3.410605131648481e-13,
+     7.105427357601002e-15,
+     4.263256414560601e-14
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume": 39.79426474986271
+   },
+   "volume_rel": 1.785540555219211e-15
+  },
+  "t16_tiny_boss_on_plate": {
+   "area_rel": 1.2207049056016756e-16,
+   "center_rel": 0.0,
+   "inertia_rel": 1.6478292497308426e-15,
+   "kern_build": {
+    "edges": 20,
+    "faces": 10,
+    "ok": true,
+    "result": "top",
+    "solids": 1,
+    "step": {
+     "bytes": 11131,
+     "path": "C:\\Users\\user\\AppData\\Local\\Temp\\kern_stepcheck_roz02dl3\\t16_tiny_boss_on_plate.step"
+    },
+    "vertices": 14
+   },
+   "ok": true,
+   "problems": [],
+   "recipe": "evidence\\tiny_features\\recipes\\t16_tiny_boss_on_plate.json",
+   "sha256": "f64814f74bf62e56eb0610f38ea8b8d44816818c17365b8d3167d47c514b44d4",
+   "step": {
+    "area": 232.8303040315479,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     10.0,
+     8.0,
+     3.5000001
+    ],
+    "center": [
+     5.0,
+     4.0,
+     0.933526473063634
+    ],
+    "faces": 10,
+    "inertia": [
+     713.5398769034368,
+     1073.539876903439,
+     1655.8051180147831,
+     0.0,
+     -2.2737367544323206e-13,
+     0.0
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume": 134.0842180149717
+   },
+   "volume_rel": 0.0
+  },
+  "t17_micro_valve_body": {
+   "area_rel": 1.7855794199802186e-08,
+   "center_rel": 1.060380425441407e-10,
+   "inertia_rel": 4.3166672415026864e-10,
+   "kern_build": {
+    "edges": 41,
+    "faces": 15,
+    "ok": true,
+    "result": "edge",
+    "solids": 1,
+    "step": {
+     "bytes": 134078,
+     "path": "C:\\Users\\user\\AppData\\Local\\Temp\\kern_stepcheck_roz02dl3\\t17_micro_valve_body.step"
+    },
+    "vertices": 26
+   },
+   "ok": true,
+   "problems": [],
+   "recipe": "evidence\\tiny_features\\recipes\\t17_micro_valve_body.json",
+   "sha256": "1d407bd6ea6b98917a05ae2cbb6a1f0dda6968f3adb74768200688a6e7d20157",
+   "step": {
+    "area": 341.7287649313199,
+    "bbox": [
+     -2.7755575615628914e-17,
+     -1e-07,
+     -1e-07,
+     9.0,
+     7.0000001,
+     6.0000001
+    ],
+    "center": [
+     4.499999999997653,
+     3.5,
+     2.9987275134205587
+    ],
+    "faces": 15,
+    "inertia": [
+     2641.5993992874855,
+     3680.630221617448,
+     4058.589017350736,
+     -9.094947017729282e-13,
+     -3.9108272176235914e-11,
+     0.0
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume": 369.9056692651226
+   },
+   "volume_rel": 3.2415574713558696e-09
+  },
+  "t18_tiny_nozzle_ring": {
+   "area_rel": 2.877580443471339e-07,
+   "center_rel": 9.808158065314787e-09,
+   "inertia_rel": 4.0173779514270477e-07,
+   "kern_build": {
+    "edges": 24,
+    "faces": 10,
+    "ok": true,
+    "result": "rims",
+    "solids": 1,
+    "step": {
+     "bytes": 252256,
+     "path": "C:\\Users\\user\\AppData\\Local\\Temp\\kern_stepcheck_roz02dl3\\t18_tiny_nozzle_ring.step"
+    },
+    "vertices": 16
+   },
+   "ok": true,
+   "problems": [],
+   "recipe": "evidence\\tiny_features\\recipes\\t18_tiny_nozzle_ring.json",
+   "sha256": "e12984e1d1f619cf9bd4e5f0ea75c1abe9d14e0199526b09abd58e0ec9f9a5ca",
+   "step": {
+    "area": 187.5281498099816,
+    "bbox": [
+     -4.0000001,
+     -4.0000001,
+     -1e-07,
+     4.0000001,
+     4.0000001,
+     3.0000001
+    ],
+    "center": [
+     1.6982876190968563e-11,
+     3.801109389545296e-15,
+     1.4975511339841716
+    ],
+    "faces": 10,
+    "inertia": [
+     648.7175206767275,
+     648.7175206784738,
+     1128.601556221109,
+     1.0675261573239095e-13,
+     7.200025595270088e-11,
+     -2.8301752921846676e-14
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume": 112.89313184406019
+   },
+   "volume_rel": 3.5159879953334555e-07
+  },
+  "t19_chamfered_micro_cube": {
+   "area_rel": 5.964673279412947e-16,
+   "center_rel": 1.665334536937734e-16,
+   "inertia_rel": 6.722168598147195e-16,
+   "kern_build": {
+    "edges": 23,
+    "faces": 11,
+    "ok": true,
+    "result": "vent",
+    "solids": 1,
+    "step": {
+     "bytes": 12738,
+     "path": "C:\\Users\\user\\AppData\\Local\\Temp\\kern_stepcheck_roz02dl3\\t19_chamfered_micro_cube.step"
+    },
+    "vertices": 14
+   },
+   "ok": true,
+   "problems": [],
+   "recipe": "evidence\\tiny_features\\recipes\\t19_chamfered_micro_cube.json",
+   "sha256": "9905eed20b2a07750b5eff69474d6d18f7ea4f2b87a9092b4b9eaf491a6b48b5",
+   "step": {
+    "area": 23.825034581945538,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     2.0,
+     2.0,
+     2.0000000000000004
+    ],
+    "center": [
+     0.9999999999999999,
+     0.9999999999999999,
+     0.9953041650685828
+    ],
+    "faces": 11,
+    "inertia": [
+     5.2715855884367535,
+     5.271585588436757,
+     5.285070772815372,
+     8.881784197001252e-16,
+     -2.6645352591003757e-15,
+     -8.881784197001252e-16
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume": 7.9574063425163475
+   },
+   "volume_rel": 1.1161657221833658e-16
+  },
+  "t20_tiny_syringe_tip": {
+   "area_rel": 9.057966638496713e-09,
+   "center_rel": 4.144073168130518e-09,
+   "inertia_rel": 2.9605531230755518e-08,
+   "kern_build": {
+    "edges": 13,
+    "faces": 8,
+    "ok": true,
+    "result": "rims",
+    "solids": 1,
+    "step": {
+     "bytes": 8848,
+     "path": "C:\\Users\\user\\AppData\\Local\\Temp\\kern_stepcheck_roz02dl3\\t20_tiny_syringe_tip.step"
+    },
+    "vertices": 10
+   },
+   "ok": true,
+   "problems": [],
+   "recipe": "evidence\\tiny_features\\recipes\\t20_tiny_syringe_tip.json",
+   "sha256": "7eb5e8c20ccee422d4a0289f9a6770b2db1406c33848cb9c3aa1e637277edd29",
+   "step": {
+    "area": 136.82925386490618,
+    "bbox": [
+     -2.0000001,
+     -2.0000001,
+     0.0,
+     2.0000001,
+     2.0000001,
+     11.0000001
+    ],
+    "center": [
+     -2.4016641932154296e-16,
+     -1.1613741410806405e-17,
+     4.4572911123200285
+    ],
+    "faces": 8,
+    "inertia": [
+     862.782880974124,
+     862.7828809741231,
+     213.51074203857414,
+     1.458451293036754e-14,
+     5.205280687813487e-14,
+     4.394872982651278e-14
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume": 111.34985973977776
+   },
+   "volume_rel": 1.3249476820598064e-08
+  }
+ }
+}

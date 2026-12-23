@@ -1,0 +1,93 @@
+{
+ "name": "p63_00234",
+ "case": 234,
+ "family": "cone_wall_breakout",
+ "recipe": {
+  "ops": [
+   {
+    "id": "plate",
+    "line": 1,
+    "op": "prism",
+    "polygon": [
+     [
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      15.000000000000004,
+      -25.980762113533157,
+      0.0
+     ],
+     [
+      40.98076211353316,
+      -10.980762113533153,
+      0.0
+     ],
+     [
+      25.980762113533157,
+      15.000000000000004,
+      0.0
+     ]
+    ],
+    "vector": [
+     0.0,
+     0.0,
+     12.0
+    ]
+   },
+   {
+    "id": "hole",
+    "op": "cone",
+    "radius1": 1.5,
+    "radius2": 5.0,
+    "height": 32.0,
+    "at": [
+     13.133974596215564,
+     -24.74871130596428,
+     5.5
+    ],
+    "dir": [
+     0.8660254037844386,
+     0.5000000000000001,
+     0.0
+    ]
+   },
+   {
+    "id": "part",
+    "op": "cut",
+    "base": "plate",
+    "tools": [
+     "hole"
+    ],
+    "line": 3
+   }
+  ],
+  "result": "part"
+ },
+ "expected_volume": null,
+ "occt": "ok",
+ "kern": "step",
+ "kern_seconds": 2.953,
+ "kern_volume": 9905.396014970805,
+ "occt_volume": 9901.269285019074,
+ "occt_bbox": [
+  0.0,
+  -25.98076211353,
+  0.0,
+  40.980762113533,
+  15.0,
+  12.0
+ ],
+ "occt_solids": 1,
+ "class": "WRONG",
+ "problems": [
+  "volume 9905.39601, expected 9901.26929 (off by 4.2e-04, allowed 1e-06)",
+  "area 3479.25137, expected 3477.63355 (off by 4.7e-04, allowed 1e-06)",
+  "centre of mass is off by 0.00682",
+  "moments of inertia differ by 8.3e-04 (relative): material is in the wrong place",
+  "STEP round trip: kern read exited 1: {\"ok\":false,\"error\":{\"op\":\"\",\"line\":0,\"code\":\"BAD_INPUT\",\"message\":\"the STEP file 'C:\\\\Users\\\\user\\\\AppData\\\\Local\\\\Temp\\\\tmphu96asvb\\\\b63_225\\\\p63_00234\\\\out.step' could not be read: the file does not describe a valid solid: this solid type is not supported yet\"}}"
+ ],
+ "seed": 63,
+ "note": "kern wrote a shape that disagrees with OpenCASCADE. A STEP file was written, so a user would print the wrong part; the volume and point checks above say where the material went."
+}

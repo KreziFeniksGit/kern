@@ -1,0 +1,111 @@
+{
+ "name": "p74_00146",
+ "case": 146,
+ "family": "h6_import_feature",
+ "recipe": {
+  "ops": [
+   {
+    "id": "raw",
+    "op": "import",
+    "path": "@SOURCE@",
+    "line": 1
+   },
+   {
+    "id": "tool1",
+    "op": "box",
+    "size": [
+     8.5,
+     8.5,
+     11.0
+    ],
+    "at": [
+     5.949999999999999,
+     5.949999999999999,
+     12.4
+    ],
+    "line": 2
+   },
+   {
+    "id": "cut1",
+    "op": "cut",
+    "base": "raw",
+    "tools": [
+     "tool1"
+    ],
+    "line": 3
+   },
+   {
+    "id": "part",
+    "op": "chamfer",
+    "base": "cut1",
+    "edges": [
+     {
+      "near": [
+       5.95,
+       9.311353447,
+       19.0
+      ]
+     }
+    ],
+    "distance": 1.5,
+    "line": 4
+   }
+  ],
+  "result": "part",
+  "import_source": {
+   "ops": [
+    {
+     "id": "body",
+     "op": "cylinder",
+     "radius": 17.0,
+     "height": 19.0,
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "dir": [
+      0,
+      0,
+      1
+     ],
+     "line": 1
+    },
+    {
+     "id": "blended",
+     "op": "chamfer",
+     "base": "body",
+     "edges": [
+      {
+       "near": [
+        0.0,
+        17.0,
+        19.0
+       ]
+      },
+      {
+       "near": [
+        0.0,
+        17.0,
+        0.0
+       ]
+      }
+     ],
+     "distance": 3.0,
+     "line": 2
+    }
+   ],
+   "result": "blended"
+  }
+ },
+ "expected_volume": null,
+ "occt": "ok",
+ "kern": "error",
+ "kern_seconds": 0.375,
+ "class": "REFUSED",
+ "problems": [
+  "NOT_IMPLEMENTED: 'part' (chamfer) cannot be built by this kernel yet: the blend of the edge from (5.950, 12.673, 19.000) to (5.950, 5.950, 19.000) is not built: the face at the end (5.950, 12.673, 19.000) is neither planar nor a cylinder: a blend beside a sphere, cone or torus is not built."
+ ],
+ "seed": 74,
+ "note": "The selected chamfer edge on an imported rounded part has a torus face at one end; blends beside sphere, cone or torus faces are not built. Direct build without import refuses identically. 1 REFUSED case in h6_import."
+}

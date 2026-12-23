@@ -1,0 +1,26 @@
+{
+ "ops": [
+  {
+   "id": "block",
+   "op": "box",
+   "size": [
+    20,
+    20,
+    10
+   ]
+  },
+  {
+   "id": "hole1",
+   "op": "hole",
+   "base": "block",
+   "diameter": 2,
+   "at": [
+    1.1,
+    10,
+    10
+   ],
+   "depth": 10
+  }
+ ],
+ "result": "hole1"
+}

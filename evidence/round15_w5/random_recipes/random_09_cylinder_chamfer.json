@@ -1,0 +1,58 @@
+{
+ "ops": [
+  {
+   "id": "base",
+   "op": "cylinder",
+   "radius": 28.0,
+   "height": 20.0,
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "line": 1
+  },
+  {
+   "id": "tool",
+   "op": "sphere",
+   "radius": 2.490619944,
+   "at": [
+    -4.3903,
+    0.0,
+    20.747185983
+   ],
+   "line": 2
+  },
+  {
+   "id": "pattern",
+   "op": "linear",
+   "base": "base",
+   "tool": "tool",
+   "count": 2,
+   "step": [
+    8.7806,
+    0,
+    0
+   ],
+   "mode": "cut",
+   "line": 3
+  },
+  {
+   "id": "finish",
+   "op": "chamfer",
+   "base": "pattern",
+   "distance": 1.414,
+   "edges": [
+    {
+     "near": [
+      20.864883266,
+      18.67234978,
+      0.0
+     ]
+    }
+   ],
+   "line": 4
+  }
+ ],
+ "result": "finish"
+}

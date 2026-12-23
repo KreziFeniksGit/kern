@@ -1,0 +1,54 @@
+{
+ "ops": [
+  {
+   "id": "disc",
+   "op": "cylinder",
+   "radius": 10,
+   "height": 2.5,
+   "line": 1
+  },
+  {
+   "id": "rim",
+   "op": "cylinder",
+   "radius": 10,
+   "height": 1,
+   "at": [
+    0,
+    0,
+    2.5
+   ],
+   "line": 2
+  },
+  {
+   "id": "blank",
+   "op": "fuse",
+   "base": "disc",
+   "tools": [
+    "rim"
+   ],
+   "line": 3
+  },
+  {
+   "id": "bore",
+   "op": "cylinder",
+   "radius": 4.2,
+   "height": 8,
+   "at": [
+    0,
+    0,
+    -1
+   ],
+   "line": 4
+  },
+  {
+   "id": "washer",
+   "op": "cut",
+   "base": "blank",
+   "tools": [
+    "bore"
+   ],
+   "line": 5
+  }
+ ],
+ "result": "washer"
+}

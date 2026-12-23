@@ -1,0 +1,95 @@
+{
+ "ops": [
+  {
+   "id": "base",
+   "op": "box",
+   "size": [
+    70,
+    34,
+    6
+   ],
+   "line": 1
+  },
+  {
+   "id": "tower",
+   "op": "box",
+   "size": [
+    50,
+    24,
+    24
+   ],
+   "at": [
+    10,
+    5,
+    0
+   ],
+   "line": 2
+  },
+  {
+   "id": "body",
+   "op": "fuse",
+   "base": "base",
+   "tools": [
+    "tower"
+   ],
+   "line": 3
+  },
+  {
+   "id": "bore",
+   "op": "cylinder",
+   "radius": 11,
+   "height": 80,
+   "at": [
+    -1,
+    17,
+    14
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "line": 4
+  },
+  {
+   "id": "block",
+   "op": "cut",
+   "base": "body",
+   "tools": [
+    "bore"
+   ],
+   "line": 5
+  },
+  {
+   "id": "mounts",
+   "op": "hole",
+   "base": "block",
+   "diameter": 5,
+   "depth": 6,
+   "positions": [
+    [
+     6,
+     6,
+     6
+    ],
+    [
+     64,
+     6,
+     6
+    ],
+    [
+     6,
+     28,
+     6
+    ],
+    [
+     64,
+     28,
+     6
+    ]
+   ],
+   "line": 6
+  }
+ ],
+ "result": "mounts"
+}

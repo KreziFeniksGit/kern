@@ -1,0 +1,41 @@
+{
+ "ops": [
+  {
+   "id": "plate",
+   "line": 1,
+   "op": "box",
+   "size": [
+    90,
+    40,
+    6
+   ]
+  },
+  {
+   "id": "hole",
+   "line": 2,
+   "op": "cylinder",
+   "radius": 2.5,
+   "height": 8,
+   "at": [
+    10,
+    20,
+    -1
+   ]
+  },
+  {
+   "id": "grille",
+   "line": 3,
+   "op": "linear",
+   "base": "plate",
+   "tool": "hole",
+   "count": 8,
+   "step": [
+    10,
+    0,
+    0
+   ],
+   "mode": "cut"
+  }
+ ],
+ "result": "grille"
+}

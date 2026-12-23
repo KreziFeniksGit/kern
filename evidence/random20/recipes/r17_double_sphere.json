@@ -1,0 +1,33 @@
+{
+ "ops": [
+  {
+   "id": "a",
+   "op": "sphere",
+   "at": [
+    0,
+    0,
+    10
+   ],
+   "radius": 10
+  },
+  {
+   "id": "b",
+   "op": "sphere",
+   "at": [
+    6,
+    0,
+    10
+   ],
+   "radius": 7
+  },
+  {
+   "id": "body",
+   "op": "fuse",
+   "base": "a",
+   "tools": [
+    "b"
+   ]
+  }
+ ],
+ "result": "body"
+}

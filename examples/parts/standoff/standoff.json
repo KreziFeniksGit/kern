@@ -1,0 +1,38 @@
+{
+ "ops": [
+  {
+   "id": "post",
+   "op": "cylinder",
+   "radius": 3.2,
+   "height": 12,
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "line": 1
+  },
+  {
+   "id": "bore",
+   "op": "cylinder",
+   "radius": 1.5,
+   "height": 18,
+   "at": [
+    0,
+    0,
+    -3
+   ],
+   "line": 2
+  },
+  {
+   "id": "standoff",
+   "op": "cut",
+   "base": "post",
+   "tools": [
+    "bore"
+   ],
+   "line": 3
+  }
+ ],
+ "result": "standoff"
+}

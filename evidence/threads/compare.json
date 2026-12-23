@@ -1,0 +1,530 @@
+{
+ "summary": {
+  "same": 674,
+  "changed": 28,
+  "old_s": 318.5,
+  "new_s": 106.8
+ },
+ "changed": [
+  {
+   "part": "evidence/ai_usability_round2/recipes/ai2_duct_adapter.json",
+   "old": {
+    "s": 7.52,
+    "ok": true,
+    "triangles": 5620,
+    "volume": 98780.75698143675,
+    "open_edges": 0,
+    "degenerate": 0
+   },
+   "new": {
+    "s": 0.14,
+    "ok": true,
+    "triangles": 5620,
+    "volume": 98780.75698143675,
+    "open_edges": 0,
+    "degenerate": 0
+   }
+  },
+  {
+   "part": "evidence/round21/recipes/w21_pegboard_hook.json",
+   "old": {
+    "s": 0.05,
+    "ok": true,
+    "triangles": 6024,
+    "volume": 7007.445305284393,
+    "open_edges": 0,
+    "degenerate": 0
+   },
+   "new": {
+    "s": 3.45,
+    "ok": true,
+    "triangles": 6024,
+    "volume": 7007.445305284393,
+    "open_edges": 0,
+    "degenerate": 0
+   }
+  },
+  {
+   "part": "evidence/round22/recipes/w22_blend_stepped_shaft_fillet_chamfer.json",
+   "old": {
+    "s": 0.97,
+    "ok": true,
+    "triangles": 12868,
+    "volume": 9685.192410470912,
+    "open_edges": 0,
+    "degenerate": 0
+   },
+   "new": {
+    "s": 0.12,
+    "ok": true,
+    "triangles": 12868,
+    "volume": 9685.192410470912,
+    "open_edges": 0,
+    "degenerate": 0
+   }
+  },
+  {
+   "part": "evidence/round22/recipes/w22_hex_tower_smooth_loft.json",
+   "old": {
+    "s": 2.65,
+    "ok": true,
+    "triangles": 2918,
+    "volume": 26088.69414286791,
+    "open_edges": 0,
+    "degenerate": 0
+   },
+   "new": {
+    "s": 0.12,
+    "ok": true,
+    "triangles": 2918,
+    "volume": 26088.69414286791,
+    "open_edges": 0,
+    "degenerate": 0
+   }
+  },
+  {
+   "part": "evidence/round22/recipes/w22_offset_circle_transition_loft.json",
+   "old": {
+    "s": 24.89,
+    "ok": true,
+    "triangles": 15636,
+    "volume": 11826.297759715926,
+    "open_edges": 0,
+    "degenerate": 0
+   },
+   "new": {
+    "s": 0.46,
+    "ok": true,
+    "triangles": 15636,
+    "volume": 11826.297759715926,
+    "open_edges": 0,
+    "degenerate": 0
+   }
+  },
+  {
+   "part": "evidence/round22/recipes/w22_pendant_lamp_smooth_square.json",
+   "old": {
+    "s": 19.61,
+    "ok": true,
+    "triangles": 16844,
+    "volume": 73205.41522667783,
+    "open_edges": 0,
+    "degenerate": 0
+   },
+   "new": {
+    "s": 0.45,
+    "ok": true,
+    "triangles": 16844,
+    "volume": 73205.41522667783,
+    "open_edges": 0,
+    "degenerate": 0
+   }
+  },
+  {
+   "part": "evidence/round22/recipes/w22_round_to_square_adapter.json",
+   "old": {
+    "s": 7.76,
+    "ok": true,
+    "triangles": 5538,
+    "volume": 28897.324648216672,
+    "open_edges": 0,
+    "degenerate": 0
+   },
+   "new": {
+    "s": 0.17,
+    "ok": true,
+    "triangles": 5538,
+    "volume": 28897.324648216672,
+    "open_edges": 0,
+    "degenerate": 0
+   }
+  },
+  {
+   "part": "evidence/round22/recipes/w22_square_to_round_duct.json",
+   "old": {
+    "s": 8.64,
+    "ok": true,
+    "triangles": 5480,
+    "volume": 45156.37820312702,
+    "open_edges": 0,
+    "degenerate": 0
+   },
+   "new": {
+    "s": 0.12,
+    "ok": true,
+    "triangles": 5480,
+    "volume": 45156.37820312702,
+    "open_edges": 0,
+    "degenerate": 0
+   }
+  },
+  {
+   "part": "evidence/round22/recipes/w22_square_twist_loft.json",
+   "old": {
+    "s": 5.97,
+    "ok": true,
+    "triangles": 6184,
+    "volume": 15285.618427660525,
+    "open_edges": 0,
+    "degenerate": 0
+   },
+   "new": {
+    "s": 0.11,
+    "ok": true,
+    "triangles": 6184,
+    "volume": 15285.618427660525,
+    "open_edges": 0,
+    "degenerate": 0
+   }
+  },
+  {
+   "part": "evidence/round22/recipes/w22_twisted_handle_bar.json",
+   "old": {
+    "s": 2.08,
+    "ok": true,
+    "triangles": 2186,
+    "volume": 853.4052204188762,
+    "open_edges": 0,
+    "degenerate": 0
+   },
+   "new": {
+    "s": 0.05,
+    "ok": true,
+    "triangles": 2186,
+    "volume": 853.4052204188762,
+    "open_edges": 0,
+    "degenerate": 0
+   }
+  },
+  {
+   "part": "evidence/round22/recipes/w22_twisted_hex_lamp_stem.json",
+   "old": {
+    "s": 2.81,
+    "ok": true,
+    "triangles": 3326,
+    "volume": 4156.7329215225955,
+    "open_edges": 0,
+    "degenerate": 0
+   },
+   "new": {
+    "s": 0.08,
+    "ok": true,
+    "triangles": 3326,
+    "volume": 4156.7329215225955,
+    "open_edges": 0,
+    "degenerate": 0
+   }
+  },
+  {
+   "part": "evidence/round22/recipes/w22_vase_smooth_round_loft.json",
+   "old": {
+    "s": 30.01,
+    "ok": false,
+    "message": "TIMEOUT"
+   },
+   "new": {
+    "s": 0.56,
+    "ok": true,
+    "triangles": 33256,
+    "volume": 110776.26965214657,
+    "open_edges": 0,
+    "degenerate": 0
+   }
+  },
+  {
+   "part": "evidence/round27/recipes/w27_ice_cube_tray_2x2.json",
+   "old": {
+    "s": 0.04,
+    "ok": true,
+    "triangles": 4276,
+    "volume": 224056.5409107227,
+    "open_edges": 0,
+    "degenerate": 0
+   },
+   "new": {
+    "s": 0.55,
+    "ok": true,
+    "triangles": 4276,
+    "volume": 224056.5409107227,
+    "open_edges": 0,
+    "degenerate": 0
+   }
+  },
+  {
+   "part": "evidence/round27/recipes/w27_pebble_paperweight.json",
+   "old": {
+    "s": 30.01,
+    "ok": false,
+    "message": "TIMEOUT"
+   },
+   "new": {
+    "s": 0.46,
+    "ok": true,
+    "triangles": 28522,
+    "volume": 90935.31540927563,
+    "open_edges": 0,
+    "degenerate": 0
+   }
+  },
+  {
+   "part": "evidence/round27/recipes/w27_raspi_case_base.json",
+   "old": {
+    "s": 0.1,
+    "ok": true,
+    "triangles": 10356,
+    "volume": 38593.89527460373,
+    "open_edges": 0,
+    "degenerate": 0
+   },
+   "new": {
+    "s": 3.46,
+    "ok": true,
+    "triangles": 10356,
+    "volume": 38593.89527460373,
+    "open_edges": 0,
+    "degenerate": 0
+   }
+  },
+  {
+   "part": "evidence/round27/recipes/w27_twisted_square_pillar.json",
+   "old": {
+    "s": 15.85,
+    "ok": true,
+    "triangles": 17502,
+    "volume": 306093.8473363157,
+    "open_edges": 0,
+    "degenerate": 0
+   },
+   "new": {
+    "s": 0.21,
+    "ok": true,
+    "triangles": 17502,
+    "volume": 306093.8473363157,
+    "open_edges": 0,
+    "degenerate": 0
+   }
+  },
+  {
+   "part": "evidence/round28/recipes/w28_c_flange_09.json",
+   "old": {
+    "s": 0.34,
+    "ok": true,
+    "triangles": 21126,
+    "volume": 73817.1530114731,
+    "open_edges": 0,
+    "degenerate": 0
+   },
+   "new": {
+    "s": 4.22,
+    "ok": true,
+    "triangles": 21126,
+    "volume": 73817.1530114731,
+    "open_edges": 0,
+    "degenerate": 0
+   }
+  },
+  {
+   "part": "evidence/round31/recipes/l01_square_to_circle_ruled.json",
+   "old": {
+    "s": 4.86,
+    "ok": true,
+    "triangles": 3784,
+    "volume": 16668.91039315386,
+    "open_edges": 0,
+    "degenerate": 0
+   },
+   "new": {
+    "s": 0.1,
+    "ok": true,
+    "triangles": 3784,
+    "volume": 16668.91039315386,
+    "open_edges": 0,
+    "degenerate": 0
+   }
+  },
+  {
+   "part": "evidence/round31/recipes/l02_circle_square_circle_smooth.json",
+   "old": {
+    "s": 8.61,
+    "ok": true,
+    "triangles": 6260,
+    "volume": 20117.91593525967,
+    "open_edges": 0,
+    "degenerate": 0
+   },
+   "new": {
+    "s": 0.13,
+    "ok": true,
+    "triangles": 6260,
+    "volume": 20117.91593525967,
+    "open_edges": 0,
+    "degenerate": 0
+   }
+  },
+  {
+   "part": "evidence/round31/recipes/l03_square_to_rotated_square_ruled.json",
+   "old": {
+    "s": 1.9,
+    "ok": true,
+    "triangles": 2230,
+    "volume": 7088.727223531074,
+    "open_edges": 0,
+    "degenerate": 0
+   },
+   "new": {
+    "s": 0.06,
+    "ok": true,
+    "triangles": 2230,
+    "volume": 7088.727223531074,
+    "open_edges": 0,
+    "degenerate": 0
+   }
+  },
+  {
+   "part": "evidence/round31/recipes/l04_rectangles_rotated_smooth.json",
+   "old": {
+    "s": 6.87,
+    "ok": true,
+    "triangles": 7604,
+    "volume": 11900.08652846766,
+    "open_edges": 0,
+    "degenerate": 0
+   },
+   "new": {
+    "s": 0.12,
+    "ok": true,
+    "triangles": 7604,
+    "volume": 11900.08652846766,
+    "open_edges": 0,
+    "degenerate": 0
+   }
+  },
+  {
+   "part": "evidence/round31/recipes/l05_smooth_circles_shifted_large_shrink.json",
+   "old": {
+    "s": 16.96,
+    "ok": true,
+    "triangles": 10490,
+    "volume": 15758.358008041527,
+    "open_edges": 0,
+    "degenerate": 0
+   },
+   "new": {
+    "s": 0.19,
+    "ok": true,
+    "triangles": 10490,
+    "volume": 15758.358008041527,
+    "open_edges": 0,
+    "degenerate": 0
+   }
+  },
+  {
+   "part": "evidence/round31/recipes/l07_two_equal_circles_offset_ruled.json",
+   "old": {
+    "s": 11.4,
+    "ok": true,
+    "triangles": 8196,
+    "volume": 17665.16348891296,
+    "open_edges": 0,
+    "degenerate": 0
+   },
+   "new": {
+    "s": 0.15,
+    "ok": true,
+    "triangles": 8196,
+    "volume": 17665.16348891296,
+    "open_edges": 0,
+    "degenerate": 0
+   }
+  },
+  {
+   "part": "evidence/round31/recipes/l08_hexagons_twist_smooth.json",
+   "old": {
+    "s": 3.97,
+    "ok": true,
+    "triangles": 4166,
+    "volume": 6277.91232435865,
+    "open_edges": 0,
+    "degenerate": 0
+   },
+   "new": {
+    "s": 0.09,
+    "ok": true,
+    "triangles": 4166,
+    "volume": 6277.91232435865,
+    "open_edges": 0,
+    "degenerate": 0
+   }
+  },
+  {
+   "part": "evidence/round31/recipes/l15_alternating_square_circle_4_sections.json",
+   "old": {
+    "s": 7.68,
+    "ok": true,
+    "triangles": 6152,
+    "volume": 8113.687536901748,
+    "open_edges": 0,
+    "degenerate": 0
+   },
+   "new": {
+    "s": 0.24,
+    "ok": true,
+    "triangles": 6152,
+    "volume": 8113.687536901748,
+    "open_edges": 0,
+    "degenerate": 0
+   }
+  },
+  {
+   "part": "evidence/round31/recipes/l16_pentagons_shifted_smooth.json",
+   "old": {
+    "s": 1.83,
+    "ok": true,
+    "triangles": 2244,
+    "volume": 17859.438865117107,
+    "open_edges": 0,
+    "degenerate": 0
+   },
+   "new": {
+    "s": 0.06,
+    "ok": true,
+    "triangles": 2244,
+    "volume": 17859.438865117107,
+    "open_edges": 0,
+    "degenerate": 0
+   }
+  },
+  {
+   "part": "evidence/round31/recipes/o08_hemisphere_shell_flat_open.json",
+   "old": {
+    "s": 0.75,
+    "ok": false,
+    "message": "{\"ok\":false,\"error\":{\"op\":\"part\",\"code\":\"NOT_IMPLEMENTED\",\"message\":\"'part' (shell) cannot be built by this kernel yet: shelling this solid is only built when it is a prism: every side face must be a "
+   },
+   "new": {
+    "s": 0.02,
+    "ok": false,
+    "message": "{\"ok\":false,\"error\":{\"op\":\"part\",\"code\":\"NOT_IMPLEMENTED\",\"message\":\"'part' (shell) cannot be built by this kernel yet: shelling this solid is only built when it is a prism: every side face must be a "
+   }
+  },
+  {
+   "part": "evidence/round31/recipes/w11_twisted_square_straight_sweep.json",
+   "old": {
+    "s": 1.61,
+    "ok": true,
+    "triangles": 1660,
+    "volume": 1732.4828464035643,
+    "open_edges": 0,
+    "degenerate": 0
+   },
+   "new": {
+    "s": 0.05,
+    "ok": true,
+    "triangles": 1660,
+    "volume": 1732.4828464035643,
+    "open_edges": 0,
+    "degenerate": 0
+   }
+  }
+ ]
+}

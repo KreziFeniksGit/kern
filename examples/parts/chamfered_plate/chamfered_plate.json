@@ -1,0 +1,86 @@
+{
+ "ops": [
+  {
+   "id": "plate",
+   "op": "box",
+   "size": [
+    60,
+    40,
+    8
+   ],
+   "line": 1
+  },
+  {
+   "id": "sharp",
+   "op": "chamfer",
+   "base": "plate",
+   "distance": 2,
+   "edges": [
+    {
+     "near": [
+      0,
+      0,
+      4
+     ]
+    },
+    {
+     "near": [
+      60,
+      0,
+      4
+     ]
+    },
+    {
+     "near": [
+      60,
+      40,
+      4
+     ]
+    },
+    {
+     "near": [
+      0,
+      40,
+      4
+     ]
+    }
+   ],
+   "line": 2
+  },
+  {
+   "id": "hole_a",
+   "op": "cylinder",
+   "radius": 2.5,
+   "height": 14,
+   "at": [
+    15,
+    20,
+    -3
+   ],
+   "line": 3
+  },
+  {
+   "id": "hole_b",
+   "op": "cylinder",
+   "radius": 2.5,
+   "height": 14,
+   "at": [
+    45,
+    20,
+    -3
+   ],
+   "line": 4
+  },
+  {
+   "id": "plate_part",
+   "op": "cut",
+   "base": "sharp",
+   "tools": [
+    "hole_a",
+    "hole_b"
+   ],
+   "line": 5
+  }
+ ],
+ "result": "plate_part"
+}

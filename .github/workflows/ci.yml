@@ -1,0 +1,63 @@
+name: CI
+
+# Build and test on Windows, the only platform kern supports so far. The judge (`oracle/oracle.py`) is deliberately not run
+# here: it needs a FreeCAD 1.1 / OCCT 7.8.1 install and is the job of a machine
+# that has one.
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  build-and-test:
+    name: build + test (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - name: Build
+        run: cargo build --release -j 4
+      - name: Test
+        run: cargo test --workspace --release -j 4 --no-fail-fast
+      # The CLI is what an assistant and the judge install; prove the crate is
+      # installable and that the installed binary runs the recipe it documents.
+      - name: Install the CLI
+        run: cargo install --path crates/kern-cli --locked
+      - name: Smoke-test the installed CLI
+        shell: bash
+        run: |
+          kern --version
+          printf '%s\n' '{"ops":[{"id":"a","line":1,"op":"box","size":[10,20,30]}],"result":"a"}' > smoke.json
+          kern build smoke.json -o smoke.step --stl smoke.stl
+          test -s smoke.step
+          test -s smoke.stl
+          kern measure smoke.json > smoke.json.out
+          grep -q '"volume":6000' smoke.json.out
+          kern help build
+
+  style:
+    name: fmt + clippy
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+      - uses: Swatinem/rust-cache@v2
+      - name: Formatting
+        run: cargo fmt --all --check
+      - name: Lints
+        run: cargo clippy --workspace --all-targets -- -D warnings

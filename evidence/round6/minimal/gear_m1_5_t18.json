@@ -1,0 +1,12 @@
+{
+ "ops": [
+  {
+   "id": "g",
+   "op": "gear",
+   "module": 1.5,
+   "teeth": 18,
+   "thickness": 6
+  }
+ ],
+ "result": "g"
+}

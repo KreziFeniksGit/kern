@@ -1,0 +1,39 @@
+{
+ "ops": [
+  {
+   "id": "body",
+   "op": "cone",
+   "radius1": 25,
+   "radius2": 10,
+   "height": 35,
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "part",
+   "op": "shell",
+   "base": "body",
+   "thickness": 1.5,
+   "open_faces": [
+    {
+     "near": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "near": [
+      0,
+      0,
+      35
+     ]
+    }
+   ]
+  }
+ ],
+ "result": "part"
+}

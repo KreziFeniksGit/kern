@@ -1,0 +1,22 @@
+{
+ "ops": [
+  {
+   "id": "blank",
+   "line": 1,
+   "op": "cylinder",
+   "radius": 5,
+   "height": 30
+  },
+  {
+   "id": "stud",
+   "line": 2,
+   "op": "thread",
+   "base": "blank",
+   "pitch": 1.25,
+   "depth": 0.72,
+   "length": 18,
+   "profile": "iso"
+  }
+ ],
+ "result": "stud"
+}

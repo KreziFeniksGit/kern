@@ -1,0 +1,6972 @@
+{
+ "machine": "PC (Ryzen 5 2600, FreeCAD 1.1 / OCCT 7.8.1)",
+ "method": {
+  "kern_build_s": "one subprocess wall time: kern build RECIPE -o tmp.step --json",
+  "fc_build_s": "one in-process fc23.build(recipe) call in FreeCAD bundled Python",
+  "kern_mesh": "kern mesh --out tmp.stl --json, ASCII STL audited with tools/mesh_audit.py",
+  "fc_mesh": "MeshPart.meshFromShape(LinearDeflection=0.05, AngularDeflection=0.5) closed and no non-manifolds",
+  "thread_reference": "fc23 sweeps the helical groove as a ruled loft every 5 degrees clipped to the threaded length (FreeCAD pipe shell on a helix is wrong)"
+ },
+ "round23": [
+  {
+   "name": "w23_enclosure_posts_base",
+   "category": "enclosure",
+   "title": "Open enclosure box with four screw posts and pilot holes",
+   "recipe": "evidence/round23/recipes/w23_enclosure_posts_base.json",
+   "kern_measure_ok": true,
+   "kern_volume": 49011.23492821295,
+   "kern_area": 33251.62803517381,
+   "kern_bbox": {
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max": [
+     90.0,
+     65.0,
+     32.0
+    ],
+    "size": [
+     90.0,
+     65.0,
+     32.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.034432,
+   "kern_build_ok": true,
+   "kern_step_bytes": 26417,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 1356,
+     "file_bytes": 312039,
+     "bytes_per_triangle": 230.11725663716814,
+     "vertices": 680,
+     "min_area": 0.008076361362720271,
+     "max_area": 2925.0,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 2034,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 48999.07648846687,
+     "exact_volume": 49011.23492821295,
+     "volume_rel_error": 0.0002480745438039139,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0502,
+    "stl_bytes": 312039
+   },
+   "kern_step_read_by_fc": {
+    "volume": 49011.23492821294,
+    "area": 33251.6280351738,
+    "solids": 1,
+    "valid": true,
+    "faces": 27,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     90.0,
+     65.0,
+     32.0
+    ],
+    "center": [
+     45.00000000000003,
+     32.49999999999999,
+     11.719442353815571
+    ]
+   },
+   "fc_build_s": 0.081646,
+   "fc": {
+    "volume": 49011.23492821297,
+    "area": 33251.6280351738,
+    "solids": 1,
+    "valid": true,
+    "faces": 27,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     90.0,
+     65.0,
+     32.0
+    ],
+    "center": [
+     44.99999999999999,
+     32.49999999999997,
+     11.719442353815552
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 908,
+    "mesh_volume": 48968.63671875
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 4.453646775993644e-16,
+   "area_rel": 2.1881507896355835e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 1.4845489253312154e-16,
+   "kern_step_reimport_area_rel": 2.188150789635583e-16,
+   "kern_fc_build_ratio": 0.4217
+  },
+  {
+   "name": "w23_enclosure_lid_plate",
+   "category": "enclosure",
+   "title": "Flat enclosure lid with four counterbored screw holes",
+   "recipe": "evidence/round23/recipes/w23_enclosure_lid_plate.json",
+   "kern_measure_ok": true,
+   "kern_volume": 23117.25666117692,
+   "kern_area": 13109.646003293852,
+   "kern_bbox": {
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max": [
+     90.0,
+     65.0,
+     4.0
+    ],
+    "size": [
+     90.0,
+     65.0,
+     4.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.537408,
+   "kern_build_ok": true,
+   "kern_step_bytes": 19717,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 1260,
+     "file_bytes": 281555,
+     "bytes_per_triangle": 223.45634920634922,
+     "vertices": 624,
+     "min_area": 0.22059215564048135,
+     "max_area": 1575.4585361147037,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 1890,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 23118.353563703935,
+     "exact_volume": 23117.25666117692,
+     "volume_rel_error": 4.744951112021155e-05,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0408,
+    "stl_bytes": 281555
+   },
+   "kern_step_read_by_fc": {
+    "volume": 23117.25666117692,
+    "area": 13109.646003293848,
+    "solids": 1,
+    "valid": true,
+    "faces": 18,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     90.0,
+     65.0,
+     4.0
+    ],
+    "center": [
+     44.99999999999999,
+     32.500000000000014,
+     1.9926614993387703
+    ]
+   },
+   "fc_build_s": 0.045579,
+   "fc": {
+    "volume": 23117.25666117692,
+    "area": 13109.646003293848,
+    "solids": 1,
+    "valid": true,
+    "faces": 18,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     90.0,
+     65.0,
+     4.0
+    ],
+    "center": [
+     44.99999999999999,
+     32.49999999999999,
+     1.9926614993387703
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 860,
+    "mesh_volume": 23120.056640625
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 0.0,
+   "area_rel": 2.7750396968595925e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 0.0,
+   "kern_step_reimport_area_rel": 2.7750396968595916e-16,
+   "kern_fc_build_ratio": 11.7907
+  },
+  {
+   "name": "w23_enclosure_stepped_lid",
+   "category": "enclosure",
+   "title": "Lid with a raised plug lip and four through screws",
+   "recipe": "evidence/round23/recipes/w23_enclosure_stepped_lid.json",
+   "kern_measure_ok": true,
+   "kern_volume": 49713.53099505923,
+   "kern_area": 14700.743338823082,
+   "kern_bbox": {
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max": [
+     90.0,
+     65.0,
+     9.0
+    ],
+    "size": [
+     90.0,
+     65.0,
+     9.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.022494,
+   "kern_build_ok": true,
+   "kern_step_bytes": 19431,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 556,
+     "file_bytes": 117893,
+     "bytes_per_triangle": 212.03776978417267,
+     "vertices": 272,
+     "min_area": 0.1426693497378117,
+     "max_area": 1575.4585361147037,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 834,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 49715.16294266699,
+     "exact_volume": 49713.53099505923,
+     "volume_rel_error": 3.2827030691595894e-05,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0261,
+    "stl_bytes": 117893
+   },
+   "kern_step_read_by_fc": {
+    "volume": 49713.53099505921,
+    "area": 14700.743338823078,
+    "solids": 1,
+    "valid": true,
+    "faces": 15,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     90.0,
+     65.0,
+     9.0
+    ],
+    "center": [
+     45.00000000000001,
+     32.50000000000001,
+     4.3381527153885
+    ]
+   },
+   "fc_build_s": 0.044908,
+   "fc": {
+    "volume": 49713.530995059205,
+    "area": 14700.743338823078,
+    "solids": 1,
+    "valid": true,
+    "faces": 15,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     90.0,
+     65.0,
+     9.0
+    ],
+    "center": [
+     44.99999999999999,
+     32.50000000000001,
+     4.3381527153885004
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 460,
+    "mesh_volume": 49716.00390625
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 4.390730733795523e-16,
+   "area_rel": 2.474690376699662e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 2.927153822530347e-16,
+   "kern_step_reimport_area_rel": 2.4746903766996613e-16,
+   "kern_fc_build_ratio": 0.5009
+  },
+  {
+   "name": "w23_enclosure_hinge_pocket",
+   "category": "enclosure",
+   "title": "Small box with top pocket and two hinge barrels",
+   "recipe": "evidence/round23/recipes/w23_enclosure_hinge_pocket.json",
+   "kern_measure_ok": true,
+   "kern_volume": 37022.83185307182,
+   "kern_area": 14198.371578978475,
+   "kern_bbox": {
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max": [
+     70.0,
+     54.0,
+     18.0
+    ],
+    "size": [
+     70.0,
+     54.0,
+     18.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.048104,
+   "kern_build_ok": true,
+   "kern_step_bytes": 29712,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 796,
+     "file_bytes": 182692,
+     "bytes_per_triangle": 229.51256281407035,
+     "vertices": 396,
+     "min_area": 0.009723691803280046,
+     "max_area": 1750.0,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 1194,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 37025.26874900111,
+     "exact_volume": 37022.83185307182,
+     "volume_rel_error": 6.582143524197498e-05,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0516,
+    "stl_bytes": 182692
+   },
+   "kern_step_read_by_fc": {
+    "volume": 37022.8318530718,
+    "area": 14198.371578978478,
+    "solids": 1,
+    "valid": true,
+    "faces": 23,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     70.0,
+     54.0,
+     18.0
+    ],
+    "center": [
+     35.00000000000001,
+     25.21511813775662,
+     6.20459032501448
+    ]
+   },
+   "fc_build_s": 0.057815,
+   "fc": {
+    "volume": 37022.8318530718,
+    "area": 14198.371578978478,
+    "solids": 1,
+    "valid": true,
+    "faces": 23,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     70.0,
+     54.0,
+     18.0
+    ],
+    "center": [
+     34.99999999999999,
+     25.21511813775661,
+     6.204590325014481
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 548,
+    "mesh_volume": 37024.18359375
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 3.930524624944235e-16,
+   "area_rel": 2.5622507390058405e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 3.9305246249442334e-16,
+   "kern_step_reimport_area_rel": 2.562250739005841e-16,
+   "kern_fc_build_ratio": 0.832
+  },
+  {
+   "name": "w23_enclosure_vent_lid",
+   "category": "enclosure",
+   "title": "Ventilated lid with a 3 by 5 grid of vent holes",
+   "recipe": "evidence/round23/recipes/w23_enclosure_vent_lid.json",
+   "kern_measure_ok": true,
+   "kern_volume": 18446.01776313844,
+   "kern_area": 11096.991118430766,
+   "kern_bbox": {
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max": [
+     80.0,
+     60.0,
+     4.0
+    ],
+    "size": [
+     80.0,
+     60.0,
+     4.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.038794,
+   "kern_build_ok": true,
+   "kern_step_bytes": 29398,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 2292,
+     "file_bytes": 528407,
+     "bytes_per_triangle": 230.54406631762652,
+     "vertices": 1118,
+     "min_area": 0.248801035280643,
+     "max_area": 420.21615068744836,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 3438,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 18449.63635777101,
+     "exact_volume": 18446.01776313844,
+     "volume_rel_error": 0.00019617213205782232,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0451,
+    "stl_bytes": 528407
+   },
+   "kern_step_read_by_fc": {
+    "volume": 18446.017763138436,
+    "area": 11096.991118430758,
+    "solids": 1,
+    "valid": true,
+    "faces": 21,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     80.0,
+     60.0,
+     4.0
+    ],
+    "center": [
+     40.000000000000036,
+     30.00000000000001,
+     2.0
+    ]
+   },
+   "fc_build_s": 0.143356,
+   "fc": {
+    "volume": 18446.017763138436,
+    "area": 11096.991118430758,
+    "solids": 1,
+    "valid": true,
+    "faces": 21,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     80.0,
+     60.0,
+     4.0
+    ],
+    "center": [
+     40.000000000000036,
+     30.00000000000001,
+     2.0
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 1632,
+    "mesh_volume": 18453.333984375
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 1.9722299164005258e-16,
+   "area_rel": 6.556694095302051e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 1.9722299164005253e-16,
+   "kern_step_reimport_area_rel": 6.556694095302047e-16,
+   "kern_fc_build_ratio": 0.2706
+  },
+  {
+   "name": "w23_enclosure_wall_box",
+   "category": "enclosure",
+   "title": "Wall-mount enclosure with two side mounting ears",
+   "recipe": "evidence/round23/recipes/w23_enclosure_wall_box.json",
+   "kern_measure_ok": true,
+   "kern_volume": 29581.148246294426,
+   "kern_area": 15817.64600329385,
+   "kern_bbox": {
+    "min": [
+     -8.0,
+     0.0,
+     0.0
+    ],
+    "max": [
+     68.0,
+     40.0,
+     26.0
+    ],
+    "size": [
+     76.0,
+     40.0,
+     26.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.029348,
+   "kern_build_ok": true,
+   "kern_step_bytes": 27330,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 380,
+     "file_bytes": 80806,
+     "bytes_per_triangle": 212.64736842105262,
+     "vertices": 192,
+     "min_area": 0.010516250032431645,
+     "max_area": 1200.0,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 570,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 29581.972786413917,
+     "exact_volume": 29581.148246294426,
+     "volume_rel_error": 2.7873837507106803e-05,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.096,
+    "stl_bytes": 80806
+   },
+   "kern_step_read_by_fc": {
+    "volume": 29581.14824629441,
+    "area": 15817.646003293848,
+    "solids": 1,
+    "valid": true,
+    "faces": 25,
+    "bbox": [
+     -8.0,
+     0.0,
+     0.0,
+     68.0,
+     40.0,
+     26.0
+    ],
+    "center": [
+     30.00000000000001,
+     19.999999999999993,
+     10.813541187197117
+    ]
+   },
+   "fc_build_s": 0.059426,
+   "fc": {
+    "volume": 29581.148246294415,
+    "area": 15817.646003293848,
+    "solids": 1,
+    "valid": true,
+    "faces": 25,
+    "bbox": [
+     -8.0,
+     0.0,
+     0.0,
+     68.0,
+     40.0,
+     26.0
+    ],
+    "center": [
+     30.000000000000004,
+     20.00000000000001,
+     10.813541187197112
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 268,
+    "mesh_volume": 29582.994140625
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 3.6894904587222406e-16,
+   "area_rel": 1.1499747833319019e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 4.919320611629653e-16,
+   "kern_step_reimport_area_rel": 1.1499747833319016e-16,
+   "kern_fc_build_ratio": 0.4939
+  },
+  {
+   "name": "w23_phone_stand_wedge",
+   "category": "stand",
+   "title": "Wedge phone stand with a front lip",
+   "recipe": "evidence/round23/recipes/w23_phone_stand_wedge.json",
+   "kern_measure_ok": true,
+   "kern_volume": 184955.2941176471,
+   "kern_area": 21234.552076736112,
+   "kern_bbox": {
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max": [
+     80.0,
+     60.0,
+     55.0
+    ],
+    "size": [
+     80.0,
+     60.0,
+     55.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.01984,
+   "kern_build_ok": true,
+   "kern_step_bytes": 11466,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 28,
+     "file_bytes": 4321,
+     "bytes_per_triangle": 154.32142857142858,
+     "vertices": 16,
+     "min_area": 16.588235294117652,
+     "max_area": 2400.0,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 42,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 184955.29411764708,
+     "exact_volume": 184955.2941176471,
+     "volume_rel_error": 1.5735602809088138e-16,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0179,
+    "stl_bytes": 4321
+   },
+   "kern_step_read_by_fc": {
+    "volume": 184955.29411764708,
+    "area": 21234.55207673611,
+    "solids": 1,
+    "valid": true,
+    "faces": 9,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     80.0,
+     60.0,
+     55.0
+    ],
+    "center": [
+     46.96552426023459,
+     30.0,
+     21.069589808291845
+    ]
+   },
+   "fc_build_s": 0.020061,
+   "fc": {
+    "volume": 184955.29411764708,
+    "area": 21234.55207673611,
+    "solids": 1,
+    "valid": true,
+    "faces": 9,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     80.0,
+     60.0,
+     55.0
+    ],
+    "center": [
+     46.96552426023458,
+     30.000000000000004,
+     21.06958980829184
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 24,
+    "mesh_volume": 184955.296875
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 1.573560280908814e-16,
+   "area_rel": 1.7132354824085812e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 1.5735602809088138e-16,
+   "kern_step_reimport_area_rel": 1.713235482408581e-16,
+   "kern_fc_build_ratio": 0.989
+  },
+  {
+   "name": "w23_tablet_stand_u",
+   "category": "stand",
+   "title": "Tablet stand with base, back and front lip",
+   "recipe": "evidence/round23/recipes/w23_tablet_stand_u.json",
+   "kern_measure_ok": true,
+   "kern_volume": 91418.4071052554,
+   "kern_area": 33650.26548245746,
+   "kern_bbox": {
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max": [
+     110.0,
+     80.0,
+     56.0
+    ],
+    "size": [
+     110.0,
+     80.0,
+     56.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.207666,
+   "kern_build_ok": true,
+   "kern_step_bytes": 17211,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 248,
+     "file_bytes": 49636,
+     "bytes_per_triangle": 200.1451612903226,
+     "vertices": 124,
+     "min_area": 1.449083938134838,
+     "max_area": 3080.0,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 372,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 91419.14044608262,
+     "exact_volume": 91418.4071052554,
+     "volume_rel_error": 8.021807100242078e-06,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0341,
+    "stl_bytes": 49636
+   },
+   "kern_step_read_by_fc": {
+    "volume": 91418.40710525542,
+    "area": 33650.26548245743,
+    "solids": 1,
+    "valid": true,
+    "faces": 14,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     110.0,
+     80.0,
+     56.0
+    ],
+    "center": [
+     54.99999999999998,
+     50.58683790870004,
+     13.877459272016068
+    ]
+   },
+   "fc_build_s": 0.063612,
+   "fc": {
+    "volume": 91418.40710525539,
+    "area": 33650.265482457435,
+    "solids": 1,
+    "valid": true,
+    "faces": 14,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     110.0,
+     80.0,
+     56.0
+    ],
+    "center": [
+     54.99999999999999,
+     50.58683790870003,
+     13.877459272016072
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 164,
+    "mesh_volume": 91420.46875
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 1.5917926913353866e-16,
+   "area_rel": 6.486686666388885e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 1.5917926913353864e-16,
+   "kern_step_reimport_area_rel": 8.648915555185174e-16,
+   "kern_fc_build_ratio": 3.2646
+  },
+  {
+   "name": "w23_phone_stand_angled",
+   "category": "stand",
+   "title": "Angled phone rest with a tall front lip",
+   "recipe": "evidence/round23/recipes/w23_phone_stand_angled.json",
+   "kern_measure_ok": true,
+   "kern_volume": 162218.07692307697,
+   "kern_area": 21193.68894366165,
+   "kern_bbox": {
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max": [
+     60.0,
+     90.0,
+     45.00000000000001
+    ],
+    "size": [
+     60.0,
+     90.0,
+     45.00000000000001
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.024824,
+   "kern_build_ok": true,
+   "kern_step_bytes": 11470,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 28,
+     "file_bytes": 4211,
+     "bytes_per_triangle": 150.39285714285714,
+     "vertices": 16,
+     "min_area": 14.423076923076925,
+     "max_area": 2700.0,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 42,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 162218.07692307694,
+     "exact_volume": 162218.07692307697,
+     "volume_rel_error": 1.7941175859540364e-16,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0205,
+    "stl_bytes": 4211
+   },
+   "kern_step_read_by_fc": {
+    "volume": 162218.0769230769,
+    "area": 21193.688943661647,
+    "solids": 1,
+    "valid": true,
+    "faces": 9,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     60.0,
+     90.0,
+     45.00000000000001
+    ],
+    "center": [
+     35.83406952179757,
+     45.00000000000001,
+     16.786108936195358
+    ]
+   },
+   "fc_build_s": 0.017335,
+   "fc": {
+    "volume": 162218.07692307694,
+    "area": 21193.68894366165,
+    "solids": 1,
+    "valid": true,
+    "faces": 9,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     60.0,
+     90.0,
+     45.0
+    ],
+    "center": [
+     35.83406952179758,
+     45.00000000000001,
+     16.78610893619536
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 24,
+    "mesh_volume": 162218.078125
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 1.7941175859540367e-16,
+   "area_rel": 0.0,
+   "bbox_max_abs": 7.105427357601002e-15,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 3.588235171908073e-16,
+   "kern_step_reimport_area_rel": 1.7165387379056136e-16,
+   "kern_fc_build_ratio": 1.432
+  },
+  {
+   "name": "w23_phone_stand_dock",
+   "category": "stand",
+   "title": "Phone dock block with a slot and a cable hole",
+   "recipe": "evidence/round23/recipes/w23_phone_stand_dock.json",
+   "kern_measure_ok": true,
+   "kern_volume": 78875.25684204305,
+   "kern_area": 19573.494529241347,
+   "kern_bbox": {
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max": [
+     70.0,
+     90.0,
+     14.0
+    ],
+    "size": [
+     70.0,
+     90.0,
+     14.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.024513,
+   "kern_build_ok": true,
+   "kern_step_bytes": 15117,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 242,
+     "file_bytes": 51987,
+     "bytes_per_triangle": 214.82231404958677,
+     "vertices": 121,
+     "min_area": 0.012559660064161648,
+     "max_area": 3150.0,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 363,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 78879.83841862938,
+     "exact_volume": 78875.25684204305,
+     "volume_rel_error": 5.8086360282950615e-05,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0299,
+    "stl_bytes": 51987
+   },
+   "kern_step_read_by_fc": {
+    "volume": 78875.25684204303,
+    "area": 19573.49452924135,
+    "solids": 1,
+    "valid": true,
+    "faces": 13,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     70.0,
+     90.0,
+     14.0
+    ],
+    "center": [
+     35.00000000000001,
+     45.14631196328166,
+     6.780919889305653
+    ]
+   },
+   "fc_build_s": 0.014937,
+   "fc": {
+    "volume": 78875.25684204303,
+    "area": 19573.49452924135,
+    "solids": 1,
+    "valid": true,
+    "faces": 13,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     70.0,
+     90.0,
+     14.0
+    ],
+    "center": [
+     35.00000000000001,
+     45.14631196328164,
+     6.780919889305653
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 148,
+    "mesh_volume": 78892.6953125
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 1.8449277772253434e-16,
+   "area_rel": 1.8586250920380325e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 1.8449277772253432e-16,
+   "kern_step_reimport_area_rel": 1.8586250920380327e-16,
+   "kern_fc_build_ratio": 1.6411
+  },
+  {
+   "name": "w23_recipe_card_holder",
+   "category": "stand",
+   "title": "Recipe card holder with back plate, rails and lip",
+   "recipe": "evidence/round23/recipes/w23_recipe_card_holder.json",
+   "kern_measure_ok": true,
+   "kern_volume": 62953.734517542565,
+   "kern_area": 24650.26548245744,
+   "kern_bbox": {
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max": [
+     90.0,
+     60.0,
+     46.0
+    ],
+    "size": [
+     90.0,
+     60.0,
+     46.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.024547,
+   "kern_build_ok": true,
+   "kern_step_bytes": 22320,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 204,
+     "file_bytes": 39943,
+     "bytes_per_triangle": 195.79901960784315,
+     "vertices": 104,
+     "min_area": 0.00897942271356644,
+     "max_area": 2700.0,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 306,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 62953.963244554674,
+     "exact_volume": 62953.734517542565,
+     "volume_rel_error": 3.633255657692297e-06,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0267,
+    "stl_bytes": 39943
+   },
+   "kern_step_read_by_fc": {
+    "volume": 62953.73451754257,
+    "area": 24650.265482457435,
+    "solids": 1,
+    "valid": true,
+    "faces": 19,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     90.0,
+     60.0,
+     46.0
+    ],
+    "center": [
+     44.999999999999986,
+     34.406569397764585,
+     11.39622523696749
+    ]
+   },
+   "fc_build_s": 0.066155,
+   "fc": {
+    "volume": 62953.73451754259,
+    "area": 24650.265482457435,
+    "solids": 1,
+    "valid": true,
+    "faces": 19,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     90.0,
+     60.0,
+     46.0
+    ],
+    "center": [
+     44.999999999999964,
+     34.406569397764585,
+     11.396225236967492
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 160,
+    "mesh_volume": 62954.1875
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 3.46728800282178e-16,
+   "area_rel": 1.475837576548906e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 1.1557626676072603e-16,
+   "kern_step_reimport_area_rel": 1.4758375765489058e-16,
+   "kern_fc_build_ratio": 0.3711
+  },
+  {
+   "name": "w23_phone_stand_cable_slot",
+   "category": "stand",
+   "title": "Phone stand wedge with a bottom cable slot",
+   "recipe": "evidence/round23/recipes/w23_phone_stand_cable_slot.json",
+   "kern_measure_ok": true,
+   "kern_volume": 186645.33333333334,
+   "kern_area": 23391.40170061865,
+   "kern_bbox": {
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max": [
+     70.0,
+     80.0,
+     50.000000000000014
+    ],
+    "size": [
+     70.0,
+     80.0,
+     50.000000000000014
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.021611,
+   "kern_build_ok": true,
+   "kern_step_bytes": 16753,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 44,
+     "file_bytes": 6593,
+     "bytes_per_triangle": 149.8409090909091,
+     "vertices": 24,
+     "min_area": 16.666666666666643,
+     "max_area": 2403.7008503093266,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 66,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 186645.33333333337,
+     "exact_volume": 186645.33333333334,
+     "volume_rel_error": 1.5593119815514827e-16,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0225,
+    "stl_bytes": 6593
+   },
+   "kern_step_read_by_fc": {
+    "volume": 186645.33333333334,
+    "area": 23391.40170061865,
+    "solids": 1,
+    "valid": true,
+    "faces": 14,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     70.0,
+     80.0,
+     50.000000000000014
+    ],
+    "center": [
+     41.83411437497618,
+     39.99999999999999,
+     19.012483966421566
+    ]
+   },
+   "fc_build_s": 0.022562,
+   "fc": {
+    "volume": 186645.33333333334,
+    "area": 23391.401700618655,
+    "solids": 1,
+    "valid": true,
+    "faces": 14,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     70.0,
+     80.0,
+     50.0
+    ],
+    "center": [
+     41.8341143749762,
+     40.00000000000001,
+     19.012483966421556
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 40,
+    "mesh_volume": 186645.328125
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 0.0,
+   "area_rel": 1.5552632773586611e-16,
+   "bbox_max_abs": 1.4210854715202004e-14,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 0.0,
+   "kern_step_reimport_area_rel": 0.0,
+   "kern_fc_build_ratio": 0.9578
+  },
+  {
+   "name": "w23_cable_clip_gap",
+   "category": "cable",
+   "title": "Adhesive cable clip with a four millimetre snap gap",
+   "recipe": "evidence/round23/recipes/w23_cable_clip_gap.json",
+   "kern_measure_ok": true,
+   "kern_volume": 2156.0,
+   "kern_area": 1764.0000000000005,
+   "kern_bbox": {
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max": [
+     20.0,
+     14.0,
+     14.0
+    ],
+    "size": [
+     20.0,
+     14.0,
+     14.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.020067,
+   "kern_build_ok": true,
+   "kern_step_bytes": 21467,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 60,
+     "file_bytes": 7294,
+     "bytes_per_triangle": 121.56666666666666,
+     "vertices": 32,
+     "min_area": 1.0,
+     "max_area": 140.0,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 90,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 2156.0,
+     "exact_volume": 2156.0,
+     "volume_rel_error": 0.0,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0201,
+    "stl_bytes": 7294
+   },
+   "kern_step_read_by_fc": {
+    "volume": 2156.0000000000005,
+    "area": 1764.0,
+    "solids": 1,
+    "valid": true,
+    "faces": 18,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     14.0,
+     14.0
+    ],
+    "center": [
+     10.000000000000004,
+     6.999999999999997,
+     6.707792207792208
+    ]
+   },
+   "fc_build_s": 0.053608,
+   "fc": {
+    "volume": 2156.0000000000005,
+    "area": 1764.0,
+    "solids": 1,
+    "valid": true,
+    "faces": 18,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     20.0,
+     14.0,
+     14.0
+    ],
+    "center": [
+     10.000000000000004,
+     7.0,
+     6.707792207792206
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 60,
+    "mesh_volume": 2156.0
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 2.1092177684900929e-16,
+   "area_rel": 2.5779328281545586e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 2.1092177684900933e-16,
+   "kern_step_reimport_area_rel": 2.577932828154558e-16,
+   "kern_fc_build_ratio": 0.3743
+  },
+  {
+   "name": "w23_cable_clip_screw_tab",
+   "category": "cable",
+   "title": "Screw-mount cable clip with a side mounting tab",
+   "recipe": "evidence/round23/recipes/w23_cable_clip_screw_tab.json",
+   "kern_measure_ok": true,
+   "kern_volume": 5082.300888156921,
+   "kern_area": 3884.566370614359,
+   "kern_bbox": {
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max": [
+     52.0,
+     16.0,
+     16.0
+    ],
+    "size": [
+     52.0,
+     16.0,
+     16.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.021095,
+   "kern_build_ok": true,
+   "kern_step_bytes": 25609,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 228,
+     "file_bytes": 42436,
+     "bytes_per_triangle": 186.12280701754386,
+     "vertices": 114,
+     "min_area": 0.5088355468530469,
+     "max_area": 288.0,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 342,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 5082.481817888547,
+     "exact_volume": 5082.300888156921,
+     "volume_rel_error": 3.559996458443679e-05,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0316,
+    "stl_bytes": 42436
+   },
+   "kern_step_read_by_fc": {
+    "volume": 5082.300888156921,
+    "area": 3884.566370614359,
+    "solids": 1,
+    "valid": true,
+    "faces": 19,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     52.0,
+     16.0,
+     16.0
+    ],
+    "center": [
+     21.736068271031826,
+     8.0,
+     6.574866791161862
+    ]
+   },
+   "fc_build_s": 0.063422,
+   "fc": {
+    "volume": 5082.300888156921,
+    "area": 3884.566370614359,
+    "solids": 1,
+    "valid": true,
+    "faces": 19,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     52.0,
+     16.0,
+     16.0
+    ],
+    "center": [
+     21.736068271031833,
+     8.0,
+     6.574866791161862
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 168,
+    "mesh_volume": 5082.66748046875
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 0.0,
+   "area_rel": 0.0,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 0.0,
+   "kern_step_reimport_area_rel": 0.0,
+   "kern_fc_build_ratio": 0.3326
+  },
+  {
+   "name": "w23_cable_comb_six",
+   "category": "cable",
+   "title": "Six-channel cable comb block with two mounting holes",
+   "recipe": "evidence/round23/recipes/w23_cable_comb_six.json",
+   "kern_measure_ok": true,
+   "kern_volume": 26407.025226508747,
+   "kern_area": 11338.12189886221,
+   "kern_bbox": {
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max": [
+     120.0,
+     22.0,
+     12.0
+    ],
+    "size": [
+     120.0,
+     22.0,
+     12.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.037875,
+   "kern_build_ok": true,
+   "kern_step_bytes": 18679,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 1460,
+     "file_bytes": 329504,
+     "bytes_per_triangle": 225.6876712328767,
+     "vertices": 716,
+     "min_area": 0.07040456228387676,
+     "max_area": 968.0984815242626,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 2190,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 26422.684190841424,
+     "exact_volume": 26407.025226508747,
+     "volume_rel_error": 0.0005929847909168391,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0348,
+    "stl_bytes": 329504
+   },
+   "kern_step_read_by_fc": {
+    "volume": 26407.025226508744,
+    "area": 11338.121898862208,
+    "solids": 1,
+    "valid": true,
+    "faces": 14,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     120.0,
+     22.0,
+     12.0
+    ],
+    "center": [
+     60.0,
+     10.956143613076998,
+     6.000000000000002
+    ]
+   },
+   "fc_build_s": 0.054364,
+   "fc": {
+    "volume": 26407.025226508744,
+    "area": 11338.121898862208,
+    "solids": 1,
+    "valid": true,
+    "faces": 14,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     120.0,
+     22.0,
+     12.0
+    ],
+    "center": [
+     60.00000000000001,
+     10.956143613076998,
+     6.000000000000003
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 900,
+    "mesh_volume": 26454.609375
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 1.377655671506581e-16,
+   "area_rel": 1.6043127951626573e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 1.3776556715065808e-16,
+   "kern_step_reimport_area_rel": 1.604312795162657e-16,
+   "kern_fc_build_ratio": 0.6967
+  },
+  {
+   "name": "w23_cable_grommet_lip",
+   "category": "cable",
+   "title": "Revolved desk cable grommet with a raised lip",
+   "recipe": "evidence/round23/recipes/w23_cable_grommet_lip.json",
+   "kern_measure_ok": true,
+   "kern_volume": 2978.2298356031224,
+   "kern_area": 2354.8152901404474,
+   "kern_bbox": {
+    "min": [
+     -16.0,
+     -16.0,
+     0.0
+    ],
+    "max": [
+     16.0,
+     16.0,
+     10.0
+    ],
+    "size": [
+     32.0,
+     32.0,
+     10.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.020488,
+   "kern_build_ok": true,
+   "kern_step_bytes": 6712,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 1124,
+     "file_bytes": 274564,
+     "bytes_per_triangle": 244.27402135231316,
+     "vertices": 562,
+     "min_area": 0.2440048318075659,
+     "max_area": 3.830273369003586,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 1686,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 2977.157152970794,
+     "exact_volume": 2978.2298356031224,
+     "volume_rel_error": 0.0003601745639322769,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0324,
+    "stl_bytes": 274564
+   },
+   "kern_step_read_by_fc": {
+    "volume": 2978.2298356031247,
+    "area": 2354.8152901404465,
+    "solids": 1,
+    "valid": true,
+    "faces": 6,
+    "bbox": [
+     -16.0,
+     -16.0,
+     0.0,
+     16.0,
+     16.0,
+     10.0
+    ],
+    "center": [
+     -1.2215238607852377e-15,
+     -1.1342695859437712e-15,
+     4.058016877637131
+    ]
+   },
+   "fc_build_s": 0.001018,
+   "fc": {
+    "volume": 2978.2298356031247,
+    "area": 2354.815290140447,
+    "solids": 1,
+    "valid": true,
+    "faces": 6,
+    "bbox": [
+     -16.0,
+     -16.0,
+     0.0,
+     16.0,
+     16.0,
+     10.0
+    ],
+    "center": [
+     7.634524129907736e-16,
+     -8.234497217704753e-16,
+     4.05801687763713
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 692,
+    "mesh_volume": 2973.619140625
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 7.634524129907736e-16,
+   "area_rel": 1.9311380930405877e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 7.634524129907742e-16,
+   "kern_step_reimport_area_rel": 3.862276186081175e-16,
+   "kern_fc_build_ratio": 20.1257
+  },
+  {
+   "name": "w23_cable_tie_anchor",
+   "category": "cable",
+   "title": "Cable tie anchor pad with two parallel tie slots",
+   "recipe": "evidence/round23/recipes/w23_cable_tie_anchor.json",
+   "kern_measure_ok": true,
+   "kern_volume": 2812.5464699805757,
+   "kern_area": 2053.462381444297,
+   "kern_bbox": {
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max": [
+     30.0,
+     20.0,
+     6.0
+    ],
+    "size": [
+     30.0,
+     20.0,
+     6.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.025671,
+   "kern_build_ok": true,
+   "kern_step_bytes": 17824,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 308,
+     "file_bytes": 66024,
+     "bytes_per_triangle": 214.36363636363637,
+     "vertices": 152,
+     "min_area": 0.25897832282567473,
+     "max_area": 123.75,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 462,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 2813.2024887441034,
+     "exact_volume": 2812.5464699805757,
+     "volume_rel_error": 0.00023324726205582836,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0264,
+    "stl_bytes": 66024
+   },
+   "kern_step_read_by_fc": {
+    "volume": 2812.5464699805752,
+    "area": 2053.4623814442966,
+    "solids": 1,
+    "valid": true,
+    "faces": 14,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     30.0,
+     20.0,
+     6.0
+    ],
+    "center": [
+     14.999999999999995,
+     10.83993655403482,
+     2.9999999999999996
+    ]
+   },
+   "fc_build_s": 0.075357,
+   "fc": {
+    "volume": 2812.5464699805752,
+    "area": 2053.462381444296,
+    "solids": 1,
+    "valid": true,
+    "faces": 14,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     30.0,
+     20.0,
+     6.0
+    ],
+    "center": [
+     14.999999999999998,
+     10.839936554034816,
+     2.999999999999999
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 252,
+    "mesh_volume": 2813.593017578125
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 1.6168527551105842e-16,
+   "area_rel": 4.429078954605626e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 1.616852755110584e-16,
+   "kern_step_reimport_area_rel": 2.214539477302812e-16,
+   "kern_fc_build_ratio": 0.3407
+  },
+  {
+   "name": "w23_cable_desk_clamp",
+   "category": "cable",
+   "title": "C-shaped desk edge cable clamp with a threaded hole",
+   "recipe": "evidence/round23/recipes/w23_cable_desk_clamp.json",
+   "kern_measure_ok": true,
+   "kern_volume": 17110.353996706155,
+   "kern_area": 6728.548667764618,
+   "kern_bbox": {
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max": [
+     32.0,
+     30.0,
+     36.0
+    ],
+    "size": [
+     32.0,
+     30.0,
+     36.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.024458,
+   "kern_build_ok": true,
+   "kern_step_bytes": 15856,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 228,
+     "file_bytes": 46430,
+     "bytes_per_triangle": 203.640350877193,
+     "vertices": 114,
+     "min_area": 1.047876415538709,
+     "max_area": 360.0,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 342,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 17110.90468233351,
+     "exact_volume": 17110.353996706155,
+     "volume_rel_error": 3.218435033309319e-05,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0289,
+    "stl_bytes": 46430
+   },
+   "kern_step_read_by_fc": {
+    "volume": 17110.353996706148,
+    "area": 6728.548667764616,
+    "solids": 1,
+    "valid": true,
+    "faces": 11,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     32.0,
+     30.0,
+     36.0
+    ],
+    "center": [
+     11.881022213805862,
+     15.000000000000002,
+     17.851277767257333
+    ]
+   },
+   "fc_build_s": 0.033578,
+   "fc": {
+    "volume": 17110.35399670615,
+    "area": 6728.548667764616,
+    "solids": 1,
+    "valid": true,
+    "faces": 11,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     32.0,
+     30.0,
+     36.0
+    ],
+    "center": [
+     11.881022213805858,
+     15.000000000000002,
+     17.851277767257322
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 136,
+    "mesh_volume": 17112.001953125
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 2.1261855878563625e-16,
+   "area_rel": 2.703390423941406e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 4.252371175712724e-16,
+   "kern_step_reimport_area_rel": 2.703390423941405e-16,
+   "kern_fc_build_ratio": 0.7284
+  },
+  {
+   "name": "w23_hinge_flat_leaf",
+   "category": "hinge",
+   "title": "Flat hinge leaf with two knuckles, pin bore and three sunk holes",
+   "recipe": "evidence/round23/recipes/w23_hinge_flat_leaf.json",
+   "kern_measure_ok": true,
+   "kern_volume": 7600.9369740310885,
+   "kern_area": 6006.3614470278335,
+   "kern_bbox": {
+    "min": [
+     0.0,
+     0.0,
+     -3.5
+    ],
+    "max": [
+     70.0,
+     37.0,
+     6.5
+    ],
+    "size": [
+     70.0,
+     37.0,
+     10.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.053502,
+   "kern_build_ok": true,
+   "kern_step_bytes": 27972,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 1552,
+     "file_bytes": 389452,
+     "bytes_per_triangle": 250.93556701030928,
+     "vertices": 768,
+     "min_area": 0.16775694027253962,
+     "max_area": 481.82417616477824,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 2328,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 7601.098113189771,
+     "exact_volume": 7600.9369740310885,
+     "volume_rel_error": 2.1199907226257573e-05,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0752,
+    "stl_bytes": 389452
+   },
+   "kern_step_read_by_fc": {
+    "volume": 7600.936974031087,
+    "area": 6006.361447027834,
+    "solids": 1,
+    "valid": true,
+    "faces": 18,
+    "bbox": [
+     0.0,
+     0.0,
+     -3.5,
+     70.0,
+     37.0,
+     6.5
+    ],
+    "center": [
+     34.79286385366968,
+     18.49572599193966,
+     1.4898144122719215
+    ]
+   },
+   "fc_build_s": 0.089773,
+   "fc": {
+    "volume": 7600.936974031087,
+    "area": 6006.361447027832,
+    "solids": 1,
+    "valid": true,
+    "faces": 18,
+    "bbox": [
+     0.0,
+     0.0,
+     -3.5,
+     70.0,
+     37.0,
+     6.5
+    ],
+    "center": [
+     34.792863853669665,
+     18.495725991939647,
+     1.4898144122719212
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 1078,
+    "mesh_volume": 7596.43212890625
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 2.393112072578037e-16,
+   "area_rel": 3.0284381311183984e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 2.393112072578036e-16,
+   "kern_step_reimport_area_rel": 1.5142190655591987e-16,
+   "kern_fc_build_ratio": 0.596
+  },
+  {
+   "name": "w23_hinge_l_leaf",
+   "category": "hinge",
+   "title": "L-shaped hinge leaf with two knuckles and pin bore",
+   "recipe": "evidence/round23/recipes/w23_hinge_l_leaf.json",
+   "kern_measure_ok": true,
+   "kern_volume": 10712.763560268215,
+   "kern_area": 8014.747525240486,
+   "kern_bbox": {
+    "min": [
+     0.0,
+     0.0,
+     -3.5
+    ],
+    "max": [
+     50.0,
+     35.0,
+     38.0
+    ],
+    "size": [
+     50.0,
+     35.0,
+     41.5
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.065818,
+   "kern_build_ok": true,
+   "kern_step_bytes": 34734,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 1012,
+     "file_bytes": 241109,
+     "bytes_per_triangle": 238.25,
+     "vertices": 500,
+     "min_area": 0.06773388342360841,
+     "max_area": 812.5,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 1518,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 10712.541133279128,
+     "exact_volume": 10712.763560268215,
+     "volume_rel_error": 2.0762802038459432e-05,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0645,
+    "stl_bytes": 241109
+   },
+   "kern_step_read_by_fc": {
+    "volume": 10712.763560268213,
+    "area": 8014.747525240486,
+    "solids": 1,
+    "valid": true,
+    "faces": 23,
+    "bbox": [
+     0.0,
+     0.0,
+     -3.5,
+     50.0,
+     35.0,
+     38.0
+    ],
+    "center": [
+     24.999999999999993,
+     23.21766946388179,
+     10.732307101649297
+    ]
+   },
+   "fc_build_s": 0.093186,
+   "fc": {
+    "volume": 10712.763560268213,
+    "area": 8014.747525240483,
+    "solids": 1,
+    "valid": true,
+    "faces": 23,
+    "bbox": [
+     0.0,
+     0.0,
+     -3.5,
+     50.0,
+     35.0,
+     38.0
+    ],
+    "center": [
+     25.000000000000007,
+     23.2176694638818,
+     10.732307101649294
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 660,
+    "mesh_volume": 10707.6474609375
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 1.697964669258802e-16,
+   "area_rel": 3.4043294523328313e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 1.6979646692588019e-16,
+   "kern_step_reimport_area_rel": 0.0,
+   "kern_fc_build_ratio": 0.7063
+  },
+  {
+   "name": "w23_hinge_overlay_plate",
+   "category": "hinge",
+   "title": "Overlay cabinet hinge plate with a window and three holes",
+   "recipe": "evidence/round23/recipes/w23_hinge_overlay_plate.json",
+   "kern_measure_ok": true,
+   "kern_volume": 7769.2035526276895,
+   "kern_area": 5187.398223686156,
+   "kern_bbox": {
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max": [
+     60.0,
+     40.0,
+     4.0
+    ],
+    "size": [
+     60.0,
+     40.0,
+     4.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.024084,
+   "kern_build_ok": true,
+   "kern_step_bytes": 16313,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 488,
+     "file_bytes": 104020,
+     "bytes_per_triangle": 213.15573770491804,
+     "vertices": 238,
+     "min_area": 0.26272568906608873,
+     "max_area": 186.4244485110259,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 732,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 7769.927271554191,
+     "exact_volume": 7769.2035526276895,
+     "volume_rel_error": 9.315226735908572e-05,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0303,
+    "stl_bytes": 104020
+   },
+   "kern_step_read_by_fc": {
+    "volume": 7769.203552627688,
+    "area": 5187.398223686154,
+    "solids": 1,
+    "valid": true,
+    "faces": 13,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     60.0,
+     40.0,
+     4.0
+    ],
+    "center": [
+     30.00000000000001,
+     20.064698372383916,
+     2.0
+    ]
+   },
+   "fc_build_s": 0.032968,
+   "fc": {
+    "volume": 7769.2035526276895,
+    "area": 5187.398223686155,
+    "solids": 1,
+    "valid": true,
+    "faces": 13,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     60.0,
+     40.0,
+     4.0
+    ],
+    "center": [
+     29.999999999999996,
+     20.06469837238391,
+     2.0
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 356,
+    "mesh_volume": 7770.66796875
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 0.0,
+   "area_rel": 1.753277197073648e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 2.3412816915198986e-16,
+   "kern_step_reimport_area_rel": 3.5065543941472954e-16,
+   "kern_fc_build_ratio": 0.7305
+  },
+  {
+   "name": "w23_hinge_knuckle_pair",
+   "category": "hinge",
+   "title": "Leaf with two large centered knuckles and sunk holes",
+   "recipe": "evidence/round23/recipes/w23_hinge_knuckle_pair.json",
+   "kern_measure_ok": true,
+   "kern_volume": 11353.582306394315,
+   "kern_area": 6820.342545522173,
+   "kern_bbox": {
+    "min": [
+     0.0,
+     0.0,
+     -5.0
+    ],
+    "max": [
+     64.0,
+     41.0,
+     9.0
+    ],
+    "size": [
+     64.0,
+     41.0,
+     14.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.070925,
+   "kern_build_ok": true,
+   "kern_step_bytes": 27398,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 1604,
+     "file_bytes": 384707,
+     "bytes_per_triangle": 239.8422693266833,
+     "vertices": 796,
+     "min_area": 0.06536640849845174,
+     "max_area": 466.8597203637487,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 2406,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 11352.661322768901,
+     "exact_volume": 11353.582306394315,
+     "volume_rel_error": 8.111832904891295e-05,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.101,
+    "stl_bytes": 384707
+   },
+   "kern_step_read_by_fc": {
+    "volume": 11353.582306394315,
+    "area": 6820.342545522168,
+    "solids": 1,
+    "valid": true,
+    "faces": 18,
+    "bbox": [
+     0.0,
+     0.0,
+     -5.0,
+     64.0,
+     41.0,
+     9.0
+    ],
+    "center": [
+     31.99999999999999,
+     21.691314229247308,
+     1.9892085061627642
+    ]
+   },
+   "fc_build_s": 0.065807,
+   "fc": {
+    "volume": 11353.582306394319,
+    "area": 6820.342545522169,
+    "solids": 1,
+    "valid": true,
+    "faces": 18,
+    "bbox": [
+     0.0,
+     0.0,
+     -5.0,
+     64.0,
+     41.0,
+     9.0
+    ],
+    "center": [
+     31.999999999999986,
+     21.6913142292473,
+     1.9892085061627638
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 948,
+    "mesh_volume": 11345.0791015625
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 3.204256338585584e-16,
+   "area_rel": 6.667514833034657e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 0.0,
+   "kern_step_reimport_area_rel": 8.001017799641583e-16,
+   "kern_fc_build_ratio": 1.0778
+  },
+  {
+   "name": "w23_hinge_gate_strap",
+   "category": "hinge",
+   "title": "Gate strap hinge leaf with four knuckles and four screw holes",
+   "recipe": "evidence/round23/recipes/w23_hinge_gate_strap.json",
+   "kern_measure_ok": true,
+   "kern_volume": 22512.18544076447,
+   "kern_area": 14393.280082367794,
+   "kern_bbox": {
+    "min": [
+     0.0,
+     0.0,
+     -3.0
+    ],
+    "max": [
+     140.0,
+     39.0,
+     7.0
+    ],
+    "size": [
+     140.0,
+     39.0,
+     10.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.078244,
+   "kern_build_ok": true,
+   "kern_step_bytes": 40276,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 2108,
+     "file_bytes": 502735,
+     "bytes_per_triangle": 238.48908918406073,
+     "vertices": 1040,
+     "min_area": 0.14678412948390254,
+     "max_area": 1016.1546342920567,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 3162,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 22510.255403228366,
+     "exact_volume": 22512.18544076447,
+     "volume_rel_error": 8.573301517899337e-05,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.113,
+    "stl_bytes": 502735
+   },
+   "kern_step_read_by_fc": {
+    "volume": 22512.18544076448,
+    "area": 14393.280082367797,
+    "solids": 1,
+    "valid": true,
+    "faces": 22,
+    "bbox": [
+     0.0,
+     0.0,
+     -3.0,
+     140.0,
+     39.0,
+     7.0
+    ],
+    "center": [
+     69.06308831031019,
+     20.093636859647336,
+     1.9999999999999998
+    ]
+   },
+   "fc_build_s": 0.13342,
+   "fc": {
+    "volume": 22512.18544076447,
+    "area": 14393.280082367797,
+    "solids": 1,
+    "valid": true,
+    "faces": 22,
+    "bbox": [
+     0.0,
+     0.0,
+     -3.0,
+     140.0,
+     39.0,
+     7.0
+    ],
+    "center": [
+     69.06308831031025,
+     20.09363685964734,
+     2.0000000000000004
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 1272,
+    "mesh_volume": 22490.662109375
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 0.0,
+   "area_rel": 2.5275536821855825e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 3.232008564130035e-16,
+   "kern_step_reimport_area_rel": 2.527553682185583e-16,
+   "kern_fc_build_ratio": 0.5864
+  },
+  {
+   "name": "w23_hinge_pin_head",
+   "category": "hinge",
+   "title": "Hinge pin with a round head and chamfer-free shaft",
+   "recipe": "evidence/round23/recipes/w23_hinge_pin_head.json",
+   "kern_measure_ok": true,
+   "kern_volume": 1138.8273369263002,
+   "kern_area": 942.4777960769383,
+   "kern_bbox": {
+    "min": [
+     0.0,
+     -5.0,
+     -5.0
+    ],
+    "max": [
+     46.0,
+     5.0,
+     5.0
+    ],
+    "size": [
+     46.0,
+     10.0,
+     10.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.439752,
+   "kern_build_ok": true,
+   "kern_step_bytes": 4988,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 812,
+     "file_bytes": 197694,
+     "bytes_per_triangle": 243.4655172413793,
+     "vertices": 408,
+     "min_area": 0.0007073840858792171,
+     "max_area": 16.957795906740404,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 1218,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 1137.9120001625085,
+     "exact_volume": 1138.8273369263002,
+     "volume_rel_error": 0.0008037537685582143,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0274,
+    "stl_bytes": 197694
+   },
+   "kern_step_read_by_fc": {
+    "volume": 1138.8273369263002,
+    "area": 942.477796076938,
+    "solids": 1,
+    "valid": true,
+    "faces": 5,
+    "bbox": [
+     0.0,
+     -5.0,
+     -5.0,
+     46.0,
+     5.0,
+     5.0
+    ],
+    "center": [
+     18.6551724137931,
+     -9.104785890740612e-17,
+     0.0
+    ]
+   },
+   "fc_build_s": 0.003354,
+   "fc": {
+    "volume": 1138.8273369263002,
+    "area": 942.477796076938,
+    "solids": 1,
+    "valid": true,
+    "faces": 5,
+    "bbox": [
+     0.0,
+     -5.0,
+     -5.0,
+     46.0,
+     5.0,
+     5.0
+    ],
+    "center": [
+     18.6551724137931,
+     -7.628430159176813e-17,
+     -1.4974197672729381e-16
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 228,
+    "mesh_volume": 1128.8070068359375
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 0.0,
+   "area_rel": 2.412509625050845e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 0.0,
+   "kern_step_reimport_area_rel": 2.4125096250508445e-16,
+   "kern_fc_build_ratio": 131.1127
+  },
+  {
+   "name": "w23_pulley_single_belt",
+   "category": "pulley_knob",
+   "title": "Single belt pulley with a rounded groove and bore",
+   "recipe": "evidence/round23/recipes/w23_pulley_single_belt.json",
+   "kern_measure_ok": true,
+   "kern_volume": 24262.914775113397,
+   "kern_area": 7526.762736374594,
+   "kern_bbox": {
+    "min": [
+     -24.0,
+     -24.0,
+     0.0
+    ],
+    "max": [
+     24.0,
+     24.0,
+     16.0
+    ],
+    "size": [
+     48.0,
+     48.0,
+     16.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.020304,
+   "kern_build_ok": true,
+   "kern_step_bytes": 6521,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 4720,
+     "file_bytes": 1452626,
+     "bytes_per_triangle": 307.7597457627119,
+     "vertices": 2360,
+     "min_area": 0.017587900971643502,
+     "max_area": 11.368045531954753,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 7080,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 24262.23327887036,
+     "exact_volume": 24262.914775113397,
+     "volume_rel_error": 2.8087979097023005e-05,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0738,
+    "stl_bytes": 1452626
+   },
+   "kern_step_read_by_fc": {
+    "volume": 24262.914775113397,
+    "area": 7526.762736374597,
+    "solids": 1,
+    "valid": true,
+    "faces": 6,
+    "bbox": [
+     -24.0000001,
+     -24.0000001,
+     0.0,
+     24.000000100000005,
+     24.0000001,
+     16.0
+    ],
+    "center": [
+     -4.948016417102773e-15,
+     5.618128453413635e-16,
+     8.0
+    ]
+   },
+   "fc_build_s": 0.008784,
+   "fc": {
+    "volume": 24262.914775113415,
+    "area": 7526.762736374614,
+    "solids": 1,
+    "valid": true,
+    "faces": 6,
+    "bbox": [
+     -24.0,
+     -24.0,
+     0.0,
+     24.00000000000002,
+     24.0,
+     16.0
+    ],
+    "center": [
+     -3.898437177111273e-15,
+     -3.541038032944688e-16,
+     8.0
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 3164,
+    "mesh_volume": 24262.4765625
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 7.496994571367832e-16,
+   "area_rel": 2.6583651085887716e-15,
+   "bbox_max_abs": 2.1316282072803006e-14,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 0.0,
+   "kern_step_reimport_area_rel": 3.625043329893789e-16,
+   "kern_fc_build_ratio": 2.3115
+  },
+  {
+   "name": "w23_pulley_flanged",
+   "category": "pulley_knob",
+   "title": "Flanged pulley with two rims and a V groove",
+   "recipe": "evidence/round23/recipes/w23_pulley_flanged.json",
+   "kern_measure_ok": true,
+   "kern_volume": 13657.972966841495,
+   "kern_area": 6631.459368664565,
+   "kern_bbox": {
+    "min": [
+     -22.0,
+     -22.0,
+     0.0
+    ],
+    "max": [
+     22.0,
+     22.0,
+     14.0
+    ],
+    "size": [
+     44.0,
+     44.0,
+     14.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.024289,
+   "kern_build_ok": true,
+   "kern_step_bytes": 10494,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 4478,
+     "file_bytes": 1294442,
+     "bytes_per_triangle": 289.06699419383654,
+     "vertices": 2239,
+     "min_area": 0.028267861208761746,
+     "max_area": 9.994810350260778,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 6717,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 13656.885158974908,
+     "exact_volume": 13657.972966841495,
+     "volume_rel_error": 7.964636254789779e-05,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0519,
+    "stl_bytes": 1294442
+   },
+   "kern_step_read_by_fc": {
+    "volume": 13657.972966841488,
+    "area": 6631.459368664565,
+    "solids": 1,
+    "valid": true,
+    "faces": 10,
+    "bbox": [
+     -22.0,
+     -22.0,
+     0.0,
+     22.0,
+     22.0,
+     14.0
+    ],
+    "center": [
+     2.663630112553242e-15,
+     8.302750388077575e-17,
+     7.0000000000000036
+    ]
+   },
+   "fc_build_s": 0.02238,
+   "fc": {
+    "volume": 13657.972966841462,
+    "area": 6631.459368664522,
+    "solids": 1,
+    "valid": true,
+    "faces": 10,
+    "bbox": [
+     -22.0,
+     -22.0,
+     0.0,
+     22.0,
+     22.0,
+     14.0
+    ],
+    "center": [
+     1.3850876585276885e-14,
+     -1.2682559627910589e-15,
+     7.0
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 3168,
+    "mesh_volume": 13653.5205078125
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 2.3972671012979224e-15,
+   "area_rel": 6.445979475545832e-15,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 5.3272602251064815e-16,
+   "kern_step_reimport_area_rel": 0.0,
+   "kern_fc_build_ratio": 1.0853
+  },
+  {
+   "name": "w23_knob_star_five",
+   "category": "pulley_knob",
+   "title": "Five-lobe star knob with a central shaft bore",
+   "recipe": "evidence/round23/recipes/w23_knob_star_five.json",
+   "kern_measure_ok": true,
+   "kern_volume": 10607.006368923434,
+   "kern_area": 3632.2564231391602,
+   "kern_bbox": {
+    "min": [
+     -15.20820393249937,
+     -16.912678195541844,
+     0.0
+    ],
+    "max": [
+     17.5,
+     16.912678195541844,
+     16.0
+    ],
+    "size": [
+     32.70820393249937,
+     33.82535639108369,
+     16.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.033555,
+   "kern_build_ok": true,
+   "kern_step_bytes": 20641,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 1036,
+     "file_bytes": 260983,
+     "bytes_per_triangle": 251.91409266409266,
+     "vertices": 518,
+     "min_area": 0.00459075816724543,
+     "max_area": 36.10624008240192,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 1554,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 10600.221383215854,
+     "exact_volume": 10607.006368923434,
+     "volume_rel_error": 0.0006396701832346013,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0703,
+    "stl_bytes": 260983
+   },
+   "kern_step_read_by_fc": {
+    "volume": 10607.006368923432,
+    "area": 3632.25642313916,
+    "solids": 1,
+    "valid": true,
+    "faces": 13,
+    "bbox": [
+     -15.20820393249937,
+     -16.912678195541844,
+     0.0,
+     17.5,
+     16.912678195541844,
+     16.0
+    ],
+    "center": [
+     2.1704130117312113e-16,
+     6.840792340817163e-16,
+     8.0
+    ]
+   },
+   "fc_build_s": 0.107761,
+   "fc": {
+    "volume": 10607.00636892344,
+    "area": 3632.2564231391634,
+    "solids": 1,
+    "valid": true,
+    "faces": 13,
+    "bbox": [
+     -15.20820393249937,
+     -16.912678195541844,
+     0.0,
+     17.5,
+     16.912678195541844,
+     16.0
+    ],
+    "center": [
+     1.110360520862675e-14,
+     1.5682358251864267e-15,
+     7.99999999999999
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 576,
+    "mesh_volume": 10585.8447265625
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 5.144682694473979e-16,
+   "area_rel": 8.763785056381436e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 1.7148942314913272e-16,
+   "kern_step_reimport_area_rel": 1.2519692937687776e-16,
+   "kern_fc_build_ratio": 0.3114
+  },
+  {
+   "name": "w23_knob_tapered",
+   "category": "pulley_knob",
+   "title": "Tapered knob with a flat skirt, pointer and bore",
+   "recipe": "evidence/round23/recipes/w23_knob_tapered.json",
+   "kern_measure_ok": true,
+   "kern_volume": 7050.788141580609,
+   "kern_area": 2520.9988090730203,
+   "kern_bbox": {
+    "min": [
+     -14.000000000000002,
+     -16.0,
+     0.0
+    ],
+    "max": [
+     14.000000000000002,
+     14.000000000000002,
+     18.0
+    ],
+    "size": [
+     28.000000000000004,
+     30.0,
+     18.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.194461,
+   "kern_build_ok": true,
+   "kern_step_bytes": 13466,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 1040,
+     "file_bytes": 262676,
+     "bytes_per_triangle": 252.5730769230769,
+     "vertices": 522,
+     "min_area": 0.010566107768371805,
+     "max_area": 64.23877079629685,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 1560,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 7044.452556251003,
+     "exact_volume": 7050.788141580609,
+     "volume_rel_error": 0.0008985641324609363,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.2042,
+    "stl_bytes": 262676
+   },
+   "kern_step_read_by_fc": {
+    "volume": 7050.788141580438,
+    "area": 2520.9988090728957,
+    "solids": 1,
+    "valid": true,
+    "faces": 12,
+    "bbox": [
+     -14.000000100000001,
+     -16.0,
+     0.0,
+     14.000000100000001,
+     14.000000100000001,
+     18.0000001
+    ],
+    "center": [
+     -1.2387381311739957e-14,
+     -0.07865503669396158,
+     8.44544764392129
+    ]
+   },
+   "fc_build_s": 0.027861,
+   "fc": {
+    "volume": 7050.788141567672,
+    "area": 2520.9988090640204,
+    "solids": 1,
+    "valid": true,
+    "faces": 11,
+    "bbox": [
+     -14.0,
+     -16.0,
+     0.0,
+     14.0,
+     14.0,
+     18.0
+    ],
+    "center": [
+     -1.5558753485198348e-12,
+     -0.07865503667471319,
+     8.445447643916017
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 746,
+    "mesh_volume": 7031.9453125
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 1.834781073870388e-12,
+   "area_rel": 3.569975832212089e-12,
+   "bbox_max_abs": 1.7763568394002505e-15,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 2.4250481010053435e-14,
+   "kern_step_reimport_area_rel": 4.942516184238393e-14,
+   "kern_fc_build_ratio": 6.9797
+  },
+  {
+   "name": "w23_knob_wing",
+   "category": "pulley_knob",
+   "title": "Wing knob with two long wings and a blind shaft bore",
+   "recipe": "evidence/round23/recipes/w23_knob_wing.json",
+   "kern_measure_ok": true,
+   "kern_volume": 4789.035480675912,
+   "kern_area": 2263.917046899539,
+   "kern_bbox": {
+    "min": [
+     -17.0,
+     -10.0,
+     0.0
+    ],
+    "max": [
+     17.0,
+     10.0,
+     14.0
+    ],
+    "size": [
+     34.0,
+     20.0,
+     14.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.02575,
+   "kern_build_ok": true,
+   "kern_step_bytes": 17364,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 1336,
+     "file_bytes": 372441,
+     "bytes_per_triangle": 278.77320359281435,
+     "vertices": 670,
+     "min_area": 0.004222980708911833,
+     "max_area": 96.60927921612634,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 2004,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 4785.248662607727,
+     "exact_volume": 4789.035480675912,
+     "volume_rel_error": 0.0007907266679199566,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0427,
+    "stl_bytes": 372441
+   },
+   "kern_step_read_by_fc": {
+    "volume": 4789.0354806759115,
+    "area": 2263.917046899539,
+    "solids": 1,
+    "valid": true,
+    "faces": 13,
+    "bbox": [
+     -17.0,
+     -10.0,
+     0.0,
+     17.0,
+     10.0,
+     14.0
+    ],
+    "center": [
+     -4.0430457505672915e-16,
+     9.438299317461485e-17,
+     7.274467376804665
+    ]
+   },
+   "fc_build_s": 0.017677,
+   "fc": {
+    "volume": 4789.035480675905,
+    "area": 2263.917046899537,
+    "solids": 1,
+    "valid": true,
+    "faces": 13,
+    "bbox": [
+     -17.0,
+     -10.0,
+     0.0,
+     17.0,
+     10.0,
+     14.0
+    ],
+    "center": [
+     3.9733124844107235e-15,
+     -1.4517571911717036e-16,
+     7.274467376804663
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 314,
+    "mesh_volume": 4783.0361328125
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 1.519294990304922e-15,
+   "area_rel": 8.034699884595972e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 1.8991187378811495e-16,
+   "kern_step_reimport_area_rel": 0.0,
+   "kern_fc_build_ratio": 1.4567
+  },
+  {
+   "name": "w23_knob_dial_skirt",
+   "category": "pulley_knob",
+   "title": "Dial knob with a wide skirt, marker notch and bore",
+   "recipe": "evidence/round23/recipes/w23_knob_dial_skirt.json",
+   "kern_measure_ok": true,
+   "kern_volume": 11975.751195484292,
+   "kern_area": 3945.8403729087795,
+   "kern_bbox": {
+    "min": [
+     -18.0,
+     -18.0,
+     0.0
+    ],
+    "max": [
+     18.0,
+     18.0,
+     18.0
+    ],
+    "size": [
+     36.0,
+     36.0,
+     18.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.022947,
+   "kern_build_ok": true,
+   "kern_step_bytes": 7011,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 1024,
+     "file_bytes": 251838,
+     "bytes_per_triangle": 245.935546875,
+     "vertices": 514,
+     "min_area": 0.01406156978470656,
+     "max_area": 180.9465189964501,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 1536,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 11968.804188295988,
+     "exact_volume": 11975.751195484292,
+     "volume_rel_error": 0.0005800894720427879,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0297,
+    "stl_bytes": 251838
+   },
+   "kern_step_read_by_fc": {
+    "volume": 11975.751195484288,
+    "area": 3945.84037290878,
+    "solids": 1,
+    "valid": true,
+    "faces": 7,
+    "bbox": [
+     -18.0,
+     -18.0,
+     0.0,
+     18.0,
+     18.0,
+     18.0
+    ],
+    "center": [
+     -1.124930707903431e-15,
+     2.4233704701337276e-16,
+     7.704092339979013
+    ]
+   },
+   "fc_build_s": 0.011529,
+   "fc": {
+    "volume": 11975.75119548429,
+    "area": 3945.84037290878,
+    "solids": 1,
+    "valid": true,
+    "faces": 7,
+    "bbox": [
+     -18.0,
+     -18.0,
+     0.0,
+     18.0,
+     18.0,
+     18.0
+    ],
+    "center": [
+     1.929469758492593e-15,
+     3.513578961467095e-16,
+     7.704092339979014
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 556,
+    "mesh_volume": 11952.4345703125
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 1.5188937828231977e-16,
+   "area_rel": 1.1524727508204676e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 3.037787565646395e-16,
+   "kern_step_reimport_area_rel": 1.1524727508204678e-16,
+   "kern_fc_build_ratio": 1.9904
+  },
+  {
+   "name": "w23_bearing_pillow_block",
+   "category": "bearing",
+   "title": "Pillow block with a through bearing bore and four base holes",
+   "recipe": "evidence/round23/recipes/w23_bearing_pillow_block.json",
+   "kern_measure_ok": true,
+   "kern_volume": 16087.869739227355,
+   "kern_area": 10699.654017421963,
+   "kern_bbox": {
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max": [
+     70.0,
+     34.0,
+     24.0
+    ],
+    "size": [
+     70.0,
+     34.0,
+     24.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.039178,
+   "kern_build_ok": true,
+   "kern_step_bytes": 28768,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 2454,
+     "file_bytes": 634434,
+     "bytes_per_triangle": 258.53056234718827,
+     "vertices": 1221,
+     "min_area": 0.009057628960949686,
+     "max_area": 543.4193446958166,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 3681,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 16101.592153478676,
+     "exact_volume": 16087.869739227355,
+     "volume_rel_error": 0.0008529665191073057,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0758,
+    "stl_bytes": 634434
+   },
+   "kern_step_read_by_fc": {
+    "volume": 16087.869739227346,
+    "area": 10699.654017421963,
+    "solids": 1,
+    "valid": true,
+    "faces": 20,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     70.0,
+     34.0,
+     24.0
+    ],
+    "center": [
+     34.99999999999999,
+     16.999999999999993,
+     6.457006618569866
+    ]
+   },
+   "fc_build_s": 0.056755,
+   "fc": {
+    "volume": 16087.869739227343,
+    "area": 10699.654017421963,
+    "solids": 1,
+    "valid": true,
+    "faces": 20,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     70.0,
+     34.0,
+     24.0
+    ],
+    "center": [
+     35.0,
+     17.000000000000004,
+     6.457006618569864
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 640,
+    "mesh_volume": 16142.875
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 7.914612705853823e-16,
+   "area_rel": 0.0,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 5.653294789895584e-16,
+   "kern_step_reimport_area_rel": 0.0,
+   "kern_fc_build_ratio": 0.6903
+  },
+  {
+   "name": "w23_bearing_flange_round",
+   "category": "bearing",
+   "title": "Round flanged bearing housing with a raised boss and four holes",
+   "recipe": "evidence/round23/recipes/w23_bearing_flange_round.json",
+   "kern_measure_ok": true,
+   "kern_volume": 21494.77693586137,
+   "kern_area": 8318.937346705772,
+   "kern_bbox": {
+    "min": [
+     -30.0,
+     -30.0,
+     0.0
+    ],
+    "max": [
+     30.0,
+     30.0,
+     14.0
+    ],
+    "size": [
+     60.0,
+     60.0,
+     14.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.033182,
+   "kern_build_ok": true,
+   "kern_step_bytes": 13375,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 2004,
+     "file_bytes": 492847,
+     "bytes_per_triangle": 245.9316367265469,
+     "vertices": 994,
+     "min_area": 0.5852545632823503,
+     "max_area": 94.7298463125282,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 3006,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 21491.588650816415,
+     "exact_volume": 21494.77693586137,
+     "volume_rel_error": 0.0001483283615581711,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0374,
+    "stl_bytes": 492847
+   },
+   "kern_step_read_by_fc": {
+    "volume": 21494.776935861373,
+    "area": 8318.937346705772,
+    "solids": 1,
+    "valid": true,
+    "faces": 10,
+    "bbox": [
+     -30.0,
+     -30.0,
+     0.0,
+     30.0,
+     30.0,
+     14.0
+    ],
+    "center": [
+     1.082270787838415e-15,
+     6.135291943274582e-16,
+     4.8287050570008745
+    ]
+   },
+   "fc_build_s": 0.033557,
+   "fc": {
+    "volume": 21494.77693586137,
+    "area": 8318.93734670577,
+    "solids": 1,
+    "valid": true,
+    "faces": 10,
+    "bbox": [
+     -30.0,
+     -30.0,
+     0.0,
+     30.0,
+     30.0,
+     14.0
+    ],
+    "center": [
+     -2.0204151054576647e-15,
+     -1.1615112591660214e-15,
+     4.8287050570008745
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 1156,
+    "mesh_volume": 21481.81640625
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 0.0,
+   "area_rel": 2.1865646148497093e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 1.6924943291791954e-16,
+   "kern_step_reimport_area_rel": 0.0,
+   "kern_fc_build_ratio": 0.9888
+  },
+  {
+   "name": "w23_bushing_flanged",
+   "category": "bearing",
+   "title": "Flanged bushing made as a revolved ring profile",
+   "recipe": "evidence/round23/recipes/w23_bushing_flanged.json",
+   "kern_measure_ok": true,
+   "kern_volume": 3166.7253948185135,
+   "kern_area": 3166.725394818512,
+   "kern_bbox": {
+    "min": [
+     -14.0,
+     -14.0,
+     0.0
+    ],
+    "max": [
+     14.0,
+     14.0,
+     20.0
+    ],
+    "size": [
+     28.0,
+     28.0,
+     20.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.020839,
+   "kern_build_ok": true,
+   "kern_step_bytes": 6442,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 1004,
+     "file_bytes": 235358,
+     "bytes_per_triangle": 234.4203187250996,
+     "vertices": 502,
+     "min_area": 0.6884481519402897,
+     "max_area": 6.88355728072495,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 1506,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 3165.145445081788,
+     "exact_volume": 3166.7253948185135,
+     "volume_rel_error": 0.000498922242929818,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0249,
+    "stl_bytes": 235358
+   },
+   "kern_step_read_by_fc": {
+    "volume": 3166.7253948185107,
+    "area": 3166.7253948185116,
+    "solids": 1,
+    "valid": true,
+    "faces": 6,
+    "bbox": [
+     -14.0,
+     -14.0,
+     0.0,
+     14.0,
+     14.0,
+     20.0
+    ],
+    "center": [
+     -2.72843350452179e-15,
+     4.185364576960006e-18,
+     7.57142857142857
+    ]
+   },
+   "fc_build_s": 0.000831,
+   "fc": {
+    "volume": 3166.7253948185116,
+    "area": 3166.7253948185116,
+    "solids": 1,
+    "valid": true,
+    "faces": 6,
+    "bbox": [
+     -14.0,
+     -14.0,
+     0.0,
+     14.0,
+     14.0,
+     20.0
+    ],
+    "center": [
+     -2.1540264509382545e-15,
+     1.6719430073224083e-16,
+     7.57142857142857
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 552,
+    "mesh_volume": 3161.575927734375
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 5.744070535835346e-16,
+   "area_rel": 1.4360176339588365e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 8.616105803753014e-16,
+   "kern_step_reimport_area_rel": 1.4360176339588363e-16,
+   "kern_fc_build_ratio": 25.077
+  },
+  {
+   "name": "w23_standoff_hex",
+   "category": "bearing",
+   "title": "Hex standoff with a through screw bore",
+   "recipe": "evidence/round23/recipes/w23_standoff_hex.json",
+   "kern_measure_ok": true,
+   "kern_volume": 975.5189809851992,
+   "kern_area": 676.2963805311347,
+   "kern_bbox": {
+    "min": [
+     -5.773503000000001,
+     -5.0,
+     0.0
+    ],
+    "max": [
+     5.773503000000001,
+     5.0,
+     12.0
+    ],
+    "size": [
+     11.547006000000001,
+     10.0,
+     12.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.020754,
+   "kern_build_ok": true,
+   "kern_step_bytes": 11999,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 144,
+     "file_bytes": 34790,
+     "bytes_per_triangle": 241.59722222222223,
+     "vertices": 72,
+     "min_area": 0.5037495917870128,
+     "max_area": 34.64101811353334,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 216,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 975.9837436532395,
+     "exact_volume": 975.5189809851992,
+     "volume_rel_error": 0.0004764260635614892,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0237,
+    "stl_bytes": 34790
+   },
+   "kern_step_read_by_fc": {
+    "volume": 975.5189809851989,
+    "area": 676.2963805311347,
+    "solids": 1,
+    "valid": true,
+    "faces": 9,
+    "bbox": [
+     -5.773503000000001,
+     -5.0,
+     0.0,
+     5.773503000000001,
+     5.0,
+     12.0
+    ],
+    "center": [
+     -2.389977434737585e-18,
+     1.7625742582680677e-16,
+     6.000000000000001
+    ]
+   },
+   "fc_build_s": 0.010448,
+   "fc": {
+    "volume": 975.5189809851989,
+    "area": 676.2963805311346,
+    "solids": 1,
+    "valid": true,
+    "faces": 9,
+    "bbox": [
+     -5.773503,
+     -5.0,
+     0.0,
+     5.773503,
+     5.0,
+     12.0
+    ],
+    "center": [
+     6.70331766219256e-17,
+     1.7717340789189553e-16,
+     6.000000000000001
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 128,
+    "mesh_volume": 976.1357421875
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 2.3307970411155116e-16,
+   "area_rel": 1.6810209398478697e-16,
+   "bbox_max_abs": 8.881784197001252e-16,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 2.330797041115511e-16,
+   "kern_step_reimport_area_rel": 0.0,
+   "kern_fc_build_ratio": 1.9864
+  },
+  {
+   "name": "w23_washer_flat",
+   "category": "bearing",
+   "title": "Flat washer with a chamfered-looking raised rim",
+   "recipe": "evidence/round23/recipes/w23_washer_flat.json",
+   "kern_measure_ok": true,
+   "kern_volume": 905.5954983237935,
+   "kern_area": 829.7574516661364,
+   "kern_bbox": {
+    "min": [
+     -10.0,
+     -10.0,
+     0.0
+    ],
+    "max": [
+     10.0,
+     10.0,
+     3.5
+    ],
+    "size": [
+     20.0,
+     20.0,
+     3.5
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.022266,
+   "kern_build_ok": true,
+   "kern_step_bytes": 5433,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 548,
+     "file_bytes": 138013,
+     "bytes_per_triangle": 251.8485401459854,
+     "vertices": 274,
+     "min_area": 0.6704208427389952,
+     "max_area": 2.2215046907254443,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 822,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 904.9935356178133,
+     "exact_volume": 905.5954983237935,
+     "volume_rel_error": 0.0006647147728697995,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0247,
+    "stl_bytes": 138013
+   },
+   "kern_step_read_by_fc": {
+    "volume": 905.5954983237935,
+    "area": 829.7574516661363,
+    "solids": 1,
+    "valid": true,
+    "faces": 4,
+    "bbox": [
+     -10.0,
+     -10.0,
+     0.0,
+     10.0,
+     10.0,
+     3.5
+    ],
+    "center": [
+     -2.4323028161396034e-15,
+     1.8565260262916993e-16,
+     1.75
+    ]
+   },
+   "fc_build_s": 0.009336,
+   "fc": {
+    "volume": 905.5954983237937,
+    "area": 829.7574516661363,
+    "solids": 1,
+    "valid": true,
+    "faces": 4,
+    "bbox": [
+     -10.0000001,
+     -10.0000001,
+     -1e-07,
+     10.0000001,
+     10.0000001,
+     3.5000001
+    ],
+    "center": [
+     -5.649219443937143e-16,
+     -3.208977068770293e-17,
+     1.75
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 296,
+    "mesh_volume": 903.5379028320312
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 1.2553820986526985e-16,
+   "area_rel": 1.370121322723106e-16,
+   "bbox_max_abs": 1e-07,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 0.0,
+   "kern_step_reimport_area_rel": 1.3701213227231058e-16,
+   "kern_fc_build_ratio": 2.385
+  },
+  {
+   "name": "w23_collar_split_clamp",
+   "category": "bearing",
+   "title": "Split shaft collar with a clamp slot and bore",
+   "recipe": "evidence/round23/recipes/w23_collar_split_clamp.json",
+   "kern_measure_ok": true,
+   "kern_volume": 3150.6300128699704,
+   "kern_area": 1803.6374960532369,
+   "kern_bbox": {
+    "min": [
+     -12.0,
+     -12.0,
+     0.0
+    ],
+    "max": [
+     12.0,
+     11.832159566199234,
+     10.0
+    ],
+    "size": [
+     24.0,
+     23.832159566199234,
+     10.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.035482,
+   "kern_build_ok": true,
+   "kern_step_bytes": 8927,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 580,
+     "file_bytes": 145413,
+     "bytes_per_triangle": 250.71206896551723,
+     "vertices": 292,
+     "min_area": 0.17668928525682714,
+     "max_area": 30.876526583534268,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 870,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 3148.7996610706305,
+     "exact_volume": 3150.6300128699704,
+     "volume_rel_error": 0.0005809478713346756,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0361,
+    "stl_bytes": 145413
+   },
+   "kern_step_read_by_fc": {
+    "volume": 3150.630012869972,
+    "area": 1803.6374960532364,
+    "solids": 1,
+    "valid": true,
+    "faces": 6,
+    "bbox": [
+     -12.0,
+     -12.0,
+     0.0,
+     12.0,
+     11.832159566199234,
+     10.0
+    ],
+    "center": [
+     9.917418636086595e-16,
+     -0.6855771674797213,
+     5.000000000000001
+    ]
+   },
+   "fc_build_s": 0.012857,
+   "fc": {
+    "volume": 3150.6300128699713,
+    "area": 1803.6374960532362,
+    "solids": 1,
+    "valid": true,
+    "faces": 6,
+    "bbox": [
+     -12.0,
+     -12.0,
+     0.0,
+     12.0,
+     11.832159566199232,
+     10.0
+    ],
+    "center": [
+     1.226850651058808e-15,
+     -0.685577167479721,
+     5.000000000000001
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 316,
+    "mesh_volume": 3144.689208984375
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 2.886707414256019e-16,
+   "area_rel": 3.7819186384311157e-16,
+   "bbox_max_abs": 1.7763568394002505e-15,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 4.3300611213840294e-16,
+   "kern_step_reimport_area_rel": 2.5212790922874095e-16,
+   "kern_fc_build_ratio": 2.7597
+  },
+  {
+   "name": "w23_bin_plain_open",
+   "category": "bin",
+   "title": "Plain open storage tray with three millimetre walls",
+   "recipe": "evidence/round23/recipes/w23_bin_plain_open.json",
+   "kern_measure_ok": true,
+   "kern_volume": 14952.000000000007,
+   "kern_area": 11968.000000000002,
+   "kern_bbox": {
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max": [
+     60.0,
+     40.0,
+     20.0
+    ],
+    "size": [
+     60.0,
+     40.0,
+     20.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.021145,
+   "kern_build_ok": true,
+   "kern_step_bytes": 12063,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 28,
+     "file_bytes": 3429,
+     "bytes_per_triangle": 122.46428571428571,
+     "vertices": 16,
+     "min_area": 51.0,
+     "max_area": 1200.0,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 42,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 14952.0,
+     "exact_volume": 14952.000000000007,
+     "volume_rel_error": 4.866210282359164e-16,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0224,
+    "stl_bytes": 3429
+   },
+   "kern_step_read_by_fc": {
+    "volume": 14952.0,
+    "area": 11968.0,
+    "solids": 1,
+    "valid": true,
+    "faces": 11,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     60.0,
+     40.0,
+     20.0
+    ],
+    "center": [
+     29.999999999999993,
+     19.999999999999993,
+     7.789727126805779
+    ]
+   },
+   "fc_build_s": 0.004674,
+   "fc": {
+    "volume": 14952.0,
+    "area": 11968.0,
+    "solids": 1,
+    "valid": true,
+    "faces": 11,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     60.0,
+     40.0,
+     20.0
+    ],
+    "center": [
+     30.0,
+     19.999999999999993,
+     7.789727126805779
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 28,
+    "mesh_volume": 14952.0
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 4.866210282359166e-16,
+   "area_rel": 1.519877509647273e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 4.866210282359164e-16,
+   "kern_step_reimport_area_rel": 1.5198775096472728e-16,
+   "kern_fc_build_ratio": 4.524
+  },
+  {
+   "name": "w23_bin_label_recess",
+   "category": "bin",
+   "title": "Open bin with a label recess in the front wall",
+   "recipe": "evidence/round23/recipes/w23_bin_label_recess.json",
+   "kern_measure_ok": true,
+   "kern_volume": 28232.0,
+   "kern_area": 22558.000000000004,
+   "kern_bbox": {
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max": [
+     80.0,
+     50.0,
+     30.0
+    ],
+    "size": [
+     80.0,
+     50.0,
+     30.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.020328,
+   "kern_build_ok": true,
+   "kern_step_bytes": 17307,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 44,
+     "file_bytes": 5433,
+     "bytes_per_triangle": 123.47727272727273,
+     "vertices": 24,
+     "min_area": 7.5,
+     "max_area": 2000.0,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 66,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 28232.0,
+     "exact_volume": 28232.0,
+     "volume_rel_error": 0.0,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0198,
+    "stl_bytes": 5433
+   },
+   "kern_step_read_by_fc": {
+    "volume": 28231.999999999993,
+    "area": 22558.0,
+    "solids": 1,
+    "valid": true,
+    "faces": 16,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     80.0,
+     50.0,
+     30.0
+    ],
+    "center": [
+     40.0,
+     25.515372626806464,
+     11.643241711533006
+    ]
+   },
+   "fc_build_s": 0.011625,
+   "fc": {
+    "volume": 28231.999999999996,
+    "area": 22558.0,
+    "solids": 1,
+    "valid": true,
+    "faces": 16,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     80.0,
+     50.0,
+     30.0
+    ],
+    "center": [
+     40.00000000000002,
+     25.515372626806446,
+     11.643241711533035
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 44,
+    "mesh_volume": 28232.0
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 1.2886011643141517e-16,
+   "area_rel": 1.6127222302915653e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 2.5772023286283034e-16,
+   "kern_step_reimport_area_rel": 1.612722230291565e-16,
+   "kern_fc_build_ratio": 1.7486
+  },
+  {
+   "name": "w23_bin_two_sections",
+   "category": "bin",
+   "title": "Open bin divided into two sections",
+   "recipe": "evidence/round23/recipes/w23_bin_two_sections.json",
+   "kern_measure_ok": true,
+   "kern_volume": 35736.00000000003,
+   "kern_area": 29200.000000000004,
+   "kern_bbox": {
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max": [
+     100.0,
+     60.0,
+     25.0
+    ],
+    "size": [
+     100.0,
+     60.0,
+     25.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.021483,
+   "kern_build_ok": true,
+   "kern_step_bytes": 17325,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 44,
+     "file_bytes": 5418,
+     "bytes_per_triangle": 123.13636363636364,
+     "vertices": 24,
+     "min_area": 3.0,
+     "max_area": 3000.0,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 66,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 35736.0,
+     "exact_volume": 35736.00000000003,
+     "volume_rel_error": 8.144120902376785e-16,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0198,
+    "stl_bytes": 5418
+   },
+   "kern_step_read_by_fc": {
+    "volume": 35736.0,
+    "area": 29200.0,
+    "solids": 1,
+    "valid": true,
+    "faces": 16,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     100.0,
+     60.0,
+     25.0
+    ],
+    "center": [
+     49.999999999999986,
+     29.999999999999993,
+     9.302552048354597
+    ]
+   },
+   "fc_build_s": 0.011052,
+   "fc": {
+    "volume": 35736.0,
+    "area": 29200.0,
+    "solids": 1,
+    "valid": true,
+    "faces": 16,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     100.0,
+     60.0,
+     25.0
+    ],
+    "center": [
+     50.0,
+     29.999999999999986,
+     9.302552048354586
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 44,
+    "mesh_volume": 35736.0
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 8.144120902376792e-16,
+   "area_rel": 1.2458831531136002e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 8.144120902376785e-16,
+   "kern_step_reimport_area_rel": 1.2458831531136002e-16,
+   "kern_fc_build_ratio": 1.9438
+  },
+  {
+   "name": "w23_bin_four_sections",
+   "category": "bin",
+   "title": "Open bin divided into four sections",
+   "recipe": "evidence/round23/recipes/w23_bin_four_sections.json",
+   "kern_measure_ok": true,
+   "kern_volume": 54527.999999999985,
+   "kern_area": 45168.00000000001,
+   "kern_bbox": {
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max": [
+     100.0,
+     80.0,
+     30.0
+    ],
+    "size": [
+     100.0,
+     80.0,
+     30.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.036146,
+   "kern_build_ok": true,
+   "kern_step_bytes": 27843,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 76,
+     "file_bytes": 9381,
+     "bytes_per_triangle": 123.4342105263158,
+     "vertices": 40,
+     "min_area": 2.0,
+     "max_area": 4000.0,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 114,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 54528.0,
+     "exact_volume": 54527.999999999985,
+     "volume_rel_error": 2.6687051108360576e-16,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0202,
+    "stl_bytes": 9381
+   },
+   "kern_step_read_by_fc": {
+    "volume": 54527.999999999985,
+    "area": 45168.0,
+    "solids": 1,
+    "valid": true,
+    "faces": 26,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     100.0,
+     80.0,
+     30.0
+    ],
+    "center": [
+     50.000000000000014,
+     40.0,
+     11.59859154929577
+    ]
+   },
+   "fc_build_s": 0.02163,
+   "fc": {
+    "volume": 54528.000000000015,
+    "area": 45168.0,
+    "solids": 1,
+    "valid": true,
+    "faces": 26,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     100.0,
+     80.0,
+     30.0
+    ],
+    "center": [
+     50.00000000000001,
+     39.99999999999996,
+     11.598591549295785
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 76,
+    "mesh_volume": 54528.0
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 5.337410221672112e-16,
+   "area_rel": 1.6108655716842512e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 0.0,
+   "kern_step_reimport_area_rel": 1.610865571684251e-16,
+   "kern_fc_build_ratio": 1.6711
+  },
+  {
+   "name": "w23_bin_grid_flange",
+   "category": "bin",
+   "title": "Storage bin with a wide bottom flange",
+   "recipe": "evidence/round23/recipes/w23_bin_grid_flange.json",
+   "kern_measure_ok": true,
+   "kern_volume": 32024.0,
+   "kern_area": 24448.000000000004,
+   "kern_bbox": {
+    "min": [
+     -4.0,
+     -4.0,
+     0.0
+    ],
+    "max": [
+     84.0,
+     64.0,
+     24.0
+    ],
+    "size": [
+     88.0,
+     68.0,
+     24.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.022511,
+   "kern_build_ok": true,
+   "kern_step_bytes": 18623,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 52,
+     "file_bytes": 6344,
+     "bytes_per_triangle": 122.0,
+     "vertices": 28,
+     "min_area": 54.0,
+     "max_area": 2992.0,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 78,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 32024.0,
+     "exact_volume": 32024.0,
+     "volume_rel_error": 0.0,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0235,
+    "stl_bytes": 6344
+   },
+   "kern_step_read_by_fc": {
+    "volume": 32023.99999999997,
+    "area": 24448.0,
+    "solids": 1,
+    "valid": true,
+    "faces": 16,
+    "bbox": [
+     -4.0,
+     -4.0,
+     0.0,
+     84.0,
+     64.0,
+     24.0
+    ],
+    "center": [
+     40.00000000000008,
+     30.00000000000003,
+     7.775918061453936
+    ]
+   },
+   "fc_build_s": 0.012672,
+   "fc": {
+    "volume": 32024.0,
+    "area": 24448.0,
+    "solids": 1,
+    "valid": true,
+    "faces": 16,
+    "bbox": [
+     -4.0,
+     -4.0,
+     0.0,
+     84.0,
+     64.0,
+     24.0
+    ],
+    "center": [
+     40.000000000000064,
+     30.000000000000014,
+     7.775918061453906
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 44,
+    "mesh_volume": 32024.0
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 0.0,
+   "area_rel": 1.488047614157278e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 9.088130919539628e-16,
+   "kern_step_reimport_area_rel": 1.4880476141572777e-16,
+   "kern_fc_build_ratio": 1.7764
+  },
+  {
+   "name": "w23_bin_vent_front",
+   "category": "bin",
+   "title": "Open bin with four round finger holes in the front wall",
+   "recipe": "evidence/round23/recipes/w23_bin_vent_front.json",
+   "kern_measure_ok": true,
+   "kern_volume": 27956.707993412332,
+   "kern_area": 22423.999999999996,
+   "kern_bbox": {
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max": [
+     90.0,
+     50.0,
+     26.0
+    ],
+    "size": [
+     90.0,
+     50.0,
+     26.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.026653,
+   "kern_build_ok": true,
+   "kern_step_bytes": 18083,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 764,
+     "file_bytes": 167416,
+     "bytes_per_triangle": 219.13089005235602,
+     "vertices": 376,
+     "min_area": 0.5461613241248634,
+     "max_area": 2250.0,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 1146,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 27957.80936466696,
+     "exact_volume": 27956.707993412332,
+     "volume_rel_error": 3.939559889833788e-05,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0291,
+    "stl_bytes": 167416
+   },
+   "kern_step_read_by_fc": {
+    "volume": 27956.707993412318,
+    "area": 22423.999999999996,
+    "solids": 1,
+    "valid": true,
+    "faces": 15,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     90.0,
+     50.0,
+     26.0
+    ],
+    "center": [
+     44.999999999999964,
+     25.28520390014049,
+     9.839230569842675
+    ]
+   },
+   "fc_build_s": 0.031122,
+   "fc": {
+    "volume": 27956.707993412318,
+    "area": 22424.000000000004,
+    "solids": 1,
+    "valid": true,
+    "faces": 15,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     90.0,
+     50.0,
+     26.0
+    ],
+    "center": [
+     45.0,
+     25.285203900140512,
+     9.839230569842682
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 460,
+    "mesh_volume": 27960.046875
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 5.205160504518574e-16,
+   "area_rel": 3.24471887896157e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 5.205160504518572e-16,
+   "kern_step_reimport_area_rel": 0.0,
+   "kern_fc_build_ratio": 0.8564
+  },
+  {
+   "name": "w23_peg_hook_ball",
+   "category": "pegboard",
+   "title": "Pegboard hook with one long peg and a ball tip",
+   "recipe": "evidence/round23/recipes/w23_peg_hook_ball.json",
+   "kern_measure_ok": true,
+   "kern_volume": 7010.312529286864,
+   "kern_area": 4148.176907920016,
+   "kern_bbox": {
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max": [
+     36.0,
+     41.0,
+     36.0
+    ],
+    "size": [
+     36.0,
+     41.0,
+     36.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.114518,
+   "kern_build_ok": true,
+   "kern_step_bytes": 228053,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 1856,
+     "file_bytes": 546942,
+     "bytes_per_triangle": 294.6885775862069,
+     "vertices": 926,
+     "min_area": 0.04749812940115215,
+     "max_area": 471.4038634502467,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 2784,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 7004.699250666909,
+     "exact_volume": 7010.312529286864,
+     "volume_rel_error": 0.0008007173141717369,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0432,
+    "stl_bytes": 546942
+   },
+   "kern_step_read_by_fc": {
+    "volume": 7010.312529285625,
+    "area": 4148.176907920102,
+    "solids": 1,
+    "valid": true,
+    "faces": 10,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     36.0,
+     41.0,
+     36.0
+    ],
+    "center": [
+     18.00000000000003,
+     7.7349808895905845,
+     19.242838117353173
+    ]
+   },
+   "fc_build_s": 0.021318,
+   "fc": {
+    "volume": 7010.312528159981,
+    "area": 4148.176905633362,
+    "solids": 1,
+    "valid": true,
+    "faces": 10,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     36.0,
+     41.0,
+     36.0
+    ],
+    "center": [
+     17.99999999986059,
+     7.734980880455127,
+     19.242838116649185
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 1188,
+    "mesh_volume": 6996.05615234375
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 1.607464760463642e-10,
+   "area_rel": 5.512429797971123e-10,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 1.7683110037358145e-13,
+   "kern_step_reimport_area_rel": 2.082890835814232e-14,
+   "kern_fc_build_ratio": 5.3719
+  },
+  {
+   "name": "w23_peg_hook_two_pegs",
+   "category": "pegboard",
+   "title": "Pegboard double peg hook with two round-tipped arms",
+   "recipe": "evidence/round23/recipes/w23_peg_hook_two_pegs.json",
+   "kern_measure_ok": true,
+   "kern_volume": 5738.956395206023,
+   "kern_area": 3767.417745807451,
+   "kern_bbox": {
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max": [
+     50.0,
+     34.0,
+     20.0
+    ],
+    "size": [
+     50.0,
+     34.0,
+     20.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.179176,
+   "kern_build_ok": true,
+   "kern_step_bytes": 475902,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 4188,
+     "file_bytes": 1258768,
+     "bytes_per_triangle": 300.56542502387776,
+     "vertices": 2092,
+     "min_area": 0.024461553241712,
+     "max_area": 339.60550649609604,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 6282,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 5734.241535940399,
+     "exact_volume": 5738.956395206023,
+     "volume_rel_error": 0.0008215534220755724,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0655,
+    "stl_bytes": 1258768
+   },
+   "kern_step_read_by_fc": {
+    "volume": 5738.956395204998,
+    "area": 3767.4177458075906,
+    "solids": 1,
+    "valid": true,
+    "faces": 12,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     50.0,
+     34.0,
+     20.0
+    ],
+    "center": [
+     25.000000000000117,
+     7.585966254788316,
+     9.932941623256681
+    ]
+   },
+   "fc_build_s": 0.033915,
+   "fc": {
+    "volume": 5738.956379641977,
+    "area": 3767.4177435847514,
+    "solids": 1,
+    "valid": true,
+    "faces": 12,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     50.0,
+     34.0,
+     20.0
+    ],
+    "center": [
+     25.00000000195872,
+     7.585966203041239,
+     9.932941623454695
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 1876,
+    "mesh_volume": 5719.43017578125
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 2.711999425966331e-09,
+   "area_rel": 5.899795831063589e-10,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 1.7860399318494797e-13,
+   "kern_step_reimport_area_rel": 3.7056532124027345e-14,
+   "kern_fc_build_ratio": 5.2831
+  },
+  {
+   "name": "w23_peg_shelf_plain",
+   "category": "pegboard",
+   "title": "Pegboard shelf with a flat shelf and back plate",
+   "recipe": "evidence/round23/recipes/w23_peg_shelf_plain.json",
+   "kern_measure_ok": true,
+   "kern_volume": 24299.469035085127,
+   "kern_area": 7852.699234704813,
+   "kern_bbox": {
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max": [
+     50.0,
+     40.0,
+     34.0
+    ],
+    "size": [
+     50.0,
+     40.0,
+     34.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.022698,
+   "kern_build_ok": true,
+   "kern_step_bytes": 14365,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 332,
+     "file_bytes": 72317,
+     "bytes_per_triangle": 217.8222891566265,
+     "vertices": 164,
+     "min_area": 0.3783857647237061,
+     "max_area": 1000.0,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 498,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 24299.95151436944,
+     "exact_volume": 24299.469035085127,
+     "volume_rel_error": 1.9855548432647056e-05,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.025,
+    "stl_bytes": 72317
+   },
+   "kern_step_read_by_fc": {
+    "volume": 24299.469035085123,
+    "area": 7852.69923470481,
+    "solids": 1,
+    "valid": true,
+    "faces": 11,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     50.0,
+     40.0,
+     34.0
+    ],
+    "center": [
+     25.0,
+     12.491312915736733,
+     9.236945105870445
+    ]
+   },
+   "fc_build_s": 0.0247,
+   "fc": {
+    "volume": 24299.469035085123,
+    "area": 7852.699234704812,
+    "solids": 1,
+    "valid": true,
+    "faces": 11,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     50.0,
+     40.0,
+     34.0
+    ],
+    "center": [
+     25.0,
+     12.491312915736728,
+     9.236945105870445
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 240,
+    "mesh_volume": 24300.458984375
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 1.4971433333950494e-16,
+   "area_rel": 1.158193730066012e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 1.4971433333950494e-16,
+   "kern_step_reimport_area_rel": 3.474581190198035e-16,
+   "kern_fc_build_ratio": 0.9189
+  },
+  {
+   "name": "w23_peg_tool_cup",
+   "category": "pegboard",
+   "title": "Pegboard tool cup with a back plate and open top",
+   "recipe": "evidence/round23/recipes/w23_peg_tool_cup.json",
+   "kern_measure_ok": true,
+   "kern_volume": 20148.44528189445,
+   "kern_area": 13041.864725760257,
+   "kern_bbox": {
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max": [
+     40.0,
+     38.0,
+     45.0
+    ],
+    "size": [
+     40.0,
+     38.0,
+     45.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.056689,
+   "kern_build_ok": true,
+   "kern_step_bytes": 19197,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 2646,
+     "file_bytes": 724113,
+     "bytes_per_triangle": 273.66326530612247,
+     "vertices": 1321,
+     "min_area": 0.0014025598765129237,
+     "max_area": 404.2992465656048,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 3969,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 20130.225135839737,
+     "exact_volume": 20148.44528189445,
+     "volume_rel_error": 0.0009042953835789995,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0818,
+    "stl_bytes": 724113
+   },
+   "kern_step_read_by_fc": {
+    "volume": 20148.44528189565,
+    "area": 13041.864725757712,
+    "solids": 1,
+    "valid": true,
+    "faces": 16,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     40.0,
+     38.0,
+     45.0
+    ],
+    "center": [
+     19.999999999999705,
+     16.35825026183028,
+     20.354933493385357
+    ]
+   },
+   "fc_build_s": 0.03702,
+   "fc": {
+    "volume": 20148.445281894463,
+    "area": 13041.864725760332,
+    "solids": 1,
+    "valid": true,
+    "faces": 16,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     40.0,
+     38.0,
+     45.0
+    ],
+    "center": [
+     20.0,
+     16.358250261830975,
+     20.35493349338533
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 736,
+    "mesh_volume": 20140.447265625
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 7.2223514145993725e-16,
+   "area_rel": 5.718397415829065e-15,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 5.958439917044487e-14,
+   "kern_step_reimport_area_rel": 1.9512287767670507e-13,
+   "kern_fc_build_ratio": 1.5313
+  },
+  {
+   "name": "w23_peg_bracket_l",
+   "category": "pegboard",
+   "title": "Pegboard L bracket with horizontal and vertical plates",
+   "recipe": "evidence/round23/recipes/w23_peg_bracket_l.json",
+   "kern_measure_ok": true,
+   "kern_volume": 8299.46903508513,
+   "kern_area": 5050.265482457437,
+   "kern_bbox": {
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max": [
+     40.0,
+     30.0,
+     34.0
+    ],
+    "size": [
+     40.0,
+     30.0,
+     34.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.162305,
+   "kern_build_ok": true,
+   "kern_step_bytes": 12263,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 324,
+     "file_bytes": 69785,
+     "bytes_per_triangle": 215.3858024691358,
+     "vertices": 160,
+     "min_area": 0.6784473958040625,
+     "max_area": 510.0,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 486,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 8299.951514369468,
+     "exact_volume": 8299.46903508513,
+     "volume_rel_error": 5.8133753171167544e-05,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0279,
+    "stl_bytes": 69785
+   },
+   "kern_step_read_by_fc": {
+    "volume": 8299.469035085127,
+    "area": 5050.2654824574365,
+    "solids": 1,
+    "valid": true,
+    "faces": 10,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     40.0,
+     30.0,
+     34.0
+    ],
+    "center": [
+     12.180158671530098,
+     14.999999999999998,
+     9.37396570085188
+    ]
+   },
+   "fc_build_s": 0.017117,
+   "fc": {
+    "volume": 8299.469035085129,
+    "area": 5050.2654824574365,
+    "solids": 1,
+    "valid": true,
+    "faces": 10,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     40.0,
+     30.0,
+     34.0
+    ],
+    "center": [
+     12.180158671530094,
+     14.999999999999998,
+     9.373965700851885
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 236,
+    "mesh_volume": 8300.4462890625
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 2.1916937045686547e-16,
+   "area_rel": 1.800884933538924e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 4.3833874091373085e-16,
+   "kern_step_reimport_area_rel": 1.8008849335389236e-16,
+   "kern_fc_build_ratio": 9.4821
+  },
+  {
+   "name": "w23_peg_hook_ring",
+   "category": "pegboard",
+   "title": "Pegboard hook plate with a round hanging ring",
+   "recipe": "evidence/round23/recipes/w23_peg_hook_ring.json",
+   "kern_measure_ok": true,
+   "kern_volume": 3960.8997651038408,
+   "kern_area": 2394.5216004546587,
+   "kern_bbox": {
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max": [
+     36.0,
+     6.5,
+     24.0
+    ],
+    "size": [
+     36.0,
+     6.5,
+     24.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.117302,
+   "kern_build_ok": true,
+   "kern_step_bytes": 9808,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 1922,
+     "file_bytes": 565081,
+     "bytes_per_triangle": 294.0067637877211,
+     "vertices": 961,
+     "min_area": 0.002334347088305198,
+     "max_area": 337.051998366258,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 2883,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 3956.943542485598,
+     "exact_volume": 3960.8997651038408,
+     "volume_rel_error": 0.0009988191706081207,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.1355,
+    "stl_bytes": 565081
+   },
+   "kern_step_read_by_fc": {
+    "volume": 3960.8997651038394,
+    "area": 2394.5216004546583,
+    "solids": 1,
+    "valid": true,
+    "faces": 9,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     36.0,
+     6.5000001,
+     24.0
+    ],
+    "center": [
+     18.152285042606586,
+     2.429038657489503,
+     11.911167058479496
+    ]
+   },
+   "fc_build_s": 0.014568,
+   "fc": {
+    "volume": 3960.8997651038394,
+    "area": 2394.5216004546583,
+    "solids": 1,
+    "valid": true,
+    "faces": 9,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     36.0,
+     6.5000001,
+     24.0
+    ],
+    "center": [
+     18.152285042606586,
+     2.429038657489503,
+     11.911167058479496
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 1632,
+    "mesh_volume": 3954.559326171875
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 3.444273103496794e-16,
+   "area_rel": 1.899115676384457e-16,
+   "bbox_max_abs": 1.0000000028043132e-07,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 3.444273103496793e-16,
+   "kern_step_reimport_area_rel": 1.8991156763844568e-16,
+   "kern_fc_build_ratio": 8.052
+  },
+  {
+   "name": "w23_planter_pot_drain",
+   "category": "planter",
+   "title": "Round plant pot with a hollow cone body and five drain holes",
+   "recipe": "evidence/round23/recipes/w23_planter_pot_drain.json",
+   "kern_measure_ok": true,
+   "kern_volume": 45231.890418799296,
+   "kern_area": 21048.616982038755,
+   "kern_bbox": {
+    "min": [
+     -30.0,
+     -30.0,
+     0.0
+    ],
+    "max": [
+     30.0,
+     30.0,
+     60.0
+    ],
+    "size": [
+     60.0,
+     60.0,
+     60.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.70542,
+   "kern_build_ok": true,
+   "kern_step_bytes": 12159,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 1762,
+     "file_bytes": 424826,
+     "bytes_per_triangle": 241.1044267877412,
+     "vertices": 873,
+     "min_area": 0.6753522508712277,
+     "max_area": 84.5467833636129,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 2643,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 45224.46978173646,
+     "exact_volume": 45231.890418799296,
+     "volume_rel_error": 0.0001640576370815114,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.5103,
+    "stl_bytes": 424826
+   },
+   "kern_step_read_by_fc": {
+    "volume": 45231.89041879924,
+    "area": 21048.616982038755,
+    "solids": 1,
+    "valid": true,
+    "faces": 10,
+    "bbox": [
+     -30.0000001,
+     -30.0000001,
+     -1e-07,
+     30.0000001,
+     30.0000001,
+     60.0000001
+    ],
+    "center": [
+     -7.454653169101545e-16,
+     -3.739972240016217e-15,
+     29.48674784989839
+    ]
+   },
+   "fc_build_s": 0.064657,
+   "fc": {
+    "volume": 45231.89041879922,
+    "area": 21048.616982038755,
+    "solids": 1,
+    "valid": true,
+    "faces": 10,
+    "bbox": [
+     -30.0,
+     -30.0,
+     0.0,
+     30.0,
+     30.0,
+     60.0
+    ],
+    "center": [
+     -2.091167273987563e-15,
+     -3.614832513833254e-15,
+     29.486747849898414
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 2554,
+    "mesh_volume": 45178.28125
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 1.6085902107596637e-15,
+   "area_rel": 0.0,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 1.2868721686077289e-15,
+   "kern_step_reimport_area_rel": 0.0,
+   "kern_fc_build_ratio": 10.9102
+  },
+  {
+   "name": "w23_planter_saucer_round",
+   "category": "planter",
+   "title": "Round plant saucer with a low rim",
+   "recipe": "evidence/round23/recipes/w23_planter_saucer_round.json",
+   "kern_measure_ok": true,
+   "kern_volume": 8689.477728221173,
+   "kern_area": 7142.378222100277,
+   "kern_bbox": {
+    "min": [
+     -30.0,
+     -30.0,
+     0.0
+    ],
+    "max": [
+     30.0,
+     30.0,
+     8.0
+    ],
+    "size": [
+     60.0,
+     60.0,
+     8.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.029639,
+   "kern_build_ok": true,
+   "kern_step_bytes": 4663,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 1054,
+     "file_bytes": 258040,
+     "bytes_per_triangle": 244.81973434535104,
+     "vertices": 529,
+     "min_area": 0.03438915000320941,
+     "max_area": 577.895379626768,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 1581,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 8687.44353316486,
+     "exact_volume": 8689.477728221173,
+     "volume_rel_error": 0.0002340986558612052,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0351,
+    "stl_bytes": 258040
+   },
+   "kern_step_read_by_fc": {
+    "volume": 8689.477728221174,
+    "area": 7142.378222100278,
+    "solids": 1,
+    "valid": true,
+    "faces": 5,
+    "bbox": [
+     -30.0000001,
+     -30.0000001,
+     -1e-07,
+     30.0000001,
+     30.0000001,
+     8.000000100000001
+    ],
+    "center": [
+     -6.38463881758585e-15,
+     4.3076620592398424e-16,
+     3.0344957241884623
+    ]
+   },
+   "fc_build_s": 0.005945,
+   "fc": {
+    "volume": 8689.477728221176,
+    "area": 7142.378222100278,
+    "solids": 1,
+    "valid": true,
+    "faces": 5,
+    "bbox": [
+     -30.0,
+     -30.0,
+     0.0,
+     30.0,
+     30.0,
+     8.000000000000002
+    ],
+    "center": [
+     -2.9306538834820294e-15,
+     -2.704446941399723e-16,
+     3.034495724188463
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 996,
+    "mesh_volume": 8677.9248046875
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 4.1866484049743276e-16,
+   "area_rel": 2.54675592216253e-16,
+   "bbox_max_abs": 1.7763568394002505e-15,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 2.0933242024871645e-16,
+   "kern_step_reimport_area_rel": 2.5467559221625303e-16,
+   "kern_fc_build_ratio": 4.9855
+  },
+  {
+   "name": "w23_planter_square_rim",
+   "category": "planter",
+   "title": "Square planter with a wide rim and four drain holes",
+   "recipe": "evidence/round23/recipes/w23_planter_square_rim.json",
+   "kern_measure_ok": true,
+   "kern_volume": 59776.380550980735,
+   "kern_area": 40391.41592653592,
+   "kern_bbox": {
+    "min": [
+     -3.0,
+     -3.0,
+     0.0
+    ],
+    "max": [
+     73.0,
+     73.0,
+     55.0
+    ],
+    "size": [
+     76.0,
+     76.0,
+     55.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.032396,
+   "kern_build_ok": true,
+   "kern_step_bytes": 24692,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 724,
+     "file_bytes": 156920,
+     "bytes_per_triangle": 216.7403314917127,
+     "vertices": 356,
+     "min_area": 0.5741193962737093,
+     "max_area": 1785.0,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 1086,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 59777.30172551345,
+     "exact_volume": 59776.380550980735,
+     "volume_rel_error": 1.5410343085700867e-05,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0337,
+    "stl_bytes": 156920
+   },
+   "kern_step_read_by_fc": {
+    "volume": 59776.38055098079,
+    "area": 40391.41592653591,
+    "solids": 1,
+    "valid": true,
+    "faces": 20,
+    "bbox": [
+     -3.0,
+     -3.0,
+     0.0,
+     73.0,
+     73.0,
+     55.0
+    ],
+    "center": [
+     34.99999999999991,
+     35.00000000000001,
+     23.752534993575775
+    ]
+   },
+   "fc_build_s": 0.040467,
+   "fc": {
+    "volume": 59776.38055098077,
+    "area": 40391.4159265359,
+    "solids": 1,
+    "valid": true,
+    "faces": 20,
+    "bbox": [
+     -3.0,
+     -3.0,
+     0.0,
+     73.0,
+     73.0,
+     55.0
+    ],
+    "center": [
+     35.00000000000001,
+     35.00000000000006,
+     23.752534993575775
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 476,
+    "mesh_volume": 59778.85546875
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 6.085980404900951e-16,
+   "area_rel": 5.404087066977528e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 9.737568647841527e-16,
+   "kern_step_reimport_area_rel": 1.801362355659175e-16,
+   "kern_fc_build_ratio": 0.8006
+  },
+  {
+   "name": "w23_planter_wall_trough",
+   "category": "planter",
+   "title": "Wall planter trough with two hanging holes",
+   "recipe": "evidence/round23/recipes/w23_planter_wall_trough.json",
+   "kern_measure_ok": true,
+   "kern_volume": 26842.190275490368,
+   "kern_area": 19799.70796326795,
+   "kern_bbox": {
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max": [
+     80.0,
+     26.0,
+     40.0
+    ],
+    "size": [
+     80.0,
+     26.0,
+     40.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.025052,
+   "kern_build_ok": true,
+   "kern_step_bytes": 15063,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 364,
+     "file_bytes": 77211,
+     "bytes_per_triangle": 212.11813186813185,
+     "vertices": 180,
+     "min_area": 0.3596085357275639,
+     "max_area": 1600.0,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 546,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 26842.650862756796,
+     "exact_volume": 26842.190275490368,
+     "volume_rel_error": 1.7159079110222133e-05,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0311,
+    "stl_bytes": 77211
+   },
+   "kern_step_read_by_fc": {
+    "volume": 26842.190275490368,
+    "area": 19799.70796326795,
+    "solids": 1,
+    "valid": true,
+    "faces": 13,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     80.0,
+     26.0,
+     40.0
+    ],
+    "center": [
+     39.99999999999997,
+     13.050473222116233,
+     17.85212323948248
+    ]
+   },
+   "fc_build_s": 0.01456,
+   "fc": {
+    "volume": 26842.19027549038,
+    "area": 19799.707963267945,
+    "solids": 1,
+    "valid": true,
+    "faces": 13,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     80.0,
+     26.0,
+     40.0
+    ],
+    "center": [
+     40.00000000000002,
+     13.050473222116215,
+     17.852123239482456
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 244,
+    "mesh_volume": 26843.353515625
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 4.0659634363894146e-16,
+   "area_rel": 1.8373901341579504e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 0.0,
+   "kern_step_reimport_area_rel": 0.0,
+   "kern_fc_build_ratio": 1.7206
+  },
+  {
+   "name": "w23_planter_rect_long",
+   "category": "planter",
+   "title": "Long rectangular planter trough with four drain holes",
+   "recipe": "evidence/round23/recipes/w23_planter_rect_long.json",
+   "kern_measure_ok": true,
+   "kern_volume": 37282.920367320505,
+   "kern_area": 28432.584073464106,
+   "kern_bbox": {
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max": [
+     120.0,
+     36.0,
+     34.0
+    ],
+    "size": [
+     120.0,
+     36.0,
+     34.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.021868,
+   "kern_build_ok": true,
+   "kern_step_bytes": 18107,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 700,
+     "file_bytes": 153751,
+     "bytes_per_triangle": 219.6442857142857,
+     "vertices": 344,
+     "min_area": 0.38274626418246993,
+     "max_area": 2040.0,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 1050,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 37283.534483675794,
+     "exact_volume": 37282.920367320505,
+     "volume_rel_error": 1.6471787865297896e-05,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0384,
+    "stl_bytes": 153751
+   },
+   "kern_step_read_by_fc": {
+    "volume": 37282.920367320505,
+    "area": 28432.584073464102,
+    "solids": 1,
+    "valid": true,
+    "faces": 15,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     120.0,
+     36.0,
+     34.0
+    ],
+    "center": [
+     60.0,
+     17.999999999999986,
+     14.13201850006223
+    ]
+   },
+   "fc_build_s": 0.024459,
+   "fc": {
+    "volume": 37282.92036732048,
+    "area": 28432.584073464102,
+    "solids": 1,
+    "valid": true,
+    "faces": 15,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     120.0,
+     36.0,
+     34.0
+    ],
+    "center": [
+     60.00000000000004,
+     17.999999999999993,
+     14.132018500062236
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 460,
+    "mesh_volume": 37284.46484375
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 5.854657475191513e-16,
+   "area_rel": 1.2795104369310592e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 0.0,
+   "kern_step_reimport_area_rel": 1.279510436931059e-16,
+   "kern_fc_build_ratio": 0.8941
+  },
+  {
+   "name": "w23_planter_pot_rim",
+   "category": "planter",
+   "title": "Round plant pot with a thick rim and one drain hole",
+   "recipe": "evidence/round23/recipes/w23_planter_pot_rim.json",
+   "kern_measure_ok": true,
+   "kern_volume": 39273.04976252597,
+   "kern_area": 19947.54255396839,
+   "kern_bbox": {
+    "min": [
+     -29.0,
+     -29.0,
+     0.0
+    ],
+    "max": [
+     29.0,
+     29.0,
+     50.0
+    ],
+    "size": [
+     58.0,
+     58.0,
+     50.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.023491,
+   "kern_build_ok": true,
+   "kern_step_bytes": 8508,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 1740,
+     "file_bytes": 430302,
+     "bytes_per_triangle": 247.3,
+     "vertices": 870,
+     "min_area": 0.4915873097959957,
+     "max_area": 27.43234741605355,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 2610,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 39263.637504496284,
+     "exact_volume": 39273.04976252597,
+     "volume_rel_error": 0.00023966200961208936,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0348,
+    "stl_bytes": 430302
+   },
+   "kern_step_read_by_fc": {
+    "volume": 39273.04976252598,
+    "area": 19947.54255396839,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     -29.0,
+     -29.0,
+     0.0,
+     29.0,
+     29.0,
+     50.0
+    ],
+    "center": [
+     -8.81315761155184e-15,
+     -2.1572350071115286e-15,
+     23.226301895848337
+    ]
+   },
+   "fc_build_s": 0.014678,
+   "fc": {
+    "volume": 39273.049762525996,
+    "area": 19947.54255396839,
+    "solids": 1,
+    "valid": true,
+    "faces": 8,
+    "bbox": [
+     -29.0,
+     -29.0,
+     0.0,
+     29.0,
+     29.0,
+     50.0
+    ],
+    "center": [
+     -1.636274376721851e-14,
+     -2.4550765505776405e-15,
+     23.226301895848323
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 960,
+    "mesh_volume": 39242.7890625
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 7.410636717218821e-16,
+   "area_rel": 0.0,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 3.7053183586094134e-16,
+   "kern_step_reimport_area_rel": 0.0,
+   "kern_fc_build_ratio": 1.6004
+  },
+  {
+   "name": "w23_coaster_round_recess",
+   "category": "household",
+   "title": "Round coaster with a recessed glass seat",
+   "recipe": "evidence/round23/recipes/w23_coaster_round_recess.json",
+   "kern_measure_ok": true,
+   "kern_volume": 29097.43115754868,
+   "kern_area": 14897.432363322803,
+   "kern_bbox": {
+    "min": [
+     -45.0,
+     -45.0,
+     0.0
+    ],
+    "max": [
+     45.0,
+     45.0,
+     6.0
+    ],
+    "size": [
+     90.0,
+     90.0,
+     6.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.019621,
+   "kern_build_ok": true,
+   "kern_step_bytes": 4996,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 1336,
+     "file_bytes": 333648,
+     "bytes_per_triangle": 249.73652694610777,
+     "vertices": 670,
+     "min_area": 0.007577984203493371,
+     "max_area": 2243.714960487893,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 2004,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 29091.49226804911,
+     "exact_volume": 29097.43115754868,
+     "volume_rel_error": 0.0002041035673359593,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.039,
+    "stl_bytes": 333648
+   },
+   "kern_step_read_by_fc": {
+    "volume": 29097.431157548668,
+    "area": 14897.432363322794,
+    "solids": 1,
+    "valid": true,
+    "faces": 5,
+    "bbox": [
+     -45.0,
+     -45.0,
+     0.0,
+     45.0,
+     45.0,
+     6.0
+    ],
+    "center": [
+     -6.501429522918278e-15,
+     -2.378193134157088e-17,
+     2.376376592528612
+    ]
+   },
+   "fc_build_s": 0.003751,
+   "fc": {
+    "volume": 29097.43115754867,
+    "area": 14897.432363322794,
+    "solids": 1,
+    "valid": true,
+    "faces": 5,
+    "bbox": [
+     -45.0,
+     -45.0,
+     0.0,
+     45.0,
+     45.0,
+     6.0
+    ],
+    "center": [
+     -5.376182105490114e-15,
+     7.16048735383496e-16,
+     2.376376592528612
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 724,
+    "mesh_volume": 29077.486328125
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 2.5005498165070296e-16,
+   "area_rel": 6.105043336273757e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 3.7508247247605435e-16,
+   "kern_step_reimport_area_rel": 6.105043336273753e-16,
+   "kern_fc_build_ratio": 5.2309
+  },
+  {
+   "name": "w23_soap_dish_drain",
+   "category": "household",
+   "title": "Soap dish with a recess and four drain slots",
+   "recipe": "evidence/round23/recipes/w23_soap_dish_drain.json",
+   "kern_measure_ok": true,
+   "kern_volume": 37985.2035526277,
+   "kern_area": 19355.398223686156,
+   "kern_bbox": {
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max": [
+     100.0,
+     60.0,
+     14.0
+    ],
+    "size": [
+     100.0,
+     60.0,
+     14.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.0314,
+   "kern_build_ok": true,
+   "kern_step_bytes": 28570,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 520,
+     "file_bytes": 109466,
+     "bytes_per_triangle": 210.51153846153846,
+     "vertices": 256,
+     "min_area": 0.40339040510772917,
+     "max_area": 1400.3415506993329,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 780,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 37985.88973366399,
+     "exact_volume": 37985.2035526277,
+     "volume_rel_error": 1.8064429622947574e-05,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.036,
+    "stl_bytes": 109466
+   },
+   "kern_step_read_by_fc": {
+    "volume": 37985.20355262768,
+    "area": 19355.39822368615,
+    "solids": 1,
+    "valid": true,
+    "faces": 23,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     100.0,
+     60.0,
+     14.0
+    ],
+    "center": [
+     50.0,
+     29.759559850358638,
+     4.764234232798693
+    ]
+   },
+   "fc_build_s": 0.112264,
+   "fc": {
+    "volume": 37985.20355262769,
+    "area": 19355.39822368616,
+    "solids": 1,
+    "valid": true,
+    "faces": 23,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     100.0,
+     60.0,
+     14.0
+    ],
+    "center": [
+     49.999999999999986,
+     29.759559850358627,
+     4.764234232798696
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 376,
+    "mesh_volume": 37986.65625
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 3.830943069241549e-16,
+   "area_rel": 1.8795680486902812e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 5.746414603862322e-16,
+   "kern_step_reimport_area_rel": 3.759136097380563e-16,
+   "kern_fc_build_ratio": 0.2797
+  },
+  {
+   "name": "w23_sponge_holder_drain",
+   "category": "household",
+   "title": "Sponge holder tray with six drain holes and a front cutout",
+   "recipe": "evidence/round23/recipes/w23_sponge_holder_drain.json",
+   "kern_measure_ok": true,
+   "kern_volume": 16214.938070170267,
+   "kern_area": 14744.000000000007,
+   "kern_bbox": {
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max": [
+     80.0,
+     50.0,
+     16.0
+    ],
+    "size": [
+     80.0,
+     50.0,
+     16.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.03143,
+   "kern_build_ok": true,
+   "kern_step_bytes": 28633,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 1260,
+     "file_bytes": 279317,
+     "bytes_per_triangle": 221.68015873015872,
+     "vertices": 616,
+     "min_area": 0.3134322170516239,
+     "max_area": 640.0,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 1890,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 16215.903028739061,
+     "exact_volume": 16214.938070170267,
+     "volume_rel_error": 5.951046896503471e-05,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0363,
+    "stl_bytes": 279317
+   },
+   "kern_step_read_by_fc": {
+    "volume": 16214.938070170252,
+    "area": 14744.000000000007,
+    "solids": 1,
+    "valid": true,
+    "faces": 22,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     80.0,
+     50.0,
+     16.0
+    ],
+    "center": [
+     39.969000509135505,
+     22.15274891583257,
+     4.7821914419039215
+    ]
+   },
+   "fc_build_s": 0.076664,
+   "fc": {
+    "volume": 16214.938070170256,
+    "area": 14744.000000000005,
+    "solids": 1,
+    "valid": true,
+    "faces": 22,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     80.0,
+     50.0,
+     16.0
+    ],
+    "center": [
+     39.969000509135505,
+     22.15274891583256,
+     4.782191441903926
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 908,
+    "mesh_volume": 16216.91796875
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 6.730791307401239e-16,
+   "area_rel": 1.2337150051179163e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 8.974388409868313e-16,
+   "kern_step_reimport_area_rel": 0.0,
+   "kern_fc_build_ratio": 0.41
+  },
+  {
+   "name": "w23_wall_hook_ball_double",
+   "category": "household",
+   "title": "Wall plate with two ball-ended pegs and two screw holes",
+   "recipe": "evidence/round23/recipes/w23_wall_hook_ball_double.json",
+   "kern_measure_ok": true,
+   "kern_volume": 8392.30346544895,
+   "kern_area": 5026.936771045926,
+   "kern_bbox": {
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max": [
+     40.0,
+     29.5,
+     40.0
+    ],
+    "size": [
+     40.0,
+     29.5,
+     40.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.214552,
+   "kern_build_ok": true,
+   "kern_step_bytes": 475142,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 3664,
+     "file_bytes": 1099101,
+     "bytes_per_triangle": 299.972980349345,
+     "vertices": 1830,
+     "min_area": 0.03990531283663143,
+     "max_area": 563.1740045329427,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 5496,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 8385.755914862742,
+     "exact_volume": 8392.30346544895,
+     "volume_rel_error": 0.0007801851557397882,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0699,
+    "stl_bytes": 1099101
+   },
+   "kern_step_read_by_fc": {
+    "volume": 8392.303465447707,
+    "area": 5026.936771046298,
+    "solids": 1,
+    "valid": true,
+    "faces": 12,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     40.0,
+     29.5,
+     40.0
+    ],
+    "center": [
+     19.999999999999787,
+     5.778118465315107,
+     22.6135439504878
+    ]
+   },
+   "fc_build_s": 0.038439,
+   "fc": {
+    "volume": 8392.303462977363,
+    "area": 5026.936777885615,
+    "solids": 1,
+    "valid": true,
+    "faces": 12,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     40.0,
+     29.5,
+     40.0
+    ],
+    "center": [
+     19.999999999248043,
+     5.7781184663251945,
+     22.613543947532953
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 2064,
+    "mesh_volume": 8373.3955078125
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 2.945063204363379e-10,
+   "area_rel": 1.3606076164000875e-09,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 1.480368015452071e-13,
+   "kern_step_reimport_area_rel": 7.399801309769233e-14,
+   "kern_fc_build_ratio": 5.5816
+  },
+  {
+   "name": "w23_lid_gripper_cup",
+   "category": "household",
+   "title": "Jar lid gripper cup with a thin wall and floor",
+   "recipe": "evidence/round23/recipes/w23_lid_gripper_cup.json",
+   "kern_measure_ok": true,
+   "kern_volume": 24177.69706202704,
+   "kern_area": 12943.361732789945,
+   "kern_bbox": {
+    "min": [
+     -34.0,
+     -34.0,
+     0.0
+    ],
+    "max": [
+     34.0,
+     34.0,
+     16.0
+    ],
+    "size": [
+     68.0,
+     68.0,
+     16.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.027512,
+   "kern_build_ok": true,
+   "kern_step_bytes": 5001,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 1168,
+     "file_bytes": 295252,
+     "bytes_per_triangle": 252.78424657534248,
+     "vertices": 586,
+     "min_area": 0.03979964255381052,
+     "max_area": 969.8292791729608,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 1752,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 24172.10405706619,
+     "exact_volume": 24177.69706202704,
+     "volume_rel_error": 0.00023132910245760222,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0266,
+    "stl_bytes": 295252
+   },
+   "kern_step_read_by_fc": {
+    "volume": 24177.697062027066,
+    "area": 12943.36173278995,
+    "solids": 1,
+    "valid": true,
+    "faces": 5,
+    "bbox": [
+     -34.0,
+     -34.0,
+     0.0,
+     34.0,
+     34.0,
+     16.0
+    ],
+    "center": [
+     -3.0093675156559377e-16,
+     -7.441494867757799e-16,
+     5.193347193347195
+    ]
+   },
+   "fc_build_s": 0.00437,
+   "fc": {
+    "volume": 24177.697062027037,
+    "area": 12943.36173278995,
+    "solids": 1,
+    "valid": true,
+    "faces": 5,
+    "bbox": [
+     -34.0,
+     -34.0,
+     0.0,
+     34.0,
+     34.0,
+     16.0
+    ],
+    "center": [
+     -3.340397942378095e-14,
+     -2.997074800938316e-15,
+     5.193347193347192
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 632,
+    "mesh_volume": 24158.638671875
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 1.5046837578279708e-16,
+   "area_rel": 4.2160362379529326e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 1.0532786304795794e-15,
+   "kern_step_reimport_area_rel": 4.2160362379529346e-16,
+   "kern_fc_build_ratio": 6.2957
+  },
+  {
+   "name": "w23_card_holder_block",
+   "category": "household",
+   "title": "Card holder block with four thin vertical slots",
+   "recipe": "evidence/round23/recipes/w23_card_holder_block.json",
+   "kern_measure_ok": true,
+   "kern_volume": 22619.469035085138,
+   "kern_area": 8281.06192982975,
+   "kern_bbox": {
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max": [
+     60.0,
+     40.0,
+     10.0
+    ],
+    "size": [
+     60.0,
+     40.0,
+     10.0
+    ]
+   },
+   "kern_error": null,
+   "kern_build_s": 0.038991,
+   "kern_build_ok": true,
+   "kern_step_bytes": 29844,
+   "kern_mesh": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+     "triangles": 460,
+     "file_bytes": 98454,
+     "bytes_per_triangle": 214.0304347826087,
+     "vertices": 232,
+     "min_area": 0.006954078265673045,
+     "max_area": 1200.0,
+     "degenerate_triangles": 0,
+     "duplicate_vertex_triangles": 0,
+     "edges": 690,
+     "open_edges": 0,
+     "unbalanced_edges": 0,
+     "nonmanifold_edges": 0,
+     "max_edge_triangles": 2,
+     "watertight": true,
+     "manifold": true,
+     "mesh_volume": 22620.444683656282,
+     "exact_volume": 22619.469035085138,
+     "volume_rel_error": 4.313313321505417e-05,
+     "bbox_max_abs_delta": 0.0,
+     "bbox_max_rel_delta": 0.0
+    },
+    "seconds": 0.0437,
+    "stl_bytes": 98454
+   },
+   "kern_step_read_by_fc": {
+    "volume": 22619.469035085127,
+    "area": 8281.061929829746,
+    "solids": 1,
+    "valid": true,
+    "faces": 26,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     60.0,
+     40.0,
+     10.0
+    ],
+    "center": [
+     30.0,
+     20.0,
+     4.9389671365506596
+    ]
+   },
+   "fc_build_s": 0.13017,
+   "fc": {
+    "volume": 22619.469035085127,
+    "area": 8281.061929829746,
+    "solids": 1,
+    "valid": true,
+    "faces": 26,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     60.0,
+     40.0,
+     10.0
+    ],
+    "center": [
+     30.0,
+     20.000000000000007,
+     4.93896713655066
+    ]
+   },
+   "fc_mesh": {
+    "closed": true,
+    "nonmanifold": false,
+    "watertight_manifold": true,
+    "facets": 460,
+    "mesh_volume": 22620.494140625
+   },
+   "fc_valid": true,
+   "fc_solids": 1,
+   "time_valid_solid": true,
+   "volume_rel": 4.825018838570658e-16,
+   "area_rel": 4.393130781919545e-16,
+   "bbox_max_abs": 0.0,
+   "mesh_watertight": true,
+   "kern_step_reimport_volume_rel": 4.825018838570655e-16,
+   "kern_step_reimport_area_rel": 4.393130781919543e-16,
+   "kern_fc_build_ratio": 0.2995
+  }
+ ]
+}

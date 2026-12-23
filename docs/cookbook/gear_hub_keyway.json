@@ -1,0 +1,114 @@
+{
+  "ops": [
+    {
+      "id": "core",
+      "op": "cylinder",
+      "radius": 13.5,
+      "height": 10
+    },
+    {
+      "id": "tooth",
+      "op": "prism",
+      "vector": [
+        0,
+        0,
+        10
+      ],
+      "polygon": [
+        [
+          13.367916,
+          -1.883832,
+          0
+        ],
+        [
+          17.977505,
+          -0.899625,
+          0
+        ],
+        [
+          17.977505,
+          0.899625,
+          0
+        ],
+        [
+          13.367916,
+          1.883832,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "blank",
+      "op": "polar",
+      "base": "core",
+      "tool": "tooth",
+      "count": 16,
+      "angle_deg": 360,
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "dir": [
+        0,
+        0,
+        1
+      ],
+      "mode": "fuse"
+    },
+    {
+      "id": "hub",
+      "op": "cylinder",
+      "radius": 8,
+      "height": 8,
+      "at": [
+        0,
+        0,
+        8
+      ]
+    },
+    {
+      "id": "body",
+      "op": "fuse",
+      "base": "blank",
+      "tools": [
+        "hub"
+      ]
+    },
+    {
+      "id": "bore",
+      "op": "cylinder",
+      "radius": 4,
+      "height": 18,
+      "at": [
+        0,
+        0,
+        -1
+      ]
+    },
+    {
+      "id": "keyway",
+      "op": "box",
+      "size": [
+        5.4,
+        3,
+        18
+      ],
+      "at": [
+        0,
+        -1.5,
+        -1
+      ]
+    },
+    {
+      "id": "part",
+      "op": "cut",
+      "base": "body",
+      "tools": [
+        "bore",
+        "keyway"
+      ]
+    }
+  ],
+  "result": "part"
+}

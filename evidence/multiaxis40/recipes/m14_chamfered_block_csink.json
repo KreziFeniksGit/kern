@@ -1,0 +1,73 @@
+{
+ "ops": [
+  {
+   "id": "block",
+   "op": "box",
+   "size": [
+    60,
+    40,
+    20
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "cutwedge",
+   "op": "prism",
+   "polygon": [
+    [
+     40,
+     0,
+     20
+    ],
+    [
+     70,
+     0,
+     30
+    ],
+    [
+     70,
+     0,
+     5
+    ]
+   ],
+   "vector": [
+    0,
+    40,
+    0
+   ]
+  },
+  {
+   "id": "chamfered",
+   "op": "cut",
+   "base": "block",
+   "tools": [
+    "cutwedge"
+   ]
+  },
+  {
+   "id": "body",
+   "op": "hole",
+   "base": "chamfered",
+   "diameter": 4.0,
+   "at": [
+    50,
+    20,
+    15
+   ],
+   "face": [
+    50,
+    20,
+    15
+   ],
+   "countersink": {
+    "diameter": 8,
+    "angle_deg": 90
+   }
+  }
+ ],
+ "result": "body"
+}

@@ -1,0 +1,45 @@
+{
+ "ops": [
+  {
+   "id": "a",
+   "op": "cylinder",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "radius": 10,
+   "height": 30,
+   "dir": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "h",
+   "op": "cylinder",
+   "at": [
+    0,
+    -15,
+    15
+   ],
+   "radius": 4,
+   "height": 30,
+   "dir": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "body",
+   "op": "cut",
+   "base": "a",
+   "tools": [
+    "h"
+   ]
+  }
+ ],
+ "result": "body"
+}

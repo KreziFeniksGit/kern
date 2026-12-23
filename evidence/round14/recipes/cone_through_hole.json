@@ -1,0 +1,24 @@
+{
+ "ops": [
+  {
+   "id": "cone",
+   "op": "cone",
+   "radius1": 30,
+   "radius2": 10,
+   "height": 40
+  },
+  {
+   "id": "drilled",
+   "op": "hole",
+   "base": "cone",
+   "diameter": 12,
+   "at": [
+    0,
+    0,
+    40
+   ],
+   "depth": 40
+  }
+ ],
+ "result": "drilled"
+}

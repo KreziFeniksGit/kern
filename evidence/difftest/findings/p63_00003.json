@@ -1,0 +1,93 @@
+{
+ "name": "p63_00003",
+ "case": 3,
+ "family": "cone_wall_breakout",
+ "recipe": {
+  "ops": [
+   {
+    "id": "plate",
+    "line": 1,
+    "op": "prism",
+    "polygon": [
+     [
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      -21.650635094610966,
+      -12.500000000000004,
+      0.0
+     ],
+     [
+      -6.650635094610962,
+      -38.48076211353316,
+      0.0
+     ],
+     [
+      15.000000000000004,
+      -25.980762113533157,
+      0.0
+     ]
+    ],
+    "vector": [
+     0.0,
+     0.0,
+     12.5
+    ]
+   },
+   {
+    "id": "hole",
+    "op": "cone",
+    "radius1": 1.5,
+    "radius2": 5.0,
+    "height": 32.0,
+    "at": [
+     -19.98557158514987,
+     -10.383974596215563,
+     7.0
+    ],
+    "dir": [
+     0.5000000000000001,
+     -0.8660254037844386,
+     0.0
+    ]
+   },
+   {
+    "id": "part",
+    "op": "cut",
+    "base": "plate",
+    "tools": [
+     "hole"
+    ],
+    "line": 3
+   }
+  ],
+  "result": "part"
+ },
+ "expected_volume": null,
+ "occt": "ok",
+ "kern": "step",
+ "kern_seconds": 10.172,
+ "kern_volume": 8416.913207456451,
+ "occt_volume": 8411.888956774877,
+ "occt_bbox": [
+  -21.65063509461,
+  -38.48076211353045,
+  0.0,
+  15.0,
+  0.0,
+  12.5
+ ],
+ "occt_solids": 1,
+ "class": "WRONG",
+ "problems": [
+  "volume 8416.91321, expected 8411.88896 (off by 6.0e-04, allowed 1e-06)",
+  "area 3179.21012, expected 3177.18732 (off by 6.4e-04, allowed 1e-06)",
+  "centre of mass is off by 0.0083",
+  "moments of inertia differ by 1.0e-03 (relative): material is in the wrong place",
+  "STEP round trip: kern read exited 1: {\"ok\":false,\"error\":{\"op\":\"\",\"line\":0,\"code\":\"BAD_INPUT\",\"message\":\"the STEP file 'C:\\\\Users\\\\user\\\\AppData\\\\Local\\\\Temp\\\\tmphu96asvb\\\\b63_0\\\\p63_00003\\\\out.step' could not be read: the file does not describe a valid solid: face 6 does not lie on the boundary: the material is not behind it\"}}"
+ ],
+ "seed": 63,
+ "note": "kern wrote a shape that disagrees with OpenCASCADE. A STEP file was written, so a user would print the wrong part; the volume and point checks above say where the material went."
+}

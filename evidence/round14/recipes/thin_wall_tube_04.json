@@ -1,0 +1,30 @@
+{
+ "ops": [
+  {
+   "id": "od",
+   "op": "cylinder",
+   "radius": 20,
+   "height": 50
+  },
+  {
+   "id": "id",
+   "op": "cylinder",
+   "radius": 19.6,
+   "height": 52,
+   "at": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "tube",
+   "op": "cut",
+   "base": "od",
+   "tools": [
+    "id"
+   ]
+  }
+ ],
+ "result": "tube"
+}

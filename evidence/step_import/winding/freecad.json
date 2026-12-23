@@ -1,0 +1,72 @@
+{
+  "cyl_oblique_top": {
+    "area": 1584.5834107208248,
+    "faces": 3,
+    "solids": 1,
+    "valid": true,
+    "volume": 4680.508894157434
+  },
+  "cyl_slant_cut": {
+    "area": 1326.0015578145149,
+    "faces": 3,
+    "solids": 1,
+    "valid": true,
+    "volume": 3141.6130328010104
+  },
+  "cyl_two_oblique_noseam": {
+    "area": 1296.9544334341838,
+    "faces": 3,
+    "solids": 1,
+    "valid": true,
+    "volume": 3141.579887757973
+  },
+  "pipe_oblique_top": {
+    "area": 1912.7913447756755,
+    "faces": 4,
+    "solids": 1,
+    "valid": true,
+    "volume": 2995.5272176790604
+  },
+  "pipe_two_oblique_noseam": {
+    "area": 1433.2317944569822,
+    "faces": 4,
+    "solids": 1,
+    "valid": true,
+    "volume": 2010.6066769095587
+  },
+  "torus_half_z": {
+    "area": 3876.6695299845474,
+    "faces": 2,
+    "solids": 1,
+    "valid": true,
+    "volume": 7106.115168784338
+  },
+  "torus_tilted_half": {
+    "area": 4737.410112522892,
+    "faces": 1,
+    "solids": 1,
+    "valid": true,
+    "volume": 14212.230337568675
+  },
+  "torus_top_flat": {
+    "area": 3876.6695299845474,
+    "faces": 2,
+    "solids": 1,
+    "valid": true,
+    "volume": 7106.115168784338
+  },
+  "torus_x_ge_15": {
+    "area": 1401.1753283533828,
+    "faces": 5,
+    "solids": 1,
+    "valid": true,
+    "volume": 3141.2163207468448
+  },
+  "torus_x_ge_3": {
+    "area": 2370.5001532222177,
+    "faces": 4,
+    "solids": 1,
+    "valid": true,
+    "volume": 6424.767737274295
+  }
+}

@@ -1,0 +1,106 @@
+{
+ "ops": [
+  {
+   "id": "leaf",
+   "op": "box",
+   "size": [
+    50,
+    30,
+    3
+   ],
+   "line": 1
+  },
+  {
+   "id": "barrel",
+   "op": "cylinder",
+   "radius": 5,
+   "height": 30,
+   "at": [
+    50,
+    0,
+    2.5
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "line": 2
+  },
+  {
+   "id": "body",
+   "op": "fuse",
+   "base": "leaf",
+   "tools": [
+    "barrel"
+   ],
+   "line": 3
+  },
+  {
+   "id": "pin",
+   "op": "cylinder",
+   "radius": 2,
+   "height": 40,
+   "at": [
+    50,
+    -5,
+    2.5
+   ],
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "line": 4
+  },
+  {
+   "id": "screw_a",
+   "op": "cylinder",
+   "radius": 2,
+   "height": 10,
+   "at": [
+    10,
+    7.5,
+    -1
+   ],
+   "line": 5
+  },
+  {
+   "id": "screw_b",
+   "op": "cylinder",
+   "radius": 2,
+   "height": 10,
+   "at": [
+    10,
+    22.5,
+    -1
+   ],
+   "line": 6
+  },
+  {
+   "id": "screw_c",
+   "op": "cylinder",
+   "radius": 2,
+   "height": 10,
+   "at": [
+    35,
+    15,
+    -1
+   ],
+   "line": 7
+  },
+  {
+   "id": "part",
+   "op": "cut",
+   "base": "body",
+   "tools": [
+    "pin",
+    "screw_a",
+    "screw_b",
+    "screw_c"
+   ],
+   "line": 8
+  }
+ ],
+ "result": "part"
+}

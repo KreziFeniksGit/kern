@@ -1,0 +1,46 @@
+{
+ "ops": [
+  {
+   "id": "funnel",
+   "op": "cone",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius1": 20.0,
+   "radius2": 6.0,
+   "height": 25.0,
+   "dir": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "id": "bore",
+   "op": "cylinder",
+   "at": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "radius": 4.0,
+   "height": 27.0,
+   "dir": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "id": "funnel_cut",
+   "op": "cut",
+   "base": "funnel",
+   "tools": [
+    "bore"
+   ]
+  }
+ ],
+ "result": "funnel_cut"
+}

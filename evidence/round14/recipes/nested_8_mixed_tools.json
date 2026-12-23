@@ -1,0 +1,140 @@
+{
+ "ops": [
+  {
+   "id": "base",
+   "op": "box",
+   "size": [
+    120,
+    80,
+    10
+   ]
+  },
+  {
+   "id": "post0",
+   "op": "cylinder",
+   "radius": 5,
+   "height": 20,
+   "at": [
+    20,
+    20,
+    0
+   ]
+  },
+  {
+   "id": "post1",
+   "op": "cylinder",
+   "radius": 5,
+   "height": 20,
+   "at": [
+    100,
+    20,
+    0
+   ]
+  },
+  {
+   "id": "post2",
+   "op": "cylinder",
+   "radius": 5,
+   "height": 20,
+   "at": [
+    20,
+    60,
+    0
+   ]
+  },
+  {
+   "id": "post3",
+   "op": "cylinder",
+   "radius": 5,
+   "height": 20,
+   "at": [
+    100,
+    60,
+    0
+   ]
+  },
+  {
+   "id": "posted",
+   "op": "fuse",
+   "base": "base",
+   "tools": [
+    "post0",
+    "post1",
+    "post2",
+    "post3"
+   ]
+  },
+  {
+   "id": "b0",
+   "op": "box",
+   "size": [
+    10,
+    10,
+    12
+   ],
+   "at": [
+    45,
+    15,
+    -1
+   ]
+  },
+  {
+   "id": "b1",
+   "op": "box",
+   "size": [
+    10,
+    10,
+    12
+   ],
+   "at": [
+    55,
+    35,
+    -1
+   ]
+  },
+  {
+   "id": "b2",
+   "op": "box",
+   "size": [
+    10,
+    10,
+    12
+   ],
+   "at": [
+    45,
+    55,
+    -1
+   ]
+  },
+  {
+   "id": "cut1",
+   "op": "cut",
+   "base": "posted",
+   "tools": [
+    "b0",
+    "b1",
+    "b2"
+   ]
+  },
+  {
+   "id": "hole",
+   "op": "cylinder",
+   "radius": 4,
+   "height": 12,
+   "at": [
+    85,
+    40,
+    -1
+   ]
+  },
+  {
+   "id": "done",
+   "op": "cut",
+   "base": "cut1",
+   "tools": [
+    "hole"
+   ]
+  }
+ ],
+ "result": "done"
+}

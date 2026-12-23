@@ -1,0 +1,49 @@
+{
+ "ops": [
+  {
+   "id": "bar",
+   "op": "cylinder",
+   "radius": 15,
+   "height": 20
+  },
+  {
+   "id": "bore",
+   "op": "cylinder",
+   "radius": 8,
+   "height": 22,
+   "at": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "tube",
+   "op": "cut",
+   "base": "bar",
+   "tools": [
+    "bore"
+   ]
+  },
+  {
+   "id": "part",
+   "op": "hole",
+   "base": "tube",
+   "diameter": 20,
+   "depth": 7.5,
+   "positions": [
+    [
+     15,
+     0,
+     10
+    ],
+    [
+     -15,
+     0,
+     10
+    ]
+   ]
+  }
+ ],
+ "result": "part"
+}
